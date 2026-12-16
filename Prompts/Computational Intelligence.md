@@ -1360,3 +1360,1172 @@ Lesson 12.4 — Implementing and Evaluating Intelligent Fuzzy Controllers
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Computational Intelligence
+
+create lesson 13.1 section:
+```
+13. Evolutionary Computational Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Evolutionary Search Foundations
+│   │   ├── 13.1.1 — Individuals, Genes and Populations
+│   │   ├── 13.1.2 — Genotype and Phenotype
+│   │   ├── 13.1.3 — Binary, Real-Valued and Permutation Encodings
+│   │   ├── 13.1.4 — Population Initialization
+│   │   ├── 13.1.5 — Fitness Evaluation
+│   │   ├── 13.1.6 — Selection and Reproduction
+│   │   ├── 13.1.7 — Variation and Survivor Replacement
+│   │   └── 13.1.8 — Complete Evolutionary Algorithm Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 13.2 section:
+```
+13. Evolutionary Computational Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Genetic Algorithms
+│   │   ├── 13.2.1 — Genetic Algorithm Architecture
+│   │   ├── 13.2.2 — Roulette Wheel and Tournament Selection
+│   │   ├── 13.2.3 — Rank-Based Selection and Selection Pressure
+│   │   ├── 13.2.4 — Single-Point, Multi-Point and Uniform Crossover
+│   │   ├── 13.2.5 — Bit-Flip, Gaussian and Permutation Mutation
+│   │   ├── 13.2.6 — Elitism and Population Replacement
+│   │   ├── 13.2.7 — Diversity Preservation and Premature Convergence
+│   │   └── 13.2.8 — Implementing a Genetic Algorithm from Scratch
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 13.3 section:
+```
+13. Evolutionary Computational Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Evolution Strategies and Evolutionary Programming
+│   │   ├── 13.3.1 — Continuous Candidate Representations
+│   │   ├── 13.3.2 — Gaussian Mutation and Strategy Parameters
+│   │   ├── 13.3.3 — Mu-Plus-Lambda and Mu-Comma-Lambda Selection
+│   │   ├── 13.3.4 — One-Fifth Success Rule and Step-Size Adaptation
+│   │   ├── 13.3.5 — Self-Adaptive Mutation Parameters
+│   │   ├── 13.3.6 — Covariance Matrix Adaptation Evolution Strategy
+│   │   ├── 13.3.7 — Mutation-Based Evolutionary Programming
+│   │   └── 13.3.8 — Comparing Continuous Evolutionary Search Methods
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 13.4 section:
+```
+13. Evolutionary Computational Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Differential Evolution
+│   │   ├── 13.4.1 — Real-Valued Population Vectors
+│   │   ├── 13.4.2 — Vector Differences as Search Directions
+│   │   ├── 13.4.3 — Target, Donor and Trial Vectors
+│   │   ├── 13.4.4 — DE/rand/1 and DE/best/1 Mutation Strategies
+│   │   ├── 13.4.5 — Binomial and Exponential Crossover
+│   │   ├── 13.4.6 — Greedy Survivor Selection
+│   │   ├── 13.4.7 — Adaptive Scaling and Crossover Parameters
+│   │   └── 13.4.8 — Implementing and Evaluating Differential Evolution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Computational Intelligence
+
+create lesson 13.5 section:
+```
+13. Evolutionary Computational Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Genetic Programming and Evolutionary Model Discovery
+│       ├── 13.5.1 — Programs as Evolvable Candidate Solutions
+│       ├── 13.5.2 — Expression Trees and Function Sets
+│       ├── 13.5.3 — Terminal Sets and Random Constants
+│       ├── 13.5.4 — Tree Initialization and Subtree Crossover
+│       ├── 13.5.5 — Program Mutation and Syntax Preservation
+│       ├── 13.5.6 — Symbolic Regression and Expression Discovery
+│       ├── 13.5.7 — Program Bloat and Parsimony Pressure
+│       └── 13.5.8 — Validating Evolved Models against Unseen Data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 14.1 section:
+```
+14. Particle Swarm Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Swarm Intelligence and Collective Computation
+│   │   ├── 14.1.1 — Distributed Biological Collective Behavior
+│   │   ├── 14.1.2 — Individual Agents and Local Information
+│   │   ├── 14.1.3 — Decentralized Coordination
+│   │   ├── 14.1.4 — Positive and Negative Feedback
+│   │   ├── 14.1.5 — Self-Organization and Emergent Solutions
+│   │   ├── 14.1.6 — Collective Search versus Independent Search
+│   │   └── 14.1.7 — Swarm Intelligence versus Evolutionary Computing
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 14.2 section:
+```
+14. Particle Swarm Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Particle Swarm Optimization Architecture
+│   │   ├── 14.2.1 — Particles as Candidate Solutions
+│   │   ├── 14.2.2 — Particle Position Vectors
+│   │   ├── 14.2.3 — Particle Velocity Vectors
+│   │   ├── 14.2.4 — Personal Best Position
+│   │   ├── 14.2.5 — Global Best and Neighborhood Best Positions
+│   │   ├── 14.2.6 — Cognitive and Social Learning Components
+│   │   └── 14.2.7 — Complete Particle Swarm Optimization Workflow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 14.3 section:
+```
+14. Particle Swarm Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Particle Movement Equations and Numerical Computation
+│   │   ├── 14.3.1 — Inertia Component of Particle Velocity
+│   │   ├── 14.3.2 — Cognitive Attraction toward Personal Best
+│   │   ├── 14.3.3 — Social Attraction toward Neighborhood Best
+│   │   ├── 14.3.4 — Stochastic Acceleration Coefficients
+│   │   ├── 14.3.5 — Velocity Update Equation
+│   │   ├── 14.3.6 — Position Update Equation
+│   │   ├── 14.3.7 — Updating Personal and Global Best Solutions
+│   │   └── 14.3.8 — Worked Multi-Particle Numerical Iteration
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 14.4 section:
+```
+14. Particle Swarm Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Particle Swarm Dynamics and Parameter Control
+│   │   ├── 14.4.1 — Swarm Size and Initial Position Distribution
+│   │   ├── 14.4.2 — Inertia Weight and Inertia Scheduling
+│   │   ├── 14.4.3 — Cognitive and Social Coefficient Selection
+│   │   ├── 14.4.4 — Velocity Clamping and Constriction Factors
+│   │   ├── 14.4.5 — Global-Best and Local-Best Communication Topologies
+│   │   ├── 14.4.6 — Position Boundary Handling
+│   │   ├── 14.4.7 — Swarm Stagnation and Diversity Loss
+│   │   └── 14.4.8 — Stability and Convergence Conditions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 14.5 section:
+```
+14. Particle Swarm Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — Advanced Particle Swarm Optimization
+│       ├── 14.5.1 — Binary Particle Swarm Optimization
+│       ├── 14.5.2 — Discrete and Combinatorial Particle Swarms
+│       ├── 14.5.3 — Adaptive Particle Swarm Optimization
+│       ├── 14.5.4 — Cooperative Particle Swarm Optimization
+│       ├── 14.5.5 — Multi-Swarm and Dynamic Environment Search
+│       ├── 14.5.6 — Multi-Objective Particle Swarm Optimization
+│       ├── 14.5.7 — Implementing Particle Swarm Optimization from Scratch
+│       └── 14.5.8 — Benchmarking Particle Swarms against Evolutionary Algorithms
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 15.1 section:
+```
+15. Ant Colony Optimization and Stigmergic Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Ant Colony Optimization Foundations
+│   │   ├── 15.1.1 — Collective Foraging and Path Discovery
+│   │   ├── 15.1.2 — Pheromone-Based Indirect Communication
+│   │   ├── 15.1.3 — Stigmergy and Distributed Problem Solving
+│   │   ├── 15.1.4 — Graph-Based Candidate Solution Construction
+│   │   ├── 15.1.5 — Artificial Pheromone Trails
+│   │   ├── 15.1.6 — Local Heuristic Information
+│   │   └── 15.1.7 — Ant Colony Optimization Execution Cycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 15.2 section:
+```
+15. Ant Colony Optimization and Stigmergic Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Ant Transition Probabilities and Solution Construction
+│   │   ├── 15.2.1 — Candidate Move Sets
+│   │   ├── 15.2.2 — Pheromone Intensity and Heuristic Desirability
+│   │   ├── 15.2.3 — Alpha and Beta Influence Parameters
+│   │   ├── 15.2.4 — Probabilistic Transition Rule
+│   │   ├── 15.2.5 — Roulette-Based Next-Move Selection
+│   │   ├── 15.2.6 — Maintaining Feasible Partial Solutions
+│   │   └── 15.2.7 — Numerical Ant Path Construction Example
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 15.3 section:
+```
+15. Ant Colony Optimization and Stigmergic Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Pheromone Learning and Ant Colony Variants
+│   │   ├── 15.3.1 — Evaluating Completed Ant Solutions
+│   │   ├── 15.3.2 — Pheromone Deposition
+│   │   ├── 15.3.3 — Pheromone Evaporation
+│   │   ├── 15.3.4 — Global and Local Pheromone Updates
+│   │   ├── 15.3.5 — Classical Ant System
+│   │   ├── 15.3.6 — Ant Colony System
+│   │   ├── 15.3.7 — MAX-MIN Ant System
+│   │   └── 15.3.8 — Preventing Pheromone Stagnation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 15.4 section:
+```
+15. Ant Colony Optimization and Stigmergic Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Ant Colony Optimization Applications
+│       ├── 15.4.1 — Traveling Salesman Problem Formulation
+│       ├── 15.4.2 — Graph Distance and Pheromone Matrices
+│       ├── 15.4.3 — Implementing an Ant Colony Route Optimizer
+│       ├── 15.4.4 — Vehicle Routing and Scheduling Applications
+│       ├── 15.4.5 — Adaptive Network Routing and Graph Search
+│       ├── 15.4.6 — Hybridizing Ant Colony Search with Local Improvement
+│       └── 15.4.7 — Evaluating Route Quality and Computational Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Computational Intelligence
+
+create lesson 16.1 section:
+```
+16. Additional Swarm Algorithms and Collective Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Artificial Bee Colony Optimization
+    │   ├── 16.1.1 — Food Sources as Candidate Solutions
+    │   ├── 16.1.2 — Employed, Onlooker and Scout Bee Roles
+    │   ├── 16.1.3 — Neighborhood Solution Generation
+    │   ├── 16.1.4 — Fitness-Based Onlooker Selection
+    │   ├── 16.1.5 — Greedy Replacement and Abandonment Limits
+    │   ├── 16.1.6 — Scout-Based Exploration and Random Restarts
+    │   └── 16.1.7 — Implementing Artificial Bee Colony Optimization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 16.2 section:
+```
+16. Additional Swarm Algorithms and Collective Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Attraction-Based and Population-Inspired Metaheuristics
+    │   ├── 16.2.1 — Firefly Algorithm and Distance-Based Attraction
+    │   ├── 16.2.2 — Brightness, Absorption and Random Movement
+    │   ├── 16.2.3 — Cuckoo Search and Levy Flight Proposals
+    │   ├── 16.2.4 — Grey Wolf Optimizer and Leader-Based Updates
+    │   ├── 16.2.5 — Whale Optimization and Encircling Updates
+    │   ├── 16.2.6 — Comparing Mathematical Search Operators across Algorithms
+    │   └── 16.2.7 — Evaluating Novel Metaheuristics without Metaphor-Based Bias
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 16.3 section:
+```
+16. Additional Swarm Algorithms and Collective Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Collective Coordination and Distributed Swarm Systems
+    │   ├── 16.3.1 — Separation, Alignment and Cohesion
+    │   ├── 16.3.2 — Boids and Local Interaction Rules
+    │   ├── 16.3.3 — Neighborhood Graphs and Information Exchange
+    │   ├── 16.3.4 — Distributed Consensus and Agreement
+    │   ├── 16.3.5 — Collective Exploration and Task Allocation
+    │   ├── 16.3.6 — Fault Tolerance in Decentralized Populations
+    │   └── 16.3.7 — Simulating Collective Behavior and Emergence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 16.4 section:
+```
+16. Additional Swarm Algorithms and Collective Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Comparative Swarm Intelligence and Adaptive Search
+        ├── 16.4.1 — Continuous versus Combinatorial Swarm Search
+        ├── 16.4.2 — Explicit Memory versus Indirect Communication
+        ├── 16.4.3 — Information Propagation through Population Topologies
+        ├── 16.4.4 — Adaptive Exploration and Exploitation Control
+        ├── 16.4.5 — Diversity Monitoring and Restart Strategies
+        ├── 16.4.6 — Computational Complexity of Swarm Algorithms
+        ├── 16.4.7 — Comparing PSO, ACO and Artificial Bee Colony
+        └── 16.4.8 — Selecting Swarm Algorithms through Empirical Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 17.1 section:
+```
+17. Artificial Immune Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Immune-Inspired Computational Foundations
+│   │   ├── 17.1.1 — Biological Immune Recognition and Adaptation
+│   │   ├── 17.1.2 — Innate and Adaptive Immune Responses
+│   │   ├── 17.1.3 — Antigens and Antibodies as Computational Representations
+│   │   ├── 17.1.4 — Self and Non-Self Discrimination
+│   │   ├── 17.1.5 — Affinity and Similarity Measurements
+│   │   ├── 17.1.6 — Immune Memory and Distributed Recognition
+│   │   └── 17.1.7 — Artificial Immune System Architectures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 17.2 section:
+```
+17. Artificial Immune Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Negative Selection Algorithms
+│   │   ├── 17.2.1 — Representing Normal Observations as Self Patterns
+│   │   ├── 17.2.2 — Generating Candidate Detectors
+│   │   ├── 17.2.3 — Binary Matching and R-Contiguous-Bit Rules
+│   │   ├── 17.2.4 — Real-Valued Detector Regions
+│   │   ├── 17.2.5 — Eliminating Detectors that Match Self Patterns
+│   │   ├── 17.2.6 — Detecting Previously Unseen Anomalous Patterns
+│   │   ├── 17.2.7 — Detector Coverage and False Positive Trade-Offs
+│   │   └── 17.2.8 — Implementing a Negative Selection Anomaly Detector
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 17.3 section:
+```
+17. Artificial Immune Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Clonal Selection and Immune Network Algorithms
+│   │   ├── 17.3.1 — Affinity-Based Antibody Selection
+│   │   ├── 17.3.2 — Clonal Expansion of High-Affinity Candidates
+│   │   ├── 17.3.3 — Somatic Hypermutation
+│   │   ├── 17.3.4 — Affinity Maturation
+│   │   ├── 17.3.5 — Memory Cell Selection and Replacement
+│   │   ├── 17.3.6 — CLONALG Optimization Algorithm
+│   │   ├── 17.3.7 — Artificial Immune Network Stimulation and Suppression
+│   │   └── 17.3.8 — Immune-Inspired Optimization and Clustering
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 17.4 section:
+```
+17. Artificial Immune Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Danger-Theory Models and Adaptive Immune Applications
+│       ├── 17.4.1 — Danger Signals versus Self and Non-Self Recognition
+│       ├── 17.4.2 — Dendritic Cell Algorithm Foundations
+│       ├── 17.4.3 — Safe, Danger and Pathogen-Associated Signal Categories
+│       ├── 17.4.4 — Aggregating Contextual Evidence
+│       ├── 17.4.5 — Adaptive Anomaly and Equipment Fault Detection
+│       ├── 17.4.6 — Detector Updating under Changing Normal Behavior
+│       ├── 17.4.7 — Evaluating Detection Accuracy and Computational Cost
+│       └── 17.4.8 — Limitations and Practical Validity of Immune-Inspired Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 18.1 section:
+```
+18. Rough Sets, Granular Computing and Adaptive Classifier Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Rough Set Theory
+│   │   ├── 18.1.1 — Information Systems and Attribute Tables
+│   │   ├── 18.1.2 — Condition and Decision Attributes
+│   │   ├── 18.1.3 — Indiscernibility Relations
+│   │   ├── 18.1.4 — Equivalence Classes and Elementary Sets
+│   │   ├── 18.1.5 — Lower and Upper Set Approximations
+│   │   ├── 18.1.6 — Boundary Regions and Approximation Accuracy
+│   │   ├── 18.1.7 — Positive Regions and Attribute Dependency
+│   │   └── 18.1.8 — Numerical Rough Set Reasoning Example
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 18.2 section:
+```
+18. Rough Sets, Granular Computing and Adaptive Classifier Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Rough Set Feature Selection and Fuzzy-Rough Intelligence
+│   │   ├── 18.2.1 — Redundant and Indispensable Attributes
+│   │   ├── 18.2.2 — Attribute Reducts and Core Attributes
+│   │   ├── 18.2.3 — Discernibility Matrices
+│   │   ├── 18.2.4 — Rough Set Decision Rule Extraction
+│   │   ├── 18.2.5 — Fuzzy Similarity Relations
+│   │   ├── 18.2.6 — Fuzzy-Rough Lower and Upper Approximations
+│   │   ├── 18.2.7 — Fuzzy-Rough Feature Selection
+│   │   └── 18.2.8 — Validating Reduced Feature Sets without Data Leakage
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Computational Intelligence
+
+create lesson 18.3 section:
+```
+18. Rough Sets, Granular Computing and Adaptive Classifier Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Granular Computing and Multilevel Intelligence
+│   │   ├── 18.3.1 — Information Granules
+│   │   ├── 18.3.2 — Grouping Information by Similarity and Indiscernibility
+│   │   ├── 18.3.3 — Interval, Fuzzy and Rough Information Granules
+│   │   ├── 18.3.4 — Information Granulation and Abstraction
+│   │   ├── 18.3.5 — Hierarchical and Multiresolution Granular Models
+│   │   ├── 18.3.6 — Granular Function Approximation
+│   │   └── 18.3.7 — Balancing Information Precision and Computational Complexity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 18.4 section:
+```
+18. Rough Sets, Granular Computing and Adaptive Classifier Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Learning Classifier Systems
+│       ├── 18.4.1 — Populations of Adaptive Condition-Action Rules
+│       ├── 18.4.2 — Rule Matching and Action Selection
+│       ├── 18.4.3 — Environmental Feedback and Reward Signals
+│       ├── 18.4.4 — Rule Credit Assignment
+│       ├── 18.4.5 — Strength-Based Classifier Systems
+│       ├── 18.4.6 — Accuracy-Based XCS Architecture
+│       ├── 18.4.7 — Genetic Discovery and Replacement of Rules
+│       └── 18.4.8 — Evaluating Adaptive Rule-Based Learning Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 19.1 section:
+```
+19. Hybrid Computational Intelligence Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Neuro-Fuzzy Systems and ANFIS
+│   │   ├── 19.1.1 — Combining Neural Adaptation with Fuzzy Interpretability
+│   │   ├── 19.1.2 — Sugeno Inference as a Layered Network
+│   │   ├── 19.1.3 — Membership Function and Rule Activation Layers
+│   │   ├── 19.1.4 — Rule Weight Normalization
+│   │   ├── 19.1.5 — Functional Consequent and Output Layers
+│   │   ├── 19.1.6 — Premise and Consequent Parameters
+│   │   ├── 19.1.7 — Hybrid Gradient and Least-Squares Learning
+│   │   └── 19.1.8 — Implementing and Validating an Adaptive Neuro-Fuzzy System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 19.2 section:
+```
+19. Hybrid Computational Intelligence Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Evolutionary Neural Networks and Neuroevolution
+│   │   ├── 19.2.1 — Neural Network Parameters as Evolutionary Genotypes
+│   │   ├── 19.2.2 — Fitness-Based Neural Weight Optimization
+│   │   ├── 19.2.3 — Evolving Activation Functions and Network Hyperparameters
+│   │   ├── 19.2.4 — NeuroEvolution of Augmenting Topologies
+│   │   ├── 19.2.5 — Node Genes, Connection Genes and Innovation Numbers
+│   │   ├── 19.2.6 — Speciation and Structural Mutation
+│   │   ├── 19.2.7 — Evolutionary Neural Architecture Search
+│   │   └── 19.2.8 — Comparing Neuroevolution and Gradient-Based Learning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 19.3 section:
+```
+19. Hybrid Computational Intelligence Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Evolutionary and Swarm-Based Fuzzy Intelligence
+│   │   ├── 19.3.1 — Encoding Membership Function Parameters
+│   │   ├── 19.3.2 — Encoding Fuzzy Rule Structures
+│   │   ├── 19.3.3 — Defining Prediction and Control Fitness Functions
+│   │   ├── 19.3.4 — Genetic Optimization of Fuzzy Membership Functions
+│   │   ├── 19.3.5 — Evolutionary Rule Generation and Selection
+│   │   ├── 19.3.6 — Particle Swarm Optimization of Fuzzy Systems
+│   │   ├── 19.3.7 — Fuzzy Adaptation of Swarm and Evolutionary Parameters
+│   │   └── 19.3.8 — Balancing Accuracy, Rule Complexity and Interpretability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 19.4 section:
+```
+19. Hybrid Computational Intelligence Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Hybrid Learning, Search and Decision Architectures
+│       ├── 19.4.1 — Sequential and Parallel Hybrid Architectures
+│       ├── 19.4.2 — Neural-Swarm Learning Systems
+│       ├── 19.4.3 — Evolutionary-Swarm Hybrid Optimization
+│       ├── 19.4.4 — Memetic Algorithms and Local Search Refinement
+│       ├── 19.4.5 — Agents, Environment States, Actions and Rewards
+│       ├── 19.4.6 — Reinforcement Learning and Bellman Value Updates
+│       ├── 19.4.7 — Combining Learned Policies with Evolutionary and Fuzzy Control
+│       ├── 19.4.8 — Ensemble-Based Intelligent Decision Fusion
+│       └── 19.4.9 — Ablation Studies for Validating Hybrid Component Contributions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 20.1 section:
+```
+20. Advanced Intelligent Optimization and Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Constrained and Multi-Objective Intelligent Optimization
+    │   ├── 20.1.1 — Hard Constraints and Constraint Violation
+    │   ├── 20.1.2 — Penalty Functions and Feasibility Rules
+    │   ├── 20.1.3 — Feasibility-Preserving Encodings and Solution Repair
+    │   ├── 20.1.4 — Conflicting Objectives and Pareto Dominance
+    │   ├── 20.1.5 — Pareto Fronts and Nondominated Archives
+    │   ├── 20.1.6 — NSGA-II Ranking and Crowding Distance
+    │   ├── 20.1.7 — Multi-Objective Swarm Search
+    │   └── 20.1.8 — Selecting Feasible Solutions from Objective Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 20.2 section:
+```
+20. Advanced Intelligent Optimization and Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Adaptive, Cooperative and Diversity-Preserving Search
+    │   ├── 20.2.1 — Feedback-Based Algorithm Parameter Adaptation
+    │   ├── 20.2.2 — Population Diversity Measurements
+    │   ├── 20.2.3 — Niching, Fitness Sharing and Crowding
+    │   ├── 20.2.4 — Cooperative and Competitive Coevolution
+    │   ├── 20.2.5 — Novelty Search and Behavioral Descriptors
+    │   ├── 20.2.6 — Quality-Diversity Search and MAP-Elites
+    │   ├── 20.2.7 — Tracking Optima in Dynamic Environments
+    │   └── 20.2.8 — Robust Optimization under Noise and Uncertainty
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 20.3 section:
+```
+20. Advanced Intelligent Optimization and Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Surrogate-Assisted Computational Intelligence
+    │   ├── 20.3.1 — Expensive Black-Box Objective Evaluations
+    │   ├── 20.3.2 — Approximate Objective Function Models
+    │   ├── 20.3.3 — Radial Basis Function Surrogates
+    │   ├── 20.3.4 — Gaussian Process Surrogates and Predictive Uncertainty
+    │   ├── 20.3.5 — Neural Network and Fuzzy Surrogate Models
+    │   ├── 20.3.6 — Uncertainty-Guided Sampling and Expected Improvement
+    │   ├── 20.3.7 — Multi-Fidelity Evaluation and Model Management
+    │   └── 20.3.8 — Validating Surrogate-Assisted Optimization against True Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 20.4 section:
+```
+20. Advanced Intelligent Optimization and Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — Probabilistic Search and Automated Algorithm Selection
+        ├── 20.4.1 — Learning Probability Models from High-Quality Candidates
+        ├── 20.4.2 — Estimation of Distribution Algorithms
+        ├── 20.4.3 — Independent and Correlated Search Distributions
+        ├── 20.4.4 — Cross-Entropy Method and Adaptive Sampling
+        ├── 20.4.5 — Hyper-Heuristics and Algorithm Portfolios
+        ├── 20.4.6 — Adaptive Operator Selection using Performance Feedback
+        ├── 20.4.7 — No Free Lunch Theorems and Their Assumptions
+        └── 20.4.8 — Choosing Intelligent Optimization Methods from Problem Characteristics
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Computational Intelligence
+
+create lesson 21.1 section:
+```
+21. Computational Intelligence Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Building a Modular Computational Intelligence Framework
+│   │   ├── 21.1.1 — Problem Definition and Objective Function Interfaces
+│   │   ├── 21.1.2 — Data, Feature and Candidate Solution Representations
+│   │   ├── 21.1.3 — Reusable Neural Learning Components
+│   │   ├── 21.1.4 — Configurable Fuzzy Inference Components
+│   │   ├── 21.1.5 — Evolutionary and Swarm Optimization Interfaces
+│   │   ├── 21.1.6 — Configurable Hybrid Algorithm Pipelines
+│   │   ├── 21.1.7 — Algorithm State Management and Checkpointing
+│   │   ├── 21.1.8 — Experiment Configuration and Result Recording
+│   │   └── 21.1.9 — Unit Testing Mathematical Operations and Algorithm Invariants
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 21.2 section:
+```
+21. Computational Intelligence Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Computational Intelligence Libraries and Frameworks
+│   │   ├── 21.2.1 — Numerical Computing with NumPy and SciPy
+│   │   ├── 21.2.2 — Data Preparation and Evaluation with scikit-learn
+│   │   ├── 21.2.3 — Neural Learning with PyTorch and Keras
+│   │   ├── 21.2.4 — Fuzzy Inference and Clustering with scikit-fuzzy
+│   │   ├── 21.2.5 — Evolutionary Algorithm Construction with DEAP
+│   │   ├── 21.2.6 — Multi-Objective Optimization with pymoo
+│   │   ├── 21.2.7 — Particle Swarm and Metaheuristic Optimization Libraries
+│   │   ├── 21.2.8 — Neuroevolution with NEAT-Python
+│   │   └── 21.2.9 — Selecting and Integrating Computational Intelligence Libraries
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 21.3 section:
+```
+21. Computational Intelligence Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Parallel and Distributed Intelligent Computation
+│   │   ├── 21.3.1 — Independent Candidate Evaluation
+│   │   ├── 21.3.2 — Vectorized Neural and Population Computation
+│   │   ├── 21.3.3 — Multiprocessing and Worker-Based Evaluation
+│   │   ├── 21.3.4 — Master-Worker Optimization Architectures
+│   │   ├── 21.3.5 — Island Models and Population Migration
+│   │   ├── 21.3.6 — Cellular Automata and Local State-Transition Rules
+│   │   ├── 21.3.7 — Cellular Evolutionary Algorithms
+│   │   ├── 21.3.8 — Synchronous and Asynchronous Algorithm Execution
+│   │   └── 21.3.9 — GPU Acceleration and Distributed Computational Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 21.4 section:
+```
+21. Computational Intelligence Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Numerical Performance and Resource Optimization
+│       ├── 21.4.1 — Measuring Algorithm Time and Memory Complexity
+│       ├── 21.4.2 — Identifying Expensive Mathematical Operations
+│       ├── 21.4.3 — Batch Evaluation and Vectorization
+│       ├── 21.4.4 — Caching Deterministic Fitness Evaluations
+│       ├── 21.4.5 — Incremental Model and Objective Updates
+│       ├── 21.4.6 — Efficient Population and Rule Base Storage
+│       ├── 21.4.7 — Embedded and Resource-Constrained Intelligent Systems
+│       ├── 21.4.8 — Profiling Latency, Throughput and Energy Consumption
+│       └── 21.4.9 — Validating Computational Efficiency Improvements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 22.1 section:
+```
+22. Benchmarking, Evaluation and Trustworthy Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Benchmark Problems and Comparative Evaluation
+│   │   ├── 22.1.1 — Classification and Regression Benchmark Datasets
+│   │   ├── 22.1.2 — Clustering and Representation Learning Benchmarks
+│   │   ├── 22.1.3 — Sphere, Rosenbrock and Rastrigin Functions
+│   │   ├── 22.1.4 — Ackley and Griewank Multimodal Functions
+│   │   ├── 22.1.5 — Knapsack, Routing and Scheduling Benchmarks
+│   │   ├── 22.1.6 — ZDT and DTLZ Multi-Objective Problems
+│   │   ├── 22.1.7 — BBOB and CEC Optimization Benchmark Suites
+│   │   ├── 22.1.8 — Dynamic Control and Adaptation Benchmarks
+│   │   └── 22.1.9 — Selecting Representative and Problem-Appropriate Benchmarks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 22.2 section:
+```
+22. Benchmarking, Evaluation and Trustworthy Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — Computational Intelligence Performance Metrics
+│   │   ├── 22.2.1 — Regression Error and Classification Accuracy
+│   │   ├── 22.2.2 — Precision, Recall and F1-Score
+│   │   ├── 22.2.3 — Probability Calibration and Prediction Reliability
+│   │   ├── 22.2.4 — Clustering Quality and Fuzzy Partition Validity
+│   │   ├── 22.2.5 — Best-So-Far Objective Values and Optimality Gaps
+│   │   ├── 22.2.6 — Fitness Evaluation Count and Time-to-Target
+│   │   ├── 22.2.7 — Population Diversity and Feasibility Rates
+│   │   ├── 22.2.8 — Hypervolume, Generational Distance and Pareto Coverage
+│   │   └── 22.2.9 — Balancing Accuracy, Interpretability and Computational Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 22.3 section:
+```
+22. Benchmarking, Evaluation and Trustworthy Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Rigorous Experimental Design and Statistical Analysis
+│   │   ├── 22.3.1 — Establishing Simple, Exact and Heuristic Baselines
+│   │   ├── 22.3.2 — Independent Experimental Runs and Random Seeds
+│   │   ├── 22.3.3 — Equal Evaluation and Computational Budgets
+│   │   ├── 22.3.4 — Separating Algorithm Tuning from Final Evaluation
+│   │   ├── 22.3.5 — Confidence Intervals and Bootstrap Resampling
+│   │   ├── 22.3.6 — Paired Comparisons and Wilcoxon Signed-Rank Test
+│   │   ├── 22.3.7 — Friedman Test and Multiple-Comparison Corrections
+│   │   ├── 22.3.8 — Effect Sizes and Practical Significance
+│   │   ├── 22.3.9 — Ablation Studies and Sensitivity Analysis
+│   │   └── 22.3.10 — Reporting Reproducible and Statistically Supported Results
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 22.4 section:
+```
+22. Benchmarking, Evaluation and Trustworthy Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.4 — Interpretability, Robustness and Responsible Intelligence
+│       ├── 22.4.1 — Neural Feature Attribution and Explanation
+│       ├── 22.4.2 — Fuzzy Rule Activation and Decision Traceability
+│       ├── 22.4.3 — Explaining Optimization Objectives and Solution Trade-Offs
+│       ├── 22.4.4 — Testing Measurement Noise and Input Perturbations
+│       ├── 22.4.5 — Distribution Shift and Adaptive Model Reliability
+│       ├── 22.4.6 — Dataset Bias and Subgroup Performance
+│       ├── 22.4.7 — Objective Misspecification and Unintended Optimization Behavior
+│       ├── 22.4.8 — Uncertainty-Based Abstention and Human Oversight
+│       └── 22.4.9 — Documenting Model Assumptions, Risks and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 23.1 section:
+```
+23. Applied Computational Intelligence and Production Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.1 — Computational Intelligence in Real-World Applications
+    │   ├── 23.1.1 — Adaptive Classification and Pattern Recognition
+    │   ├── 23.1.2 — Intelligent Signal Processing and Time-Series Forecasting
+    │   ├── 23.1.3 — Equipment Fault Diagnosis and Anomaly Detection
+    │   ├── 23.1.4 — Adaptive Industrial Process Control
+    │   ├── 23.1.5 — Robotic Navigation and Collective Coordination
+    │   ├── 23.1.6 — Resource Allocation and Supply Chain Optimization
+    │   ├── 23.1.7 — Engineering Design and Energy Optimization
+    │   ├── 23.1.8 — Linguistic Decision Support and Preference Modeling
+    │   └── 23.1.9 — Selecting Intelligent Paradigms for Domain-Specific Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 23.2 section:
+```
+23. Applied Computational Intelligence and Production Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.2 — Production Computational Intelligence Architecture
+    │   ├── 23.2.1 — Translating Requirements into Intelligent System Objectives
+    │   ├── 23.2.2 — Data Ingestion, Validation and Preprocessing
+    │   ├── 23.2.3 — Model Learning and Optimization Workflows
+    │   ├── 23.2.4 — Separating Offline Training from Online Inference
+    │   ├── 23.2.5 — Model, Rule Base and Objective Function Versioning
+    │   ├── 23.2.6 — Configurable Prediction and Optimization Services
+    │   ├── 23.2.7 — Monitoring Accuracy, Fitness and System Performance
+    │   ├── 23.2.8 — Controlled Online Adaptation and Update Validation
+    │   ├── 23.2.9 — Checkpoint Recovery, Fallback Policies and Rollback
+    │   └── 23.2.10 — Operational Safety, Auditability and Independent Verification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Computational Intelligence
+
+create lesson 23.3 section:
+```
+23. Applied Computational Intelligence and Production Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.3 — End-to-End Computational Intelligence Projects
+    │   ├── 23.3.1 — Build an Adaptive Multilayer Neural Classifier
+    │   ├── 23.3.2 — Build a Self-Organizing Map for Data Exploration
+    │   ├── 23.3.3 — Implement a Mamdani Fuzzy Decision System
+    │   ├── 23.3.4 — Build and Evaluate a Fuzzy Logic Controller
+    │   ├── 23.3.5 — Implement Genetic Algorithms and Differential Evolution
+    │   ├── 23.3.6 — Build a Particle Swarm Continuous Optimizer
+    │   ├── 23.3.7 — Build an Ant Colony Route Optimization System
+    │   ├── 23.3.8 — Implement an Artificial Immune Anomaly Detector
+    │   ├── 23.3.9 — Build a Rough Set Feature Selection System
+    │   ├── 23.3.10 — Train an Adaptive Neuro-Fuzzy Inference System
+    │   └── 23.3.11 — Build a Hybrid Evolutionary-Swarm Optimization System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computational Intelligence
+
+create lesson 23.4 section:
+```
+23. Applied Computational Intelligence and Production Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.4 — Production-Ready Computational Intelligence Capstone
+        ├── 23.4.1 — Define a Complex Adaptive Decision or Optimization Problem
+        ├── 23.4.2 — Identify Learning Objectives, Constraints and Available Evidence
+        ├── 23.4.3 — Establish Conventional and Computational Intelligence Baselines
+        ├── 23.4.4 — Select Complementary Intelligent Computational Paradigms
+        ├── 23.4.5 — Design a Modular Hybrid System Architecture
+        ├── 23.4.6 — Implement Learning, Reasoning and Search Components
+        ├── 23.4.7 — Optimize Model and Algorithm Parameters
+        ├── 23.4.8 — Conduct Controlled Benchmarking and Ablation Studies
+        ├── 23.4.9 — Validate Generalization, Robustness and Interpretability
+        ├── 23.4.10 — Deploy and Monitor the Intelligent Computational System
+        └── 23.4.11 — Document Experimental Findings and Operational Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
