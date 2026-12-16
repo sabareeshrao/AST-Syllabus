@@ -754,3 +754,1323 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 ===
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 7.1 section:
+```
+07. Artificial Neurons and Perceptrons
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.1 — Artificial Neuron Fundamentals
+│   │   ├── 7.1.1 — Biological and Artificial Neurons
+│   │   ├── 7.1.2 — Numerical Inputs and Input Features
+│   │   ├── 7.1.3 — Learnable Weights
+│   │   ├── 7.1.4 — Bias and Activation Thresholds
+│   │   ├── 7.1.5 — Weighted Sum Computation
+│   │   ├── 7.1.6 — Applying an Activation Function
+│   │   └── 7.1.7 — Complete Artificial Neuron Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 7.2 section:
+```
+07. Artificial Neurons and Perceptrons
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.2 — Perceptron Architecture
+│   │   ├── 7.2.1 — Single-Layer Perceptron
+│   │   ├── 7.2.2 — Step Activation Function
+│   │   ├── 7.2.3 — Binary Classification with a Perceptron
+│   │   ├── 7.2.4 — Decision Boundary Geometry
+│   │   ├── 7.2.5 — Effects of Weights and Bias
+│   │   └── 7.2.6 — Numerical Perceptron Prediction
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 7.3 section:
+```
+07. Artificial Neurons and Perceptrons
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.3 — Perceptron Learning Algorithm
+│   │   ├── 7.3.1 — Weight Initialization
+│   │   ├── 7.3.2 — Prediction and Classification Errors
+│   │   ├── 7.3.3 — Perceptron Weight Update Rule
+│   │   ├── 7.3.4 — Bias Updates
+│   │   ├── 7.3.5 — Iterative Decision Boundary Adjustment
+│   │   ├── 7.3.6 — Perceptron Convergence Conditions
+│   │   └── 7.3.7 — Implementing a Perceptron from Scratch
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 7.4 section:
+```
+07. Artificial Neurons and Perceptrons
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.4 — Linear Separability and Logic Functions
+│   │   ├── 7.4.1 — Linearly Separable Data
+│   │   ├── 7.4.2 — Nonlinearly Separable Data
+│   │   ├── 7.4.3 — Implementing AND with a Perceptron
+│   │   ├── 7.4.4 — Implementing OR and NOT
+│   │   ├── 7.4.5 — The XOR Problem
+│   │   └── 7.4.6 — Overcoming XOR with Multiple Neurons
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 7.5 section:
+```
+07. Artificial Neurons and Perceptrons
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.5 — From Individual Neurons to Neural Networks
+│       ├── 7.5.1 — Combining Multiple Artificial Neurons
+│       ├── 7.5.2 — Parallel Neuron Computations
+│       ├── 7.5.3 — Dense Connections
+│       ├── 7.5.4 — Layer-Wise Feature Transformation
+│       ├── 7.5.5 — Hidden Representation Learning
+│       └── 7.5.6 — Building a Small Neural Network Numerically
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 8.1 section:
+```
+08. Activation Functions and Nonlinear Transformations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.1 — Why Neural Networks Need Nonlinearity
+│   │   ├── 8.1.1 — Linear Functions and Linear Layers
+│   │   ├── 8.1.2 — Composition of Linear Transformations
+│   │   ├── 8.1.3 — Limitations of Deep Linear Networks
+│   │   ├── 8.1.4 — Introducing Nonlinear Transformations
+│   │   ├── 8.1.5 — Nonlinear Decision Boundaries
+│   │   └── 8.1.6 — Activation Functions and Feature Expressiveness
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 8.2 section:
+```
+08. Activation Functions and Nonlinear Transformations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.2 — Sigmoid and Hyperbolic Tangent
+│   │   ├── 8.2.1 — Sigmoid Function Computation
+│   │   ├── 8.2.2 — Sigmoid Output Range and Interpretation
+│   │   ├── 8.2.3 — Derivative of Sigmoid
+│   │   ├── 8.2.4 — Hyperbolic Tangent Function
+│   │   ├── 8.2.5 — Derivative of Hyperbolic Tangent
+│   │   ├── 8.2.6 — Activation Saturation
+│   │   └── 8.2.7 — Sigmoid and Tanh Gradient Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 8.3 section:
+```
+08. Activation Functions and Nonlinear Transformations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.3 — ReLU and Rectified Activation Functions
+│   │   ├── 8.3.1 — Rectified Linear Unit
+│   │   ├── 8.3.2 — ReLU Forward Computation
+│   │   ├── 8.3.3 — ReLU Gradient and Zero-Point Convention
+│   │   ├── 8.3.4 — Activation Sparsity
+│   │   ├── 8.3.5 — Dying ReLU Problem
+│   │   ├── 8.3.6 — Leaky ReLU
+│   │   └── 8.3.7 — Parametric ReLU and ELU
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 8.4 section:
+```
+08. Activation Functions and Nonlinear Transformations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.4 — Smooth and Gated Activation Functions
+│   │   ├── 8.4.1 — Softplus Activation
+│   │   ├── 8.4.2 — Swish and SiLU
+│   │   ├── 8.4.3 — Gaussian Error Linear Unit
+│   │   ├── 8.4.4 — Smooth Activation Gradients
+│   │   ├── 8.4.5 — Self-Gating Mechanisms
+│   │   ├── 8.4.6 — GLU, GEGLU and SwiGLU
+│   │   └── 8.4.7 — Comparing Activation Behavior
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 8.5 section:
+```
+08. Activation Functions and Nonlinear Transformations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.5 — Output Activations and Activation Selection
+│       ├── 8.5.1 — Identity Activation for Regression
+│       ├── 8.5.2 — Sigmoid for Binary and Multilabel Outputs
+│       ├── 8.5.3 — Softmax for Mutually Exclusive Classes
+│       ├── 8.5.4 — Logits versus Activated Outputs
+│       ├── 8.5.5 — Matching Activation Functions to Loss Functions
+│       ├── 8.5.6 — Hidden-Layer Activation Selection
+│       └── 8.5.7 — Implementing and Visualizing Activation Functions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 9.1 section:
+```
+09. Multilayer Neural Network Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.1 — Multilayer Perceptrons
+│   │   ├── 9.1.1 — Input Layers
+│   │   ├── 9.1.2 — Hidden Layers
+│   │   ├── 9.1.3 — Output Layers
+│   │   ├── 9.1.4 — Fully Connected Layers
+│   │   ├── 9.1.5 — Feedforward Network Architecture
+│   │   └── 9.1.6 — Organizing Neurons into Computational Layers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 9.2 section:
+```
+09. Multilayer Neural Network Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.2 — Dense Layer Mathematics
+│   │   ├── 9.2.1 — Input Feature Vectors
+│   │   ├── 9.2.2 — Weight Matrices and Bias Vectors
+│   │   ├── 9.2.3 — Matrix-Based Weighted Sum Computation
+│   │   ├── 9.2.4 — Element-Wise Activation Application
+│   │   ├── 9.2.5 — Input and Output Tensor Shapes
+│   │   ├── 9.2.6 — Parameter Count Calculation
+│   │   └── 9.2.7 — Computational Cost of Dense Layers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 9.3 section:
+```
+09. Multilayer Neural Network Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.3 — Network Depth and Width
+│   │   ├── 9.3.1 — Number of Hidden Layers
+│   │   ├── 9.3.2 — Number of Neurons per Layer
+│   │   ├── 9.3.3 — Model Capacity
+│   │   ├── 9.3.4 — Bottleneck and Expanding Architectures
+│   │   ├── 9.3.5 — Hierarchical Feature Transformations
+│   │   └── 9.3.6 — Depth, Width and Computational Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 9.4 section:
+```
+09. Multilayer Neural Network Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.4 — Neural Network Expressiveness
+│   │   ├── 9.4.1 — Function Approximation
+│   │   ├── 9.4.2 — Piecewise Linear Function Representation
+│   │   ├── 9.4.3 — Universal Approximation Theorem
+│   │   ├── 9.4.4 — Conditions and Limitations of Universal Approximation
+│   │   ├── 9.4.5 — Compositional Representations
+│   │   └── 9.4.6 — Expressiveness versus Learnability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 9.5 section:
+```
+09. Multilayer Neural Network Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.5 — Designing Task-Specific Neural Networks
+│       ├── 9.5.1 — Determining Input Dimensions
+│       ├── 9.5.2 — Selecting Hidden Layer Dimensions
+│       ├── 9.5.3 — Regression Network Architecture
+│       ├── 9.5.4 — Binary Classification Network Architecture
+│       ├── 9.5.5 — Multiclass and Multilabel Architectures
+│       ├── 9.5.6 — Multiple Output Heads
+│       └── 9.5.7 — Architecture Validation through Shape Tracing
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 10.1 section:
+```
+10. Forward Propagation and Learning Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.1 — Forward Propagation from Scratch
+│   │   ├── 10.1.1 — Input Tensor Preparation
+│   │   ├── 10.1.2 — First-Layer Linear Transformation
+│   │   ├── 10.1.3 — Hidden-Layer Activation Computation
+│   │   ├── 10.1.4 — Sequential Layer Computation
+│   │   ├── 10.1.5 — Output Layer and Prediction
+│   │   ├── 10.1.6 — Intermediate Activation Storage
+│   │   └── 10.1.7 — Complete Numerical Forward Pass
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 10.2 section:
+```
+10. Forward Propagation and Learning Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.2 — Batched Forward Propagation
+│   │   ├── 10.2.1 — Individual Samples versus Mini-Batches
+│   │   ├── 10.2.2 — Batch Tensor Dimensions
+│   │   ├── 10.2.3 — Vectorized Matrix Computations
+│   │   ├── 10.2.4 — Broadcasting Bias Values
+│   │   ├── 10.2.5 — Batched Predictions and Targets
+│   │   └── 10.2.6 — Tracking Shapes Across Multiple Layers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 10.3 section:
+```
+10. Forward Propagation and Learning Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.3 — Regression Loss Functions
+│   │   ├── 10.3.1 — Prediction Residuals
+│   │   ├── 10.3.2 — Mean Squared Error
+│   │   ├── 10.3.3 — Mean Absolute Error
+│   │   ├── 10.3.4 — Huber Loss
+│   │   ├── 10.3.5 — Quantile Loss
+│   │   ├── 10.3.6 — Loss Derivatives and Outlier Sensitivity
+│   │   └── 10.3.7 — Selecting Regression Learning Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 10.4 section:
+```
+10. Forward Propagation and Learning Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.4 — Classification Loss Functions
+│   │   ├── 10.4.1 — Predicted Class Probabilities
+│   │   ├── 10.4.2 — Negative Log-Likelihood
+│   │   ├── 10.4.3 — Binary Cross-Entropy
+│   │   ├── 10.4.4 — Categorical Cross-Entropy
+│   │   ├── 10.4.5 — Multilabel Binary Cross-Entropy
+│   │   ├── 10.4.6 — Hinge Loss and Classification Margins
+│   │   ├── 10.4.7 — Focal Loss and Class Weighting
+│   │   └── 10.4.8 — Numerically Stable Logit-Based Loss Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 10.5 section:
+```
+10. Forward Propagation and Learning Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.5 — Objective Construction and Loss Reduction
+│       ├── 10.5.1 — Per-Sample Loss
+│       ├── 10.5.2 — Sum and Mean Reductions
+│       ├── 10.5.3 — Masked Loss Computation
+│       ├── 10.5.4 — Sample-Weighted Learning Objectives
+│       ├── 10.5.5 — Multiple Task Objectives
+│       ├── 10.5.6 — Combining Primary and Auxiliary Losses
+│       └── 10.5.7 — Correct Loss Scaling Across Mini-Batches
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 11.1 section:
+```
+11. Computational Graphs and Backpropagation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.1 — Computational Graph Fundamentals
+│   │   ├── 11.1.1 — Mathematical Operations as Graph Nodes
+│   │   ├── 11.1.2 — Data Dependencies and Directed Edges
+│   │   ├── 11.1.3 — Directed Acyclic Computational Graphs
+│   │   ├── 11.1.4 — Forward Evaluation Order
+│   │   ├── 11.1.5 — Intermediate Values and Local Derivatives
+│   │   └── 11.1.6 — Constructing Neural Network Computational Graphs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 11.2 section:
+```
+11. Computational Graphs and Backpropagation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.2 — Gradient Propagation through Computational Graphs
+│   │   ├── 11.2.1 — Local Derivative Computation
+│   │   ├── 11.2.2 — Upstream and Downstream Gradients
+│   │   ├── 11.2.3 — Applying the Chain Rule Backward
+│   │   ├── 11.2.4 — Gradient Accumulation at Branches
+│   │   ├── 11.2.5 — Shared Parameter Gradients
+│   │   ├── 11.2.6 — Broadcasting and Reduction Gradients
+│   │   └── 11.2.7 — Worked Scalar Computational Graph Example
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 11.3 section:
+```
+11. Computational Graphs and Backpropagation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.3 — Backpropagation through a Single Neural Layer
+│   │   ├── 11.3.1 — Loss Gradient at the Output
+│   │   ├── 11.3.2 — Gradient through the Activation Function
+│   │   ├── 11.3.3 — Weight Gradient Derivation
+│   │   ├── 11.3.4 — Bias Gradient Derivation
+│   │   ├── 11.3.5 — Input Gradient Derivation
+│   │   ├── 11.3.6 — Batched Matrix Gradient Computation
+│   │   └── 11.3.7 — Numerical Single-Layer Backpropagation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 11.4 section:
+```
+11. Computational Graphs and Backpropagation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.4 — Backpropagation through Multilayer Networks
+│   │   ├── 11.4.1 — Output-Layer Error Signals
+│   │   ├── 11.4.2 — Hidden-Layer Error Propagation
+│   │   ├── 11.4.3 — Recursive Gradient Equations
+│   │   ├── 11.4.4 — Computing Gradients for Every Parameter
+│   │   ├── 11.4.5 — Gradient Flow across Multiple Layers
+│   │   ├── 11.4.6 — Worked Multilayer Backpropagation Example
+│   │   └── 11.4.7 — Implementing Backpropagation with NumPy
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 11.5 section:
+```
+11. Computational Graphs and Backpropagation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.5 — Automatic Differentiation
+│       ├── 11.5.1 — Numerical, Symbolic and Automatic Differentiation
+│       ├── 11.5.2 — Forward-Mode Automatic Differentiation
+│       ├── 11.5.3 — Reverse-Mode Automatic Differentiation
+│       ├── 11.5.4 — Jacobian-Vector and Vector-Jacobian Products
+│       ├── 11.5.5 — Dynamic and Static Computational Graphs
+│       ├── 11.5.6 — Gradient Tracking and Gradient Detachment
+│       ├── 11.5.7 — Higher-Order Differentiation
+│       └── 11.5.8 — Gradient Checking with Finite Differences
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 12.1 section:
+```
+12. Neural Network Implementation and Training Workflows
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.1 — Implementing a Neural Network from Scratch
+    │   ├── 12.1.1 — Parameter and Layer Initialization
+    │   ├── 12.1.2 — Implementing Dense Layers with NumPy
+    │   ├── 12.1.3 — Implementing Activation Functions
+    │   ├── 12.1.4 — Implementing Forward Propagation
+    │   ├── 12.1.5 — Implementing Loss Functions
+    │   ├── 12.1.6 — Implementing Backward Propagation
+    │   └── 12.1.7 — Implementing Parameter Updates
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 12.2 section:
+```
+12. Neural Network Implementation and Training Workflows
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.2 — Neural Network Programming with PyTorch
+    │   ├── 12.2.1 — PyTorch Tensors and Data Types
+    │   ├── 12.2.2 — Tensor Devices and Gradient Tracking
+    │   ├── 12.2.3 — Defining Models with nn.Module
+    │   ├── 12.2.4 — Layers and Model Parameters
+    │   ├── 12.2.5 — Forward Method Implementation
+    │   ├── 12.2.6 — Loss Functions and Backward Execution
+    │   └── 12.2.7 — Optimizer Initialization and Parameter Updates
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 12.3 section:
+```
+12. Neural Network Implementation and Training Workflows
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.3 — Complete Neural Network Training Loop
+    │   ├── 12.3.1 — Dataset and DataLoader Initialization
+    │   ├── 12.3.2 — Epochs, Iterations and Optimizer Steps
+    │   ├── 12.3.3 — Fetching Training Mini-Batches
+    │   ├── 12.3.4 — Forward Pass and Loss Computation
+    │   ├── 12.3.5 — Clearing Previously Accumulated Gradients
+    │   ├── 12.3.6 — Backward Pass and Optimizer Step
+    │   ├── 12.3.7 — Tracking Training Loss and Metrics
+    │   └── 12.3.8 — Validation and Inference Modes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 12.4 section:
+```
+12. Neural Network Implementation and Training Workflows
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.4 — TensorFlow, Keras and Functional Frameworks
+    │   ├── 12.4.1 — TensorFlow Tensor Operations
+    │   ├── 12.4.2 — Keras Sequential and Functional Models
+    │   ├── 12.4.3 — Model Compilation and Training
+    │   ├── 12.4.4 — Custom Training with GradientTape
+    │   ├── 12.4.5 — Functional Array Programming with JAX
+    │   ├── 12.4.6 — grad, jit and vmap Transformations
+    │   └── 12.4.7 — Comparing Framework Execution Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 12.5 section:
+```
+12. Neural Network Implementation and Training Workflows
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.5 — Model Checkpointing and Reproducible Training
+        ├── 12.5.1 — Saving and Loading Model Parameters
+        ├── 12.5.2 — Saving Optimizer and Scheduler States
+        ├── 12.5.3 — Resuming Interrupted Training
+        ├── 12.5.4 — Random Seeds and Random Number Generator States
+        ├── 12.5.5 — Deterministic and Nondeterministic Operations
+        ├── 12.5.6 — Tracking Model Configurations and Dataset Versions
+        └── 12.5.7 — Validating a Complete Reproducible Training Workflow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 13.1 section:
+```
+13. Gradient-Based Optimization Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Gradient Descent from First Principles
+│   │   ├── 13.1.1 — Parameter Space and Loss Surfaces
+│   │   ├── 13.1.2 — Gradient Direction and Magnitude
+│   │   ├── 13.1.3 — Gradient Descent Update Equation
+│   │   ├── 13.1.4 — Learning Rate and Step Size
+│   │   ├── 13.1.5 — Overshooting and Slow Convergence
+│   │   ├── 13.1.6 — Batch Gradient Descent
+│   │   └── 13.1.7 — Numerical Gradient Descent Implementation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 13.2 section:
+```
+13. Gradient-Based Optimization Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Stochastic and Mini-Batch Gradient Descent
+│   │   ├── 13.2.1 — Full-Dataset Gradient Computation
+│   │   ├── 13.2.2 — Single-Sample Stochastic Updates
+│   │   ├── 13.2.3 — Mini-Batch Gradient Estimation
+│   │   ├── 13.2.4 — Gradient Noise and Variance
+│   │   ├── 13.2.5 — Batch Size and Learning Dynamics
+│   │   └── 13.2.6 — Computational and Statistical Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 13.3 section:
+```
+13. Gradient-Based Optimization Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Momentum-Based Optimization
+│   │   ├── 13.3.1 — Oscillation on Uneven Loss Surfaces
+│   │   ├── 13.3.2 — Exponential Moving Averages
+│   │   ├── 13.3.3 — Gradient Momentum
+│   │   ├── 13.3.4 — Velocity Update Equations
+│   │   ├── 13.3.5 — Momentum Coefficient
+│   │   ├── 13.3.6 — Nesterov Accelerated Gradient
+│   │   └── 13.3.7 — Visualizing Momentum-Based Convergence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 13.4 section:
+```
+13. Gradient-Based Optimization Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Adaptive Learning Rate Optimizers
+│   │   ├── 13.4.1 — Parameter-Specific Learning Rates
+│   │   ├── 13.4.2 — AdaGrad and Accumulated Squared Gradients
+│   │   ├── 13.4.3 — RMSProp and Moving Squared Gradients
+│   │   ├── 13.4.4 — Adam First and Second Moment Estimates
+│   │   ├── 13.4.5 — Adam Bias Correction
+│   │   ├── 13.4.6 — Numerical Adam Parameter Updates
+│   │   ├── 13.4.7 — AdamW and Decoupled Weight Decay
+│   │   └── 13.4.8 — Optimizer State and Memory Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 13.5 section:
+```
+13. Gradient-Based Optimization Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Advanced Optimization Methods
+│       ├── 13.5.1 — Second-Order Optimization
+│       ├── 13.5.2 — Newton and Quasi-Newton Methods
+│       ├── 13.5.3 — Curvature Preconditioning
+│       ├── 13.5.4 — LAMB and Layer-Wise Adaptive Updates
+│       ├── 13.5.5 — Adafactor and Factored Optimizer States
+│       ├── 13.5.6 — Sharpness-Aware Minimization
+│       └── 13.5.7 — Selecting Optimizers for Different Training Regimes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 14.1 section:
+```
+14. Weight Initialization and Normalization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Neural Network Weight Initialization
+│   │   ├── 14.1.1 — Initial Parameter Distributions
+│   │   ├── 14.1.2 — Symmetry and Symmetry Breaking
+│   │   ├── 14.1.3 — Problems with Identical Weight Initialization
+│   │   ├── 14.1.4 — Random Uniform and Gaussian Initialization
+│   │   ├── 14.1.5 — Fan-In and Fan-Out
+│   │   └── 14.1.6 — Activation and Gradient Variance Propagation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 14.2 section:
+```
+14. Weight Initialization and Normalization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Principled Initialization Strategies
+│   │   ├── 14.2.1 — Xavier and Glorot Initialization
+│   │   ├── 14.2.2 — Xavier Variance Derivation
+│   │   ├── 14.2.3 — He and Kaiming Initialization
+│   │   ├── 14.2.4 — He Initialization Variance Derivation
+│   │   ├── 14.2.5 — Orthogonal Initialization
+│   │   ├── 14.2.6 — Truncated Normal Initialization
+│   │   └── 14.2.7 — Activation-Aware Initialization Selection
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 14.3 section:
+```
+14. Weight Initialization and Normalization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Batch Normalization
+│   │   ├── 14.3.1 — Activation Distribution Changes
+│   │   ├── 14.3.2 — Mini-Batch Mean and Variance
+│   │   ├── 14.3.3 — Standardizing Activations
+│   │   ├── 14.3.4 — Learnable Scale and Shift Parameters
+│   │   ├── 14.3.5 — Batch Normalization Forward Computation
+│   │   ├── 14.3.6 — Running Statistics during Inference
+│   │   ├── 14.3.7 — Gradient Flow and Optimization Effects
+│   │   └── 14.3.8 — Small-Batch and Distribution-Shift Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 14.4 section:
+```
+14. Weight Initialization and Normalization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Layer, Group and Instance Normalization
+│   │   ├── 14.4.1 — Normalization across Tensor Axes
+│   │   ├── 14.4.2 — Layer Normalization
+│   │   ├── 14.4.3 — Instance Normalization
+│   │   ├── 14.4.4 — Group Normalization
+│   │   ├── 14.4.5 — Root Mean Square Normalization
+│   │   ├── 14.4.6 — Normalization Independence from Batch Size
+│   │   └── 14.4.7 — Comparing Normalization Computations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 14.5 section:
+```
+14. Weight Initialization and Normalization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — Normalization and Residual Training Design
+│       ├── 14.5.1 — Residual Pathways and Identity Mappings
+│       ├── 14.5.2 — Pre-Normalization and Post-Normalization
+│       ├── 14.5.3 — Residual Branch Scaling
+│       ├── 14.5.4 — Weight Normalization
+│       ├── 14.5.5 — Spectral Normalization
+│       ├── 14.5.6 — Normalization-Free Training Principles
+│       └── 14.5.7 — Evaluating Initialization and Normalization Stability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 15.1 section:
+```
+15. Regularization and Overfitting Prevention
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Understanding Overfitting in Neural Networks
+│   │   ├── 15.1.1 — Memorization versus Generalization
+│   │   ├── 15.1.2 — Training and Validation Error
+│   │   ├── 15.1.3 — Model Capacity and Dataset Size
+│   │   ├── 15.1.4 — Noise Memorization
+│   │   ├── 15.1.5 — Diagnosing Overfitting from Learning Curves
+│   │   └── 15.1.6 — Explicit and Implicit Regularization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 15.2 section:
+```
+15. Regularization and Overfitting Prevention
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Parameter-Based Regularization
+│   │   ├── 15.2.1 — Penalized Learning Objectives
+│   │   ├── 15.2.2 — L1 Regularization and Sparsity
+│   │   ├── 15.2.3 — L2 Regularization and Parameter Shrinkage
+│   │   ├── 15.2.4 — Regularization Gradient Derivation
+│   │   ├── 15.2.5 — Weight Decay versus L2 Penalties
+│   │   └── 15.2.6 — Selecting Regularization Strength
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 15.3 section:
+```
+15. Regularization and Overfitting Prevention
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Dropout and Stochastic Regularization
+│   │   ├── 15.3.1 — Neuron Co-Adaptation
+│   │   ├── 15.3.2 — Random Binary Dropout Masks
+│   │   ├── 15.3.3 — Inverted Dropout Scaling
+│   │   ├── 15.3.4 — Training and Inference Behavior
+│   │   ├── 15.3.5 — Spatial Dropout and DropConnect
+│   │   ├── 15.3.6 — Stochastic Depth
+│   │   └── 15.3.7 — Dropout Placement and Probability Selection
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 15.4 section:
+```
+15. Regularization and Overfitting Prevention
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Data Augmentation and Target Regularization
+│   │   ├── 15.4.1 — Expanding Effective Training Data
+│   │   ├── 15.4.2 — Label-Preserving Transformations
+│   │   ├── 15.4.3 — Noise Injection
+│   │   ├── 15.4.4 — Mixup and Interpolated Targets
+│   │   ├── 15.4.5 — CutMix and Region Replacement
+│   │   ├── 15.4.6 — Label Smoothing
+│   │   └── 15.4.7 — Validating Augmentation Assumptions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 15.5 section:
+```
+15. Regularization and Overfitting Prevention
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.5 — Early Stopping and Training-Time Regularization
+│       ├── 15.5.1 — Validation-Based Stopping Criteria
+│       ├── 15.5.2 — Patience and Minimum Improvement
+│       ├── 15.5.3 — Selecting the Best Model Checkpoint
+│       ├── 15.5.4 — Exponential Moving Average of Model Weights
+│       ├── 15.5.5 — Stochastic Weight Averaging
+│       ├── 15.5.6 — Model Ensembles and Prediction Averaging
+│       └── 15.5.7 — Combining Regularization Strategies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 16.1 section:
+```
+16. Generalization and Learning Theory
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Statistical Generalization Foundations
+│   │   ├── 16.1.1 — Population Risk and Empirical Risk
+│   │   ├── 16.1.2 — Generalization Gap
+│   │   ├── 16.1.3 — Hypothesis Classes
+│   │   ├── 16.1.4 — Sample Complexity
+│   │   ├── 16.1.5 — VC Dimension and Capacity Measures
+│   │   └── 16.1.6 — Generalization Bounds and Their Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 16.2 section:
+```
+16. Generalization and Learning Theory
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Generalization in Overparameterized Networks
+│   │   ├── 16.2.1 — Classical Bias-Variance Behavior
+│   │   ├── 16.2.2 — Parameter Count versus Sample Count
+│   │   ├── 16.2.3 — Interpolation and Memorization
+│   │   ├── 16.2.4 — Double Descent Phenomenon
+│   │   ├── 16.2.5 — Benign Overfitting
+│   │   ├── 16.2.6 — Implicit Bias of Gradient-Based Optimization
+│   │   └── 16.2.7 — Conditions and Limitations of Overparameterization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 16.3 section:
+```
+16. Generalization and Learning Theory
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Deep Neural Network Loss Landscapes
+│   │   ├── 16.3.1 — High-Dimensional Parameter Spaces
+│   │   ├── 16.3.2 — Local Minima and Saddle Regions
+│   │   ├── 16.3.3 — Flat and Sharp Solutions
+│   │   ├── 16.3.4 — Parameter Symmetries and Reparameterization
+│   │   ├── 16.3.5 — Loss Landscape Visualization
+│   │   ├── 16.3.6 — Mode Connectivity
+│   │   └── 16.3.7 — Limitations of Flatness as a Generalization Measure
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 16.4 section:
+```
+16. Generalization and Learning Theory
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Inductive Bias and Representation Generalization
+│   │   ├── 16.4.1 — Learning Assumptions and Inductive Bias
+│   │   ├── 16.4.2 — Architectural Inductive Bias
+│   │   ├── 16.4.3 — Invariance and Equivariance
+│   │   ├── 16.4.4 — Feature Reuse across Samples
+│   │   ├── 16.4.5 — Shortcut Learning and Spurious Correlations
+│   │   └── 16.4.6 — Evaluating Learned Features beyond Training Data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 16.5 section:
+```
+16. Generalization and Learning Theory
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.5 — Distribution Shift and Robust Generalization
+│       ├── 16.5.1 — Independent and Identically Distributed Assumptions
+│       ├── 16.5.2 — Covariate Shift
+│       ├── 16.5.3 — Label Shift
+│       ├── 16.5.4 — Concept Shift
+│       ├── 16.5.5 — Out-of-Distribution Generalization
+│       ├── 16.5.6 — Distributionally Robust Learning
+│       └── 16.5.7 — Designing Realistic Generalization Evaluations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 17.1 section:
+```
+17. Training Stability and Hyperparameter Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Vanishing and Exploding Gradients
+    │   ├── 17.1.1 — Repeated Multiplication of Local Gradients
+    │   ├── 17.1.2 — Vanishing Gradient Mechanism
+    │   ├── 17.1.3 — Exploding Gradient Mechanism
+    │   ├── 17.1.4 — Activation Saturation and Gradient Decay
+    │   ├── 17.1.5 — Gradient Norm Monitoring
+    │   ├── 17.1.6 — Gradient Clipping by Value and Norm
+    │   └── 17.1.7 — Residual, Initialization and Normalization Remedies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 17.2 section:
+```
+17. Training Stability and Hyperparameter Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Learning Rate Scheduling
+    │   ├── 17.2.1 — Constant Learning Rates
+    │   ├── 17.2.2 — Step and Exponential Decay
+    │   ├── 17.2.3 — Cosine Annealing
+    │   ├── 17.2.4 — Learning Rate Warm-Up
+    │   ├── 17.2.5 — Reduce-on-Plateau Scheduling
+    │   ├── 17.2.6 — Cyclical and One-Cycle Schedules
+    │   └── 17.2.7 — Scheduler Timing and Optimizer Step Alignment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 17.3 section:
+```
+17. Training Stability and Hyperparameter Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Batch Size and Training Dynamics
+    │   ├── 17.3.1 — Batch Size and Gradient Estimation
+    │   ├── 17.3.2 — Effective Batch Size
+    │   ├── 17.3.3 — Gradient Accumulation
+    │   ├── 17.3.4 — Learning Rate Scaling Heuristics
+    │   ├── 17.3.5 — Batch Size and Generalization Trade-Offs
+    │   └── 17.3.6 — Preserving Correct Gradient Normalization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 17.4 section:
+```
+17. Training Stability and Hyperparameter Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Hyperparameter Search and Experiment Design
+    │   ├── 17.4.1 — Parameters versus Hyperparameters
+    │   ├── 17.4.2 — Search Spaces and Parameter Distributions
+    │   ├── 17.4.3 — Grid Search and Random Search
+    │   ├── 17.4.4 — Bayesian Optimization
+    │   ├── 17.4.5 — Successive Halving and Hyperband
+    │   ├── 17.4.6 — Population-Based Training
+    │   └── 17.4.7 — Validation-Based Selection without Test Leakage
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 17.5 section:
+```
+17. Training Stability and Hyperparameter Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.5 — Systematic Neural Network Training Diagnostics
+        ├── 17.5.1 — Sanity Checking Training Data and Targets
+        ├── 17.5.2 — Overfitting a Small Training Batch
+        ├── 17.5.3 — Detecting NaN and Infinite Values
+        ├── 17.5.4 — Monitoring Activation and Gradient Distributions
+        ├── 17.5.5 — Detecting Dead Neurons and Stalled Learning
+        ├── 17.5.6 — Diagnosing Oscillating and Diverging Loss
+        ├── 17.5.7 — Isolating Model, Data and Optimization Failures
+        └── 17.5.8 — Establishing Reliable Training Baselines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
