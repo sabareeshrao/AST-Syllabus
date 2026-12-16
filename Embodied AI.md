@@ -357,3 +357,374 @@ Embodied AI
         ├── 8.5.6 — Relocalization after Tracking Failure
         └── 8.5.7 — Building and Evaluating a Persistent Spatial Memory System
 ```
+
+## Part III — Kinematics, Dynamics, Control, Navigation and Manipulation
+
+```text
+Embodied AI
+│
+├── 09. Robot Kinematics and Motion Representation
+│   │
+│   ├── Lesson 9.1 — Robot Configuration and Kinematic Modeling
+│   │   ├── 9.1.1 — Links, Joints and Degrees of Freedom
+│   │   ├── 9.1.2 — Joint Variables and Configuration Vectors
+│   │   ├── 9.1.3 — Joint Space, Task Space and Workspace
+│   │   ├── 9.1.4 — Serial and Parallel Kinematic Structures
+│   │   ├── 9.1.5 — Holonomic and Nonholonomic Motion Constraints
+│   │   └── 9.1.6 — Constructing Mathematical Models of Robot Motion
+│   │
+│   ├── Lesson 9.2 — Forward Kinematics
+│   │   ├── 9.2.1 — Joint Configuration to End-Effector Pose
+│   │   ├── 9.2.2 — Link Coordinate Frames
+│   │   ├── 9.2.3 — Denavit-Hartenberg Parameters
+│   │   ├── 9.2.4 — Sequential Homogeneous Transformations
+│   │   ├── 9.2.5 — Product-of-Exponentials Kinematic Representation
+│   │   └── 9.2.6 — Numerical Forward Kinematics for a Multijoint Robot Arm
+│   │
+│   ├── Lesson 9.3 — Inverse Kinematics
+│   │   ├── 9.3.1 — Desired End-Effector Pose to Joint Configuration
+│   │   ├── 9.3.2 — Analytical Inverse Kinematics
+│   │   ├── 9.3.3 — Multiple Solutions and Unreachable Targets
+│   │   ├── 9.3.4 — Numerical Inverse Kinematics
+│   │   ├── 9.3.5 — Joint Limit and Collision-Aware Optimization
+│   │   └── 9.3.6 — Validating Inverse Kinematic Solutions through Forward Computation
+│   │
+│   ├── Lesson 9.4 — Differential Kinematics and Robot Jacobians
+│   │   ├── 9.4.1 — Joint Velocity and End-Effector Velocity
+│   │   ├── 9.4.2 — Geometric and Analytical Jacobians
+│   │   ├── 9.4.3 — Translational and Rotational Velocity Mapping
+│   │   ├── 9.4.4 — Jacobian Rank and Kinematic Singularities
+│   │   ├── 9.4.5 — Pseudoinverse and Damped Least-Squares Solutions
+│   │   ├── 9.4.6 — Redundant Manipulators and Null-Space Motion
+│   │   └── 9.4.7 — Computing Feasible Joint Velocities from Task-Space Commands
+│   │
+│   └── Lesson 9.5 — Mobile Robot and Legged Robot Kinematics
+│       ├── 9.5.1 — Differential-Drive Robot Motion
+│       ├── 9.5.2 — Ackermann Steering and Vehicle Turning Geometry
+│       ├── 9.5.3 — Omnidirectional and Mecanum Wheel Motion
+│       ├── 9.5.4 — Leg Kinematics and Foot Placement
+│       ├── 9.5.5 — Floating-Base and Whole-Body Kinematic Representations
+│       └── 9.5.6 — Comparing Motion Capabilities across Different Robot Embodiments
+│
+├── 10. Robot Dynamics and Feedback Control
+│   │
+│   ├── Lesson 10.1 — Robot Dynamics from First Principles
+│   │   ├── 10.1.1 — Joint Motion, Applied Forces and Torques
+│   │   ├── 10.1.2 — Newton-Euler Dynamics
+│   │   ├── 10.1.3 — Lagrangian Mechanics and Generalized Coordinates
+│   │   ├── 10.1.4 — Mass Matrices and Inertial Coupling
+│   │   ├── 10.1.5 — Coriolis, Centrifugal and Gravitational Terms
+│   │   ├── 10.1.6 — Forward and Inverse Dynamics
+│   │   └── 10.1.7 — Predicting Robot Motion from Applied Control Inputs
+│   │
+│   ├── Lesson 10.2 — Feedback Control and System Stability
+│   │   ├── 10.2.1 — Reference Signals, System Outputs and Tracking Errors
+│   │   ├── 10.2.2 — Open-Loop and Closed-Loop Control
+│   │   ├── 10.2.3 — Transfer Functions and State-Space Representations
+│   │   ├── 10.2.4 — Transient Response and Steady-State Error
+│   │   ├── 10.2.5 — Stability and Eigenvalue-Based Analysis
+│   │   ├── 10.2.6 — Sampling, Control Frequency and Feedback Delays
+│   │   └── 10.2.7 — Analyzing Closed-Loop Robot Behavior under Disturbances
+│   │
+│   ├── Lesson 10.3 — PID Control and Trajectory Tracking
+│   │   ├── 10.3.1 — Proportional Control
+│   │   ├── 10.3.2 — Integral Control and Steady-State Error
+│   │   ├── 10.3.3 — Derivative Control and Damping
+│   │   ├── 10.3.4 — PID Gain Selection and Controller Tuning
+│   │   ├── 10.3.5 — Actuator Saturation and Integral Windup
+│   │   ├── 10.3.6 — Joint-Level and Task-Space Trajectory Tracking
+│   │   └── 10.3.7 — Implementing and Evaluating a PID-Controlled Robot Joint
+│   │
+│   ├── Lesson 10.4 — Optimal, Predictive and Adaptive Control
+│   │   ├── 10.4.1 — State and Control Cost Functions
+│   │   ├── 10.4.2 — Linear Quadratic Regulator
+│   │   ├── 10.4.3 — Finite-Horizon Optimal Control
+│   │   ├── 10.4.4 — Model Predictive Control and Receding-Horizon Optimization
+│   │   ├── 10.4.5 — State, Action and Safety Constraints
+│   │   ├── 10.4.6 — Adaptive and Robust Control Principles
+│   │   └── 10.4.7 — Comparing Controllers under Model Error and Physical Disturbances
+│   │
+│   └── Lesson 10.5 — Force Control, Compliance and Safe Physical Interaction
+│       ├── 10.5.1 — Position Control versus Force Control
+│       ├── 10.5.2 — Task-Space Force and Torque Relationships
+│       ├── 10.5.3 — Impedance Control and Virtual Mechanical Behavior
+│       ├── 10.5.4 — Admittance Control and Compliant Motion
+│       ├── 10.5.5 — Hybrid Position-Force Control
+│       ├── 10.5.6 — Contact Transitions and Interaction Stability
+│       └── 10.5.7 — Enforcing Force, Velocity and Workspace Constraints during Interaction
+│
+├── 11. Motion Planning, Autonomous Navigation and Exploration
+│   │
+│   ├── Lesson 11.1 — Motion Planning Problem Formulation
+│   │   ├── 11.1.1 — Initial Configurations and Goal Configurations
+│   │   ├── 11.1.2 — Configuration-Space Obstacles and Free Space
+│   │   ├── 11.1.3 — Collision Detection and Robot Geometry
+│   │   ├── 11.1.4 — Paths versus Time-Parameterized Trajectories
+│   │   ├── 11.1.5 — Kinematic and Dynamic Feasibility
+│   │   └── 11.1.6 — Defining Collision-Free and Physically Executable Motion Plans
+│   │
+│   ├── Lesson 11.2 — Graph-Based and Heuristic Path Planning
+│   │   ├── 11.2.1 — Grid-Based Environment Representation
+│   │   ├── 11.2.2 — Breadth-First and Depth-First Search
+│   │   ├── 11.2.3 — Dijkstra's Shortest-Path Algorithm
+│   │   ├── 11.2.4 — A-Star Search and Admissible Heuristics
+│   │   ├── 11.2.5 — Incremental Planning and D-Star Lite
+│   │   └── 11.2.6 — Comparing Path Cost, Completeness and Replanning Efficiency
+│   │
+│   ├── Lesson 11.3 — Sampling-Based and Optimization-Based Motion Planning
+│   │   ├── 11.3.1 — Planning in High-Dimensional Configuration Spaces
+│   │   ├── 11.3.2 — Probabilistic Roadmaps
+│   │   ├── 11.3.3 — Rapidly Exploring Random Trees
+│   │   ├── 11.3.4 — RRT-Connect and RRT-Star
+│   │   ├── 11.3.5 — Trajectory Optimization and Collision Cost Functions
+│   │   ├── 11.3.6 — Path Smoothing and Velocity-Constrained Time Parameterization
+│   │   └── 11.3.7 — Evaluating Planning Success, Path Quality and Computational Cost
+│   │
+│   ├── Lesson 11.4 — Autonomous Navigation and Dynamic Obstacle Avoidance
+│   │   ├── 11.4.1 — Global Planning and Local Motion Control
+│   │   ├── 11.4.2 — Costmaps and Obstacle Inflation
+│   │   ├── 11.4.3 — Pure Pursuit and Path-Following Controllers
+│   │   ├── 11.4.4 — Dynamic Window Approach
+│   │   ├── 11.4.5 — Velocity Obstacles and Dynamic Collision Avoidance
+│   │   ├── 11.4.6 — Predictive Navigation in Dynamic Environments
+│   │   └── 11.4.7 — Replanning and Safe Stopping when Navigation Becomes Infeasible
+│   │
+│   └── Lesson 11.5 — Embodied Exploration and Goal-Directed Navigation
+│       ├── 11.5.1 — Point-Goal and Object-Goal Navigation
+│       ├── 11.5.2 — Image-Goal and Instance-Goal Navigation
+│       ├── 11.5.3 — Map-Based and Mapless Navigation
+│       ├── 11.5.4 — Frontier Selection and Exploration Policies
+│       ├── 11.5.5 — Semantic Navigation and Object Search
+│       ├── 11.5.6 — Navigation under Partial Observability
+│       └── 11.5.7 — Measuring Navigation Success and Exploration Efficiency
+│
+└── 12. Robotic Manipulation, Grasping and Mobile Interaction
+    │
+    ├── Lesson 12.1 — Robotic Grasping and End-Effector Design
+    │   ├── 12.1.1 — Grippers, Robot Hands and Suction End Effectors
+    │   ├── 12.1.2 — Grasp Types and Object Contact Configurations
+    │   ├── 12.1.3 — Grasp Wrenches and Grasp Matrices
+    │   ├── 12.1.4 — Force Closure and Form Closure
+    │   ├── 12.1.5 — Grasp Stability and Object Geometry
+    │   ├── 12.1.6 — Visual Grasp Candidate Generation
+    │   └── 12.1.7 — Evaluating Grasp Feasibility before Physical Execution
+    │
+    ├── Lesson 12.2 — Pick-and-Place and Contact-Rich Manipulation
+    │   ├── 12.2.1 — Object Pose and Target Placement Representation
+    │   ├── 12.2.2 — Pre-Grasp, Approach, Grasp and Retreat Phases
+    │   ├── 12.2.3 — Collision-Aware Manipulation Trajectories
+    │   ├── 12.2.4 — Visual Servoing and Closed-Loop Pose Correction
+    │   ├── 12.2.5 — Pushing, Sliding and Nonprehensile Manipulation
+    │   ├── 12.2.6 — Assembly, Insertion and Articulated Object Interaction
+    │   └── 12.2.7 — Detecting Grasp Failures and Verifying Object Placement
+    │
+    ├── Lesson 12.3 — Dexterous and Bimanual Manipulation
+    │   ├── 12.3.1 — Multifingered Hands and Contact Coordination
+    │   ├── 12.3.2 — In-Hand Object Manipulation
+    │   ├── 12.3.3 — Coordinating Multiple End Effectors
+    │   ├── 12.3.4 — Bimanual Workspace and Shared Object Constraints
+    │   ├── 12.3.5 — Whole-Body Coordination for Complex Manipulation
+    │   └── 12.3.6 — Evaluating Dexterity under Contact and Perception Uncertainty
+    │
+    └── Lesson 12.4 — Mobile Manipulation and Task-Motion Integration
+        ├── 12.4.1 — Combining Mobile Bases and Manipulator Arms
+        ├── 12.4.2 — Selecting Robot Base Poses for Object Reachability
+        ├── 12.4.3 — Task Planning and Geometric Motion Planning
+        ├── 12.4.4 — Symbolic Task Preconditions and Physical Feasibility
+        ├── 12.4.5 — Coordinating Navigation, Grasping and Placement
+        ├── 12.4.6 — Recovering from Unexpected Object and Environment Changes
+        └── 12.4.7 — Building a Complete Simulated Mobile Manipulation Pipeline
+```
+
+## Part IV — Embodied Learning, Reinforcement Learning, World Models and Simulation
+
+```text
+Embodied AI
+│
+├── 13. Reinforcement Learning for Embodied Agents
+│   │
+│   ├── Lesson 13.1 — Sequential Decision-Making in Physical Environments
+│   │   ├── 13.1.1 — Agents, Environment States and Observations
+│   │   ├── 13.1.2 — Discrete, Continuous and Hybrid Action Spaces
+│   │   ├── 13.1.3 — Markov Decision Processes
+│   │   ├── 13.1.4 — Transition Probabilities and Reward Functions
+│   │   ├── 13.1.5 — Policies, Returns and Discount Factors
+│   │   ├── 13.1.6 — Partial Observability and Observation Histories
+│   │   └── 13.1.7 — Formulating Embodied Tasks as Sequential Decision Problems
+│   │
+│   ├── Lesson 13.2 — Value-Based Reinforcement Learning
+│   │   ├── 13.2.1 — State-Value and Action-Value Functions
+│   │   ├── 13.2.2 — Bellman Expectation and Optimality Equations
+│   │   ├── 13.2.3 — Policy Iteration and Value Iteration
+│   │   ├── 13.2.4 — Monte Carlo and Temporal-Difference Learning
+│   │   ├── 13.2.5 — SARSA and Q-Learning
+│   │   ├── 13.2.6 — Deep Q-Networks and Experience Replay
+│   │   └── 13.2.7 — Training a Value-Based Navigation Agent in Simulation
+│   │
+│   ├── Lesson 13.3 — Policy Optimization and Continuous Robot Control
+│   │   ├── 13.3.1 — Parameterized Deterministic and Stochastic Policies
+│   │   ├── 13.3.2 — Policy Gradient Objectives and REINFORCE
+│   │   ├── 13.3.3 — Actor-Critic Architecture and Advantage Estimation
+│   │   ├── 13.3.4 — Proximal Policy Optimization
+│   │   ├── 13.3.5 — Deep Deterministic Policy Gradient and TD3
+│   │   ├── 13.3.6 — Soft Actor-Critic and Maximum-Entropy Learning
+│   │   └── 13.3.7 — Comparing Reinforcement Learning Algorithms for Continuous Control
+│   │
+│   ├── Lesson 13.4 — Reward Engineering and Exploration
+│   │   ├── 13.4.1 — Task Completion and Intermediate Reward Signals
+│   │   ├── 13.4.2 — Sparse Rewards and Exploration Challenges
+│   │   ├── 13.4.3 — Reward Shaping and Potential-Based Shaping
+│   │   ├── 13.4.4 — Energy, Smoothness and Collision Penalties
+│   │   ├── 13.4.5 — Intrinsic Motivation and Curiosity-Based Exploration
+│   │   ├── 13.4.6 — Reward Hacking and Unintended Learned Behavior
+│   │   └── 13.4.7 — Evaluating Learned Policies against Independent Task Success Criteria
+│   │
+│   └── Lesson 13.5 — Hierarchical, Goal-Conditioned and Safe Reinforcement Learning
+│       ├── 13.5.1 — Primitive Actions and Temporally Extended Skills
+│       ├── 13.5.2 — Options and Hierarchical Decision Policies
+│       ├── 13.5.3 — Goal-Conditioned Policies and Value Functions
+│       ├── 13.5.4 — Hindsight Experience Replay
+│       ├── 13.5.5 — Curriculum Learning and Task Difficulty Scheduling
+│       ├── 13.5.6 — Constrained Markov Decision Processes
+│       ├── 13.5.7 — Safety Shields and Verified Action Boundaries
+│       └── 13.5.8 — Evaluating Skill Transfer across Unseen Physical Tasks
+│
+├── 14. Imitation Learning, Offline Learning and Robot Skill Acquisition
+│   │
+│   ├── Lesson 14.1 — Learning from Human and Expert Demonstrations
+│   │   ├── 14.1.1 — Expert Observations, Actions and Task Trajectories
+│   │   ├── 14.1.2 — Human Teleoperation and Kinesthetic Teaching
+│   │   ├── 14.1.3 — Scripted and Optimization-Based Demonstration Policies
+│   │   ├── 14.1.4 — Recording Synchronized Robot and Environment Data
+│   │   ├── 14.1.5 — Demonstration Quality and Behavioral Coverage
+│   │   └── 14.1.6 — Constructing Reproducible Robot Learning Datasets
+│   │
+│   ├── Lesson 14.2 — Behavior Cloning and Interactive Imitation Learning
+│   │   ├── 14.2.1 — Learning Observation-to-Action Mappings
+│   │   ├── 14.2.2 — Supervised Action Prediction Objectives
+│   │   ├── 14.2.3 — Continuous Action Regression and Multimodal Action Distributions
+│   │   ├── 14.2.4 — Covariate Shift and Compounding Imitation Errors
+│   │   ├── 14.2.5 — Dataset Aggregation and DAgger
+│   │   ├── 14.2.6 — Human Corrections and Recovery Demonstrations
+│   │   └── 14.2.7 — Comparing One-Step Prediction Accuracy with Closed-Loop Task Success
+│   │
+│   ├── Lesson 14.3 — Inverse Reinforcement Learning and Preference-Based Skill Learning
+│   │   ├── 14.3.1 — Inferring Objectives from Demonstrated Behavior
+│   │   ├── 14.3.2 — Reward Ambiguity and Identifiability
+│   │   ├── 14.3.3 — Maximum-Entropy Inverse Reinforcement Learning
+│   │   ├── 14.3.4 — Generative Adversarial Imitation Learning
+│   │   ├── 14.3.5 — Human Preferences over Robot Trajectories
+│   │   └── 14.3.6 — Evaluating Inferred Objectives under Changing Environment Conditions
+│   │
+│   ├── Lesson 14.4 — Offline Reinforcement Learning for Robot Policies
+│   │   ├── 14.4.1 — Fixed Experience Datasets and Offline Policy Training
+│   │   ├── 14.4.2 — Dataset Coverage and Behavior Policy Distribution
+│   │   ├── 14.4.3 — Out-of-Distribution Actions and Value Overestimation
+│   │   ├── 14.4.4 — Conservative Q-Learning
+│   │   ├── 14.4.5 — Implicit Q-Learning
+│   │   ├── 14.4.6 — Offline-to-Online Policy Adaptation
+│   │   └── 14.4.7 — Validating Offline Policies before Authorized Physical Interaction
+│   │
+│   └── Lesson 14.5 — Sequence-Based and Generative Robot Policies
+│       ├── 14.5.1 — Temporal Dependencies in Robot Action Sequences
+│       ├── 14.5.2 — Recurrent and Transformer-Based Imitation Policies
+│       ├── 14.5.3 — Action Chunking and the ACT Architecture
+│       ├── 14.5.4 — Diffusion Models for Continuous Action Generation
+│       ├── 14.5.5 — Diffusion Policy and Receding-Horizon Action Execution
+│       ├── 14.5.6 — Flow Matching for Action Distribution Modeling
+│       ├── 14.5.7 — Comparing Autoregressive, Diffusion and Flow-Based Policies
+│       └── 14.5.8 — Evaluating Action Consistency, Recovery and Control Latency
+│
+├── 15. World Models and Predictive Embodied Intelligence
+│   │
+│   ├── Lesson 15.1 — Learning Internal Models of Physical Environments
+│   │   ├── 15.1.1 — Environment Dynamics and Agent Observations
+│   │   ├── 15.1.2 — Predicting Future States from Current States and Actions
+│   │   ├── 15.1.3 — Forward Dynamics and Inverse Dynamics Models
+│   │   ├── 15.1.4 — Deterministic and Stochastic Prediction Models
+│   │   ├── 15.1.5 — Learning Dynamics from Interaction Trajectories
+│   │   └── 15.1.6 — Distinguishing Predictive Accuracy from Physical Understanding
+│   │
+│   ├── Lesson 15.2 — Latent World Models and Predictive Representations
+│   │   ├── 15.2.1 — Encoding High-Dimensional Sensory Observations
+│   │   ├── 15.2.2 — Autoencoders and Variational Latent Representations
+│   │   ├── 15.2.3 — Action-Conditioned Latent State Transitions
+│   │   ├── 15.2.4 — Recurrent State-Space Models
+│   │   ├── 15.2.5 — Joint Embedding Predictive Architectures
+│   │   ├── 15.2.6 — Learning Task-Relevant Predictive Abstractions
+│   │   └── 15.2.7 — Evaluating Latent State Representations for Physical Decision-Making
+│   │
+│   ├── Lesson 15.3 — Model-Based Reinforcement Learning and Imagination
+│   │   ├── 15.3.1 — Learning from Real and Model-Generated Experiences
+│   │   ├── 15.3.2 — Dyna-Style Model-Based Learning
+│   │   ├── 15.3.3 — Model Predictive Control with Learned Dynamics
+│   │   ├── 15.3.4 — Sampling-Based Action Sequence Optimization
+│   │   ├── 15.3.5 — Dreamer and Latent Imagination-Based Policy Learning
+│   │   ├── 15.3.6 — TD-MPC and Task-Oriented Predictive Representations
+│   │   └── 15.3.7 — Comparing Model-Based and Model-Free Learning Efficiency
+│   │
+│   ├── Lesson 15.4 — Generative World Models and Interactive Environment Prediction
+│   │   ├── 15.4.1 — Predicting Future Images and Video Observations
+│   │   ├── 15.4.2 — Autoregressive Visual World Models
+│   │   ├── 15.4.3 — Diffusion-Based Spatiotemporal Prediction
+│   │   ├── 15.4.4 — Action-Conditioned Environment Generation
+│   │   ├── 15.4.5 — Object Persistence and Temporal Consistency
+│   │   ├── 15.4.6 — Physical Plausibility and Causal Consistency
+│   │   └── 15.4.7 — Assessing Generative World Models for Embodied Planning
+│   │
+│   └── Lesson 15.5 — World Model Uncertainty and Generalization
+│       ├── 15.5.1 — One-Step versus Long-Horizon Prediction
+│       ├── 15.5.2 — Compounding Dynamics Prediction Errors
+│       ├── 15.5.3 — Epistemic and Aleatoric Uncertainty
+│       ├── 15.5.4 — Dynamics Model Ensembles
+│       ├── 15.5.5 — Uncertainty-Aware Planning and Conservative Actions
+│       ├── 15.5.6 — Detecting Unseen Objects and Environment Conditions
+│       └── 15.5.7 — Testing Predictive Models on Independently Held-Out Interaction Sequences
+│
+└── 16. Physics Simulation, Synthetic Data and Simulation-to-Real Learning
+    │
+    ├── Lesson 16.1 — Embodied Simulation Architecture
+    │   ├── 16.1.1 — Robot Bodies, Environment Assets and Scene Construction
+    │   ├── 16.1.2 — Collision Geometry and Physical Material Properties
+    │   ├── 16.1.3 — Rigid-Body Dynamics and Contact Solvers
+    │   ├── 16.1.4 — Physics Time Steps and Numerical Integration
+    │   ├── 16.1.5 — Rendering and Simulated Sensor Observations
+    │   └── 16.1.6 — Comparing Simulation Fidelity, Stability and Computational Cost
+    │
+    ├── Lesson 16.2 — Embodied AI and Robotics Simulation Platforms
+    │   ├── 16.2.1 — Gymnasium Environment and Agent Interfaces
+    │   ├── 16.2.2 — MuJoCo Robot Dynamics and Control Simulation
+    │   ├── 16.2.3 — Gazebo Simulation and Robot Middleware Integration
+    │   ├── 16.2.4 — Habitat-Sim and Habitat-Lab Embodied Tasks
+    │   ├── 16.2.5 — AI2-THOR Interactive Indoor Environments
+    │   ├── 16.2.6 — Isaac Sim and Isaac Lab Robot Learning Workflows
+    │   └── 16.2.7 — Selecting and Versioning Simulation Platforms according to Research Requirements
+    │
+    ├── Lesson 16.3 — Synthetic Data Generation and Parallel Training
+    │   ├── 16.3.1 — Procedural Scene and Object Generation
+    │   ├── 16.3.2 — Synthetic RGB, Depth and Segmentation Labels
+    │   ├── 16.3.3 — Automated Expert Demonstration Generation
+    │   ├── 16.3.4 — Vectorized and GPU-Accelerated Simulation Environments
+    │   ├── 16.3.5 — Parallel Experience Collection and Policy Training
+    │   ├── 16.3.6 — Dataset Diversity and Synthetic Data Bias
+    │   └── 16.3.7 — Measuring Whether Synthetic Training Data Improves Independent Task Performance
+    │
+    ├── Lesson 16.4 — Domain Randomization and System Identification
+    │   ├── 16.4.1 — The Simulation-to-Reality Distribution Gap
+    │   ├── 16.4.2 — Visual Randomization of Lighting, Textures and Cameras
+    │   ├── 16.4.3 — Dynamics Randomization of Mass, Friction and Inertia
+    │   ├── 16.4.4 — Sensor Noise, Actuator Delays and Control Perturbations
+    │   ├── 16.4.5 — System Identification from Measured Robot Behavior
+    │   ├── 16.4.6 — Domain Adaptation and Residual Dynamics Learning
+    │   └── 16.4.7 — Selecting Physically Meaningful Randomization Distributions
+    │
+    └── Lesson 16.5 — Simulation-to-Real Transfer and Controlled Adaptation
+        ├── 16.5.1 — Observation and Action Interface Compatibility
+        ├── 16.5.2 — Simulation-to-Simulation Policy Validation
+        ├── 16.5.3 — Calibration and Real-World Dynamics Alignment
+        ├── 16.5.4 — Real-World Fine-Tuning and Residual Policy Learning
+        ├── 16.5.5 — Hardware-in-the-Loop Testing
+        ├── 16.5.6 — Progressive Deployment under Restricted Operating Conditions
+        ├── 16.5.7 — Detecting Transfer Failures and Reverting to Validated Controllers
+        └── 16.5.8 — Evaluating Transfer Reliability across Independent Physical Trials
+```
