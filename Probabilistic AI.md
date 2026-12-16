@@ -2,6 +2,22 @@
 
 **AST-style hierarchical knowledge tree | Independent curriculum | Beginner to advanced**
 
+**Status:** Complete — all six parts.
+
+- Sections: 24
+- Lessons: 117
+- Sublessons: 871
+
+| Part | Sections | Lessons |
+|---|---|---:|
+| I — Probability and Mathematical Foundations | 01–04 | 21 |
+| II — Bayesian Learning and Probabilistic Modeling | 05–08 | 20 |
+| III — Probabilistic Graphical Models and Reasoning | 09–12 | 20 |
+| IV — Approximate Inference and Sequential Probabilistic Models | 13–16 | 20 |
+| V — Advanced Probabilistic Learning and Decision-Making | 17–20 | 20 |
+| VI — Probabilistic Programming, Evaluation and Applications | 21–24 | 16 |
+| Total | 24 | 117 |
+
 ## Lesson generation rules
 
 - Generate one lesson group for each node beginning with `Lesson <section.lesson ID> —`.
@@ -604,4 +620,596 @@ Probabilistic AI
         ├── 12.5.6 — Collect and Distribute Message Passes
         ├── 12.5.7 — Calibrated Clique Potentials
         └── 12.5.8 — Marginal Queries and Junction Tree Complexity
+```
+
+## Part IV — Approximate Inference and Sequential Probabilistic Models
+
+```text
+Probabilistic AI
+│
+├── 13. Sampling-Based Probabilistic Inference
+│   │
+│   ├── Lesson 13.1 — Monte Carlo Estimation
+│   │   ├── 13.1.1 — Random Sampling from Probability Distributions
+│   │   ├── 13.1.2 — Empirical Distribution Approximation
+│   │   ├── 13.1.3 — Monte Carlo Expectation Estimation
+│   │   ├── 13.1.4 — Monte Carlo Integration
+│   │   ├── 13.1.5 — Estimator Variance and Sample Size
+│   │   ├── 13.1.6 — Monte Carlo Standard Error
+│   │   └── 13.1.7 — Numerical Monte Carlo Probability Estimation
+│   │
+│   ├── Lesson 13.2 — Random Variable Sampling Techniques
+│   │   ├── 13.2.1 — Pseudorandom Number Generation
+│   │   ├── 13.2.2 — Uniform Random Sampling
+│   │   ├── 13.2.3 — Inverse Transform Sampling
+│   │   ├── 13.2.4 — Box-Muller Gaussian Sampling
+│   │   ├── 13.2.5 — Rejection Sampling
+│   │   ├── 13.2.6 — Proposal Distributions and Acceptance Rates
+│   │   └── 13.2.7 — Sampling from Multivariate Distributions
+│   │
+│   ├── Lesson 13.3 — Sampling in Bayesian Networks
+│   │   ├── 13.3.1 — Ancestral and Forward Sampling
+│   │   ├── 13.3.2 — Topological Sampling Order
+│   │   ├── 13.3.3 — Sampling Conditional Probability Distributions
+│   │   ├── 13.3.4 — Rejection-Based Evidence Conditioning
+│   │   ├── 13.3.5 — Likelihood Weighting
+│   │   ├── 13.3.6 — Weighted Posterior Estimation
+│   │   └── 13.3.7 — Rare Evidence and Weight Degeneracy
+│   │
+│   ├── Lesson 13.4 — Importance Sampling
+│   │   ├── 13.4.1 — Target and Proposal Distributions
+│   │   ├── 13.4.2 — Change of Sampling Distribution
+│   │   ├── 13.4.3 — Importance Weight Derivation
+│   │   ├── 13.4.4 — Self-Normalized Importance Sampling
+│   │   ├── 13.4.5 — Effective Sample Size
+│   │   ├── 13.4.6 — Proposal Support and Weight Variance
+│   │   └── 13.4.7 — Importance Sampling for Bayesian Posterior Inference
+│   │
+│   └── Lesson 13.5 — Variance Reduction and Advanced Monte Carlo Methods
+│       ├── 13.5.1 — Antithetic Sampling
+│       ├── 13.5.2 — Control Variates
+│       ├── 13.5.3 — Stratified Sampling
+│       ├── 13.5.4 — Rao-Blackwellization
+│       ├── 13.5.5 — Quasi-Monte Carlo Sampling
+│       ├── 13.5.6 — Sequential Importance Sampling
+│       └── 13.5.7 — Comparing Sampling Efficiency and Estimation Error
+│
+├── 14. Markov Chain Monte Carlo
+│   │
+│   ├── Lesson 14.1 — Markov Chains and Stationary Distributions
+│   │   ├── 14.1.1 — Stochastic Processes
+│   │   ├── 14.1.2 — Markov Property
+│   │   ├── 14.1.3 — Transition Matrices and Transition Kernels
+│   │   ├── 14.1.4 — Stationary and Invariant Distributions
+│   │   ├── 14.1.5 — Irreducibility and Aperiodicity
+│   │   ├── 14.1.6 — Ergodicity and Long-Run Averages
+│   │   ├── 14.1.7 — Detailed Balance
+│   │   └── 14.1.8 — Constructing Chains with Desired Target Distributions
+│   │
+│   ├── Lesson 14.2 — Metropolis-Hastings Sampling
+│   │   ├── 14.2.1 — Random Walk Proposal Distributions
+│   │   ├── 14.2.2 — Candidate State Generation
+│   │   ├── 14.2.3 — Metropolis Acceptance Rule
+│   │   ├── 14.2.4 — Asymmetric Proposal Correction
+│   │   ├── 14.2.5 — Metropolis-Hastings Acceptance Ratio Derivation
+│   │   ├── 14.2.6 — Cancellation of Normalization Constants
+│   │   ├── 14.2.7 — Proposal Step-Size Selection
+│   │   └── 14.2.8 — Implementing Metropolis-Hastings from Scratch
+│   │
+│   ├── Lesson 14.3 — Gibbs Sampling
+│   │   ├── 14.3.1 — Full Conditional Distributions
+│   │   ├── 14.3.2 — Sampling One Variable at a Time
+│   │   ├── 14.3.3 — Systematic and Random Scan Updates
+│   │   ├── 14.3.4 — Gibbs Sampling as a Metropolis-Hastings Special Case
+│   │   ├── 14.3.5 — Block Gibbs Sampling
+│   │   ├── 14.3.6 — Collapsed Gibbs Sampling
+│   │   └── 14.3.7 — Gibbs Inference in Graphical Models
+│   │
+│   ├── Lesson 14.4 — Gradient-Based MCMC
+│   │   ├── 14.4.1 — Gradients of Log-Posterior Densities
+│   │   ├── 14.4.2 — Langevin Dynamics
+│   │   ├── 14.4.3 — Metropolis-Adjusted Langevin Algorithm
+│   │   ├── 14.4.4 — Hamiltonian Monte Carlo
+│   │   ├── 14.4.5 — Position and Momentum Variables
+│   │   ├── 14.4.6 — Hamiltonian Energy and Leapfrog Integration
+│   │   ├── 14.4.7 — HMC Acceptance Correction
+│   │   └── 14.4.8 — No-U-Turn Sampler and Adaptive Trajectory Length
+│   │
+│   └── Lesson 14.5 — MCMC Convergence and Diagnostics
+│       ├── 14.5.1 — Chain Initialization and Warm-Up
+│       ├── 14.5.2 — Trace Plots
+│       ├── 14.5.3 — Autocorrelation and Mixing
+│       ├── 14.5.4 — Effective Sample Size
+│       ├── 14.5.5 — Multiple Chains and Rank-Normalized R-Hat
+│       ├── 14.5.6 — Divergent Transitions and Posterior Geometry
+│       ├── 14.5.7 — Multimodal Posterior Sampling Difficulties
+│       └── 14.5.8 — Diagnosing Unreliable Posterior Estimates
+│
+├── 15. Variational Inference and Deterministic Approximations
+│   │
+│   ├── Lesson 15.1 — Variational Inference Foundations
+│   │   ├── 15.1.1 — Intractable Posterior Distributions
+│   │   ├── 15.1.2 — Tractable Approximating Distribution Families
+│   │   ├── 15.1.3 — Variational Parameters
+│   │   ├── 15.1.4 — Posterior Approximation as Optimization
+│   │   ├── 15.1.5 — Forward and Reverse KL Divergence
+│   │   └── 15.1.6 — Mode-Seeking and Mass-Covering Approximations
+│   │
+│   ├── Lesson 15.2 — Evidence Lower Bound
+│   │   ├── 15.2.1 — Log Marginal Likelihood
+│   │   ├── 15.2.2 — Introducing a Variational Distribution
+│   │   ├── 15.2.3 — ELBO Derivation using Jensen's Inequality
+│   │   ├── 15.2.4 — ELBO and KL Divergence Decomposition
+│   │   ├── 15.2.5 — Expected Log-Likelihood and Prior Regularization
+│   │   ├── 15.2.6 — Entropy-Based ELBO Representation
+│   │   └── 15.2.7 — Maximizing the Evidence Lower Bound
+│   │
+│   ├── Lesson 15.3 — Mean-Field Variational Inference
+│   │   ├── 15.3.1 — Factorized Variational Distributions
+│   │   ├── 15.3.2 — Mean-Field Independence Assumption
+│   │   ├── 15.3.3 — Coordinate Ascent Variational Inference
+│   │   ├── 15.3.4 — Optimal Factor Update Derivation
+│   │   ├── 15.3.5 — Conjugate Exponential Family Updates
+│   │   ├── 15.3.6 — Variational Inference for Mixture Models
+│   │   └── 15.3.7 — Approximation Bias and Missing Posterior Correlations
+│   │
+│   ├── Lesson 15.4 — Gradient-Based and Stochastic Variational Inference
+│   │   ├── 15.4.1 — Stochastic ELBO Estimation
+│   │   ├── 15.4.2 — Score Function Gradient Estimator
+│   │   ├── 15.4.3 — Reparameterization Gradient Estimator
+│   │   ├── 15.4.4 — Black-Box Variational Inference
+│   │   ├── 15.4.5 — Mini-Batch Likelihood Scaling
+│   │   ├── 15.4.6 — Stochastic Variational Inference
+│   │   ├── 15.4.7 — Automatic Differentiation Variational Inference
+│   │   └── 15.4.8 — Amortized Inference and Shared Inference Networks
+│   │
+│   └── Lesson 15.5 — Other Deterministic Inference Approximations
+│       ├── 15.5.1 — Laplace Approximation
+│       ├── 15.5.2 — Gaussian Approximation around the Posterior Mode
+│       ├── 15.5.3 — Numerical Quadrature
+│       ├── 15.5.4 — Expectation Propagation
+│       ├── 15.5.5 — Loopy Belief Propagation
+│       ├── 15.5.6 — Message Damping and Convergence Monitoring
+│       ├── 15.5.7 — Structured Variational Approximations
+│       └── 15.5.8 — Comparing MCMC, Variational and Deterministic Inference
+│
+└── 16. Sequential Probabilistic Models and State Estimation
+    │
+    ├── Lesson 16.1 — Hidden Markov Models
+    │   ├── 16.1.1 — Observed and Hidden State Sequences
+    │   ├── 16.1.2 — Initial State Distribution
+    │   ├── 16.1.3 — Hidden State Transition Probabilities
+    │   ├── 16.1.4 — Observation Emission Probabilities
+    │   ├── 16.1.5 — Hidden Markov Model Joint Distribution
+    │   ├── 16.1.6 — State and Observation Sequence Generation
+    │   └── 16.1.7 — HMM Evaluation, Decoding and Learning Problems
+    │
+    ├── Lesson 16.2 — Hidden Markov Model Inference and Learning
+    │   ├── 16.2.1 — Forward Algorithm
+    │   ├── 16.2.2 — Backward Algorithm
+    │   ├── 16.2.3 — Forward-Backward Posterior Smoothing
+    │   ├── 16.2.4 — Viterbi Most Probable State Sequence
+    │   ├── 16.2.5 — Baum-Welch Expectation-Maximization
+    │   ├── 16.2.6 — State Transition and Emission Parameter Updates
+    │   ├── 16.2.7 — Scaling and Log-Space Sequence Computation
+    │   └── 16.2.8 — Implementing a Complete Hidden Markov Model
+    │
+    ├── Lesson 16.3 — Dynamic Bayesian Networks and Bayesian Filtering
+    │   ├── 16.3.1 — Time-Indexed Random Variables
+    │   ├── 16.3.2 — Two-Slice Dynamic Bayesian Networks
+    │   ├── 16.3.3 — State Transition and Observation Models
+    │   ├── 16.3.4 — Filtering, Prediction and Smoothing
+    │   ├── 16.3.5 — Chapman-Kolmogorov Prediction
+    │   ├── 16.3.6 — Bayesian Measurement Correction
+    │   └── 16.3.7 — Recursive Belief-State Estimation
+    │
+    ├── Lesson 16.4 — Kalman Filtering and Gaussian State Estimation
+    │   ├── 16.4.1 — Linear Gaussian State-Space Models
+    │   ├── 16.4.2 — Process Noise and Measurement Noise
+    │   ├── 16.4.3 — State Mean Prediction
+    │   ├── 16.4.4 — Covariance Prediction
+    │   ├── 16.4.5 — Measurement Innovation
+    │   ├── 16.4.6 — Kalman Gain Derivation
+    │   ├── 16.4.7 — Posterior State and Covariance Correction
+    │   ├── 16.4.8 — Kalman Smoothing
+    │   └── 16.4.9 — Extended and Unscented Kalman Filters
+    │
+    └── Lesson 16.5 — Particle Filtering and Sequential Monte Carlo
+        ├── 16.5.1 — Particle Representation of Belief Distributions
+        ├── 16.5.2 — State Prediction through Particle Propagation
+        ├── 16.5.3 — Observation-Based Particle Weighting
+        ├── 16.5.4 — Sequential Importance Resampling
+        ├── 16.5.5 — Effective Sample Size and Resampling Triggers
+        ├── 16.5.6 — Multinomial, Stratified and Systematic Resampling
+        ├── 16.5.7 — Particle Degeneracy and Sample Impoverishment
+        ├── 16.5.8 — Particle Smoothing and Rao-Blackwellized Filters
+        └── 16.5.9 — Implementing Nonlinear State Estimation with Particles
+```
+
+## Part V — Advanced Probabilistic Learning and Decision-Making
+
+```text
+Probabilistic AI
+│
+├── 17. Gaussian Processes and Bayesian Nonparametric Regression
+│   │
+│   ├── Lesson 17.1 — Gaussian Process Foundations
+│   │   ├── 17.1.1 — Probability Distributions over Functions
+│   │   ├── 17.1.2 — Finite Collections of Function Values
+│   │   ├── 17.1.3 — Gaussian Process Mean Functions
+│   │   ├── 17.1.4 — Covariance and Kernel Functions
+│   │   ├── 17.1.5 — Joint Gaussian Function Representations
+│   │   ├── 17.1.6 — Sampling Functions from a Gaussian Process Prior
+│   │   └── 17.1.7 — Function-Space versus Parameter-Space Modeling
+│   │
+│   ├── Lesson 17.2 — Gaussian Process Kernel Design
+│   │   ├── 17.2.1 — Positive Semidefinite Kernel Requirements
+│   │   ├── 17.2.2 — Linear Kernels
+│   │   ├── 17.2.3 — Radial Basis Function Kernels
+│   │   ├── 17.2.4 — Matern Kernels
+│   │   ├── 17.2.5 — Periodic and Rational Quadratic Kernels
+│   │   ├── 17.2.6 — Kernel Length Scales and Signal Variance
+│   │   ├── 17.2.7 — Kernel Addition and Multiplication
+│   │   └── 17.2.8 — Encoding Domain Assumptions through Kernels
+│   │
+│   ├── Lesson 17.3 — Gaussian Process Regression
+│   │   ├── 17.3.1 — Observed and Test Input Locations
+│   │   ├── 17.3.2 — Training, Cross and Test Covariance Matrices
+│   │   ├── 17.3.3 — Gaussian Observation Noise
+│   │   ├── 17.3.4 — Conditional Gaussian Posterior Derivation
+│   │   ├── 17.3.5 — Predictive Mean Computation
+│   │   ├── 17.3.6 — Predictive Covariance Computation
+│   │   ├── 17.3.7 — Uncertainty Growth away from Observed Data
+│   │   └── 17.3.8 — Numerically Stable Regression with Cholesky Factorization
+│   │
+│   ├── Lesson 17.4 — Gaussian Process Learning and Classification
+│   │   ├── 17.4.1 — Kernel Hyperparameter Learning
+│   │   ├── 17.4.2 — Log Marginal Likelihood Derivation
+│   │   ├── 17.4.3 — Marginal Likelihood Optimization
+│   │   ├── 17.4.4 — Hyperparameter Priors
+│   │   ├── 17.4.5 — Gaussian Process Binary Classification
+│   │   ├── 17.4.6 — Non-Gaussian Likelihoods
+│   │   └── 17.4.7 — Approximate Inference for Gaussian Process Classification
+│   │
+│   └── Lesson 17.5 — Scalable Gaussian Processes and Bayesian Optimization
+│       ├── 17.5.1 — Gaussian Process Computational Complexity
+│       ├── 17.5.2 — Sparse Gaussian Processes
+│       ├── 17.5.3 — Inducing Points and Variational Sparse Inference
+│       ├── 17.5.4 — Bayesian Optimization Surrogate Models
+│       ├── 17.5.5 — Probability of Improvement
+│       ├── 17.5.6 — Expected Improvement
+│       ├── 17.5.7 — Upper Confidence Bound Acquisition Functions
+│       └── 17.5.8 — Sequential Evaluation of Expensive Objective Functions
+│
+├── 18. Hierarchical Bayesian and Nonparametric Models
+│   │
+│   ├── Lesson 18.1 — Hierarchical Bayesian Modeling
+│   │   ├── 18.1.1 — Data with Multiple Organizational Levels
+│   │   ├── 18.1.2 — Group-Specific Model Parameters
+│   │   ├── 18.1.3 — Shared Population-Level Parameters
+│   │   ├── 18.1.4 — Hyperparameters and Hyperpriors
+│   │   ├── 18.1.5 — Hierarchical Joint Distribution Factorization
+│   │   ├── 18.1.6 — Complete, Partial and No Pooling
+│   │   └── 18.1.7 — Bayesian Shrinkage across Related Groups
+│   │
+│   ├── Lesson 18.2 — Multilevel Regression and Hierarchical Inference
+│   │   ├── 18.2.1 — Varying Intercept Models
+│   │   ├── 18.2.2 — Varying Slope Models
+│   │   ├── 18.2.3 — Group-Level Parameter Correlations
+│   │   ├── 18.2.4 — Centered Hierarchical Parameterization
+│   │   ├── 18.2.5 — Noncentered Hierarchical Parameterization
+│   │   ├── 18.2.6 — Funnel-Shaped Posterior Geometry
+│   │   └── 18.2.7 — Predicting Existing and Previously Unseen Groups
+│   │
+│   ├── Lesson 18.3 — Bayesian Nonparametric Modeling Foundations
+│   │   ├── 18.3.1 — Fixed and Adaptive Model Complexity
+│   │   ├── 18.3.2 — Infinite-Dimensional Parameter Spaces
+│   │   ├── 18.3.3 — Random Probability Measures
+│   │   ├── 18.3.4 — Exchangeability of Observations
+│   │   ├── 18.3.5 — Finite Mixtures and Infinite Mixture Models
+│   │   └── 18.3.6 — Prior Control of Nonparametric Model Complexity
+│   │
+│   ├── Lesson 18.4 — Dirichlet Processes and Infinite Mixtures
+│   │   ├── 18.4.1 — Dirichlet Process Definition
+│   │   ├── 18.4.2 — Base Distribution and Concentration Parameter
+│   │   ├── 18.4.3 — Chinese Restaurant Process
+│   │   ├── 18.4.4 — Polya Urn Representation
+│   │   ├── 18.4.5 — Stick-Breaking Construction
+│   │   ├── 18.4.6 — Dirichlet Process Mixture Models
+│   │   ├── 18.4.7 — Collapsed Gibbs Sampling for Cluster Assignments
+│   │   └── 18.4.8 — Posterior Cluster Uncertainty and Model Limitations
+│   │
+│   └── Lesson 18.5 — Advanced Bayesian Priors and Sparse Modeling
+│       ├── 18.5.1 — Sparse Parameter Representations
+│       ├── 18.5.2 — Spike-and-Slab Priors
+│       ├── 18.5.3 — Horseshoe and Global-Local Shrinkage Priors
+│       ├── 18.5.4 — Automatic Relevance Determination
+│       ├── 18.5.5 — Indian Buffet Process and Latent Feature Allocation
+│       ├── 18.5.6 — Empirical Bayes Hyperparameter Estimation
+│       └── 18.5.7 — Comparing Hierarchical, Sparse and Nonparametric Models
+│
+├── 19. Causal Probabilistic Reasoning
+│   │
+│   ├── Lesson 19.1 — Causality and Statistical Association
+│   │   ├── 19.1.1 — Correlation versus Causation
+│   │   ├── 19.1.2 — Observational and Experimental Data
+│   │   ├── 19.1.3 — Confounding Variables
+│   │   ├── 19.1.4 — Mediating Variables
+│   │   ├── 19.1.5 — Collider Bias and Selection Bias
+│   │   ├── 19.1.6 — Simpson's Paradox
+│   │   └── 19.1.7 — Causal Assumptions beyond Probability Distributions
+│   │
+│   ├── Lesson 19.2 — Structural Causal Models
+│   │   ├── 19.2.1 — Endogenous and Exogenous Variables
+│   │   ├── 19.2.2 — Structural Equations
+│   │   ├── 19.2.3 — Causal Directed Acyclic Graphs
+│   │   ├── 19.2.4 — Causal Markov and Faithfulness Assumptions
+│   │   ├── 19.2.5 — Observational Joint Distributions
+│   │   ├── 19.2.6 — Interventions and the Do-Operator
+│   │   └── 19.2.7 — Truncated Factorization under Interventions
+│   │
+│   ├── Lesson 19.3 — Causal Effect Identification
+│   │   ├── 19.3.1 — Average Causal Effects
+│   │   ├── 19.3.2 — Observational Conditioning versus Intervention
+│   │   ├── 19.3.3 — Backdoor Paths
+│   │   ├── 19.3.4 — Backdoor Adjustment Criterion
+│   │   ├── 19.3.5 — Frontdoor Adjustment Criterion
+│   │   ├── 19.3.6 — Instrumental Variable Assumptions
+│   │   ├── 19.3.7 — Introduction to Do-Calculus
+│   │   └── 19.3.8 — Identifiability and Unmeasured Confounding
+│   │
+│   ├── Lesson 19.4 — Counterfactual and Individualized Reasoning
+│   │   ├── 19.4.1 — Potential Outcomes
+│   │   ├── 19.4.2 — Factual and Counterfactual Outcomes
+│   │   ├── 19.4.3 — Abduction of Hidden Factors
+│   │   ├── 19.4.4 — Intervention on Structural Equations
+│   │   ├── 19.4.5 — Predicting Counterfactual Outcomes
+│   │   ├── 19.4.6 — Individual versus Population Causal Effects
+│   │   └── 19.4.7 — Counterfactual Identification Limitations
+│   │
+│   └── Lesson 19.5 — Causal Discovery and Bayesian Causal Inference
+│       ├── 19.5.1 — Conditional Independence Testing
+│       ├── 19.5.2 — Causal Markov Equivalence Classes
+│       ├── 19.5.3 — Constraint-Based Causal Discovery
+│       ├── 19.5.4 — Score-Based Causal Discovery
+│       ├── 19.5.5 — Fast Causal Inference and Latent Confounding
+│       ├── 19.5.6 — Bayesian Estimation of Causal Effects
+│       ├── 19.5.7 — Causal Structure Uncertainty
+│       └── 19.5.8 — Sensitivity Analysis and Limits of Observational Discovery
+│
+└── 20. Bayesian Decision Theory and Sequential Decision-Making
+    │
+    ├── Lesson 20.1 — Decisions under Uncertainty
+    │   ├── 20.1.1 — Available Actions and Unknown States
+    │   ├── 20.1.2 — Consequences of Decisions
+    │   ├── 20.1.3 — Utility and Loss Functions
+    │   ├── 20.1.4 — Expected Utility
+    │   ├── 20.1.5 — Expected Loss and Bayesian Risk
+    │   ├── 20.1.6 — Optimal Bayesian Decision Rules
+    │   └── 20.1.7 — Decisions with Asymmetric Error Costs
+    │
+    ├── Lesson 20.2 — Bayesian Classification Decisions
+    │   ├── 20.2.1 — Zero-One Classification Loss
+    │   ├── 20.2.2 — Bayes Optimal Classifier
+    │   ├── 20.2.3 — Minimum Achievable Bayes Error
+    │   ├── 20.2.4 — Cost-Sensitive Classification
+    │   ├── 20.2.5 — Decision Threshold Selection
+    │   ├── 20.2.6 — Reject Options and Selective Prediction
+    │   └── 20.2.7 — Expected Risk versus Predictive Accuracy
+    │
+    ├── Lesson 20.3 — Influence Diagrams and Value of Information
+    │   ├── 20.3.1 — Chance Nodes, Decision Nodes and Utility Nodes
+    │   ├── 20.3.2 — Information Available before Decisions
+    │   ├── 20.3.3 — Influence Diagram Factorization
+    │   ├── 20.3.4 — Expected Utility Evaluation
+    │   ├── 20.3.5 — Expected Value of Perfect Information
+    │   ├── 20.3.6 — Expected Value of Sample Information
+    │   ├── 20.3.7 — Bayesian Experimental Design
+    │   └── 20.3.8 — Cost-Aware Evidence Acquisition
+    │
+    ├── Lesson 20.4 — Probabilistic Sequential Decision Processes
+    │   ├── 20.4.1 — Sequential Actions and State Transitions
+    │   ├── 20.4.2 — Markov Decision Processes
+    │   ├── 20.4.3 — Transition Probabilities and Reward Functions
+    │   ├── 20.4.4 — Policies and Expected Cumulative Rewards
+    │   ├── 20.4.5 — Discounted Returns
+    │   ├── 20.4.6 — Bellman Expectation and Optimality Equations
+    │   ├── 20.4.7 — Policy Iteration and Value Iteration
+    │   └── 20.4.8 — Planning with Known Probabilistic Environment Models
+    │
+    └── Lesson 20.5 — Bayesian Adaptive Decisions and Partial Observability
+        ├── 20.5.1 — Exploration and Exploitation
+        ├── 20.5.2 — Bayesian Multi-Armed Bandits
+        ├── 20.5.3 — Thompson Sampling
+        ├── 20.5.4 — Partially Observable Markov Decision Processes
+        ├── 20.5.5 — Belief-State Representation and Updating
+        ├── 20.5.6 — Belief-State Planning
+        ├── 20.5.7 — Bayesian Adaptive Markov Decision Processes
+        ├── 20.5.8 — Risk-Sensitive and Robust Decision Objectives
+        └── 20.5.9 — Decision-Making with Model and Parameter Uncertainty
+```
+
+## Part VI — Probabilistic Programming, Evaluation and Applications
+
+```text
+Probabilistic AI
+│
+├── 21. Probabilistic Programming and Implementation
+│   │
+│   ├── Lesson 21.1 — Python Programming for Probabilistic AI
+│   │   ├── 21.1.1 — Python Execution and Programming Environments
+│   │   ├── 21.1.2 — Variables, Data Types and Numerical Operations
+│   │   ├── 21.1.3 — Lists, Dictionaries and Data Structures
+│   │   ├── 21.1.4 — Conditional Statements and Loops
+│   │   ├── 21.1.5 — Functions, Classes and Modules
+│   │   ├── 21.1.6 — NumPy Arrays and Vectorized Computation
+│   │   ├── 21.1.7 — SciPy Probability Distribution Functions
+│   │   ├── 21.1.8 — Random Number Generators and Reproducible Sampling
+│   │   └── 21.1.9 — Visualizing Distributions and Posterior Samples
+│   │
+│   ├── Lesson 21.2 — Probabilistic Programming Foundations
+│   │   ├── 21.2.1 — Probability Models as Executable Programs
+│   │   ├── 21.2.2 — Deterministic and Stochastic Program Variables
+│   │   ├── 21.2.3 — Sampling and Observation Statements
+│   │   ├── 21.2.4 — Generative Model Specification
+│   │   ├── 21.2.5 — Execution Traces
+│   │   ├── 21.2.6 — Joint Log-Probability Computation
+│   │   ├── 21.2.7 — Distribution Transforms and Parameter Constraints
+│   │   └── 21.2.8 — Separating Model Specification from Inference Algorithms
+│   │
+│   ├── Lesson 21.3 — Bayesian Modeling with PyMC and Stan
+│   │   ├── 21.3.1 — Declaring Probabilistic Models
+│   │   ├── 21.3.2 — Defining Priors and Likelihood Functions
+│   │   ├── 21.3.3 — Declaring Observed and Latent Variables
+│   │   ├── 21.3.4 — Prior Predictive Sampling
+│   │   ├── 21.3.5 — Posterior Sampling with HMC and NUTS
+│   │   ├── 21.3.6 — Posterior Predictive Sampling
+│   │   ├── 21.3.7 — Posterior Analysis with ArviZ
+│   │   └── 21.3.8 — Implementing Hierarchical Bayesian Regression
+│   │
+│   └── Lesson 21.4 — Tensor-Based Probabilistic Programming
+│       ├── 21.4.1 — Tensors, Batch Shapes and Event Shapes
+│       ├── 21.4.2 — Automatic Differentiation and Gradient Computation
+│       ├── 21.4.3 — Probabilistic Modeling with Pyro
+│       ├── 21.4.4 — Vectorized Independence with Plate Structures
+│       ├── 21.4.5 — Guide Distributions and Stochastic Variational Inference
+│       ├── 21.4.6 — NumPyro and JAX-Based Inference
+│       ├── 21.4.7 — Discrete Latent Variable Enumeration
+│       ├── 21.4.8 — GPU-Accelerated Probabilistic Computation
+│       └── 21.4.9 — Comparing Probabilistic Programming Frameworks
+│
+├── 22. Deep Probabilistic Models and Neural Inference
+│   │
+│   ├── Lesson 22.1 — Neural Networks as Probabilistic Models
+│   │   ├── 22.1.1 — Artificial Neurons, Weights and Biases
+│   │   ├── 22.1.2 — Neural Network Layers and Nonlinear Activations
+│   │   ├── 22.1.3 — Forward Propagation and Backpropagation
+│   │   ├── 22.1.4 — Gradient-Based Neural Network Training
+│   │   ├── 22.1.5 — Predicting Distribution Parameters
+│   │   ├── 22.1.6 — Heteroscedastic Gaussian Regression
+│   │   ├── 22.1.7 — Mixture Density Networks
+│   │   └── 22.1.8 — Probabilistic Neural Network Loss Functions
+│   │
+│   ├── Lesson 22.2 — Bayesian Neural Networks
+│   │   ├── 22.2.1 — Probability Distributions over Neural Network Weights
+│   │   ├── 22.2.2 — Weight Prior Distributions
+│   │   ├── 22.2.3 — Neural Network Likelihood Functions
+│   │   ├── 22.2.4 — Posterior Weight Distributions
+│   │   ├── 22.2.5 — Variational Bayesian Neural Network Training
+│   │   ├── 22.2.6 — Bayesian Predictive Distribution Approximation
+│   │   ├── 22.2.7 — Monte Carlo Dropout and Deep Ensembles
+│   │   └── 22.2.8 — Neural Predictive Uncertainty Decomposition
+│   │
+│   ├── Lesson 22.3 — Variational Autoencoders and Amortized Inference
+│   │   ├── 22.3.1 — Neural Latent Variable Generative Models
+│   │   ├── 22.3.2 — Probabilistic Encoder Networks
+│   │   ├── 22.3.3 — Latent Posterior Mean and Variance
+│   │   ├── 22.3.4 — Reparameterized Latent Sampling
+│   │   ├── 22.3.5 — Probabilistic Decoder Networks
+│   │   ├── 22.3.6 — Reconstruction Likelihood and KL Regularization
+│   │   ├── 22.3.7 — Variational Autoencoder ELBO
+│   │   ├── 22.3.8 — Posterior Collapse and Approximation Gaps
+│   │   └── 22.3.9 — Implementing Variational Autoencoder Inference
+│   │
+│   └── Lesson 22.4 — Advanced Neural Probabilistic Inference
+│       ├── 22.4.1 — Normalizing Flows and Invertible Distribution Transforms
+│       ├── 22.4.2 — Change-of-Variables Density Computation
+│       ├── 22.4.3 — Flow-Based Variational Distributions
+│       ├── 22.4.4 — Deep Gaussian Processes
+│       ├── 22.4.5 — Neural Energy-Based Models
+│       ├── 22.4.6 — Score Matching and Contrastive Divergence
+│       ├── 22.4.7 — Approximate Bayesian Computation
+│       ├── 22.4.8 — Simulation-Based Neural Posterior Estimation
+│       └── 22.4.9 — Comparing Explicit, Implicit and Likelihood-Free Models
+│
+├── 23. Probabilistic Model Evaluation and Reliability
+│   │
+│   ├── Lesson 23.1 — Probabilistic Prediction Metrics
+│   │   ├── 23.1.1 — Point Prediction versus Distribution Prediction
+│   │   ├── 23.1.2 — Proper Scoring Rules
+│   │   ├── 23.1.3 — Negative Log-Likelihood
+│   │   ├── 23.1.4 — Brier Score
+│   │   ├── 23.1.5 — Continuous Ranked Probability Score
+│   │   ├── 23.1.6 — Predictive Interval Coverage
+│   │   ├── 23.1.7 — Interval Sharpness and Predictive Dispersion
+│   │   └── 23.1.8 — Evaluating Probabilistic and Deterministic Baselines
+│   │
+│   ├── Lesson 23.2 — Probability Calibration and Uncertainty Validation
+│   │   ├── 23.2.1 — Confidence versus Empirical Correctness
+│   │   ├── 23.2.2 — Reliability Diagrams
+│   │   ├── 23.2.3 — Expected Calibration Error and Its Limitations
+│   │   ├── 23.2.4 — Temperature Scaling
+│   │   ├── 23.2.5 — Platt Scaling and Isotonic Regression
+│   │   ├── 23.2.6 — Probability Integral Transform Diagnostics
+│   │   ├── 23.2.7 — Conformal Prediction and Coverage Assumptions
+│   │   ├── 23.2.8 — Out-of-Distribution Uncertainty Evaluation
+│   │   └── 23.2.9 — Calibration under Distribution Shift
+│   │
+│   ├── Lesson 23.3 — Bayesian Model Checking and Predictive Comparison
+│   │   ├── 23.3.1 — Prior Predictive Checks
+│   │   ├── 23.3.2 — Posterior Predictive Checks
+│   │   ├── 23.3.3 — Replicated Data and Discrepancy Statistics
+│   │   ├── 23.3.4 — Simulation-Based Calibration
+│   │   ├── 23.3.5 — Leave-One-Out Cross-Validation
+│   │   ├── 23.3.6 — Expected Log Predictive Density
+│   │   ├── 23.3.7 — WAIC and PSIS-LOO
+│   │   ├── 23.3.8 — Pareto Tail Diagnostics
+│   │   └── 23.3.9 — Predictive Model Comparison and Model Revision
+│   │
+│   └── Lesson 23.4 — Model Misspecification, Missing Data and Robustness
+│       ├── 23.4.1 — Incorrect Likelihood and Prior Assumptions
+│       ├── 23.4.2 — Missing Completely at Random
+│       ├── 23.4.3 — Missing at Random
+│       ├── 23.4.4 — Missing Not at Random
+│       ├── 23.4.5 — Probabilistic Imputation and Missingness Modeling
+│       ├── 23.4.6 — Robust Likelihoods and Heavy-Tailed Distributions
+│       ├── 23.4.7 — Prior and Model Sensitivity Analysis
+│       ├── 23.4.8 — Data Leakage, Selection Bias and Dataset Shift
+│       └── 23.4.9 — Communicating Uncertainty and Model Limitations
+│
+└── 24. Production Probabilistic AI and End-to-End Projects
+    │
+    ├── Lesson 24.1 — Probabilistic AI System Architecture
+    │   ├── 24.1.1 — Defining Probabilistic Prediction Requirements
+    │   ├── 24.1.2 — Mapping Domain Knowledge into Probability Models
+    │   ├── 24.1.3 — Data Validation and Evidence Processing
+    │   ├── 24.1.4 — Selecting Inference Algorithms
+    │   ├── 24.1.5 — Separating Offline Inference from Online Prediction
+    │   ├── 24.1.6 — Posterior Sample Storage and Model Serialization
+    │   ├── 24.1.7 — Prediction and Uncertainty API Design
+    │   └── 24.1.8 — Decision Policies Based on Probabilistic Outputs
+    │
+    ├── Lesson 24.2 — Scalable and Reliable Probabilistic AI Operations
+    │   ├── 24.2.1 — Measuring Inference Time and Memory Consumption
+    │   ├── 24.2.2 — Vectorized and Parallel Posterior Sampling
+    │   ├── 24.2.3 — Numerical Stability and Log-Sum-Exp Computation
+    │   ├── 24.2.4 — Online and Incremental Bayesian Updates
+    │   ├── 24.2.5 — Monitoring Predictive Distribution Changes
+    │   ├── 24.2.6 — Monitoring Calibration and Uncertainty Coverage
+    │   ├── 24.2.7 — Uncertainty-Based Abstention and Human Review
+    │   ├── 24.2.8 — Model Versioning, Reproducibility and Auditability
+    │   └── 24.2.9 — Model Failure Recovery and Controlled Updating
+    │
+    ├── Lesson 24.3 — Applied Probabilistic AI Engineering Projects
+    │   ├── 24.3.1 — Build a Bayesian Spam Classification System
+    │   ├── 24.3.2 — Build a Probabilistic Fault Diagnosis Network
+    │   ├── 24.3.3 — Build a Gaussian Mixture Anomaly Detector
+    │   ├── 24.3.4 — Build a Hidden Markov Model Sequence Classifier
+    │   ├── 24.3.5 — Implement Kalman Filter Sensor Fusion
+    │   ├── 24.3.6 — Build a Particle Filter Localization System
+    │   ├── 24.3.7 — Build a Gaussian Process Forecasting Model
+    │   ├── 24.3.8 — Build a Hierarchical Bayesian Demand Estimation Model
+    │   └── 24.3.9 — Build a Bayesian Experimental Design System
+    │
+    └── Lesson 24.4 — End-to-End Probabilistic AI Capstone
+        ├── 24.4.1 — Define an Uncertain Real-World Prediction Problem
+        ├── 24.4.2 — Identify Observed, Hidden and Decision Variables
+        ├── 24.4.3 — Specify Prior Distributions and Dependency Assumptions
+        ├── 24.4.4 — Construct the Probabilistic Generative Model
+        ├── 24.4.5 — Implement and Compare Exact or Approximate Inference
+        ├── 24.4.6 — Diagnose Posterior Approximation Quality
+        ├── 24.4.7 — Validate Predictions and Uncertainty Calibration
+        ├── 24.4.8 — Design Cost-Aware Bayesian Decision Rules
+        ├── 24.4.9 — Deploy the Probabilistic Prediction System
+        └── 24.4.10 — Document Assumptions, Reliability and Operational Limitations
 ```
