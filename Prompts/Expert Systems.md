@@ -629,3 +629,691 @@ Lesson 6.4 — Automated Knowledge Acquisition and Refinement
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Expert Systems
+
+create lesson 7.1 section:
+```
+07. Rule-Based Inference and Reasoning Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.1 — Inference Engine Architecture
+│   │   ├── 7.1.1 — Separating Knowledge from Inference Procedures
+│   │   ├── 7.1.2 — Working Memory and Active Facts
+│   │   ├── 7.1.3 — Rule Condition Evaluation
+│   │   ├── 7.1.4 — Rule Matching and Activation
+│   │   ├── 7.1.5 — Rule Selection and Consequence Execution
+│   │   └── 7.1.6 — Understanding the Match-Select-Act Inference Cycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 7.2 section:
+```
+07. Rule-Based Inference and Reasoning Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.2 — Forward Chaining from Scratch
+│   │   ├── 7.2.1 — Data-Driven Inference
+│   │   ├── 7.2.2 — Initial Facts and Applicable Rules
+│   │   ├── 7.2.3 — Deriving New Facts from Rule Consequences
+│   │   ├── 7.2.4 — Iterative Rule Evaluation and Fact Propagation
+│   │   ├── 7.2.5 — Fixed-Point Computation and Termination
+│   │   ├── 7.2.6 — Preventing Duplicate Derivations
+│   │   └── 7.2.7 — Implementing a Forward-Chaining Inference Engine
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 7.3 section:
+```
+07. Rule-Based Inference and Reasoning Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.3 — Backward Chaining from Scratch
+│   │   ├── 7.3.1 — Goal-Driven Inference
+│   │   ├── 7.3.2 — Query Goals and Candidate Rules
+│   │   ├── 7.3.3 — Decomposing Goals into Subgoals
+│   │   ├── 7.3.4 — Recursive Goal Resolution
+│   │   ├── 7.3.5 — Backtracking and Alternative Proof Paths
+│   │   ├── 7.3.6 — Cycle Detection and Goal Memoization
+│   │   └── 7.3.7 — Implementing a Backward-Chaining Inference Engine
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Expert Systems
+
+create lesson 7.4 section:
+```
+07. Rule-Based Inference and Reasoning Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.4 — Unification, Substitution and Logical Resolution
+│   │   ├── 7.4.1 — Pattern Matching with Logical Variables
+│   │   ├── 7.4.2 — Variable Binding and Substitution
+│   │   ├── 7.4.3 — Unification and Most General Unifiers
+│   │   ├── 7.4.4 — Clauses and Conjunctive Normal Form
+│   │   ├── 7.4.5 — Horn Clauses and Definite Programs
+│   │   ├── 7.4.6 — Resolution and Refutation-Based Proof
+│   │   └── 7.4.7 — Tracing Formal Proofs through Rule-Based Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 7.5 section:
+```
+07. Rule-Based Inference and Reasoning Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.5 — Deductive, Inductive and Abductive Expert Reasoning
+│   │   ├── 7.5.1 — Deriving Conclusions from Established Premises
+│   │   ├── 7.5.2 — Generalizing Rules from Observed Examples
+│   │   ├── 7.5.3 — Inferring Possible Causes from Observed Effects
+│   │   ├── 7.5.4 — Generating and Comparing Diagnostic Hypotheses
+│   │   ├── 7.5.5 — Distinguishing Logical Proof from Plausible Explanation
+│   │   └── 7.5.6 — Selecting Reasoning Strategies according to Expert Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 7.6 section:
+```
+07. Rule-Based Inference and Reasoning Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 7.6 — Hybrid and Mixed-Direction Inference
+│       ├── 7.6.1 — Limitations of Pure Forward and Backward Chaining
+│       ├── 7.6.2 — Combining Data-Driven and Goal-Driven Reasoning
+│       ├── 7.6.3 — Demand-Driven Fact Derivation
+│       ├── 7.6.4 — Query-Oriented Knowledge Exploration
+│       ├── 7.6.5 — Adaptive Inference Strategy Selection
+│       └── 7.6.6 — Comparing Inference Methods by Correctness and Computational Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 8.1 section:
+```
+08. Production Rule Execution and Pattern-Matching Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.1 — Working Memory and Rule Activation Management
+│   │   ├── 8.1.1 — Fact Insertion, Modification and Retraction
+│   │   ├── 8.1.2 — Rule Conditions and Matching Fact Combinations
+│   │   ├── 8.1.3 — Rule Activations and Conflict Sets
+│   │   ├── 8.1.4 — Agenda Construction and Activation Ordering
+│   │   ├── 8.1.5 — Refraction and Repeated Rule Firing
+│   │   └── 8.1.6 — Tracing Working Memory and Agenda Changes during Execution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 8.2 section:
+```
+08. Production Rule Execution and Pattern-Matching Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.2 — Conflict Resolution and Rule Execution Control
+│   │   ├── 8.2.1 — Multiple Simultaneously Applicable Rules
+│   │   ├── 8.2.2 — Salience and Explicit Rule Priority
+│   │   ├── 8.2.3 — Specificity-Based Rule Selection
+│   │   ├── 8.2.4 — Recency-Based Conflict Resolution
+│   │   ├── 8.2.5 — Rule Groups and Execution Phases
+│   │   ├── 8.2.6 — Deterministic Tie-Breaking and Reproducibility
+│   │   └── 8.2.7 — Comparing Conflict Resolution Strategies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 8.3 section:
+```
+08. Production Rule Execution and Pattern-Matching Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.3 — The RETE Algorithm from First Principles
+│   │   ├── 8.3.1 — Redundant Computation in Naive Rule Matching
+│   │   ├── 8.3.2 — Constructing a RETE Discrimination Network
+│   │   ├── 8.3.3 — Alpha Nodes and Single-Fact Condition Testing
+│   │   ├── 8.3.4 — Alpha Memories and Cached Fact Matches
+│   │   ├── 8.3.5 — Beta Nodes and Multi-Fact Joins
+│   │   ├── 8.3.6 — Beta Memories and Partial Match Propagation
+│   │   ├── 8.3.7 — Terminal Nodes and Rule Activation
+│   │   └── 8.3.8 — Tracing Fact Insertion, Update and Retraction through RETE
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 8.4 section:
+```
+08. Production Rule Execution and Pattern-Matching Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.4 — Advanced Pattern Matching and Rule Engine Optimization
+│   │   ├── 8.4.1 — Negative Conditions and Existential Conditions
+│   │   ├── 8.4.2 — Fact Indexing and Join Optimization
+│   │   ├── 8.4.3 — Shared Conditions and Incremental Evaluation
+│   │   ├── 8.4.4 — TREAT and LEAPS Pattern-Matching Concepts
+│   │   ├── 8.4.5 — Phreak and Lazy Rule Evaluation
+│   │   └── 8.4.6 — Comparing Memory Consumption and Rule Evaluation Performance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 8.5 section:
+```
+08. Production Rule Execution and Pattern-Matching Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 8.5 — Rule Termination and Inference Correctness
+│       ├── 8.5.1 — Rule Recursion and Cyclic Inference
+│       ├── 8.5.2 — Monotonic Fact Growth and Finite Fixed Points
+│       ├── 8.5.3 — Oscillating Facts and Infinite Firing Loops
+│       ├── 8.5.4 — Confluence and Rule Order Dependence
+│       ├── 8.5.5 — Bounded Execution and Explicit Termination Conditions
+│       └── 8.5.6 — Testing Rule Engine Correctness under Complex Fact Updates
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 9.1 section:
+```
+09. Advanced Knowledge-Based Reasoning Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.1 — Nonmonotonic Reasoning and Belief Revision
+    │   ├── 9.1.1 — Monotonic versus Nonmonotonic Inference
+    │   ├── 9.1.2 — Negation as Failure
+    │   ├── 9.1.3 — Default Logic and Defeasible Rules
+    │   ├── 9.1.4 — Exceptions and Defeated Conclusions
+    │   ├── 9.1.5 — Revising Beliefs when New Evidence Appears
+    │   └── 9.1.6 — Reasoning with Incomplete and Changing Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 9.2 section:
+```
+09. Advanced Knowledge-Based Reasoning Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.2 — Truth Maintenance Systems
+    │   ├── 9.2.1 — Asserted Facts and Inferred Facts
+    │   ├── 9.2.2 — Justifications and Dependency Networks
+    │   ├── 9.2.3 — Justification-Based Truth Maintenance
+    │   ├── 9.2.4 — Assumption-Based Truth Maintenance
+    │   ├── 9.2.5 — Dependency-Directed Fact Retraction
+    │   ├── 9.2.6 — Multiple Independent Supports for a Conclusion
+    │   └── 9.2.7 — Implementing Consistent Knowledge Updates after Evidence Changes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Expert Systems
+
+create lesson 9.3 section:
+```
+09. Advanced Knowledge-Based Reasoning Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.3 — Case-Based Reasoning
+    │   ├── 9.3.1 — Historical Cases and Experience-Based Knowledge
+    │   ├── 9.3.2 — Case Representation and Feature Selection
+    │   ├── 9.3.3 — Distance Functions and Weighted Similarity
+    │   ├── 9.3.4 — Case Retrieval and Solution Reuse
+    │   ├── 9.3.5 — Solution Revision and Case Retention
+    │   └── 9.3.6 — Implementing the Retrieve-Reuse-Revise-Retain Cycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 9.4 section:
+```
+09. Advanced Knowledge-Based Reasoning Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.4 — Model-Based and Constraint-Based Expert Reasoning
+    │   ├── 9.4.1 — Structural and Behavioral Models of Domain Systems
+    │   ├── 9.4.2 — Predicting Expected System Behavior
+    │   ├── 9.4.3 — Detecting Discrepancies between Expected and Observed Behavior
+    │   ├── 9.4.4 — Generating Diagnostic Candidates and Conflict Sets
+    │   ├── 9.4.5 — Constraint Satisfaction and Constraint Propagation
+    │   ├── 9.4.6 — Backtracking and Consistency-Based Diagnosis
+    │   └── 9.4.7 — Comparing Rule-Based Diagnosis with Model-Based Diagnosis
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 9.5 section:
+```
+09. Advanced Knowledge-Based Reasoning Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.5 — Blackboard and Cooperative Expert Systems
+        ├── 9.5.1 — Multiple Specialized Knowledge Sources
+        ├── 9.5.2 — Shared Blackboard and Intermediate Solutions
+        ├── 9.5.3 — Knowledge Source Activation Conditions
+        ├── 9.5.4 — Opportunistic Reasoning and Control Strategies
+        ├── 9.5.5 — Combining Partial Results from Independent Experts
+        ├── 9.5.6 — Resolving Conflicting Expert Conclusions
+        └── 9.5.7 — Designing Cooperative Knowledge-Based Problem-Solving Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 10.1 section:
+```
+10. Uncertain Knowledge and Certainty Factor Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.1 — Understanding Uncertainty in Expert Systems
+│   │   ├── 10.1.1 — Incomplete and Missing Information
+│   │   ├── 10.1.2 — Unreliable Observations and Measurement Errors
+│   │   ├── 10.1.3 — Ambiguous and Imprecise Domain Knowledge
+│   │   ├── 10.1.4 — Conflicting Expert Opinions
+│   │   ├── 10.1.5 — Aleatoric and Epistemic Uncertainty
+│   │   └── 10.1.6 — Distinguishing Unknown Facts, Uncertainty and Vagueness
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 10.2 section:
+```
+10. Uncertain Knowledge and Certainty Factor Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.2 — Certainty Factors and MYCIN-Style Reasoning
+│   │   ├── 10.2.1 — Evidence, Hypotheses and Degrees of Belief
+│   │   ├── 10.2.2 — Measures of Belief and Disbelief
+│   │   ├── 10.2.3 — Certainty Factor Representation
+│   │   ├── 10.2.4 — Positive, Negative and Neutral Certainty Factors
+│   │   ├── 10.2.5 — Assigning Certainty Factors to Expert Rules
+│   │   └── 10.2.6 — Distinguishing Certainty Factors from Mathematical Probabilities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 10.3 section:
+```
+10. Uncertain Knowledge and Certainty Factor Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.3 — Certainty Factor Propagation and Combination
+│   │   ├── 10.3.1 — Certainty Factors for Observed Premises
+│   │   ├── 10.3.2 — Combining Conjunctive and Disjunctive Evidence
+│   │   ├── 10.3.3 — Propagating Certainty through Rule Consequences
+│   │   ├── 10.3.4 — Combining Multiple Supporting Conclusions
+│   │   ├── 10.3.5 — Combining Conflicting and Opposing Evidence
+│   │   ├── 10.3.6 — Propagating Uncertainty through Multiple Inference Steps
+│   │   └── 10.3.7 — Implementing Numerical Certainty Factor Reasoning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 10.4 section:
+```
+10. Uncertain Knowledge and Certainty Factor Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.4 — Evidence Theory and Dempster-Shafer Reasoning
+│   │   ├── 10.4.1 — Frame of Discernment and Hypothesis Sets
+│   │   ├── 10.4.2 — Basic Probability Assignments
+│   │   ├── 10.4.3 — Belief and Plausibility Functions
+│   │   ├── 10.4.4 — Distinguishing Ignorance from Disbelief
+│   │   ├── 10.4.5 — Dempster's Rule of Evidence Combination
+│   │   ├── 10.4.6 — Conflicting Evidence and Combination Limitations
+│   │   └── 10.4.7 — Calculating Belief Intervals from Multiple Evidence Sources
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 10.5 section:
+```
+10. Uncertain Knowledge and Certainty Factor Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.5 — Managing Uncertain Expert Conclusions
+│       ├── 10.5.1 — Ranking Candidate Hypotheses
+│       ├── 10.5.2 — Decision Thresholds and Abstention
+│       ├── 10.5.3 — Evidence Dependence and Double Counting
+│       ├── 10.5.4 — Sensitivity to Uncertainty Parameters
+│       ├── 10.5.5 — Explaining Confidence and Supporting Evidence
+│       └── 10.5.6 — Comparing Uncertainty Reasoning Methods through Controlled Examples
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 11.1 section:
+```
+11. Bayesian and Probabilistic Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.1 — Bayesian Diagnostic Reasoning
+│   │   ├── 11.1.1 — Prior Probabilities and Diagnostic Hypotheses
+│   │   ├── 11.1.2 — Evidence Likelihood and Posterior Probability
+│   │   ├── 11.1.3 — Likelihood Ratios and Posterior Odds
+│   │   ├── 11.1.4 — Updating Hypotheses with Multiple Observations
+│   │   ├── 11.1.5 — Conditional Independence and Naive Bayes Assumptions
+│   │   └── 11.1.6 — Calculating Posterior Diagnostic Probabilities from Scratch
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 11.2 section:
+```
+11. Bayesian and Probabilistic Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.2 — Bayesian Networks and Probabilistic Knowledge Representation
+│   │   ├── 11.2.1 — Random Variables and Directed Acyclic Graphs
+│   │   ├── 11.2.2 — Conditional Probability Tables
+│   │   ├── 11.2.3 — Joint Distribution Factorization
+│   │   ├── 11.2.4 — Chains, Forks and Colliders
+│   │   ├── 11.2.5 — Conditional Independence and D-Separation
+│   │   └── 11.2.6 — Constructing a Bayesian Network from Domain Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Expert Systems
+
+create lesson 11.3 section:
+```
+11. Bayesian and Probabilistic Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.3 — Probabilistic Inference and Parameter Estimation
+│   │   ├── 11.3.1 — Query Variables, Evidence Variables and Hidden Variables
+│   │   ├── 11.3.2 — Exact Inference by Enumeration
+│   │   ├── 11.3.3 — Variable Elimination and Factor Operations
+│   │   ├── 11.3.4 — Sampling-Based Approximate Inference
+│   │   ├── 11.3.5 — Expert-Elicited Probability Parameters
+│   │   ├── 11.3.6 — Maximum Likelihood and Bayesian Parameter Estimation
+│   │   └── 11.3.7 — Validating Probabilistic Predictions against Independent Observations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 11.4 section:
+```
+11. Bayesian and Probabilistic Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.4 — Decision-Theoretic Expert Systems
+│       ├── 11.4.1 — Decisions, Outcomes and Utility Functions
+│       ├── 11.4.2 — Expected Utility and Decision Costs
+│       ├── 11.4.3 — Influence Diagrams
+│       ├── 11.4.4 — Expected Value of Additional Information
+│       ├── 11.4.5 — Selecting Informative Consultation Questions
+│       ├── 11.4.6 — Comparing Alternative Decisions under Uncertainty
+│       └── 11.4.7 — Designing Evidence-Based Decision Support with Human Review
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 12.1 section:
+```
+12. Fuzzy Logic and Fuzzy Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.1 — Fuzzy Sets and Linguistic Knowledge
+    │   ├── 12.1.1 — Crisp Sets versus Fuzzy Sets
+    │   ├── 12.1.2 — Degrees of Membership
+    │   ├── 12.1.3 — Linguistic Variables and Linguistic Terms
+    │   ├── 12.1.4 — Triangular and Trapezoidal Membership Functions
+    │   ├── 12.1.5 — Gaussian and Other Membership Functions
+    │   └── 12.1.6 — Representing Imprecise Expert Knowledge Numerically
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 12.2 section:
+```
+12. Fuzzy Logic and Fuzzy Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.2 — Fuzzy Operations and Fuzzy Rule Bases
+    │   ├── 12.2.1 — Fuzzy Union, Intersection and Complement
+    │   ├── 12.2.2 — T-Norms and T-Conorms
+    │   ├── 12.2.3 — Fuzzy Antecedents and Consequents
+    │   ├── 12.2.4 — Fuzzy IF-THEN Production Rules
+    │   ├── 12.2.5 — Rule Firing Strength and Rule Weights
+    │   └── 12.2.6 — Constructing a Fuzzy Expert Rule Base
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 12.3 section:
+```
+12. Fuzzy Logic and Fuzzy Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.3 — Mamdani and Sugeno Fuzzy Inference
+    │   ├── 12.3.1 — Fuzzification of Numerical Inputs
+    │   ├── 12.3.2 — Evaluating Fuzzy Rule Antecedents
+    │   ├── 12.3.3 — Fuzzy Implication and Consequence Construction
+    │   ├── 12.3.4 — Aggregating Fuzzy Rule Outputs
+    │   ├── 12.3.5 — Centroid and Maximum-Based Defuzzification
+    │   ├── 12.3.6 — Sugeno Consequents and Weighted Output Calculation
+    │   └── 12.3.7 — Tracing Complete Mamdani and Sugeno Numerical Examples
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 12.4 section:
+```
+12. Fuzzy Logic and Fuzzy Expert Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.4 — Fuzzy Expert System Design and Evaluation
+        ├── 12.4.1 — Selecting Input Variables and Membership Function Ranges
+        ├── 12.4.2 — Rule Coverage and Fuzzy Rule Overlap
+        ├── 12.4.3 — Membership Function and Rule Parameter Tuning
+        ├── 12.4.4 — Input Sensitivity and Fuzzy Decision Surfaces
+        ├── 12.4.5 — Adaptive Neuro-Fuzzy Inference System Foundations
+        ├── 12.4.6 — Comparing Fuzzy Membership, Probability and Certainty Factors
+        └── 12.4.7 — Building and Validating a Complete Fuzzy Expert System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
