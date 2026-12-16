@@ -2,6 +2,22 @@
 
 **AST-style hierarchical knowledge tree | Independent curriculum | Beginner to advanced**
 
+**Status:** Complete — all six parts.
+
+- Sections: 40
+- Lessons: 200
+- Sublessons: 1238
+
+| Part | Sections | Lessons |
+|---|---|---:|
+| I — Language Modeling, Mathematics and Neural Learning Foundations | 01–06 | 30 |
+| II — Tokenization, Attention and Transformer Architecture | 07–13 | 35 |
+| III — LLM Pretraining, Scaling and Distributed Training | 14–20 | 35 |
+| IV — Fine-Tuning, Alignment, Reasoning and Model Adaptation | 21–27 | 35 |
+| V — LLM Applications, Grounding, Evaluation and Safety | 28–34 | 35 |
+| VI — Inference Engineering, Deployment and Production Systems | 35–40 | 30 |
+| Total | 40 | 200 |
+
 ## Lesson generation rules
 
 - Generate one lesson group for each node beginning with `Lesson <section.lesson ID> —`.
@@ -1178,4 +1194,587 @@ Large Language Models (LLMs)
         ├── 27.5.5 — Multimodal Instruction Dataset Construction
         ├── 27.5.6 — Frozen-Backbone and Joint Multimodal Fine-Tuning
         └── 27.5.7 — Evaluating Multimodal Grounding and Modality-Specific Failures
+```
+
+## Part V — LLM Applications, Grounding, Evaluation and Safety
+
+```text
+Large Language Models (LLMs)
+│
+├── 28. Autoregressive Generation and Decoding Strategies
+│   │
+│   ├── Lesson 28.1 — Language Model Generation Workflow
+│   │   ├── 28.1.1 — Prompt Tokenization and Model Input Construction
+│   │   ├── 28.1.2 — Processing Prompt Context
+│   │   ├── 28.1.3 — Extracting Next-Token Logits
+│   │   ├── 28.1.4 — Selecting and Appending Generated Tokens
+│   │   ├── 28.1.5 — End-of-Sequence and Maximum-Length Termination
+│   │   └── 28.1.6 — Detokenization and Incremental Text Output
+│   │
+│   ├── Lesson 28.2 — Deterministic Decoding and Sequence Search
+│   │   ├── 28.2.1 — Greedy Next-Token Selection
+│   │   ├── 28.2.2 — Local Token Decisions versus Global Sequence Probability
+│   │   ├── 28.2.3 — Beam Search Candidate Expansion
+│   │   ├── 28.2.4 — Accumulated Sequence Log-Probability
+│   │   ├── 28.2.5 — Length Normalization and Beam Termination
+│   │   └── 28.2.6 — Comparing Greedy and Beam Search Outputs
+│   │
+│   ├── Lesson 28.3 — Stochastic Token Sampling
+│   │   ├── 28.3.1 — Sampling from Vocabulary Probability Distributions
+│   │   ├── 28.3.2 — Temperature Scaling and Distribution Sharpness
+│   │   ├── 28.3.3 — Top-K Sampling
+│   │   ├── 28.3.4 — Top-P Nucleus Sampling
+│   │   ├── 28.3.5 — Minimum-Probability and Typical Sampling
+│   │   └── 28.3.6 — Numerical Sampling and Diversity Comparison
+│   │
+│   ├── Lesson 28.4 — Generation Control and Logits Processing
+│   │   ├── 28.4.1 — Logits Modification before Token Sampling
+│   │   ├── 28.4.2 — Frequency and Presence Penalties
+│   │   ├── 28.4.3 — Repetition Penalties and N-Gram Restrictions
+│   │   ├── 28.4.4 — Token Bias and Vocabulary Restrictions
+│   │   ├── 28.4.5 — Stop Sequences and Custom Stopping Criteria
+│   │   └── 28.4.6 — Balancing Output Control and Natural Language Quality
+│   │
+│   └── Lesson 28.5 — Constrained and Structured Decoding
+│       ├── 28.5.1 — Free-Form Generation versus Formal Output Constraints
+│       ├── 28.5.2 — Finite-State Machines and Grammar Foundations
+│       ├── 28.5.3 — JSON Schema and Context-Free Grammar Constraints
+│       ├── 28.5.4 — Dynamic Token Masking during Generation
+│       ├── 28.5.5 — Syntactic Validity versus Semantic Correctness
+│       └── 28.5.6 — Building and Evaluating a Schema-Constrained Decoder
+│
+├── 29. Prompt Engineering and Context Engineering
+│   │
+│   ├── Lesson 29.1 — Prompting as Conditional Language Modeling
+│   │   ├── 29.1.1 — Prompts and Conditional Output Distributions
+│   │   ├── 29.1.2 — Instructions, Input Data and Output Requirements
+│   │   ├── 29.1.3 — Explicit Constraints and Desired Response Formats
+│   │   ├── 29.1.4 — Delimiters and Separation of Contextual Information
+│   │   ├── 29.1.5 — Model-Specific Prompt Formatting
+│   │   └── 29.1.6 — Testing Prompt Sensitivity through Controlled Comparisons
+│   │
+│   ├── Lesson 29.2 — In-Context Learning and Demonstration Design
+│   │   ├── 29.2.1 — Zero-Shot and Few-Shot Prompting
+│   │   ├── 29.2.2 — Demonstration Examples without Parameter Updates
+│   │   ├── 29.2.3 — Example Selection and Semantic Relevance
+│   │   ├── 29.2.4 — Demonstration Ordering and Label Bias
+│   │   ├── 29.2.5 — Diverse Examples and Edge Case Coverage
+│   │   └── 29.2.6 — Evaluating In-Context Generalization
+│   │
+│   ├── Lesson 29.3 — Conversation Context Management
+│   │   ├── 29.3.1 — Stateless Inference and Conversation History
+│   │   ├── 29.3.2 — Role-Aware Conversation Construction
+│   │   ├── 29.3.3 — Input, Output and Reserved Token Budgets
+│   │   ├── 29.3.4 — Sliding Conversation Windows
+│   │   ├── 29.3.5 — Conversation Summarization and Relevant History Retrieval
+│   │   └── 29.3.6 — Preserving User Intent, Constraints and Conversation Continuity
+│   │
+│   ├── Lesson 29.4 — Long-Context Engineering
+│   │   ├── 29.4.1 — Context Length versus Effective Information Utilization
+│   │   ├── 29.4.2 — Relevant Information Placement and Lost-in-the-Middle Effects
+│   │   ├── 29.4.3 — Context Compression and Selective Summarization
+│   │   ├── 29.4.4 — Hierarchical Document and Section Selection
+│   │   ├── 29.4.5 — Combining Retrieved Evidence with Conversation Context
+│   │   └── 29.4.6 — Evaluating Context Quality, Accuracy and Token Efficiency
+│   │
+│   └── Lesson 29.5 — Prompt Optimization and Reusable Templates
+│       ├── 29.5.1 — Separating Static Instructions from Dynamic Inputs
+│       ├── 29.5.2 — Parameterized Prompt Templates
+│       ├── 29.5.3 — Prompt Versioning and Regression Test Sets
+│       ├── 29.5.4 — Demonstration and Instruction Search
+│       ├── 29.5.5 — Automated Prompt Optimization and Evaluation Overfitting
+│       └── 29.5.6 — Comparing Prompt Changes using Independent Test Cases
+│
+├── 30. Retrieval-Augmented and Knowledge-Grounded Language Models
+│   │
+│   ├── Lesson 30.1 — External Knowledge and Language Model Grounding
+│   │   ├── 30.1.1 — Parametric versus Nonparametric Knowledge
+│   │   ├── 30.1.2 — Knowledge Freshness and Training Data Cutoffs
+│   │   ├── 30.1.3 — Unsupported Claims and Hallucination
+│   │   ├── 30.1.4 — Evidence-Conditioned Generation
+│   │   ├── 30.1.5 — Retrieval-Augmented Generation Architecture
+│   │   └── 30.1.6 — Distinguishing Retrieved Evidence from Model-Generated Claims
+│   │
+│   ├── Lesson 30.2 — Document Ingestion and Retrieval Indexing
+│   │   ├── 30.2.1 — Extracting Text from Documents and Structured Sources
+│   │   ├── 30.2.2 — Fixed-Length and Structure-Aware Chunking
+│   │   ├── 30.2.3 — Chunk Overlap and Parent-Child Document Relationships
+│   │   ├── 30.2.4 — Embedding Generation and Metadata Construction
+│   │   ├── 30.2.5 — Vector Indexing and Approximate Nearest-Neighbor Search
+│   │   └── 30.2.6 — Updating, Deleting and Validating Indexed Knowledge
+│   │
+│   ├── Lesson 30.3 — Retrieval and Reranking Mechanisms
+│   │   ├── 30.3.1 — Lexical Retrieval and Inverted Indexes
+│   │   ├── 30.3.2 — BM25 Relevance Scoring
+│   │   ├── 30.3.3 — Dense Semantic Retrieval
+│   │   ├── 30.3.4 — Hybrid Retrieval and Reciprocal Rank Fusion
+│   │   ├── 30.3.5 — Cross-Encoder Reranking
+│   │   └── 30.3.6 — Query Reformulation and Relevant Evidence Selection
+│   │
+│   ├── Lesson 30.4 — Grounded Answer Generation
+│   │   ├── 30.4.1 — Constructing Evidence-Conditioned Prompts
+│   │   ├── 30.4.2 — Relevant Passage Selection under Token Budgets
+│   │   ├── 30.4.3 — Multi-Hop Retrieval and Evidence Integration
+│   │   ├── 30.4.4 — Source Attribution and Citation Validation
+│   │   ├── 30.4.5 — Conflicting Evidence and Insufficient Context Handling
+│   │   └── 30.4.6 — Generating Grounded Responses with Appropriate Abstention
+│   │
+│   └── Lesson 30.5 — Evaluating Retrieval-Grounded LLM Applications
+│       ├── 30.5.1 — Retrieval Recall@K, Precision@K and MRR
+│       ├── 30.5.2 — Ranking Quality and nDCG
+│       ├── 30.5.3 — Context Relevance and Evidence Sufficiency
+│       ├── 30.5.4 — Answer Correctness and Faithfulness
+│       ├── 30.5.5 — Citation Accuracy and Unsupported Claim Detection
+│       └── 30.5.6 — Separating Indexing, Retrieval and Generation Failures
+│
+├── 31. Tool Calling, Agentic Reasoning and LLM Workflows
+│   │
+│   ├── Lesson 31.1 — Language Models as Tool-Using Systems
+│   │   ├── 31.1.1 — Limitations of Text-Only Generation
+│   │   ├── 31.1.2 — External APIs, Functions and Computational Tools
+│   │   ├── 31.1.3 — Tool Descriptions and Typed Argument Schemas
+│   │   ├── 31.1.4 — Selecting Tools from User Intent
+│   │   ├── 31.1.5 — Generating Structured Function Calls
+│   │   └── 31.1.6 — Separating Model Predictions from Actual Tool Execution
+│   │
+│   ├── Lesson 31.2 — Tool Execution and Result Integration
+│   │   ├── 31.2.1 — Parsing and Validating Generated Arguments
+│   │   ├── 31.2.2 — Tool Dispatch and Execution Interfaces
+│   │   ├── 31.2.3 — Returning Structured Tool Results
+│   │   ├── 31.2.4 — Resuming Generation after Tool Execution
+│   │   ├── 31.2.5 — Sequential and Parallel Tool Calls
+│   │   └── 31.2.6 — Handling Invalid Requests, Timeouts and Tool Failures
+│   │
+│   ├── Lesson 31.3 — Multi-Step LLM Workflow Architecture
+│   │   ├── 31.3.1 — Deterministic Workflows versus Model-Directed Execution
+│   │   ├── 31.3.2 — Task Decomposition and Planning
+│   │   ├── 31.3.3 — Routing and Conditional Execution
+│   │   ├── 31.3.4 — Generation, Observation and Verification Cycles
+│   │   ├── 31.3.5 — Explicit Workflow State and Termination Conditions
+│   │   └── 31.3.6 — Designing Bounded and Recoverable Multi-Step Workflows
+│   │
+│   ├── Lesson 31.4 — Memory and Context for Tool-Augmented Models
+│   │   ├── 31.4.1 — Temporary Context versus Persistent External Memory
+│   │   ├── 31.4.2 — Storing Task State and Intermediate Artifacts
+│   │   ├── 31.4.3 — Retrieving Relevant Historical Information
+│   │   ├── 31.4.4 — Tool Result Compression and Context Management
+│   │   ├── 31.4.5 — Memory Freshness, Provenance and Privacy
+│   │   └── 31.4.6 — Preventing Stale Context and Cross-Session Information Leakage
+│   │
+│   └── Lesson 31.5 — Reliable Tool Use and Workflow Evaluation
+│       ├── 31.5.1 — Tool Selection and Argument Accuracy
+│       ├── 31.5.2 — Execution Success and End-to-End Task Completion
+│       ├── 31.5.3 — Verification of External Actions and Returned Results
+│       ├── 31.5.4 — Least-Privilege Tool Permissions
+│       ├── 31.5.5 — Human Approval for Consequential Actions
+│       └── 31.5.6 — Evaluating Error Propagation, Recovery and Operational Safety
+│
+├── 32. LLM Evaluation, Benchmarking and Experimental Methodology
+│   │
+│   ├── Lesson 32.1 — Intrinsic and Extrinsic Language Model Evaluation
+│   │   ├── 32.1.1 — Held-Out Next-Token Prediction Loss
+│   │   ├── 32.1.2 — Perplexity and Bits per Byte
+│   │   ├── 32.1.3 — Downstream Task Accuracy
+│   │   ├── 32.1.4 — Exact Match, Precision, Recall and F1-Score
+│   │   ├── 32.1.5 — Reference-Based and Semantic Generation Metrics
+│   │   └── 32.1.6 — Choosing Metrics aligned with Model Use Cases
+│   │
+│   ├── Lesson 32.2 — Knowledge, Reasoning and Coding Benchmarks
+│   │   ├── 32.2.1 — MMLU and Broad Knowledge Evaluation
+│   │   ├── 32.2.2 — BIG-Bench and Compositional Reasoning Tasks
+│   │   ├── 32.2.3 — GSM8K and Mathematical Reasoning Evaluation
+│   │   ├── 32.2.4 — GPQA and Advanced Question Answering
+│   │   ├── 32.2.5 — HumanEval, MBPP and Functional Code Evaluation
+│   │   ├── 32.2.6 — Repository-Level Software Engineering Benchmarks
+│   │   └── 32.2.7 — Benchmark Coverage, Difficulty and Saturation
+│   │
+│   ├── Lesson 32.3 — Instruction, Conversation and Long-Context Evaluation
+│   │   ├── 32.3.1 — Verifiable Instruction Following
+│   │   ├── 32.3.2 — Format and Constraint Adherence
+│   │   ├── 32.3.3 — Multi-Turn Conversation Consistency
+│   │   ├── 32.3.4 — Long-Context Retrieval and Needle-in-a-Haystack Tests
+│   │   ├── 32.3.5 — Multi-Document and Long-Context Reasoning
+│   │   └── 32.3.6 — Evaluating Effective Context Usage and Conversational Reliability
+│   │
+│   ├── Lesson 32.4 — Human and Model-Based Evaluation
+│   │   ├── 32.4.1 — Human Evaluation Rubrics and Task-Specific Criteria
+│   │   ├── 32.4.2 — Pairwise Preference Evaluation
+│   │   ├── 32.4.3 — Elo-Style and Bradley-Terry Model Comparisons
+│   │   ├── 32.4.4 — LLM-as-a-Judge Evaluation
+│   │   ├── 32.4.5 — Position, Verbosity and Self-Preference Bias
+│   │   └── 32.4.6 — Calibrating Automated Evaluators against Human Judgments
+│   │
+│   └── Lesson 32.5 — Rigorous and Reproducible LLM Evaluation
+│       ├── 32.5.1 — Standardized Prompt and Decoding Configurations
+│       ├── 32.5.2 — Independent Test Sets and Contamination Checks
+│       ├── 32.5.3 — Multiple Samples and Random Seed Control
+│       ├── 32.5.4 — Confidence Intervals and Paired Model Comparisons
+│       ├── 32.5.5 — Ablation Studies and Evaluation Slice Analysis
+│       ├── 32.5.6 — Comparing Models under Equal Token and Compute Budgets
+│       └── 32.5.7 — Reporting Reproducible Results without Benchmark Cherry-Picking
+│
+├── 33. LLM Interpretability, Uncertainty and Behavioral Reliability
+│   │
+│   ├── Lesson 33.1 — Inspecting Internal Language Model Representations
+│   │   ├── 33.1.1 — Token Embeddings and Layer-Wise Hidden States
+│   │   ├── 33.1.2 — Attention Heads and Feedforward Activations
+│   │   ├── 33.1.3 — Residual Stream Feature Analysis
+│   │   ├── 33.1.4 — Logit Lens and Intermediate Vocabulary Predictions
+│   │   ├── 33.1.5 — Linear Probes for Learned Representations
+│   │   └── 33.1.6 — Distinguishing Correlational Findings from Causal Explanations
+│   │
+│   ├── Lesson 33.2 — Mechanistic Interpretability
+│   │   ├── 33.2.1 — Features, Neurons and Distributed Representations
+│   │   ├── 33.2.2 — Superposition and Polysemantic Features
+│   │   ├── 33.2.3 — Activation Patching and Causal Interventions
+│   │   ├── 33.2.4 — Attention Head and Feature Ablation
+│   │   ├── 33.2.5 — Sparse Autoencoders and Feature Dictionaries
+│   │   ├── 33.2.6 — Circuits and Attribution of Model Computations
+│   │   └── 33.2.7 — Evaluating Interpretability Hypotheses and Their Limitations
+│   │
+│   ├── Lesson 33.3 — Hallucination and Factual Reliability
+│   │   ├── 33.3.1 — Factual Errors and Unsupported Claims
+│   │   ├── 33.3.2 — Training Knowledge versus Contextual Evidence
+│   │   ├── 33.3.3 — False Premises and Fabricated References
+│   │   ├── 33.3.4 — Factual Verification and Evidence Attribution
+│   │   ├── 33.3.5 — Retrieval and Tool-Assisted Error Reduction
+│   │   └── 33.3.6 — Evaluating Hallucination Mitigation without Suppressing Useful Answers
+│   │
+│   ├── Lesson 33.4 — Language Model Confidence and Uncertainty
+│   │   ├── 33.4.1 — Token Probability versus Answer Correctness
+│   │   ├── 33.4.2 — Aleatoric and Epistemic Uncertainty
+│   │   ├── 33.4.3 — Probability Calibration and Reliability Diagrams
+│   │   ├── 33.4.4 — Semantic Uncertainty across Generated Responses
+│   │   ├── 33.4.5 — Selective Prediction and Abstention
+│   │   └── 33.4.6 — Evaluating Risk-Coverage Trade-Offs and Confidence-Aware Routing
+│   │
+│   └── Lesson 33.5 — Robustness and Behavioral Failure Analysis
+│       ├── 33.5.1 — Prompt Perturbation and Paraphrase Robustness
+│       ├── 33.5.2 — Distribution Shift and Unfamiliar Task Formats
+│       ├── 33.5.3 — Sycophancy and Agreement with Incorrect User Premises
+│       ├── 33.5.4 — Shortcut Learning and Spurious Correlations
+│       ├── 33.5.5 — Multilingual, Domain and Subgroup Performance Analysis
+│       └── 33.5.6 — Constructing Targeted Regression Tests from Model Failures
+│
+└── 34. LLM Safety, Security, Privacy and Governance
+    │
+    ├── Lesson 34.1 — Language Model Safety and Behavioral Alignment
+    │   ├── 34.1.1 — Intended Use and Misuse Risk
+    │   ├── 34.1.2 — Harmful Output Categories and Contextual Risk Assessment
+    │   ├── 34.1.3 — Safety Classification and Behavioral Constraints
+    │   ├── 34.1.4 — Safe Completion, Refusal and Constructive Alternatives
+    │   ├── 34.1.5 — Over-Refusal and Under-Refusal Trade-Offs
+    │   └── 34.1.6 — Controlled Safety Evaluation and Responsible Red-Teaming
+    │
+    ├── Lesson 34.2 — Prompt Injection and Application Trust Boundaries
+    │   ├── 34.2.1 — Trusted Instructions versus Untrusted Content
+    │   ├── 34.2.2 — Direct and Indirect Prompt Injection Risks
+    │   ├── 34.2.3 — Untrusted Retrieved Documents and Tool Outputs
+    │   ├── 34.2.4 — Instruction Hierarchy and Data-Instruction Separation
+    │   ├── 34.2.5 — Tool Permission Isolation and External Action Approval
+    │   └── 34.2.6 — Defensive Testing and Limitations of Prompt-Only Protections
+    │
+    ├── Lesson 34.3 — LLM Privacy and Training Data Protection
+    │   ├── 34.3.1 — Sensitive Information in Text Corpora
+    │   ├── 34.3.2 — Training Data Memorization and Extraction Risk
+    │   ├── 34.3.3 — Membership Inference Risk
+    │   ├── 34.3.4 — Data Minimization and Sensitive Information Redaction
+    │   ├── 34.3.5 — Differential Privacy and Privacy-Preserving Training Concepts
+    │   └── 34.3.6 — Evaluating Privacy Risks across Training and Inference
+    │
+    ├── Lesson 34.4 — Model Supply Chain and Downstream Application Security
+    │   ├── 34.4.1 — Model Artifact Integrity and Provenance
+    │   ├── 34.4.2 — Training Data Poisoning and Model Backdoor Risks
+    │   ├── 34.4.3 — Safe Serialization and Dependency Validation
+    │   ├── 34.4.4 — Untrusted Generated Code and Structured Outputs
+    │   ├── 34.4.5 — Sandboxing, Output Validation and Resource Limits
+    │   └── 34.4.6 — Threat Modeling, Security Regression Testing and Incident Response
+    │
+    └── Lesson 34.5 — Responsible LLM Deployment and Governance
+        ├── 34.5.1 — Dataset Bias and Fairness across Languages and Populations
+        ├── 34.5.2 — Copyright, Data Licensing and Model Usage Terms
+        ├── 34.5.3 — Model Cards, Dataset Documentation and Evaluation Reports
+        ├── 34.5.4 — Human Oversight and High-Stakes Application Boundaries
+        ├── 34.5.5 — Access Control, Audit Trails and Data Retention
+        ├── 34.5.6 — Risk Assessment and Organizational Compliance
+        └── 34.5.7 — Controlled Release, Ongoing Safety Evaluation and Risk Management
+```
+
+## Part VI — Inference Engineering, Deployment and Production Systems
+
+```text
+Large Language Models (LLMs)
+│
+├── 35. LLM Inference Architecture and Memory Management
+│   │
+│   ├── Lesson 35.1 — Prefill and Autoregressive Decode
+│   │   ├── 35.1.1 — Prompt Processing and Input Token Computation
+│   │   ├── 35.1.2 — Parallel Prefill through Transformer Layers
+│   │   ├── 35.1.3 — Sequential Next-Token Decode Computation
+│   │   ├── 35.1.4 — Compute-Bound Prefill and Memory-Bound Decode
+│   │   ├── 35.1.5 — Time-to-First-Token and Time-per-Output-Token
+│   │   └── 35.1.6 — Tracing Complete LLM Inference from Prompt to Response
+│   │
+│   ├── Lesson 35.2 — Key-Value Cache from First Principles
+│   │   ├── 35.2.1 — Repeated Attention Computation during Generation
+│   │   ├── 35.2.2 — Reusing Previously Computed Key and Value Tensors
+│   │   ├── 35.2.3 — Layer-Wise Key-Value Cache Construction
+│   │   ├── 35.2.4 — Cache Extension for Newly Generated Tokens
+│   │   ├── 35.2.5 — Key-Value Cache Tensor Shapes and Memory Calculation
+│   │   ├── 35.2.6 — Position IDs and Attention Masks during Cached Decoding
+│   │   └── 35.2.7 — Implementing and Validating Cached Autoregressive Generation
+│   │
+│   ├── Lesson 35.3 — Multi-Query and Grouped-Query Attention
+│   │   ├── 35.3.1 — Independent Key-Value Heads in Multi-Head Attention
+│   │   ├── 35.3.2 — Shared Key-Value Heads in Multi-Query Attention
+│   │   ├── 35.3.3 — Grouped-Query Attention Head Mapping
+│   │   ├── 35.3.4 — Query and Key-Value Head Dimension Calculations
+│   │   ├── 35.3.5 — Key-Value Cache Memory Reduction
+│   │   └── 35.3.6 — Comparing Multi-Head, Multi-Query and Grouped-Query Attention
+│   │
+│   ├── Lesson 35.4 — Paged Attention and Cache Allocation
+│   │   ├── 35.4.1 — Contiguous Cache Allocation and Memory Fragmentation
+│   │   ├── 35.4.2 — Fixed-Size Key-Value Memory Blocks
+│   │   ├── 35.4.3 — Logical and Physical Cache Block Mapping
+│   │   ├── 35.4.4 — Block Tables and Paged Attention Computation
+│   │   ├── 35.4.5 — Copy-on-Write and Cache Block Sharing
+│   │   └── 35.4.6 — Evaluating Cache Utilization under Concurrent Requests
+│   │
+│   └── Lesson 35.5 — Prefix Caching and Long-Context Inference
+│       ├── 35.5.1 — Identical Token Prefixes across Requests
+│       ├── 35.5.2 — Reusing Prefill Computation
+│       ├── 35.5.3 — Prefix Cache Keys and Model Configuration Compatibility
+│       ├── 35.5.4 — Cache Eviction and Resource-Aware Retention
+│       ├── 35.5.5 — Sliding-Window and Compressed Key-Value Caches
+│       ├── 35.5.6 — Quantized Key-Value Cache Representations
+│       └── 35.5.7 — Measuring Cache Hit Rate, Memory Savings and Isolation Requirements
+│
+├── 36. LLM Compression and Accelerated Inference
+│   │
+│   ├── Lesson 36.1 — Post-Training Model Quantization
+│   │   ├── 36.1.1 — Weight-Only and Weight-Activation Quantization
+│   │   ├── 36.1.2 — Integer and Low-Precision Floating-Point Formats
+│   │   ├── 36.1.3 — Calibration Datasets and Activation Outliers
+│   │   ├── 36.1.4 — Group-Wise Scaling and Mixed-Precision Layer Selection
+│   │   ├── 36.1.5 — Quantized Matrix Multiplication and Dequantization
+│   │   └── 36.1.6 — Calculating Quantized Model Size including Metadata
+│   │
+│   ├── Lesson 36.2 — Advanced LLM Quantization Algorithms
+│   │   ├── 36.2.1 — GPTQ and Second-Order Quantization Approximations
+│   │   ├── 36.2.2 — Activation-Aware Weight Quantization
+│   │   ├── 36.2.3 — SmoothQuant and Activation Scaling
+│   │   ├── 36.2.4 — Outlier-Aware Mixed-Precision Computation
+│   │   ├── 36.2.5 — Quantization-Aware Training and Fake Quantization
+│   │   └── 36.2.6 — Comparing Quantization Methods on Actual Target Hardware
+│   │
+│   ├── Lesson 36.3 — Model Pruning and Architectural Compression
+│   │   ├── 36.3.1 — Parameter Redundancy and Weight Importance
+│   │   ├── 36.3.2 — Unstructured Weight Pruning
+│   │   ├── 36.3.3 — Structured Layer, Channel and Attention Head Pruning
+│   │   ├── 36.3.4 — Low-Rank Approximation of Weight Matrices
+│   │   ├── 36.3.5 — Sparse Hardware Support and Actual Runtime Acceleration
+│   │   └── 36.3.6 — Recovering and Evaluating Compressed Model Capabilities
+│   │
+│   ├── Lesson 36.4 — Speculative Decoding
+│   │   ├── 36.4.1 — Sequential Decode Bottlenecks
+│   │   ├── 36.4.2 — Draft Model Candidate Token Generation
+│   │   ├── 36.4.3 — Parallel Target Model Verification
+│   │   ├── 36.4.4 — Acceptance-Rejection Sampling and Probability Correction
+│   │   ├── 36.4.5 — Preserving Target Model Sampling Distributions
+│   │   ├── 36.4.6 — Multi-Token Prediction and Self-Speculative Decoding
+│   │   └── 36.4.7 — Evaluating Acceptance Rate, Throughput and Acceleration Limits
+│   │
+│   └── Lesson 36.5 — Efficient Attention and Long-Sequence Computation
+│       ├── 36.5.1 — Attention Time and Memory Complexity
+│       ├── 36.5.2 — Exact IO-Aware FlashAttention
+│       ├── 36.5.3 — Sliding-Window and Block-Sparse Attention
+│       ├── 36.5.4 — Multi-Head Latent Attention and Compressed Representations
+│       ├── 36.5.5 — Attention Approximation and Context Quality Trade-Offs
+│       └── 36.5.6 — Selecting Attention Kernels for Model and Hardware Configurations
+│
+├── 37. LLM Serving Engines and Distributed Inference
+│   │
+│   ├── Lesson 37.1 — Model Artifacts and Inference Runtime Compatibility
+│   │   ├── 37.1.1 — Model Weights and Architecture Configuration Files
+│   │   ├── 37.1.2 — Tokenizer and Generation Configuration Artifacts
+│   │   ├── 37.1.3 — Safetensors and Safe Model Serialization
+│   │   ├── 37.1.4 — GGUF and Runtime-Specific Quantized Formats
+│   │   ├── 37.1.5 — Computational Graph Export and Optimized Runtime Execution
+│   │   └── 37.1.6 — Validating Model, Tokenizer and Runtime Compatibility
+│   │
+│   ├── Lesson 37.2 — Local and Server-Based LLM Inference Engines
+│   │   ├── 37.2.1 — Inference with Hugging Face Transformers
+│   │   ├── 37.2.2 — Local Model Execution with llama.cpp
+│   │   ├── 37.2.3 — vLLM Serving Architecture
+│   │   ├── 37.2.4 — SGLang and Prefix-Aware Serving
+│   │   ├── 37.2.5 — TensorRT-LLM and Hardware-Optimized Inference
+│   │   └── 37.2.6 — Selecting Serving Engines according to Model and Workload
+│   │
+│   ├── Lesson 37.3 — Request Batching and Inference Scheduling
+│   │   ├── 37.3.1 — Static Batching and Padding Overhead
+│   │   ├── 37.3.2 — Dynamic Batching and Request Collection Windows
+│   │   ├── 37.3.3 — Continuous Batching at Token-Level Iterations
+│   │   ├── 37.3.4 — Chunked Prefill and Decode Scheduling
+│   │   ├── 37.3.5 — Request Priorities, Preemption and Admission Control
+│   │   └── 37.3.6 — Balancing Throughput, Latency and Scheduling Fairness
+│   │
+│   ├── Lesson 37.4 — Distributed Inference and Resource Partitioning
+│   │   ├── 37.4.1 — Model Replication and Request-Level Parallelism
+│   │   ├── 37.4.2 — Tensor and Pipeline Parallel Inference
+│   │   ├── 37.4.3 — Distributed Mixture-of-Experts Serving
+│   │   ├── 37.4.4 — Separating Prefill and Decode Workers
+│   │   ├── 37.4.5 — Key-Value Cache Transfer between Workers
+│   │   └── 37.4.6 — Selecting Distributed Inference Strategies under Resource Constraints
+│   │
+│   └── Lesson 37.5 — LLM Inference Benchmarking
+│       ├── 37.5.1 — Prompt Length and Output Length Distributions
+│       ├── 37.5.2 — Single-Request and Concurrent-Request Performance
+│       ├── 37.5.3 — Time-to-First-Token and Inter-Token Latency
+│       ├── 37.5.4 — Request Throughput, Token Throughput and Goodput
+│       ├── 37.5.5 — Latency Percentiles and Service-Level Objectives
+│       ├── 37.5.6 — Measuring GPU Utilization, Cache Pressure and Energy Consumption
+│       └── 37.5.7 — Reproducible Serving Engine and Hardware Comparisons
+│
+├── 38. Production LLM Application Architecture
+│   │
+│   ├── Lesson 38.1 — LLM APIs and Application Interfaces
+│   │   ├── 38.1.1 — Hosted Model APIs versus Self-Hosted Model Endpoints
+│   │   ├── 38.1.2 — Completion and Conversation Request Formats
+│   │   ├── 38.1.3 — Model Selection and Generation Parameters
+│   │   ├── 38.1.4 — HTTP Requests, Authentication and API Key Management
+│   │   ├── 38.1.5 — Streaming Responses and Incremental Output Handling
+│   │   └── 38.1.6 — Building a Reliable Model API Client
+│   │
+│   ├── Lesson 38.2 — Modular LLM Application Design
+│   │   ├── 38.2.1 — Functional Requirements and Acceptance Criteria
+│   │   ├── 38.2.2 — Input Validation and Request Construction
+│   │   ├── 38.2.3 — Prompt Management and Context Assembly
+│   │   ├── 38.2.4 — Model Abstraction and Provider-Independent Interfaces
+│   │   ├── 38.2.5 — Output Parsing and Schema Validation
+│   │   └── 38.2.6 — Separating Model, Retrieval, Tool and Business Logic Components
+│   │
+│   ├── Lesson 38.3 — Conversation and Session Infrastructure
+│   │   ├── 38.3.1 — Session Identifiers and Conversation State
+│   │   ├── 38.3.2 — Storing Messages and Generated Artifacts
+│   │   ├── 38.3.3 — Context Reconstruction and User Preference Handling
+│   │   ├── 38.3.4 — Concurrent Conversations and Tenant Isolation
+│   │   ├── 38.3.5 — Conversation Retention and Deletion Policies
+│   │   └── 38.3.6 — Recovering Interrupted Sessions without Duplicating External Actions
+│   │
+│   ├── Lesson 38.4 — Reliable and Scalable LLM Service Design
+│   │   ├── 38.4.1 — Synchronous, Asynchronous and Streaming Service Interfaces
+│   │   ├── 38.4.2 — Request Queues and Worker Pools
+│   │   ├── 38.4.3 — Rate Limiting, Backpressure and Admission Control
+│   │   ├── 38.4.4 — Timeouts, Retries and Exponential Backoff
+│   │   ├── 38.4.5 — Circuit Breakers and Model Fallbacks
+│   │   ├── 38.4.6 — Idempotency and Duplicate Request Prevention
+│   │   └── 38.4.7 — Load Testing and Service Failure Recovery
+│   │
+│   └── Lesson 38.5 — Cost-Aware LLM Application Optimization
+│       ├── 38.5.1 — Input, Output and Reasoning Token Consumption
+│       ├── 38.5.2 — Hosted API versus Self-Hosted Infrastructure Cost
+│       ├── 38.5.3 — Model Routing and Complexity-Based Model Cascades
+│       ├── 38.5.4 — Exact and Semantic Response Caching
+│       ├── 38.5.5 — Context Compression and Generation Budget Control
+│       ├── 38.5.6 — Request-Level and Tenant-Level Resource Budgets
+│       └── 38.5.7 — Evaluating Quality, Latency and Cost per Successful Task
+│
+├── 39. LLMOps, Monitoring and Continuous Model Improvement
+│   │
+│   ├── Lesson 39.1 — LLM Lifecycle and Artifact Management
+│   │   ├── 39.1.1 — Base Model and Fine-Tuned Model Registries
+│   │   ├── 39.1.2 — Dataset, Tokenizer and Adapter Versioning
+│   │   ├── 39.1.3 — Prompt and Retrieval Configuration Versioning
+│   │   ├── 39.1.4 — Reproducible Model Packaging and Deployment Environments
+│   │   ├── 39.1.5 — Model Lineage and Artifact Provenance
+│   │   └── 39.1.6 — Promotion Criteria between Development and Production
+│   │
+│   ├── Lesson 39.2 — LLM Observability and Operational Monitoring
+│   │   ├── 39.2.1 — Request Volume, Error Rates and Service Availability
+│   │   ├── 39.2.2 — Token Usage, Queue Time and Generation Latency
+│   │   ├── 39.2.3 — Tracing Model, Retrieval and Tool Execution Stages
+│   │   ├── 39.2.4 — GPU Memory, Cache Utilization and Throughput Monitoring
+│   │   ├── 39.2.5 — Structured Logging and Sensitive Data Redaction
+│   │   └── 39.2.6 — Operational Dashboards, Alerts and Incident Diagnosis
+│   │
+│   ├── Lesson 39.3 — Continuous LLM Quality Evaluation
+│   │   ├── 39.3.1 — Offline Evaluation Suites and Golden Test Cases
+│   │   ├── 39.3.2 — Production Sampling and Human Review
+│   │   ├── 39.3.3 — Grounding, Structured Output and Tool-Use Regression Tests
+│   │   ├── 39.3.4 — Safety and Adversarial Robustness Regression Tests
+│   │   ├── 39.3.5 — Detecting Input Distribution and Behavioral Drift
+│   │   └── 39.3.6 — Converting Production Failures into Reproducible Evaluation Cases
+│   │
+│   ├── Lesson 39.4 — Controlled Model Deployment and Release Management
+│   │   ├── 39.4.1 — Containerized Model Serving
+│   │   ├── 39.4.2 — GPU Resource Scheduling and Autoscaling
+│   │   ├── 39.4.3 — Shadow Deployment and Traffic Mirroring
+│   │   ├── 39.4.4 — Canary Releases and A/B Testing
+│   │   ├── 39.4.5 — Model Warmup and Cold-Start Management
+│   │   └── 39.4.6 — Release Gates, Automated Rollback and Incident Recovery
+│   │
+│   └── Lesson 39.5 — Continuous Adaptation and Operational Governance
+│       ├── 39.5.1 — Collecting Authorized User Feedback
+│       ├── 39.5.2 — Reviewing and Curating New Training Examples
+│       ├── 39.5.3 — Selecting Prompt Changes, Retrieval Updates or Model Fine-Tuning
+│       ├── 39.5.4 — Evaluating Updated Models against Existing Baselines
+│       ├── 39.5.5 — Security, Privacy and Compliance Review before Release
+│       ├── 39.5.6 — Model Deprecation and Migration Planning
+│       └── 39.5.7 — Maintaining Reliable LLM Applications throughout Their Lifecycle
+│
+└── 40. End-to-End Large Language Model Engineering Projects
+    │
+    ├── Lesson 40.1 — Building Language Models from Scratch
+    │   ├── 40.1.1 — Implement an N-Gram Statistical Language Model
+    │   ├── 40.1.2 — Train a Byte Pair Encoding Tokenizer
+    │   ├── 40.1.3 — Implement Token and Position Embeddings
+    │   ├── 40.1.4 — Implement Causal Multi-Head Self-Attention
+    │   ├── 40.1.5 — Construct a Decoder-Only Transformer
+    │   ├── 40.1.6 — Train a Small Transformer on a Text Corpus
+    │   ├── 40.1.7 — Implement Multiple Autoregressive Decoding Strategies
+    │   └── 40.1.8 — Evaluate Language Modeling Loss, Perplexity and Generated Text
+    │
+    ├── Lesson 40.2 — Building Fine-Tuned and Aligned Language Models
+    │   ├── 40.2.1 — Prepare an Instruction Fine-Tuning Dataset
+    │   ├── 40.2.2 — Implement Chat Templates and Assistant Loss Masking
+    │   ├── 40.2.3 — Fine-Tune a Pretrained Model with LoRA
+    │   ├── 40.2.4 — Perform Memory-Efficient QLoRA Adaptation
+    │   ├── 40.2.5 — Construct and Validate a Preference Dataset
+    │   ├── 40.2.6 — Train a Small Neural Reward Model
+    │   ├── 40.2.7 — Implement Direct Preference Optimization
+    │   ├── 40.2.8 — Train a Reasoning Model with Verifiable Rewards
+    │   └── 40.2.9 — Compare Adaptation Quality, Generalization and Behavioral Reliability
+    │
+    ├── Lesson 40.3 — Building Knowledge-Grounded and Tool-Augmented LLM Applications
+    │   ├── 40.3.1 — Build a Schema-Constrained Document Extraction System
+    │   ├── 40.3.2 — Construct a Semantic Document Retrieval Pipeline
+    │   ├── 40.3.3 — Integrate Hybrid Retrieval and Neural Reranking
+    │   ├── 40.3.4 — Build a Citation-Grounded Question Answering Application
+    │   ├── 40.3.5 — Build a Validated Function-Calling Interface
+    │   ├── 40.3.6 — Build a Bounded Multi-Step Tool-Augmented Workflow
+    │   ├── 40.3.7 — Integrate Conversation Context and External Memory
+    │   └── 40.3.8 — Evaluate Grounding, Tool Accuracy and End-to-End Task Completion
+    │
+    ├── Lesson 40.4 — Building High-Performance LLM Inference Systems
+    │   ├── 40.4.1 — Implement Key-Value Cached Autoregressive Decoding
+    │   ├── 40.4.2 — Implement Grouped-Query Attention
+    │   ├── 40.4.3 — Quantize a Pretrained Language Model
+    │   ├── 40.4.4 — Deploy a Local Quantized Model
+    │   ├── 40.4.5 — Configure a Continuous-Batching Inference Server
+    │   ├── 40.4.6 — Integrate Streaming Generation and Prefix Caching
+    │   ├── 40.4.7 — Benchmark Concurrent Inference Workloads
+    │   └── 40.4.8 — Optimize Model Quality, Memory, Throughput and Latency
+    │
+    └── Lesson 40.5 — Production-Ready LLM Engineering Capstone
+        ├── 40.5.1 — Define a Complex Real-World Language Model Application
+        ├── 40.5.2 — Establish Functional, Quality and Operational Requirements
+        ├── 40.5.3 — Select Base Models and Construct Independent Evaluation Datasets
+        ├── 40.5.4 — Design a Domain Adaptation and Post-Training Strategy
+        ├── 40.5.5 — Train, Fine-Tune and Validate Model Checkpoints
+        ├── 40.5.6 — Integrate Retrieval, Structured Generation and Verified Tool Use
+        ├── 40.5.7 — Conduct Comprehensive Reasoning, Reliability and Safety Evaluation
+        ├── 40.5.8 — Optimize Model Memory, Inference Latency and Resource Cost
+        ├── 40.5.9 — Deploy a Scalable and Secure LLM Application
+        ├── 40.5.10 — Implement Monitoring, Regression Testing and Controlled Updates
+        └── 40.5.11 — Document Architecture, Experimental Results and Operational Limitations
 ```
