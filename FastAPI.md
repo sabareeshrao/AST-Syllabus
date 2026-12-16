@@ -1,4 +1,4 @@
-# FastAPI — Ultimate Syllabus
+# FastAPI — Syllabus
 
 **AST-style hierarchical knowledge tree | Beginner → Advanced → Production Engineering**
 
