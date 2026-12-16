@@ -1322,3 +1322,1331 @@ Lesson 11.5 — Generative Modeling over Learned Tokens
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Generative AI
+
+create lesson 12.1 section:
+```
+12. Mathematical Foundations of Diffusion and Stochastic Processes
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.1 — Stochastic Processes and Random State Evolution
+│   │   ├── 12.1.1 — Random Variables Indexed by Time
+│   │   ├── 12.1.2 — Discrete-Time and Continuous-Time Stochastic Processes
+│   │   ├── 12.1.3 — Random Walks and Transition Distributions
+│   │   ├── 12.1.4 — Markov Property and Conditional State Evolution
+│   │   ├── 12.1.5 — Gaussian Increments and Brownian Motion
+│   │   └── 12.1.6 — Visualizing the Evolution of Probability Distributions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 12.2 section:
+```
+12. Mathematical Foundations of Diffusion and Stochastic Processes
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.2 — Gaussian Perturbation and Noise Addition
+│   │   ├── 12.2.1 — Additive Gaussian Noise
+│   │   ├── 12.2.2 — Scaling and Combining Independent Gaussian Variables
+│   │   ├── 12.2.3 — Signal-to-Noise Ratio
+│   │   ├── 12.2.4 — Conditional Distributions under Noise Perturbation
+│   │   ├── 12.2.5 — Repeated Noise Addition and Distribution Smoothing
+│   │   └── 12.2.6 — Numerical Signal Corruption and Reconstruction Examples
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 12.3 section:
+```
+12. Mathematical Foundations of Diffusion and Stochastic Processes
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.3 — Stochastic Differential Equations
+│   │   ├── 12.3.1 — Deterministic Drift and Random Diffusion
+│   │   ├── 12.3.2 — Wiener Processes and Stochastic Increments
+│   │   ├── 12.3.3 — Drift and Diffusion Coefficients
+│   │   ├── 12.3.4 — Itô Stochastic Differential Equations
+│   │   ├── 12.3.5 — Euler-Maruyama Numerical Integration
+│   │   └── 12.3.6 — Simulating Continuous-Time Stochastic Trajectories
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 12.4 section:
+```
+12. Mathematical Foundations of Diffusion and Stochastic Processes
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.4 — Probability Density Evolution
+│   │   ├── 12.4.1 — Time-Dependent Probability Density Functions
+│   │   ├── 12.4.2 — Probability Conservation and Continuity Equations
+│   │   ├── 12.4.3 — Fokker-Planck Equation
+│   │   ├── 12.4.4 — Density Transport through Drift
+│   │   ├── 12.4.5 — Density Smoothing through Diffusion
+│   │   └── 12.4.6 — Comparing Sample Trajectories and Distribution Evolution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 12.5 section:
+```
+12. Mathematical Foundations of Diffusion and Stochastic Processes
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.5 — Score Functions and Gradient-Based Sampling
+│       ├── 12.5.1 — Log-Probability Density
+│       ├── 12.5.2 — Gradient of the Log-Density
+│       ├── 12.5.3 — Numerical Gaussian Score Function Computation
+│       ├── 12.5.4 — Scores for Mixture Distributions
+│       ├── 12.5.5 — Langevin Dynamics and Noise-Assisted Sampling
+│       ├── 12.5.6 — Unnormalized Density Models and Score Estimation
+│       └── 12.5.7 — Using Learned Scores to Guide Generative Sampling
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 13.1 section:
+```
+13. Denoising Diffusion Probabilistic Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Diffusion Modeling from First Principles
+│   │   ├── 13.1.1 — Generative Modeling through Gradual Noise Removal
+│   │   ├── 13.1.2 — Clean Data and Noisy Latent States
+│   │   ├── 13.1.3 — Forward Diffusion Markov Chain
+│   │   ├── 13.1.4 — Learned Reverse Diffusion Markov Chain
+│   │   ├── 13.1.5 — Gaussian Noise as a Starting Distribution
+│   │   └── 13.1.6 — Complete Diffusion Training and Sampling Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 13.2 section:
+```
+13. Denoising Diffusion Probabilistic Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Forward Diffusion Process and Noise Schedules
+│   │   ├── 13.2.1 — Discrete Diffusion Time Steps
+│   │   ├── 13.2.2 — Beta Noise Variance Schedule
+│   │   ├── 13.2.3 — Alpha Coefficients and Cumulative Alpha Products
+│   │   ├── 13.2.4 — Single-Step Gaussian Transition Distribution
+│   │   ├── 13.2.5 — Closed-Form Direct Sampling at Arbitrary Time Steps
+│   │   ├── 13.2.6 — Linear, Cosine and Signal-to-Noise Ratio Schedules
+│   │   └── 13.2.7 — Numerical Forward Diffusion Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 13.3 section:
+```
+13. Denoising Diffusion Probabilistic Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Reverse Diffusion Process and Posterior Derivation
+│   │   ├── 13.3.1 — Reversing a Gaussian Noise Transition
+│   │   ├── 13.3.2 — Conditioning on the Original Clean Sample
+│   │   ├── 13.3.3 — Forward Posterior Mean and Variance
+│   │   ├── 13.3.4 — Deriving the Closed-Form Gaussian Posterior
+│   │   ├── 13.3.5 — Learnable Reverse Transition Distributions
+│   │   ├── 13.3.6 — Fixed and Learned Reverse Process Variance
+│   │   └── 13.3.7 — Reconstructing Less-Noisy Samples through Reverse Transitions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 13.4 section:
+```
+13. Denoising Diffusion Probabilistic Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Diffusion Training Objectives and ELBO
+│   │   ├── 13.4.1 — Latent Markov Chain Likelihood Factorization
+│   │   ├── 13.4.2 — Variational Bound for Diffusion Models
+│   │   ├── 13.4.3 — Prior Matching and Reconstruction Terms
+│   │   ├── 13.4.4 — Intermediate Reverse Transition KL Divergences
+│   │   ├── 13.4.5 — Deriving the Noise Prediction Objective
+│   │   ├── 13.4.6 — Random Time-Step Training
+│   │   └── 13.4.7 — Simplified Denoising Loss and Time-Step Weighting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 13.5 section:
+```
+13. Denoising Diffusion Probabilistic Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Diffusion Prediction Parameterizations
+│   │   ├── 13.5.1 — Noise Prediction
+│   │   ├── 13.5.2 — Clean Sample Prediction
+│   │   ├── 13.5.3 — Velocity Prediction
+│   │   ├── 13.5.4 — Mathematical Conversion between Prediction Targets
+│   │   ├── 13.5.5 — Signal-to-Noise Ratio-Based Loss Weighting
+│   │   ├── 13.5.6 — Min-SNR Weighting and Training Balance
+│   │   └── 13.5.7 — Comparing Numerical Behavior across Prediction Parameterizations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 13.6 section:
+```
+13. Denoising Diffusion Probabilistic Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.6 — Implementing a DDPM from Scratch
+│       ├── 13.6.1 — Preparing and Normalizing Training Samples
+│       ├── 13.6.2 — Constructing a Diffusion Noise Scheduler
+│       ├── 13.6.3 — Sampling Time Steps and Gaussian Noise
+│       ├── 13.6.4 — Constructing a Time-Conditioned Denoising Network
+│       ├── 13.6.5 — Computing Noise Prediction Loss
+│       ├── 13.6.6 — Implementing Iterative Reverse Diffusion Sampling
+│       ├── 13.6.7 — Visualizing Intermediate Denoising States
+│       └── 13.6.8 — Verifying Mathematical Consistency and Sample Quality
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 14.1 section:
+```
+14. Diffusion Architectures and Conditional Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — U-Net Denoising Architecture
+│   │   ├── 14.1.1 — Multi-Scale Spatial Feature Extraction
+│   │   ├── 14.1.2 — Downsampling and Upsampling Paths
+│   │   ├── 14.1.3 — Residual Blocks and Skip Connections
+│   │   ├── 14.1.4 — Group Normalization and Activation Functions
+│   │   ├── 14.1.5 — Sinusoidal Time-Step Embeddings
+│   │   ├── 14.1.6 — Time-Conditioned Feature Modulation
+│   │   └── 14.1.7 — Complete U-Net Denoiser Forward Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 14.2 section:
+```
+14. Diffusion Architectures and Conditional Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Attention Mechanisms for Generative Denoising
+│   │   ├── 14.2.1 — Contextual Feature Interaction
+│   │   ├── 14.2.2 — Query, Key and Value Projections
+│   │   ├── 14.2.3 — Scaled Dot-Product Attention
+│   │   ├── 14.2.4 — Multi-Head Self-Attention
+│   │   ├── 14.2.5 — Cross-Attention over Conditioning Representations
+│   │   ├── 14.2.6 — Spatial Attention in Denoising Networks
+│   │   └── 14.2.7 — Numerical Attention Computation and Memory Complexity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 14.3 section:
+```
+14. Diffusion Architectures and Conditional Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Diffusion Transformer Architecture
+│   │   ├── 14.3.1 — Image and Latent Patch Tokenization
+│   │   ├── 14.3.2 — Patch Embeddings and Positional Representations
+│   │   ├── 14.3.3 — Transformer Attention and Feedforward Blocks
+│   │   ├── 14.3.4 — Residual Connections and Layer Normalization
+│   │   ├── 14.3.5 — Adaptive Layer Normalization and Conditioning
+│   │   ├── 14.3.6 — DiT Architecture and Output Patch Reconstruction
+│   │   └── 14.3.7 — Comparing Transformer and U-Net Denoisers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 14.4 section:
+```
+14. Diffusion Architectures and Conditional Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Conditional Diffusion and Guidance
+│   │   ├── 14.4.1 — Class, Text and Image Conditioning
+│   │   ├── 14.4.2 — Conditional and Unconditional Score Estimates
+│   │   ├── 14.4.3 — Classifier Guidance and Gradient Conditioning
+│   │   ├── 14.4.4 — Classifier-Free Guidance Training
+│   │   ├── 14.4.5 — Combining Conditional and Unconditional Predictions
+│   │   ├── 14.4.6 — Guidance Scale and Fidelity-Diversity Trade-Offs
+│   │   └── 14.4.7 — Guidance Rescaling and Excessive Guidance Artifacts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 14.5 section:
+```
+14. Diffusion Architectures and Conditional Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — Latent Diffusion Models
+│       ├── 14.5.1 — Computational Cost of Pixel-Space Diffusion
+│       ├── 14.5.2 — Compressing Images with Learned Autoencoders
+│       ├── 14.5.3 — Latent Scaling and Noise Application
+│       ├── 14.5.4 — Training Denoising Networks in Latent Space
+│       ├── 14.5.5 — Conditioning Latent Denoisers with Text Encoders
+│       ├── 14.5.6 — Decoding Denoised Latents into Images
+│       └── 14.5.7 — Evaluating Latent Compression and Generation Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 15.1 section:
+```
+15. Score-Based Generation and Advanced Diffusion Sampling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Score Matching and Denoising Score Matching
+│   │   ├── 15.1.1 — Learning Gradients of Log-Probability Densities
+│   │   ├── 15.1.2 — Explicit Score Matching Objective
+│   │   ├── 15.1.3 — Implicit Score Matching and Integration by Parts
+│   │   ├── 15.1.4 — Denoising Score Matching
+│   │   ├── 15.1.5 — Noise-Conditional Score Networks
+│   │   ├── 15.1.6 — Annealed Langevin Dynamics
+│   │   └── 15.1.7 — Relationship between Noise Prediction and Score Estimation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 15.2 section:
+```
+15. Score-Based Generation and Advanced Diffusion Sampling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Continuous-Time Score-Based Generative Models
+│   │   ├── 15.2.1 — Variance-Preserving Stochastic Processes
+│   │   ├── 15.2.2 — Variance-Exploding Stochastic Processes
+│   │   ├── 15.2.3 — Reverse-Time Stochastic Differential Equations
+│   │   ├── 15.2.4 — Score-Dependent Reverse Drift
+│   │   ├── 15.2.5 — Probability Flow Ordinary Differential Equation
+│   │   ├── 15.2.6 — Shared Marginal Distributions and Different Sample Paths
+│   │   └── 15.2.7 — Connecting Discrete Diffusion and Continuous-Time Score Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 15.3 section:
+```
+15. Score-Based Generation and Advanced Diffusion Sampling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — DDPM and DDIM Sampling
+│   │   ├── 15.3.1 — Ancestral Reverse Diffusion Sampling
+│   │   ├── 15.3.2 — Stochastic Reverse Transition Noise
+│   │   ├── 15.3.3 — Non-Markovian DDIM Formulation
+│   │   ├── 15.3.4 — Deterministic DDIM Sampling
+│   │   ├── 15.3.5 — Time-Step Subsampling
+│   │   ├── 15.3.6 — Controlling Sampling Stochasticity
+│   │   └── 15.3.7 — Comparing DDPM and DDIM Sample Trajectories
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 15.4 section:
+```
+15. Score-Based Generation and Advanced Diffusion Sampling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Numerical Diffusion Samplers and Solver Design
+│   │   ├── 15.4.1 — Discretizing Continuous Denoising Trajectories
+│   │   ├── 15.4.2 — Euler and Heun Sampling Methods
+│   │   ├── 15.4.3 — Predictor-Corrector Sampling
+│   │   ├── 15.4.4 — Higher-Order and Multistep Numerical Solvers
+│   │   ├── 15.4.5 — DPM-Solver and Exponential Integration
+│   │   ├── 15.4.6 — EDM Noise Parameterization and Preconditioning
+│   │   └── 15.4.7 — Comparing Solver Accuracy, Function Evaluations and Runtime
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 15.5 section:
+```
+15. Score-Based Generation and Advanced Diffusion Sampling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.5 — Accelerated Diffusion and Few-Step Generation
+│       ├── 15.5.1 — Sampling Cost of Iterative Denoising
+│       ├── 15.5.2 — Progressive Diffusion Distillation
+│       ├── 15.5.3 — Consistency Models and Consistency Training
+│       ├── 15.5.4 — Latent Consistency Models
+│       ├── 15.5.5 — Distribution Matching Distillation
+│       ├── 15.5.6 — Few-Step and Single-Step Generation
+│       └── 15.5.7 — Evaluating Distillation Fidelity and Sampling Speed
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 16.1 section:
+```
+16. Flow Matching, Rectified Flow and Continuous Generative Transport
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Probability Transport and Generative Vector Fields
+    │   ├── 16.1.1 — Source and Target Probability Distributions
+    │   ├── 16.1.2 — Transport Maps and Sample Couplings
+    │   ├── 16.1.3 — Time-Dependent Probability Paths
+    │   ├── 16.1.4 — Vector Fields and Sample Velocity
+    │   ├── 16.1.5 — Continuity Equation for Probability Transport
+    │   └── 16.1.6 — Generating Data by Integrating Learned Vector Fields
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 16.2 section:
+```
+16. Flow Matching, Rectified Flow and Continuous Generative Transport
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Flow Matching Training Objectives
+    │   ├── 16.2.1 — Marginal Probability Paths
+    │   ├── 16.2.2 — Conditional Probability Paths
+    │   ├── 16.2.3 — Conditional Target Vector Fields
+    │   ├── 16.2.4 — Flow Matching Regression Objective
+    │   ├── 16.2.5 — Conditional Flow Matching Objective
+    │   ├── 16.2.6 — Equivalence of Conditional and Marginal Objective Gradients
+    │   └── 16.2.7 — Learning Vector Fields without ODE Integration during Training
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 16.3 section:
+```
+16. Flow Matching, Rectified Flow and Continuous Generative Transport
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Rectified Flow and Optimal Transport Paths
+    │   ├── 16.3.1 — Straight-Line Interpolation between Noise and Data
+    │   ├── 16.3.2 — Target Velocity from Paired Endpoints
+    │   ├── 16.3.3 — Independent and Transport-Based Sample Couplings
+    │   ├── 16.3.4 — Learning Marginal Velocities from Conditional Paths
+    │   ├── 16.3.5 — Trajectory Curvature and Numerical Integration Error
+    │   ├── 16.3.6 — Reflow and Trajectory Straightening
+    │   └── 16.3.7 — Minibatch Optimal Transport Conditional Flow Matching
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 16.4 section:
+```
+16. Flow Matching, Rectified Flow and Continuous Generative Transport
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Implementing Flow Matching Models from Scratch
+    │   ├── 16.4.1 — Sampling Source Noise and Target Data
+    │   ├── 16.4.2 — Sampling Continuous Training Times
+    │   ├── 16.4.3 — Constructing Interpolated Training States
+    │   ├── 16.4.4 — Computing Target Velocities
+    │   ├── 16.4.5 — Training a Time-Conditioned Velocity Network
+    │   ├── 16.4.6 — Integrating the Learned ODE for Generation
+    │   └── 16.4.7 — Visualizing and Validating Generative Transport Trajectories
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 16.5 section:
+```
+16. Flow Matching, Rectified Flow and Continuous Generative Transport
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.5 — Comparing Modern Continuous Generative Modeling Methods
+        ├── 16.5.1 — Noise Prediction versus Score Prediction versus Velocity Prediction
+        ├── 16.5.2 — Stochastic Diffusion versus Deterministic Flow
+        ├── 16.5.3 — Probability Flow ODEs and Flow Matching
+        ├── 16.5.4 — Stochastic Interpolant Frameworks
+        ├── 16.5.5 — Normalizing Flows versus Simulation-Free Flow Training
+        ├── 16.5.6 — Conditional Guidance in Continuous Generative Models
+        ├── 16.5.7 — Comparing Training Objectives and Sampling Costs
+        └── 16.5.8 — Selecting Generative Transport Methods through Controlled Experiments
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 17.1 section:
+```
+17. Transformer Language Models and Text Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Text Tokenization and Language Representation
+│   │   ├── 17.1.1 — Characters, Words and Subword Units
+│   │   ├── 17.1.2 — Unicode and Byte-Level Text Representation
+│   │   ├── 17.1.3 — Byte Pair Encoding
+│   │   ├── 17.1.4 — WordPiece and Unigram Tokenization
+│   │   ├── 17.1.5 — Vocabulary Construction and Special Tokens
+│   │   ├── 17.1.6 — Token Embeddings, Padding and Attention Masks
+│   │   └── 17.1.7 — Tokenizer Compatibility and Sequence Length Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 17.2 section:
+```
+17. Transformer Language Models and Text Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Transformer Architecture for Language Generation
+│   │   ├── 17.2.1 — Token Sequences and Hidden Representation Matrices
+│   │   ├── 17.2.2 — Causal Self-Attention and Future Token Masking
+│   │   ├── 17.2.3 — Absolute, Relative and Rotary Positional Representations
+│   │   ├── 17.2.4 — Transformer Feedforward Networks
+│   │   ├── 17.2.5 — Residual Connections, LayerNorm and RMSNorm
+│   │   ├── 17.2.6 — Stacked Decoder Blocks
+│   │   └── 17.2.7 — Vocabulary Projection and Next-Token Prediction
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 17.3 section:
+```
+17. Transformer Language Models and Text Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Generative Language Model Architecture Families
+│   │   ├── 17.3.1 — Decoder-Only Autoregressive Language Models
+│   │   ├── 17.3.2 — Bidirectional Encoders and Their Generative Limitations
+│   │   ├── 17.3.3 — Encoder-Decoder Text Generation
+│   │   ├── 17.3.4 — Denoising and Span Reconstruction Models
+│   │   ├── 17.3.5 — Mixture-of-Experts Routing and Sparse Computation
+│   │   ├── 17.3.6 — State-Space and Hybrid Sequence Models
+│   │   └── 17.3.7 — Selecting Architectures for Language Generation Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 17.4 section:
+```
+17. Transformer Language Models and Text Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Language Model Pretraining and Scaling
+│   │   ├── 17.4.1 — Self-Supervised Next-Token Learning
+│   │   ├── 17.4.2 — Text Corpus Construction and Data Mixtures
+│   │   ├── 17.4.3 — Document Packing and Context Boundaries
+│   │   ├── 17.4.4 — Token-Level Cross-Entropy and Loss Masking
+│   │   ├── 17.4.5 — Parameters, Training Tokens and Compute Budgets
+│   │   ├── 17.4.6 — Empirical Scaling Laws and Compute Allocation
+│   │   └── 17.4.7 — Evaluating Pretraining Quality and Memorization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 17.5 section:
+```
+17. Transformer Language Models and Text Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.5 — Building a Generative Transformer from Scratch
+│       ├── 17.5.1 — Preparing a Small Text Corpus and Tokenizer
+│       ├── 17.5.2 — Implementing Token and Position Embeddings
+│       ├── 17.5.3 — Implementing Masked Multi-Head Attention
+│       ├── 17.5.4 — Constructing Transformer Decoder Blocks
+│       ├── 17.5.5 — Training with Next-Token Prediction
+│       ├── 17.5.6 — Implementing Autoregressive Generation
+│       └── 17.5.7 — Verifying Attention Masks, Tensor Shapes and Generated Sequences
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 18.1 section:
+```
+18. Advanced Language Generation and Structured Outputs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Prompt-Conditioned Language Generation
+│   │   ├── 18.1.1 — Prompts as Conditional Generation Context
+│   │   ├── 18.1.2 — Instructions, Context and Input Data
+│   │   ├── 18.1.3 — Zero-Shot and Few-Shot Generation
+│   │   ├── 18.1.4 — In-Context Learning
+│   │   ├── 18.1.5 — Conversation Roles and Chat Templates
+│   │   ├── 18.1.6 — Context Window Limits and Context Selection
+│   │   └── 18.1.7 — Evaluating Instruction Adherence and Prompt Sensitivity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 18.2 section:
+```
+18. Advanced Language Generation and Structured Outputs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Advanced Text Decoding and Generation Control
+│   │   ├── 18.2.1 — Logits Processing and Token Probability Modification
+│   │   ├── 18.2.2 — Typical and Minimum-Probability Sampling
+│   │   ├── 18.2.3 — Frequency, Presence and Repetition Penalties
+│   │   ├── 18.2.4 — Stop Tokens and Stop Sequences
+│   │   ├── 18.2.5 — Lexically Constrained Decoding
+│   │   ├── 18.2.6 — Sequence-Level Candidate Ranking
+│   │   └── 18.2.7 — Evaluating Decoding Strategies for Different Language Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 18.3 section:
+```
+18. Advanced Language Generation and Structured Outputs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Grammar-Constrained and Structured Data Generation
+│   │   ├── 18.3.1 — Free-Form Text versus Structured Outputs
+│   │   ├── 18.3.2 — JSON Objects, Arrays and Data Types
+│   │   ├── 18.3.3 — JSON Schema and Output Constraints
+│   │   ├── 18.3.4 — Grammar-Based Token Masking
+│   │   ├── 18.3.5 — Constrained Generation of Valid Data Structures
+│   │   ├── 18.3.6 — Schema Validation and Semantic Validation
+│   │   └── 18.3.7 — Handling Invalid Outputs, Missing Fields and Recovery
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 18.4 section:
+```
+18. Advanced Language Generation and Structured Outputs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Code Generation and Program Transformation
+│   │   ├── 18.4.1 — Source Code as Structured Token Sequences
+│   │   ├── 18.4.2 — Code Completion and Fill-in-the-Middle Objectives
+│   │   ├── 18.4.3 — Natural Language to Code Generation
+│   │   ├── 18.4.4 — Code Translation, Refactoring and Test Generation
+│   │   ├── 18.4.5 — Repository Context and Dependency Awareness
+│   │   ├── 18.4.6 — Syntax Checking and Sandboxed Execution
+│   │   └── 18.4.7 — Evaluating Functional Correctness, Test Coverage and Security
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 18.5 section:
+```
+18. Advanced Language Generation and Structured Outputs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.5 — Long-Form and Multi-Step Language Generation
+│       ├── 18.5.1 — Local Token Prediction versus Global Document Coherence
+│       ├── 18.5.2 — Outline-Based and Hierarchical Generation
+│       ├── 18.5.3 — Maintaining Entities, Terminology and Narrative Consistency
+│       ├── 18.5.4 — Candidate Generation and Verification
+│       ├── 18.5.5 — Iterative Drafting, Critique and Revision
+│       ├── 18.5.6 — External Evidence and Constraint-Based Validation
+│       └── 18.5.7 — Evaluating Long-Context Reasoning and Document-Level Quality
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 19.1 section:
+```
+19. Image Generation and Controllable Visual Synthesis
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Image Representations for Generative Models
+│   │   ├── 19.1.1 — Pixels, Image Channels and Resolution
+│   │   ├── 19.1.2 — RGB and Alternative Color Representations
+│   │   ├── 19.1.3 — Image Normalization and Resizing
+│   │   ├── 19.1.4 — Spatial Feature Maps and Visual Latent Spaces
+│   │   ├── 19.1.5 — Patch-Based Visual Tokens
+│   │   ├── 19.1.6 — Image-Caption Training Pairs
+│   │   └── 19.1.7 — Image Dataset Preparation and Caption Quality
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 19.2 section:
+```
+19. Image Generation and Controllable Visual Synthesis
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Text-to-Image Generation Architectures
+│   │   ├── 19.2.1 — Text Encoders and Semantic Conditioning
+│   │   ├── 19.2.2 — Image-Text Embedding Alignment
+│   │   ├── 19.2.3 — CLIP-Style Contrastive Representation Learning
+│   │   ├── 19.2.4 — Text-Conditioned Autoregressive Image Generation
+│   │   ├── 19.2.5 — Stable Diffusion Architecture Principles
+│   │   ├── 19.2.6 — Joint Text-Image Attention in Multimodal Diffusion Transformers
+│   │   └── 19.2.7 — Text-to-Image Generation with Diffusion and Flow Matching
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 19.3 section:
+```
+19. Image Generation and Controllable Visual Synthesis
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Image-to-Image Translation and Restoration
+│   │   ├── 19.3.1 — Paired and Unpaired Image Translation
+│   │   ├── 19.3.2 — Pix2Pix Conditional Adversarial Learning
+│   │   ├── 19.3.3 — CycleGAN and Cycle Consistency
+│   │   ├── 19.3.4 — Diffusion-Based Image-to-Image Transformation
+│   │   ├── 19.3.5 — Denoising Strength and Source Image Preservation
+│   │   ├── 19.3.6 — Generative Super-Resolution and Image Restoration
+│   │   └── 19.3.7 — Faithful Reconstruction versus Plausible Detail Synthesis
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 19.4 section:
+```
+19. Image Generation and Controllable Visual Synthesis
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Spatial Conditioning and Controlled Image Editing
+│   │   ├── 19.4.1 — Image Masks and Region-Specific Generation
+│   │   ├── 19.4.2 — Inpainting and Outpainting
+│   │   ├── 19.4.3 — Edge, Depth, Pose and Segmentation Conditions
+│   │   ├── 19.4.4 — ControlNet and Residual Spatial Conditioning
+│   │   ├── 19.4.5 — Reference Image Adapters
+│   │   ├── 19.4.6 — Attention-Based Editing and Instruction-Guided Editing
+│   │   └── 19.4.7 — Preserving Unedited Regions and Spatial Relationships
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 19.5 section:
+```
+19. Image Generation and Controllable Visual Synthesis
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.5 — Advanced Image Composition and Subject Consistency
+│       ├── 19.5.1 — Layout, Bounding Box and Regional Conditioning
+│       ├── 19.5.2 — Multi-Subject and Multi-Concept Generation
+│       ├── 19.5.3 — Textual Inversion and Learned Concept Embeddings
+│       ├── 19.5.4 — DreamBooth and Subject-Specific Adaptation
+│       ├── 19.5.5 — Reference-Based Character and Style Consistency
+│       ├── 19.5.6 — High-Resolution and Tiled Image Generation
+│       └── 19.5.7 — Evaluating Composition, Identity Preservation and Visual Artifacts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 20.1 section:
+```
+20. Speech, Audio and Music Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Acoustic Representations for Generative Audio
+│   │   ├── 20.1.1 — Sound Waveforms, Amplitude and Frequency
+│   │   ├── 20.1.2 — Sampling Rate and Digital Audio Quantization
+│   │   ├── 20.1.3 — Fourier Transform and Frequency Spectra
+│   │   ├── 20.1.4 — Short-Time Fourier Transform and Spectrograms
+│   │   ├── 20.1.5 — Mel Spectrograms and Acoustic Features
+│   │   ├── 20.1.6 — Neural Audio Codecs and Residual Vector Quantization
+│   │   └── 20.1.7 — Waveform, Spectrogram and Token-Based Generation Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 20.2 section:
+```
+20. Speech, Audio and Music Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Text-to-Speech Generation
+│   │   ├── 20.2.1 — Text Normalization and Phoneme Representation
+│   │   ├── 20.2.2 — Acoustic Models and Waveform Vocoders
+│   │   ├── 20.2.3 — Autoregressive Text-to-Acoustic Generation
+│   │   ├── 20.2.4 — Non-Autoregressive Duration and Prosody Modeling
+│   │   ├── 20.2.5 — Variational, Diffusion and Flow-Based Speech Synthesis
+│   │   ├── 20.2.6 — Speaker and Style Conditioning with Consent
+│   │   └── 20.2.7 — Evaluating Speech Naturalness and Intelligibility
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 20.3 section:
+```
+20. Speech, Audio and Music Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Generative Waveform Models and Neural Vocoders
+│   │   ├── 20.3.1 — Waveform Reconstruction from Acoustic Features
+│   │   ├── 20.3.2 — WaveNet and Dilated Causal Convolution
+│   │   ├── 20.3.3 — Parallel Adversarial Neural Vocoders
+│   │   ├── 20.3.4 — Spectral Reconstruction and Feature Matching Losses
+│   │   ├── 20.3.5 — Diffusion-Based Waveform Generation
+│   │   ├── 20.3.6 — Flow-Based Waveform Synthesis
+│   │   └── 20.3.7 — Comparing Audio Fidelity and Real-Time Generation Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 20.4 section:
+```
+20. Speech, Audio and Music Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — Text-to-Audio and Music Generation
+│   │   ├── 20.4.1 — Audio-Text Conditioning and Shared Embedding Spaces
+│   │   ├── 20.4.2 — Text-Conditioned Environmental Sound Generation
+│   │   ├── 20.4.3 — Musical Notes, Rhythm and Symbolic Music Representation
+│   │   ├── 20.4.4 — Autoregressive Symbolic Music Generation
+│   │   ├── 20.4.5 — MusicGen and Neural Codec Language Modeling
+│   │   ├── 20.4.6 — Latent Audio Diffusion and Flow Matching
+│   │   └── 20.4.7 — Controlling Musical Structure and Long-Range Audio Consistency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 20.5 section:
+```
+20. Speech, Audio and Music Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.5 — Audio Editing and Conversational Audio Generation
+│       ├── 20.5.1 — Audio Inpainting and Continuation
+│       ├── 20.5.2 — Conditional Sound Transformation and Enhancement
+│       ├── 20.5.3 — Speech-to-Speech Generation and Translation
+│       ├── 20.5.4 — Native Audio Input and Output Foundation Models
+│       ├── 20.5.5 — Interleaved Speech and Text Token Generation
+│       ├── 20.5.6 — Streaming Speech Generation and Turn-Taking
+│       └── 20.5.7 — Evaluating Timing, Audio Consistency and Authorized Voice Usage
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 21.1 section:
+```
+21. Video Generation and Spatiotemporal Generative Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Video Data and Spatiotemporal Representations
+│   │   ├── 21.1.1 — Video Frames and Temporal Sampling
+│   │   ├── 21.1.2 — Frame Rate, Duration and Resolution
+│   │   ├── 21.1.3 — Video Tensors and Spatiotemporal Dimensions
+│   │   ├── 21.1.4 — Motion Fields and Optical Flow
+│   │   ├── 21.1.5 — Temporal Compression and Video Latents
+│   │   ├── 21.1.6 — Video Patch and Tubelet Tokenization
+│   │   └── 21.1.7 — Video Dataset Construction and Temporal Captioning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 21.2 section:
+```
+21. Video Generation and Spatiotemporal Generative Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Generative Video Model Architectures
+│   │   ├── 21.2.1 — Frame Prediction and Autoregressive Video Generation
+│   │   ├── 21.2.2 — Recurrent and Convolutional Temporal Generators
+│   │   ├── 21.2.3 — Three-Dimensional Convolutional Denoising
+│   │   ├── 21.2.4 — Factorized Spatial and Temporal Attention
+│   │   ├── 21.2.5 — Video Diffusion Transformers
+│   │   ├── 21.2.6 — Spatiotemporal Latent Diffusion
+│   │   └── 21.2.7 — Flow Matching for High-Dimensional Video Generation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 21.3 section:
+```
+21. Video Generation and Spatiotemporal Generative Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Text-to-Video and Image-to-Video Generation
+│   │   ├── 21.3.1 — Temporal Natural Language Conditioning
+│   │   ├── 21.3.2 — Text-to-Video Generation Pipelines
+│   │   ├── 21.3.3 — Initial Frame and Reference Image Conditioning
+│   │   ├── 21.3.4 — Camera Motion and Trajectory Conditioning
+│   │   ├── 21.3.5 — Motion Magnitude and Temporal Control
+│   │   ├── 21.3.6 — Maintaining Subject Appearance across Frames
+│   │   └── 21.3.7 — Evaluating Prompt Adherence and Motion Realism
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 21.4 section:
+```
+21. Video Generation and Spatiotemporal Generative Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Video Editing, Animation and Temporal Extension
+│   │   ├── 21.4.1 — Video-to-Video Transformation
+│   │   ├── 21.4.2 — Temporal Masking and Video Inpainting
+│   │   ├── 21.4.3 — Keyframe-Based Animation
+│   │   ├── 21.4.4 — Frame Interpolation and Temporal Super-Resolution
+│   │   ├── 21.4.5 — Video Continuation and Boundary Consistency
+│   │   ├── 21.4.6 — Audio-Conditioned Video and Lip Synchronization
+│   │   └── 21.4.7 — Preserving Spatial, Temporal and Audio-Visual Consistency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 21.5 section:
+```
+21. Video Generation and Spatiotemporal Generative Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.5 — Long-Form Video and Generative World Models
+│       ├── 21.5.1 — Short-Clip Generation versus Long-Sequence Generation
+│       ├── 21.5.2 — Temporal Memory and Hierarchical Video Generation
+│       ├── 21.5.3 — Scene Persistence and Object Permanence
+│       ├── 21.5.4 — Action-Conditioned Future Observation Prediction
+│       ├── 21.5.5 — Latent State Dynamics and Generative World Models
+│       ├── 21.5.6 — Physical Consistency and Compounding Prediction Errors
+│       └── 21.5.7 — Distinguishing Visually Plausible Simulation from Reliable Physical Modeling
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 22.1 section:
+```
+22. Three-Dimensional and Cross-Modal Content Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Three-Dimensional Representation Foundations
+    │   ├── 22.1.1 — Three-Dimensional Coordinates and Spatial Transformations
+    │   ├── 22.1.2 — Camera Projection and Multi-View Geometry
+    │   ├── 22.1.3 — Point Clouds, Voxels and Polygon Meshes
+    │   ├── 22.1.4 — Occupancy Fields and Signed Distance Functions
+    │   ├── 22.1.5 — Neural Radiance Fields
+    │   ├── 22.1.6 — Three-Dimensional Gaussian Splatting
+    │   └── 22.1.7 — Differentiable Rendering and Representation Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 22.2 section:
+```
+22. Three-Dimensional and Cross-Modal Content Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — Generative Three-Dimensional Modeling
+    │   ├── 22.2.1 — Learning Distributions over Three-Dimensional Shapes
+    │   ├── 22.2.2 — Point Cloud and Voxel Diffusion
+    │   ├── 22.2.3 — Text-to-3D and Image-to-3D Conditioning
+    │   ├── 22.2.4 — Multi-View Image Generation
+    │   ├── 22.2.5 — Score Distillation Sampling
+    │   ├── 22.2.6 — Geometry, Texture and Appearance Generation
+    │   └── 22.2.7 — Evaluating Shape Fidelity and Multi-View Consistency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 22.3 section:
+```
+22. Three-Dimensional and Cross-Modal Content Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Unified Multimodal Generative Architectures
+    │   ├── 22.3.1 — Modality-Specific Encoders and Decoders
+    │   ├── 22.3.2 — Shared and Modality-Specific Latent Spaces
+    │   ├── 22.3.3 — Representation Projection and Modality Alignment
+    │   ├── 22.3.4 — Cross-Attention and Joint Attention
+    │   ├── 22.3.5 — Unified Discrete Token Generation
+    │   ├── 22.3.6 — Hybrid Autoregressive and Continuous Generative Models
+    │   └── 22.3.7 — Training Generators across Text, Image, Audio and Video Modalities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 22.4 section:
+```
+22. Three-Dimensional and Cross-Modal Content Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.4 — Cross-Modal Generation and Consistency
+        ├── 22.4.1 — Modality Translation and Conditional Reconstruction
+        ├── 22.4.2 — Image Captioning and Visual Question Answering
+        ├── 22.4.3 — Audio Captioning and Audio-Visual Understanding
+        ├── 22.4.4 — Interleaved Text and Media Generation
+        ├── 22.4.5 — Cross-Modal Reference Preservation
+        ├── 22.4.6 — Multimodal Semantic and Temporal Alignment
+        └── 22.4.7 — Evaluating Cross-Modal Grounding and Output Consistency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
