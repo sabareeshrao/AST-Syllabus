@@ -1168,3 +1168,1168 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 ===
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Multimodal AI
+
+create lesson 11.1 section:
+```
+11. Multimodal Representation Alignment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.1 — Shared and Modality-Specific Embedding Spaces
+│   │   ├── 11.1.1 — Differences between Modality-Specific Feature Spaces
+│   │   ├── 11.1.2 — Semantic Correspondence across Modalities
+│   │   ├── 11.1.3 — Shared Embedding Space Construction
+│   │   ├── 11.1.4 — Linear and Nonlinear Projection Heads
+│   │   ├── 11.1.5 — Feature Normalization and Embedding Geometry
+│   │   └── 11.1.6 — Visualizing Aligned and Unaligned Representations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 11.2 section:
+```
+11. Multimodal Representation Alignment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.2 — Classical Cross-Modal Statistical Alignment
+│   │   ├── 11.2.1 — Paired Feature Matrices
+│   │   ├── 11.2.2 — Cross-Covariance between Modalities
+│   │   ├── 11.2.3 — Canonical Correlation Analysis
+│   │   ├── 11.2.4 — Projection Directions and Correlation Maximization
+│   │   ├── 11.2.5 — Deep Canonical Correlation Analysis
+│   │   └── 11.2.6 — Comparing Linear and Neural Alignment Methods
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 11.3 section:
+```
+11. Multimodal Representation Alignment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.3 — Spatial Cross-Modal Alignment
+│   │   ├── 11.3.1 — Corresponding Spatial Regions across Modalities
+│   │   ├── 11.3.2 — Coordinate Transformations and Geometric Registration
+│   │   ├── 11.3.3 — Camera and Sensor Calibration
+│   │   ├── 11.3.4 — Matching Visual Regions with Textual Expressions
+│   │   ├── 11.3.5 — Global Alignment versus Local Region Alignment
+│   │   └── 11.3.6 — Evaluating Spatial Correspondence Accuracy
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 11.4 section:
+```
+11. Multimodal Representation Alignment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.4 — Temporal Cross-Modal Alignment
+│   │   ├── 11.4.1 — Timestamps, Sampling Rates and Shared Time Axes
+│   │   ├── 11.4.2 — Clock Drift and Synchronization Offsets
+│   │   ├── 11.4.3 — Interpolation and Temporal Resampling
+│   │   ├── 11.4.4 — Dynamic Time Warping
+│   │   ├── 11.4.5 — Audio-Visual Event Correspondence
+│   │   └── 11.4.6 — Learning Alignment without Exact Timestamp Supervision
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 11.5 section:
+```
+11. Multimodal Representation Alignment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.5 — Advanced Alignment with Partial and Unpaired Data
+│       ├── 11.5.1 — Fully Paired versus Weakly Paired Examples
+│       ├── 11.5.2 — Noisy and Ambiguous Cross-Modal Correspondence
+│       ├── 11.5.3 — Optimal Transport and Matching Distributions
+│       ├── 11.5.4 — Cycle Consistency and Cross-Modal Reconstruction
+│       ├── 11.5.5 — Shared and Private Latent Representations
+│       └── 11.5.6 — Evaluating Alignment without Assuming One-to-One Correspondence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 12.1 section:
+```
+12. Contrastive Learning and Cross-Modal Matching
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.1 — Metric Learning from First Principles
+│   │   ├── 12.1.1 — Similar and Dissimilar Training Examples
+│   │   ├── 12.1.2 — Positive and Negative Example Pairs
+│   │   ├── 12.1.3 — Siamese Neural Network Architectures
+│   │   ├── 12.1.4 — Margin-Based Contrastive Loss
+│   │   ├── 12.1.5 — Triplet Loss and Relative Similarity
+│   │   └── 12.1.6 — Numerical Metric Learning Loss Calculation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 12.2 section:
+```
+12. Contrastive Learning and Cross-Modal Matching
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.2 — Contrastive Cross-Modal Learning Objectives
+│   │   ├── 12.2.1 — Paired Representations from Different Modalities
+│   │   ├── 12.2.2 — Batch-Wise Similarity Matrices
+│   │   ├── 12.2.3 — Temperature-Scaled Similarity Scores
+│   │   ├── 12.2.4 — InfoNCE and Cross-Entropy Contrastive Objectives
+│   │   ├── 12.2.5 — Bidirectional Cross-Modal Contrastive Loss
+│   │   ├── 12.2.6 — Numerical Contrastive Loss and Gradient Computation
+│   │   └── 12.2.7 — Connection between Contrastive Learning and Mutual Information
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 12.3 section:
+```
+12. Contrastive Learning and Cross-Modal Matching
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.3 — Negative Sampling and Contrastive Training Stability
+│   │   ├── 12.3.1 — In-Batch Negative Examples
+│   │   ├── 12.3.2 — Easy, Hard and Semi-Hard Negatives
+│   │   ├── 12.3.3 — False Negatives and Multiple Valid Positive Matches
+│   │   ├── 12.3.4 — Memory Banks and Cross-Batch Negative Sampling
+│   │   ├── 12.3.5 — Distributed Contrastive Learning
+│   │   └── 12.3.6 — Preventing Representation Collapse and Shortcut Learning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 12.4 section:
+```
+12. Contrastive Learning and Cross-Modal Matching
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.4 — CLIP and Dual-Encoder Vision-Language Learning
+│   │   ├── 12.4.1 — Independent Image and Text Encoders
+│   │   ├── 12.4.2 — Image-Caption Pair Construction
+│   │   ├── 12.4.3 — Shared Visual and Textual Projection Space
+│   │   ├── 12.4.4 — Symmetric Image-Text Contrastive Training
+│   │   ├── 12.4.5 — Zero-Shot Classification with Text Prompts
+│   │   ├── 12.4.6 — Image-to-Text and Text-to-Image Retrieval
+│   │   └── 12.4.7 — Evaluating CLIP Representations and Compositional Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 12.5 section:
+```
+12. Contrastive Learning and Cross-Modal Matching
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.5 — Advanced Contrastive and Multiway Representation Learning
+│       ├── 12.5.1 — Sigmoid-Based Pairwise Contrastive Objectives
+│       ├── 12.5.2 — SigLIP Architecture and Training Principles
+│       ├── 12.5.3 — Multi-Positive and Multi-View Contrastive Learning
+│       ├── 12.5.4 — Fine-Grained Token and Region Matching
+│       ├── 12.5.5 — Contrastive Alignment across More than Two Modalities
+│       └── 12.5.6 — Comparing Global, Local and Multiway Alignment Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Multimodal AI
+
+create lesson 13.1 section:
+```
+13. Multimodal Fusion Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Early Fusion and Input-Level Integration
+│   │   ├── 13.1.1 — Combining Raw or Preprocessed Modality Inputs
+│   │   ├── 13.1.2 — Feature Concatenation and Dimension Compatibility
+│   │   ├── 13.1.3 — Spatially Aligned Channel Fusion
+│   │   ├── 13.1.4 — Joint Feature Extraction from Combined Inputs
+│   │   ├── 13.1.5 — Early Fusion Sensitivity to Missing Modalities
+│   │   └── 13.1.6 — Implementing an Early Fusion Classification Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 13.2 section:
+```
+13. Multimodal Fusion Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Late Fusion and Decision-Level Integration
+│   │   ├── 13.2.1 — Independent Modality-Specific Predictors
+│   │   ├── 13.2.2 — Combining Logits and Predicted Probabilities
+│   │   ├── 13.2.3 — Majority Voting and Weighted Averaging
+│   │   ├── 13.2.4 — Probability Calibration before Decision Fusion
+│   │   ├── 13.2.5 — Learned Decision Aggregation
+│   │   └── 13.2.6 — Comparing Late Fusion against Individual Predictors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 13.3 section:
+```
+13. Multimodal Fusion Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Intermediate and Feature-Level Fusion
+│   │   ├── 13.3.1 — Independent Feature Extraction before Fusion
+│   │   ├── 13.3.2 — Element-Wise Addition and Multiplication
+│   │   ├── 13.3.3 — Concatenation and Learned Feature Projection
+│   │   ├── 13.3.4 — Bilinear Pooling and Multiplicative Interactions
+│   │   ├── 13.3.5 — Tensor Fusion and Low-Rank Multimodal Fusion
+│   │   └── 13.3.6 — Numerical Feature Fusion and Parameter Cost Analysis
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 13.4 section:
+```
+13. Multimodal Fusion Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Adaptive and Gated Multimodal Fusion
+│   │   ├── 13.4.1 — Input-Dependent Modality Weighting
+│   │   ├── 13.4.2 — Gated Multimodal Units
+│   │   ├── 13.4.3 — Feature-Wise Linear Modulation
+│   │   ├── 13.4.4 — Mixture-of-Experts Fusion
+│   │   ├── 13.4.5 — Confidence-Aware Modality Selection
+│   │   └── 13.4.6 — Evaluating Whether Learned Gates Reflect Modality Reliability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 13.5 section:
+```
+13. Multimodal Fusion Mechanisms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Robust and Hierarchical Multimodal Fusion
+│       ├── 13.5.1 — Multi-Stage Fusion across Neural Layers
+│       ├── 13.5.2 — Global and Local Feature Integration
+│       ├── 13.5.3 — Modality Dropout and Missing-Modality Masks
+│       ├── 13.5.4 — Reliability-Aware Fusion of Corrupted Inputs
+│       ├── 13.5.5 — Resolving Conflicting Evidence across Modalities
+│       └── 13.5.6 — Selecting Fusion Strategies through Controlled Ablation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 14.1 section:
+```
+14. Cross-Attention and Multimodal Transformer Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Cross-Attention from First Principles
+│   │   ├── 14.1.1 — Queries from One Modality and Keys from Another
+│   │   ├── 14.1.2 — Cross-Modal Compatibility Score Matrices
+│   │   ├── 14.1.3 — Softmax Normalization over Source Tokens
+│   │   ├── 14.1.4 — Aggregating Values across Modalities
+│   │   ├── 14.1.5 — Different Source and Target Sequence Lengths
+│   │   └── 14.1.6 — Numerical Cross-Attention Forward Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 14.2 section:
+```
+14. Cross-Attention and Multimodal Transformer Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Co-Attention and Bidirectional Cross-Modal Interaction
+│   │   ├── 14.2.1 — Text-Guided Visual Attention
+│   │   ├── 14.2.2 — Image-Guided Textual Attention
+│   │   ├── 14.2.3 — Parallel and Alternating Co-Attention
+│   │   ├── 14.2.4 — Modality-Specific Self-Attention before Interaction
+│   │   ├── 14.2.5 — Cross-Modal Residual Feature Updates
+│   │   └── 14.2.6 — Implementing a Bidirectional Cross-Modal Attention Block
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 14.3 section:
+```
+14. Cross-Attention and Multimodal Transformer Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Single-Stream and Dual-Stream Multimodal Transformers
+│   │   ├── 14.3.1 — Concatenating Tokens into a Joint Sequence
+│   │   ├── 14.3.2 — Modality Type Embeddings and Position Information
+│   │   ├── 14.3.3 — Joint Self-Attention across Modalities
+│   │   ├── 14.3.4 — Separate Modality Streams with Cross-Attention
+│   │   ├── 14.3.5 — ViLBERT, LXMERT and Single-Stream Architecture Principles
+│   │   └── 14.3.6 — Comparing Interaction Depth and Computational Complexity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 14.4 section:
+```
+14. Cross-Attention and Multimodal Transformer Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Multimodal Encoder-Decoder Architectures
+│   │   ├── 14.4.1 — Encoding Heterogeneous Input Modalities
+│   │   ├── 14.4.2 — Constructing Multimodal Context Representations
+│   │   ├── 14.4.3 — Decoder Cross-Attention to Multimodal Features
+│   │   ├── 14.4.4 — Causal Output Generation and Teacher Forcing
+│   │   ├── 14.4.5 — Attention Masks across Modality and Output Boundaries
+│   │   └── 14.4.6 — Training Multimodal Sequence-to-Sequence Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 14.5 section:
+```
+14. Cross-Attention and Multimodal Transformer Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — Latent Bottlenecks and Efficient Multimodal Attention
+│       ├── 14.5.1 — Quadratic Attention Complexity with Multiple Modalities
+│       ├── 14.5.2 — Learnable Latent Query Representations
+│       ├── 14.5.3 — Perceiver-Style Cross-Attention Bottlenecks
+│       ├── 14.5.4 — Resampling Variable-Length Modality Features
+│       ├── 14.5.5 — Bottleneck Capacity and Information Preservation
+│       └── 14.5.6 — Evaluating Multimodal Attention Efficiency and Accuracy
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Multimodal AI
+
+create lesson 15.1 section:
+```
+15. Multimodal Pretraining Objectives and Model Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Cross-Modal Matching and Correspondence Prediction
+    │   ├── 15.1.1 — Matched and Mismatched Modality Pairs
+    │   ├── 15.1.2 — Image-Text Matching Classification
+    │   ├── 15.1.3 — Audio-Visual Correspondence Prediction
+    │   ├── 15.1.4 — Hard Negative Pair Construction
+    │   ├── 15.1.5 — Global and Fine-Grained Matching Objectives
+    │   └── 15.1.6 — Comparing Matching Classification with Contrastive Alignment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 15.2 section:
+```
+15. Multimodal Pretraining Objectives and Model Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Masked Multimodal Modeling
+    │   ├── 15.2.1 — Masking Text Tokens and Visual Patches
+    │   ├── 15.2.2 — Predicting Missing Features from Another Modality
+    │   ├── 15.2.3 — Masked Language and Masked Image Modeling
+    │   ├── 15.2.4 — Masked Audio-Visual Reconstruction
+    │   ├── 15.2.5 — Modality-Specific and Joint Reconstruction Losses
+    │   └── 15.2.6 — Preventing Information Leakage in Masked Training Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 15.3 section:
+```
+15. Multimodal Pretraining Objectives and Model Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Generative and Predictive Multimodal Pretraining
+    │   ├── 15.3.1 — Conditional Probability of One Modality given Another
+    │   ├── 15.3.2 — Autoregressive Caption Generation
+    │   ├── 15.3.3 — Cross-Modal Reconstruction and Translation
+    │   ├── 15.3.4 — Future Observation and Latent State Prediction
+    │   ├── 15.3.5 — Interleaved Modality Sequence Prediction
+    │   └── 15.3.6 — Combining Generative and Discriminative Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 15.4 section:
+```
+15. Multimodal Pretraining Objectives and Model Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Multi-Objective Multimodal Optimization
+    │   ├── 15.4.1 — Constructing Weighted Multimodal Loss Functions
+    │   ├── 15.4.2 — Loss Magnitude and Gradient Scale Differences
+    │   ├── 15.4.3 — Gradient Conflict and Modality Competition
+    │   ├── 15.4.4 — Adaptive Loss Weighting and Gradient Balancing
+    │   ├── 15.4.5 — Alternating Task and Modality Training
+    │   └── 15.4.6 — Diagnosing Negative Transfer across Modalities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 15.5 section:
+```
+15. Multimodal Pretraining Objectives and Model Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.5 — Building a Complete Multimodal Model from Scratch
+        ├── 15.5.1 — Preparing a Paired Image-Text Dataset
+        ├── 15.5.2 — Implementing Visual and Textual Encoders
+        ├── 15.5.3 — Constructing Shared Embedding Projections
+        ├── 15.5.4 — Implementing Bidirectional Contrastive Learning
+        ├── 15.5.5 — Adding Cross-Attention and Fusion Components
+        ├── 15.5.6 — Training Matching and Classification Heads
+        └── 15.5.7 — Evaluating Alignment, Fusion and Generalization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 16.1 section:
+```
+16. Large Language Models as Multimodal Reasoning Backbones
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Autoregressive Language Modeling Foundations
+│   │   ├── 16.1.1 — Conditional Token Probability
+│   │   ├── 16.1.2 — Probability Chain Rule and Sequence Likelihood
+│   │   ├── 16.1.3 — Causal Attention and Future Token Masking
+│   │   ├── 16.1.4 — Decoder-Only Transformer Architecture
+│   │   ├── 16.1.5 — Next-Token Prediction and Cross-Entropy Training
+│   │   └── 16.1.6 — Autoregressive Sampling and Text Generation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 16.2 section:
+```
+16. Large Language Models as Multimodal Reasoning Backbones
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Connecting Modality Encoders to Language Models
+│   │   ├── 16.2.1 — Pretrained Language Model Hidden Dimensions
+│   │   ├── 16.2.2 — Modality Encoder Output Representations
+│   │   ├── 16.2.3 — Linear and Multilayer Projection Adapters
+│   │   ├── 16.2.4 — Mapping Nontext Features into Language Model Input Space
+│   │   ├── 16.2.5 — Modality Placeholder Tokens and Embedding Replacement
+│   │   └── 16.2.6 — Verifying Multimodal Input Tensor Compatibility
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 16.3 section:
+```
+16. Large Language Models as Multimodal Reasoning Backbones
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Query-Based Multimodal Connectors
+│   │   ├── 16.3.1 — Fixed-Length Learnable Query Tokens
+│   │   ├── 16.3.2 — Query-to-Encoder Cross-Attention
+│   │   ├── 16.3.3 — BLIP-2 Q-Former Architecture
+│   │   ├── 16.3.4 — Perceiver Resampler Architecture
+│   │   ├── 16.3.5 — Gated Cross-Attention in Flamingo-Style Models
+│   │   └── 16.3.6 — Comparing Projection, Query and Resampling Connectors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 16.4 section:
+```
+16. Large Language Models as Multimodal Reasoning Backbones
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Multimodal Context and Sequence Construction
+│   │   ├── 16.4.1 — Interleaving Text and Nontext Representations
+│   │   ├── 16.4.2 — Image, Audio and Video Boundary Tokens
+│   │   ├── 16.4.3 — Modality-Aware Position Representations
+│   │   ├── 16.4.4 — Causal and Bidirectional Attention within Multimodal Inputs
+│   │   ├── 16.4.5 — Context Window Allocation across Modalities
+│   │   └── 16.4.6 — Validating Multimodal Conversation Serialization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 16.5 section:
+```
+16. Large Language Models as Multimodal Reasoning Backbones
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.5 — Training Multimodal Language Model Architectures
+│       ├── 16.5.1 — Frozen Encoder and Frozen Language Model Training
+│       ├── 16.5.2 — Connector Pretraining for Modality Alignment
+│       ├── 16.5.3 — Multimodal Instruction Supervision
+│       ├── 16.5.4 — Partial and Full Backbone Fine-Tuning
+│       ├── 16.5.5 — Modality-Aware Loss Masking
+│       └── 16.5.6 — Evaluating Multimodal Gains and Language Capability Retention
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Multimodal AI
+
+create lesson 17.1 section:
+```
+17. Vision-Language Foundation Models and Visual Understanding
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Image Captioning Architectures
+│   │   ├── 17.1.1 — Generating Natural Language from Visual Content
+│   │   ├── 17.1.2 — CNN and Recurrent Image Captioning
+│   │   ├── 17.1.3 — Attention-Based Caption Generation
+│   │   ├── 17.1.4 — Transformer Visual Encoder and Text Decoder
+│   │   ├── 17.1.5 — Caption Diversity and Visual Grounding
+│   │   └── 17.1.6 — Training and Evaluating an Image Captioning Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 17.2 section:
+```
+17. Vision-Language Foundation Models and Visual Understanding
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Visual Question Answering
+│   │   ├── 17.2.1 — Image and Question Input Representations
+│   │   ├── 17.2.2 — Answer Classification versus Generative Answering
+│   │   ├── 17.2.3 — Question-Conditioned Visual Feature Selection
+│   │   ├── 17.2.4 — Object, Attribute and Relationship Questions
+│   │   ├── 17.2.5 — Counting and Compositional Visual Reasoning
+│   │   └── 17.2.6 — Preventing Language-Only Shortcuts in Visual Question Answering
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 17.3 section:
+```
+17. Vision-Language Foundation Models and Visual Understanding
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Vision-Language Pretraining Architecture Families
+│   │   ├── 17.3.1 — Contrastive Dual-Encoder Vision-Language Models
+│   │   ├── 17.3.2 — Joint Encoder Vision-Language Models
+│   │   ├── 17.3.3 — BLIP and Bootstrapped Image-Text Pretraining
+│   │   ├── 17.3.4 — ALBEF Alignment-before-Fusion Principles
+│   │   ├── 17.3.5 — CoCa Contrastive and Captioning Objectives
+│   │   └── 17.3.6 — Comparing Retrieval-Oriented and Generation-Oriented Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 17.4 section:
+```
+17. Vision-Language Foundation Models and Visual Understanding
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Large Vision-Language Model Architectures
+│   │   ├── 17.4.1 — LLaVA-Style Visual Instruction-Tuned Models
+│   │   ├── 17.4.2 — Visual Token Projection into Language Model Context
+│   │   ├── 17.4.3 — Interleaved Image and Text Foundation Models
+│   │   ├── 17.4.4 — Dynamic Image Resolution and Variable Visual Token Counts
+│   │   ├── 17.4.5 — Multi-Image Context and Comparative Understanding
+│   │   └── 17.4.6 — Evaluating Large Vision-Language Model Architecture Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 17.5 section:
+```
+17. Vision-Language Foundation Models and Visual Understanding
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.5 — Visual Grounding and Open-Vocabulary Recognition
+│       ├── 17.5.1 — Connecting Textual Expressions to Visual Regions
+│       ├── 17.5.2 — Referring Expression Comprehension
+│       ├── 17.5.3 — Text-Conditioned Bounding Box Prediction
+│       ├── 17.5.4 — Open-Vocabulary Object Detection
+│       ├── 17.5.5 — Grounding DINO and Language-Conditioned Detection
+│       ├── 17.5.6 — Referring Image Segmentation
+│       └── 17.5.7 — Evaluating Region Localization and Grounded Visual Answers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 18.1 section:
+```
+18. Audio-Language, Speech-Language and Audio-Visual Foundation Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Audio-Text Contrastive Representation Learning
+│   │   ├── 18.1.1 — Audio Recordings and Natural Language Descriptions
+│   │   ├── 18.1.2 — Acoustic and Text Encoder Architecture
+│   │   ├── 18.1.3 — Shared Audio-Text Embedding Space
+│   │   ├── 18.1.4 — CLAP Contrastive Language-Audio Pretraining
+│   │   ├── 18.1.5 — Zero-Shot Audio Classification and Retrieval
+│   │   └── 18.1.6 — Evaluating Audio-Text Semantic Alignment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 18.2 section:
+```
+18. Audio-Language, Speech-Language and Audio-Visual Foundation Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Speech and Audio Instruction-Tuned Models
+│   │   ├── 18.2.1 — Integrating Acoustic Encoders with Language Models
+│   │   ├── 18.2.2 — Acoustic Token Projection and Resampling
+│   │   ├── 18.2.3 — Speech Transcription and Translation Instructions
+│   │   ├── 18.2.4 — Environmental Audio Captioning
+│   │   ├── 18.2.5 — Audio Question Answering and Acoustic Reasoning
+│   │   └── 18.2.6 — Distinguishing Spoken Content from Background Acoustic Events
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 18.3 section:
+```
+18. Audio-Language, Speech-Language and Audio-Visual Foundation Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Native Speech-Language Modeling
+│   │   ├── 18.3.1 — Cascaded ASR-LLM-TTS versus Native Audio Models
+│   │   ├── 18.3.2 — Semantic Speech Tokens and Acoustic Codec Tokens
+│   │   ├── 18.3.3 — Interleaved Text and Speech Token Sequences
+│   │   ├── 18.3.4 — Joint Acoustic and Linguistic Context Modeling
+│   │   ├── 18.3.5 — Preserving Prosody and Nonverbal Acoustic Information
+│   │   └── 18.3.6 — Comparing Native Audio and Transcript-Based Reasoning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 18.4 section:
+```
+18. Audio-Language, Speech-Language and Audio-Visual Foundation Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Audio-Visual Speech and Event Understanding
+│   │   ├── 18.4.1 — Synchronizing Facial Motion and Speech Signals
+│   │   ├── 18.4.2 — Visual Speech Recognition and Lip Reading
+│   │   ├── 18.4.3 — Audio-Visual Speech Recognition
+│   │   ├── 18.4.4 — Sound Source Localization in Visual Scenes
+│   │   ├── 18.4.5 — Audio-Visual Event Recognition
+│   │   └── 18.4.6 — Evaluating Robustness under Acoustic and Visual Corruption
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 18.5 section:
+```
+18. Audio-Language, Speech-Language and Audio-Visual Foundation Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.5 — Unified Audio-Visual-Language Representation Learning
+│       ├── 18.5.1 — Shared Representations across Images, Audio and Language
+│       ├── 18.5.2 — ImageBind-Style Multimodal Embedding Alignment
+│       ├── 18.5.3 — Anchor Modality Learning and Indirect Alignment
+│       ├── 18.5.4 — Joint Audio-Visual-Language Transformer Architectures
+│       ├── 18.5.5 — Cross-Modal Retrieval between Indirectly Aligned Modalities
+│       └── 18.5.6 — Evaluating Alignment Transfer and Modality-Specific Information Loss
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Multimodal AI
+
+create lesson 19.1 section:
+```
+19. Video-Language Models and Temporal Multimodal Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Video-Text Representation Alignment
+│   │   ├── 19.1.1 — Video Clips and Textual Event Descriptions
+│   │   ├── 19.1.2 — Frame-Level and Clip-Level Feature Aggregation
+│   │   ├── 19.1.3 — Contrastive Video-Text Pretraining
+│   │   ├── 19.1.4 — Temporal Text-Video Correspondence
+│   │   ├── 19.1.5 — Video-to-Text and Text-to-Video Retrieval
+│   │   └── 19.1.6 — Evaluating Video Retrieval beyond Static Appearance Matching
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 19.2 section:
+```
+19. Video-Language Models and Temporal Multimodal Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Video Captioning and Event Description
+│   │   ├── 19.2.1 — Describing Actions and Temporal Changes
+│   │   ├── 19.2.2 — Clip-Level Video Caption Generation
+│   │   ├── 19.2.3 — Dense Video Captioning
+│   │   ├── 19.2.4 — Event Boundary Prediction
+│   │   ├── 19.2.5 — Combining Visual, Audio and Transcript Features
+│   │   └── 19.2.6 — Evaluating Temporal and Semantic Caption Accuracy
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 19.3 section:
+```
+19. Video-Language Models and Temporal Multimodal Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Video Question Answering
+│   │   ├── 19.3.1 — Question-Conditioned Video Feature Selection
+│   │   ├── 19.3.2 — Action Recognition and Event Identification
+│   │   ├── 19.3.3 — Event Ordering and Duration Questions
+│   │   ├── 19.3.4 — Tracking Entities across Video Frames
+│   │   ├── 19.3.5 — Temporal Causality and Counterfactual Questions
+│   │   └── 19.3.6 — Distinguishing Observed Events from Unsupported Causal Inferences
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 19.4 section:
+```
+19. Video-Language Models and Temporal Multimodal Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Temporal Grounding and Video Moment Retrieval
+│   │   ├── 19.4.1 — Natural Language Queries over Video Timelines
+│   │   ├── 19.4.2 — Segment-Level Cross-Modal Similarity
+│   │   ├── 19.4.3 — Temporal Start and End Boundary Prediction
+│   │   ├── 19.4.4 — Query-Conditioned Temporal Attention
+│   │   ├── 19.4.5 — Temporal Intersection over Union
+│   │   └── 19.4.6 — Producing Timestamp-Grounded Video Answers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 19.5 section:
+```
+19. Video-Language Models and Temporal Multimodal Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.5 — Long-Video Multimodal Foundation Models
+│       ├── 19.5.1 — Temporal Token Growth and Context Constraints
+│       ├── 19.5.2 — Hierarchical Clip and Event Representations
+│       ├── 19.5.3 — Adaptive Frame Selection and Video Token Compression
+│       ├── 19.5.4 — Retrieval-Based Long-Video Context Assembly
+│       ├── 19.5.5 — Maintaining Temporal Memory across Video Segments
+│       └── 19.5.6 — Evaluating Long-Range Temporal Reasoning and Event Coverage
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 20.1 section:
+```
+20. Unified Multimodal Understanding and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Unified Multimodal Foundation Model Architectures
+    │   ├── 20.1.1 — Modality-Specific versus Shared Neural Backbones
+    │   ├── 20.1.2 — Shared Token Spaces and Modality-Specific Embeddings
+    │   ├── 20.1.3 — Native Multimodal Transformer Training
+    │   ├── 20.1.4 — Modality-Aware Routing and Sparse Experts
+    │   ├── 20.1.5 — Interleaved Multimodal Input and Output Sequences
+    │   └── 20.1.6 — Comparing Modular and Unified Foundation Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 20.2 section:
+```
+20. Unified Multimodal Understanding and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Spatial, Relational and Compositional Reasoning
+    │   ├── 20.2.1 — Object Identity and Attribute Binding
+    │   ├── 20.2.2 — Relative Spatial Relationships
+    │   ├── 20.2.3 — Scene Graph-Based Reasoning
+    │   ├── 20.2.4 — Object Counting and Quantitative Visual Questions
+    │   ├── 20.2.5 — Multi-Image Comparison and Cross-Image Correspondence
+    │   └── 20.2.6 — Evaluating Compositional Reasoning beyond Object Recognition
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 20.3 section:
+```
+20. Unified Multimodal Understanding and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Document, Chart and Diagram Understanding
+    │   ├── 20.3.1 — Optical Character Recognition and Text Localization
+    │   ├── 20.3.2 — Document Layout and Reading Order
+    │   ├── 20.3.3 — Layout-Aware Text and Image Representations
+    │   ├── 20.3.4 — Table Structure and Chart Data Extraction
+    │   ├── 20.3.5 — Diagram Relationships and Visual Mathematical Notation
+    │   ├── 20.3.6 — Multi-Page Document Question Answering
+    │   └── 20.3.7 — Verifying Extracted Numbers and Document-Grounded Claims
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 20.4 section:
+```
+20. Unified Multimodal Understanding and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — Multi-Step and Tool-Assisted Multimodal Reasoning
+    │   ├── 20.4.1 — Decomposing Multimodal Questions into Subproblems
+    │   ├── 20.4.2 — Selecting Relevant Images, Regions and Audio Segments
+    │   ├── 20.4.3 — Combining Perception with Symbolic Computation
+    │   ├── 20.4.4 — External OCR, Search and Calculation Tools
+    │   ├── 20.4.5 — Candidate Solution Verification and Iterative Refinement
+    │   └── 20.4.6 — Distinguishing Correct Reasoning from Plausible Explanations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Multimodal AI
+
+create lesson 20.5 section:
+```
+20. Unified Multimodal Understanding and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.5 — Evidence Grounding and Cross-Modal Conflict Resolution
+        ├── 20.5.1 — Identifying Evidence across Multiple Input Modalities
+        ├── 20.5.2 — Spatial and Temporal Evidence Attribution
+        ├── 20.5.3 — Detecting Contradictions between Text and Media
+        ├── 20.5.4 — Modality Reliability and Evidence-Based Confidence
+        ├── 20.5.5 — Insufficient Evidence and Appropriate Abstention
+        └── 20.5.6 — Evaluating Grounded Answers under Conflicting Multimodal Inputs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
