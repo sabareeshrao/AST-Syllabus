@@ -1324,3 +1324,1097 @@ Lesson 12.4 — Fuzzy Inference Surface Analysis
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Fuzzy Logic
+
+create lesson 13.1 section:
+```
+13. Control System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Understanding Automatic Control Systems
+│   │   ├── 13.1.1 — Systems, Inputs and Outputs
+│   │   ├── 13.1.2 — Plant and Controller
+│   │   ├── 13.1.3 — Setpoint and Process Variable
+│   │   ├── 13.1.4 — Sensors and Actuators
+│   │   ├── 13.1.5 — Disturbances and Measurement Noise
+│   │   └── 13.1.6 — Regulation and Reference Tracking
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 13.2 section:
+```
+13. Control System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Open-Loop and Closed-Loop Control
+│   │   ├── 13.2.1 — Open-Loop Control Architecture
+│   │   ├── 13.2.2 — Feedback Control Architecture
+│   │   ├── 13.2.3 — Negative Feedback
+│   │   ├── 13.2.4 — Error Signal Computation
+│   │   ├── 13.2.5 — Control Action and Plant Response
+│   │   ├── 13.2.6 — Disturbance Rejection
+│   │   └── 13.2.7 — Complete Closed-Loop Control Signal Flow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 13.3 section:
+```
+13. Control System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Dynamic System Modeling
+│   │   ├── 13.3.1 — Static and Dynamic Systems
+│   │   ├── 13.3.2 — Continuous-Time and Discrete-Time Models
+│   │   ├── 13.3.3 — Differential Equations and Difference Equations
+│   │   ├── 13.3.4 — First-Order and Second-Order System Dynamics
+│   │   ├── 13.3.5 — Transfer Function Representation
+│   │   ├── 13.3.6 — State-Space Representation
+│   │   └── 13.3.7 — Numerical Simulation of Dynamic Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 13.4 section:
+```
+13. Control System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — System Response and Control Performance
+│   │   ├── 13.4.1 — Step Response
+│   │   ├── 13.4.2 — Transient and Steady-State Behavior
+│   │   ├── 13.4.3 — Rise Time and Settling Time
+│   │   ├── 13.4.4 — Overshoot and Undershoot
+│   │   ├── 13.4.5 — Steady-State Error
+│   │   ├── 13.4.6 — Oscillation and Basic Stability Concepts
+│   │   └── 13.4.7 — Integral Error Metrics and Control Effort
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 13.5 section:
+```
+13. Control System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Conventional PID Control
+│       ├── 13.5.1 — Proportional Control
+│       ├── 13.5.2 — Integral Control
+│       ├── 13.5.3 — Derivative Control
+│       ├── 13.5.4 — Combined PID Control Equation
+│       ├── 13.5.5 — PID Gain Tuning
+│       ├── 13.5.6 — Integral Windup and Actuator Saturation
+│       ├── 13.5.7 — Limitations of Fixed-Gain PID Controllers
+│       └── 13.5.8 — Motivation for Fuzzy and Adaptive Control
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Fuzzy Logic
+
+create lesson 14.1 section:
+```
+14. Fuzzy Controller Design and Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Fuzzy Logic Controller Architecture
+│   │   ├── 14.1.1 — Replacing Analytical Control Laws with Linguistic Rules
+│   │   ├── 14.1.2 — Controller Input and Output Selection
+│   │   ├── 14.1.3 — Control Error as a Fuzzy Input
+│   │   ├── 14.1.4 — Change in Error and Error Rate
+│   │   ├── 14.1.5 — Control Output and Incremental Control Action
+│   │   └── 14.1.6 — Integrating Fuzzy Inference into a Feedback Loop
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 14.2 section:
+```
+14. Fuzzy Controller Design and Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Fuzzy Controller Input and Output Design
+│   │   ├── 14.2.1 — Defining Physical Input and Output Ranges
+│   │   ├── 14.2.2 — Input Scaling Factors
+│   │   ├── 14.2.3 — Output Scaling Factors
+│   │   ├── 14.2.4 — Negative, Zero and Positive Linguistic Terms
+│   │   ├── 14.2.5 — Symmetric and Asymmetric Controller Partitions
+│   │   ├── 14.2.6 — Handling Sensor Noise and Input Saturation
+│   │   └── 14.2.7 — Mapping Inference Results to Physical Control Signals
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 14.3 section:
+```
+14. Fuzzy Controller Design and Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Fuzzy Control Rule Base Construction
+│   │   ├── 14.3.1 — Translating Control Objectives into Linguistic Rules
+│   │   ├── 14.3.2 — Error and Error-Change Rule Tables
+│   │   ├── 14.3.3 — Rules for Large Positive and Negative Errors
+│   │   ├── 14.3.4 — Rules for Approaching the Setpoint
+│   │   ├── 14.3.5 — Rules for Overshoot Prevention
+│   │   ├── 14.3.6 — Steady-State Control Behavior
+│   │   └── 14.3.7 — Validating Rule Signs and Control Surface Consistency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 14.4 section:
+```
+14. Fuzzy Controller Design and Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Fuzzy PD, PI and PID Controllers
+│   │   ├── 14.4.1 — Direct Fuzzy PD Control
+│   │   ├── 14.4.2 — Incremental Fuzzy PI Control
+│   │   ├── 14.4.3 — Fuzzy PID Architecture
+│   │   ├── 14.4.4 — Parallel and Combined Fuzzy Control Structures
+│   │   ├── 14.4.5 — Fuzzy Gain Scheduling for Conventional PID
+│   │   ├── 14.4.6 — Online Adjustment of PID Parameters
+│   │   └── 14.4.7 — Comparing Fuzzy and Conventional Controllers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 14.5 section:
+```
+14. Fuzzy Controller Design and Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — Complete Fuzzy Controller Simulation
+│       ├── 14.5.1 — Modeling a Temperature Control Plant
+│       ├── 14.5.2 — Defining Setpoint and Initial Conditions
+│       ├── 14.5.3 — Computing Control Errors at Each Sampling Step
+│       ├── 14.5.4 — Executing Mamdani or Sugeno Inference
+│       ├── 14.5.5 — Applying Control Outputs to the Simulated Plant
+│       ├── 14.5.6 — Simulating Disturbances and Setpoint Changes
+│       ├── 14.5.7 — Tuning Membership Functions and Control Rules
+│       └── 14.5.8 — Comparing Closed-Loop Response with a PID Baseline
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 15.1 section:
+```
+15. Advanced Fuzzy Control and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Takagi-Sugeno Dynamic System Modeling
+    │   ├── 15.1.1 — Nonlinear System Representation through Local Models
+    │   ├── 15.1.2 — Premise Variables and Local State-Space Models
+    │   ├── 15.1.3 — Rule-Dependent System Matrices
+    │   ├── 15.1.4 — Normalized Rule Weight Computation
+    │   ├── 15.1.5 — Convex Combination of Local Dynamics
+    │   ├── 15.1.6 — Sector Nonlinearity Modeling
+    │   └── 15.1.7 — Simulating a Takagi-Sugeno Dynamic System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 15.2 section:
+```
+15. Advanced Fuzzy Control and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Model-Based Fuzzy Controller Synthesis
+    │   ├── 15.2.1 — State Feedback Control
+    │   ├── 15.2.2 — Local Controller Gain Design
+    │   ├── 15.2.3 — Parallel Distributed Compensation
+    │   ├── 15.2.4 — Blending Rule-Dependent Control Laws
+    │   ├── 15.2.5 — Fuzzy State Observers
+    │   ├── 15.2.6 — Reference Tracking with Fuzzy Dynamic Models
+    │   └── 15.2.7 — Limitations of Model-Based Fuzzy Control
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 15.3 section:
+```
+15. Advanced Fuzzy Control and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Fuzzy Control Stability and Robustness Analysis
+    │   ├── 15.3.1 — Equilibrium Points and Stability Definitions
+    │   ├── 15.3.2 — Lyapunov Stability Fundamentals
+    │   ├── 15.3.3 — Quadratic Lyapunov Functions
+    │   ├── 15.3.4 — Positive Definite Matrices
+    │   ├── 15.3.5 — Linear Matrix Inequality Formulation
+    │   ├── 15.3.6 — Common Lyapunov Conditions for Sugeno Models
+    │   ├── 15.3.7 — Stability Conditions for Blended Controllers
+    │   └── 15.3.8 — Distinguishing Empirical Performance from Formal Stability Guarantees
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 15.4 section:
+```
+15. Advanced Fuzzy Control and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Adaptive, Robust and Real-Time Fuzzy Control
+        ├── 15.4.1 — Time-Varying Plant Dynamics
+        ├── 15.4.2 — Online Adjustment of Membership Function Parameters
+        ├── 15.4.3 — Adaptive Rule Weighting and Gain Scheduling
+        ├── 15.4.4 — Robust Control under Parameter Uncertainty
+        ├── 15.4.5 — Sampling Frequency and Computational Deadlines
+        ├── 15.4.6 — Actuator Limits and Rate Constraints
+        ├── 15.4.7 — Safe Operating Regions and Fallback Controllers
+        └── 15.4.8 — Validating Adaptive Fuzzy Controllers under Disturbances
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 16.1 section:
+```
+16. Type-2 and Higher-Order Fuzzy Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Type-2 Fuzzy Set Foundations
+│   │   ├── 16.1.1 — Limitations of Fixed Type-1 Membership Functions
+│   │   ├── 16.1.2 — Uncertainty about Membership Degrees
+│   │   ├── 16.1.3 — Primary and Secondary Membership Variables
+│   │   ├── 16.1.4 — Secondary Membership Functions
+│   │   ├── 16.1.5 — Mathematical Representation of Type-2 Fuzzy Sets
+│   │   ├── 16.1.6 — Footprint of Uncertainty
+│   │   └── 16.1.7 — Embedded Type-1 Fuzzy Sets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Fuzzy Logic
+
+create lesson 16.2 section:
+```
+16. Type-2 and Higher-Order Fuzzy Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Interval Type-2 Fuzzy Sets
+│   │   ├── 16.2.1 — Interval-Valued Primary Membership
+│   │   ├── 16.2.2 — Upper Membership Function
+│   │   ├── 16.2.3 — Lower Membership Function
+│   │   ├── 16.2.4 — Interval Type-2 Footprint of Uncertainty
+│   │   ├── 16.2.5 — Uncertain Membership Centers and Widths
+│   │   ├── 16.2.6 — Interval Type-2 Set Operations
+│   │   └── 16.2.7 — Constructing and Visualizing Interval Type-2 Sets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 16.3 section:
+```
+16. Type-2 and Higher-Order Fuzzy Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Interval Type-2 Fuzzy Inference
+│   │   ├── 16.3.1 — Type-2 Fuzzification
+│   │   ├── 16.3.2 — Interval-Valued Rule Firing Strengths
+│   │   ├── 16.3.3 — Type-2 Consequent Activation
+│   │   ├── 16.3.4 — Aggregation of Type-2 Rule Outputs
+│   │   ├── 16.3.5 — Type-Reduction and the Type-Reduced Set
+│   │   ├── 16.3.6 — Karnik-Mendel Iterative Algorithms
+│   │   ├── 16.3.7 — Enhanced Type-Reduction and Approximation Methods
+│   │   └── 16.3.8 — Defuzzification of the Type-Reduced Interval
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 16.4 section:
+```
+16. Type-2 and Higher-Order Fuzzy Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — General Type-2 Fuzzy Logic and Applications
+│       ├── 16.4.1 — Nonuniform Secondary Membership Degrees
+│       ├── 16.4.2 — General Type-2 Set Representation
+│       ├── 16.4.3 — Alpha-Plane Representation
+│       ├── 16.4.4 — Z-Slice Representation
+│       ├── 16.4.5 — General Type-2 Inference and Type-Reduction
+│       ├── 16.4.6 — Computational Cost and Approximation Trade-Offs
+│       ├── 16.4.7 — Implementing an Interval Type-2 Controller
+│       └── 16.4.8 — Evaluating Type-1 versus Type-2 Systems under Uncertainty
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 17.1 section:
+```
+17. Neuro-Fuzzy Systems and Adaptive Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Neural Network Foundations for Neuro-Fuzzy Learning
+│   │   ├── 17.1.1 — Artificial Neurons and Weighted Inputs
+│   │   ├── 17.1.2 — Weights, Biases and Activation Functions
+│   │   ├── 17.1.3 — Neural Network Layers
+│   │   ├── 17.1.4 — Forward Propagation
+│   │   ├── 17.1.5 — Prediction Errors and Loss Functions
+│   │   ├── 17.1.6 — Backpropagation and Gradient Descent
+│   │   └── 17.1.7 — Combining Neural Adaptation with Linguistic Reasoning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 17.2 section:
+```
+17. Neuro-Fuzzy Systems and Adaptive Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Adaptive Neuro-Fuzzy Inference System Architecture
+│   │   ├── 17.2.1 — Sugeno Inference as a Layered Computational Network
+│   │   ├── 17.2.2 — ANFIS Membership Function Layer
+│   │   ├── 17.2.3 — Rule Firing Strength Layer
+│   │   ├── 17.2.4 — Rule Weight Normalization Layer
+│   │   ├── 17.2.5 — Functional Consequent Layer
+│   │   ├── 17.2.6 — Output Summation Layer
+│   │   ├── 17.2.7 — Premise and Consequent Parameters
+│   │   └── 17.2.8 — Complete Numerical ANFIS Forward Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 17.3 section:
+```
+17. Neuro-Fuzzy Systems and Adaptive Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — ANFIS Parameter Learning
+│   │   ├── 17.3.1 — Training Samples and Target Outputs
+│   │   ├── 17.3.2 — Prediction Error Computation
+│   │   ├── 17.3.3 — Least-Squares Consequent Parameter Estimation
+│   │   ├── 17.3.4 — Deriving Membership Function Parameter Gradients
+│   │   ├── 17.3.5 — Backpropagation through Normalized Rule Weights
+│   │   ├── 17.3.6 — Hybrid Least-Squares and Gradient-Based Learning
+│   │   ├── 17.3.7 — Forward and Backward Training Passes
+│   │   └── 17.3.8 — Implementing a Complete ANFIS Training Algorithm
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 17.4 section:
+```
+17. Neuro-Fuzzy Systems and Adaptive Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Neuro-Fuzzy Generalization and Structural Learning
+│   │   ├── 17.4.1 — Training, Validation and Test Dataset Separation
+│   │   ├── 17.4.2 — Overfitting in Adaptive Fuzzy Systems
+│   │   ├── 17.4.3 — Regularizing Membership Function Parameters
+│   │   ├── 17.4.4 — Preserving Linguistic Interpretability during Training
+│   │   ├── 17.4.5 — Adaptive Rule Addition and Pruning
+│   │   ├── 17.4.6 — Evolving Neuro-Fuzzy Networks for Streaming Data
+│   │   └── 17.4.7 — Balancing Predictive Accuracy and Rule Transparency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 17.5 section:
+```
+17. Neuro-Fuzzy Systems and Adaptive Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.5 — Evolutionary and Optimization-Based Fuzzy Learning
+│       ├── 17.5.1 — Encoding Fuzzy Parameters as Candidate Solutions
+│       ├── 17.5.2 — Defining Fitness from Prediction or Control Error
+│       ├── 17.5.3 — Genetic Algorithm Selection, Crossover and Mutation
+│       ├── 17.5.4 — Evolutionary Membership Function Optimization
+│       ├── 17.5.5 — Genetic Fuzzy Rule Selection and Generation
+│       ├── 17.5.6 — Particle Swarm Optimization of Fuzzy Systems
+│       ├── 17.5.7 — Multi-Objective Accuracy and Interpretability Optimization
+│       └── 17.5.8 — Comparing Gradient-Based and Population-Based Fuzzy Learning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 18.1 section:
+```
+18. Fuzzy Clustering and Data-Driven Rule Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Fuzzy Clustering Foundations
+│   │   ├── 18.1.1 — Unsupervised Learning and Data Grouping
+│   │   ├── 18.1.2 — Feature Vectors and Distance Measures
+│   │   ├── 18.1.3 — Hard versus Soft Clustering
+│   │   ├── 18.1.4 — Cluster Centers and Membership Degrees
+│   │   ├── 18.1.5 — Membership Matrices
+│   │   └── 18.1.6 — Fuzzy Cluster Membership versus Posterior Probability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 18.2 section:
+```
+18. Fuzzy Clustering and Data-Driven Rule Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Fuzzy C-Means Clustering
+│   │   ├── 18.2.1 — Fuzzy C-Means Objective Function
+│   │   ├── 18.2.2 — Fuzzification Exponent
+│   │   ├── 18.2.3 — Membership Normalization Constraints
+│   │   ├── 18.2.4 — Deriving Cluster Center Updates
+│   │   ├── 18.2.5 — Deriving Membership Degree Updates
+│   │   ├── 18.2.6 — Alternating Optimization and Convergence
+│   │   ├── 18.2.7 — Handling Zero Distances and Empty Clusters
+│   │   └── 18.2.8 — Implementing Fuzzy C-Means from Scratch
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Fuzzy Logic
+
+create lesson 18.3 section:
+```
+18. Fuzzy Clustering and Data-Driven Rule Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Advanced Fuzzy Clustering Algorithms
+│   │   ├── 18.3.1 — Limitations of Euclidean Fuzzy C-Means
+│   │   ├── 18.3.2 — Gustafson-Kessel Adaptive Distance Clustering
+│   │   ├── 18.3.3 — Possibilistic C-Means and Typicality
+│   │   ├── 18.3.4 — Possibilistic-Fuzzy C-Means
+│   │   ├── 18.3.5 — Kernel-Based Fuzzy Clustering
+│   │   ├── 18.3.6 — Subtractive Clustering and Density-Based Rule Initialization
+│   │   ├── 18.3.7 — Fuzzy Partition Coefficient and Partition Entropy
+│   │   └── 18.3.8 — Xie-Beni Index and Cluster Count Selection
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 18.4 section:
+```
+18. Fuzzy Clustering and Data-Driven Rule Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Automatic Fuzzy Rule Extraction from Data
+│       ├── 18.4.1 — Converting Numerical Data into Linguistic Descriptions
+│       ├── 18.4.2 — Grid-Based Fuzzy Rule Generation
+│       ├── 18.4.3 — Wang-Mendel Rule Extraction Method
+│       ├── 18.4.4 — Resolving Conflicting Data-Derived Rules
+│       ├── 18.4.5 — Mapping Fuzzy Clusters to Rule Antecedents
+│       ├── 18.4.6 — Estimating Rule Consequents from Data
+│       ├── 18.4.7 — Rule Simplification and Redundancy Removal
+│       └── 18.4.8 — Training and Evaluating a Data-Driven Fuzzy Inference System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 19.1 section:
+```
+19. Advanced Uncertainty Representation and Fuzzy Decision-Making
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Possibility Theory and Fuzzy Uncertainty
+    │   ├── 19.1.1 — Possibility Distributions
+    │   ├── 19.1.2 — Possibility Measures
+    │   ├── 19.1.3 — Necessity Measures
+    │   ├── 19.1.4 — Possibility-Necessity Duality
+    │   ├── 19.1.5 — Fuzzy Sets as Constraints on Possible Values
+    │   ├── 19.1.6 — Possibility versus Probability
+    │   └── 19.1.7 — Reasoning with Incomplete and Imprecise Evidence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 19.2 section:
+```
+19. Advanced Uncertainty Representation and Fuzzy Decision-Making
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Generalized Fuzzy Set Frameworks
+    │   ├── 19.2.1 — Interval-Valued Fuzzy Sets
+    │   ├── 19.2.2 — Relationship between Interval-Valued and Interval Type-2 Sets
+    │   ├── 19.2.3 — Intuitionistic Fuzzy Membership and Nonmembership
+    │   ├── 19.2.4 — Hesitation Degrees
+    │   ├── 19.2.5 — Pythagorean and Q-Rung Orthopair Fuzzy Sets
+    │   ├── 19.2.6 — Hesitant Fuzzy Sets
+    │   └── 19.2.7 — Comparing Representational Assumptions and Use Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 19.3 section:
+```
+19. Advanced Uncertainty Representation and Fuzzy Decision-Making
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Fuzzy Measures and Nonadditive Aggregation
+    │   ├── 19.3.1 — Additive and Nonadditive Set Functions
+    │   ├── 19.3.2 — Monotone Fuzzy Measures and Capacities
+    │   ├── 19.3.3 — Interactions between Decision Criteria
+    │   ├── 19.3.4 — Discrete Sugeno Integral
+    │   ├── 19.3.5 — Discrete Choquet Integral
+    │   ├── 19.3.6 — Numerical Fuzzy Integral Computation
+    │   └── 19.3.7 — Aggregating Interdependent Evidence and Preferences
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 19.4 section:
+```
+19. Advanced Uncertainty Representation and Fuzzy Decision-Making
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Rough-Fuzzy Models and Information Granulation
+    │   ├── 19.4.1 — Information Granules and Indiscernibility
+    │   ├── 19.4.2 — Rough Set Lower and Upper Approximations
+    │   ├── 19.4.3 — Boundary Regions and Approximation Accuracy
+    │   ├── 19.4.4 — Combining Fuzzy Membership with Rough Approximations
+    │   ├── 19.4.5 — Fuzzy-Rough Similarity Relations
+    │   ├── 19.4.6 — Fuzzy-Rough Feature Selection
+    │   └── 19.4.7 — Granular Computing and Approximate Knowledge Representation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 19.5 section:
+```
+19. Advanced Uncertainty Representation and Fuzzy Decision-Making
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.5 — Fuzzy Multi-Criteria Decision-Making
+        ├── 19.5.1 — Decision Alternatives, Criteria and Preferences
+        ├── 19.5.2 — Linguistic Criteria Ratings and Fuzzy Weights
+        ├── 19.5.3 — Bellman-Zadeh Fuzzy Decision Model
+        ├── 19.5.4 — Fuzzy Analytic Hierarchy Process
+        ├── 19.5.5 — Fuzzy TOPSIS and Ideal Solution Distance
+        ├── 19.5.6 — Ranking and Defuzzifying Fuzzy Decision Scores
+        ├── 19.5.7 — Fuzzy Multi-Objective Optimization and Satisfaction Levels
+        └── 19.5.8 — Sensitivity Analysis and Transparent Decision Justification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 20.1 section:
+```
+20. Fuzzy Logic Software and Computational Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Building a Modular Fuzzy Logic Library from Scratch
+│   │   ├── 20.1.1 — Fuzzy Set and Linguistic Variable Data Structures
+│   │   ├── 20.1.2 — Implementing Parameterized Membership Functions
+│   │   ├── 20.1.3 — Implementing Fuzzy Set and Logical Operators
+│   │   ├── 20.1.4 — Fuzzy Rule Representation and Evaluation
+│   │   ├── 20.1.5 — Implementing Mamdani Inference
+│   │   ├── 20.1.6 — Implementing Sugeno Inference
+│   │   ├── 20.1.7 — Implementing Numerical Defuzzification
+│   │   ├── 20.1.8 — Exposing a Reusable Inference Interface
+│   │   └── 20.1.9 — Unit Testing Mathematical and Inference Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 20.2 section:
+```
+20. Fuzzy Logic Software and Computational Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Fuzzy Logic Libraries and Engineering Tools
+│   │   ├── 20.2.1 — Membership Functions and Fuzzy Operations with scikit-fuzzy
+│   │   ├── 20.2.2 — Antecedent and Consequent Variables with scikit-fuzzy
+│   │   ├── 20.2.3 — Constructing and Executing Fuzzy Control Systems
+│   │   ├── 20.2.4 — Fuzzy Clustering with scikit-fuzzy
+│   │   ├── 20.2.5 — Type-1 and Interval Type-2 Modeling with PyIT2FLS
+│   │   ├── 20.2.6 — MATLAB Fuzzy Logic Toolbox
+│   │   ├── 20.2.7 — Designing and Simulating Fuzzy Controllers with Simulink
+│   │   └── 20.2.8 — Selecting and Validating Fuzzy Logic Software
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 20.3 section:
+```
+20. Fuzzy Logic Software and Computational Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Fuzzy Model Representation and Interoperability
+│   │   ├── 20.3.1 — Separating Model Configuration from Inference Execution
+│   │   ├── 20.3.2 — Serializing Membership Function Definitions
+│   │   ├── 20.3.3 — Serializing Linguistic Variables and Rule Bases
+│   │   ├── 20.3.4 — Fuzzy Control Language
+│   │   ├── 20.3.5 — Fuzzy Markup Language and IEEE 1855 Concepts
+│   │   ├── 20.3.6 — Importing and Exporting Model Configurations
+│   │   ├── 20.3.7 — Preserving Numerical and Logical Semantics across Runtimes
+│   │   └── 20.3.8 — Model Versioning and Reproducible Inference
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Fuzzy Logic
+
+create lesson 20.4 section:
+```
+20. Fuzzy Logic Software and Computational Implementation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — Computational Performance and Embedded Fuzzy Systems
+│       ├── 20.4.1 — Computational Complexity of Fuzzy Inference
+│       ├── 20.4.2 — Vectorized Membership Function Evaluation
+│       ├── 20.4.3 — Efficient Rule Activation and Sparse Rule Execution
+│       ├── 20.4.4 — Lookup Tables and Precomputed Inference Surfaces
+│       ├── 20.4.5 — Fixed-Point and Floating-Point Implementations
+│       ├── 20.4.6 — Quantization and Numerical Approximation Errors
+│       ├── 20.4.7 — Microcontroller-Based Fuzzy Inference
+│       ├── 20.4.8 — Memory, Latency and Real-Time Execution Budgets
+│       └── 20.4.9 — Profiling and Validating Optimized Fuzzy Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 21.1 section:
+```
+21. Fuzzy System Evaluation, Interpretability and Reliability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Evaluating Fuzzy Prediction and Decision Systems
+│   │   ├── 21.1.1 — Defining Task-Specific Evaluation Objectives
+│   │   ├── 21.1.2 — Mean Absolute and Mean Squared Prediction Errors
+│   │   ├── 21.1.3 — Classification Accuracy and Confusion Matrices
+│   │   ├── 21.1.4 — Precision, Recall and F1-Score
+│   │   ├── 21.1.5 — Ranking Quality and Decision Agreement
+│   │   ├── 21.1.6 — Evaluating Abstention and Incomplete Rule Coverage
+│   │   ├── 21.1.7 — Comparing against Crisp, Statistical and Machine Learning Baselines
+│   │   └── 21.1.8 — Avoiding Data Leakage and Evaluation Bias
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 21.2 section:
+```
+21. Fuzzy System Evaluation, Interpretability and Reliability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Evaluating Fuzzy Control Systems
+│   │   ├── 21.2.1 — Setpoint Tracking Error
+│   │   ├── 21.2.2 — Integral Absolute Error and Integral Squared Error
+│   │   ├── 21.2.3 — Time-Weighted Integral Error
+│   │   ├── 21.2.4 — Overshoot, Rise Time and Settling Time
+│   │   ├── 21.2.5 — Control Signal Smoothness and Control Effort
+│   │   ├── 21.2.6 — Disturbance Rejection and Noise Sensitivity
+│   │   ├── 21.2.7 — Parameter Variation and Operating Condition Tests
+│   │   └── 21.2.8 — Fair Comparison with Conventional and Adaptive Controllers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 21.3 section:
+```
+21. Fuzzy System Evaluation, Interpretability and Reliability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Interpretability and Fuzzy Knowledge Validation
+│   │   ├── 21.3.1 — Linguistic Interpretability of Membership Functions
+│   │   ├── 21.3.2 — Rule Base Size and Antecedent Complexity
+│   │   ├── 21.3.3 — Semantic Consistency of Learned Linguistic Terms
+│   │   ├── 21.3.4 — Explaining Rule Firing Strengths
+│   │   ├── 21.3.5 — Tracing Individual Rule Contributions
+│   │   ├── 21.3.6 — Local and Global Inference Explanations
+│   │   ├── 21.3.7 — Expert Review and Knowledge Base Validation
+│   │   └── 21.3.8 — Evaluating the Accuracy-Interpretability Trade-Off
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 21.4 section:
+```
+21. Fuzzy System Evaluation, Interpretability and Reliability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Robustness Testing and Fuzzy System Diagnostics
+│       ├── 21.4.1 — Boundary and Extreme Input Testing
+│       ├── 21.4.2 — Detecting Undefined or Uncovered Input Regions
+│       ├── 21.4.3 — Handling Missing and Invalid Measurements
+│       ├── 21.4.4 — Detecting Zero Rule Activation
+│       ├── 21.4.5 — Membership Function Sensitivity Analysis
+│       ├── 21.4.6 — Rule Perturbation and Rule Ablation Testing
+│       ├── 21.4.7 — Measurement Noise and Distribution Shift Testing
+│       ├── 21.4.8 — Output Constraints and Fail-Safe Behavior
+│       └── 21.4.9 — Establishing Fuzzy System Acceptance Criteria
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 22.1 section:
+```
+22. Applied Fuzzy Logic and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Industrial and Embedded Fuzzy Control Applications
+    │   ├── 22.1.1 — Temperature Regulation and HVAC Control
+    │   ├── 22.1.2 — Motor Speed and Position Control
+    │   ├── 22.1.3 — Industrial Tank Level and Process Flow Control
+    │   ├── 22.1.4 — Automotive Control and Driver Assistance Concepts
+    │   ├── 22.1.5 — Robotic Navigation and Obstacle Avoidance
+    │   ├── 22.1.6 — Energy Management and Adaptive Resource Control
+    │   ├── 22.1.7 — Software-in-the-Loop and Hardware-in-the-Loop Testing
+    │   └── 22.1.8 — Safety Constraints and Independent Engineering Validation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 22.2 section:
+```
+22. Applied Fuzzy Logic and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — Fuzzy Reasoning and Data Analysis Applications
+    │   ├── 22.2.1 — Fuzzy Expert Systems for Equipment Fault Diagnosis
+    │   ├── 22.2.2 — Fuzzy Classification and Pattern Recognition
+    │   ├── 22.2.3 — Fuzzy Image Segmentation
+    │   ├── 22.2.4 — Fuzzy Anomaly and Fault Detection
+    │   ├── 22.2.5 — Fuzzy Risk and Decision Support Models
+    │   ├── 22.2.6 — Fuzzy Recommendation and Preference Modeling
+    │   ├── 22.2.7 — Fuzzy Time-Series Forecasting
+    │   └── 22.2.8 — Evaluating Domain-Specific Assumptions and Practical Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 22.3 section:
+```
+22. Applied Fuzzy Logic and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Production Fuzzy System Architecture
+    │   ├── 22.3.1 — Defining System Requirements and Decision Constraints
+    │   ├── 22.3.2 — Sensor and Data Input Validation
+    │   ├── 22.3.3 — Preprocessing and Input Scaling Pipelines
+    │   ├── 22.3.4 — Configurable Fuzzy Inference Services
+    │   ├── 22.3.5 — Rule Base and Membership Function Versioning
+    │   ├── 22.3.6 — Inference Logging and Decision Audit Trails
+    │   ├── 22.3.7 — Monitoring Input Distributions and Rule Activation Patterns
+    │   ├── 22.3.8 — Controlled Rule Updates and Regression Testing
+    │   ├── 22.3.9 — Human Oversight, Fallback Policies and Safe Shutdown
+    │   └── 22.3.10 — Deployment Rollback and Operational Reliability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Fuzzy Logic
+
+create lesson 22.4 section:
+```
+22. Applied Fuzzy Logic and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.4 — End-to-End Fuzzy Logic Engineering Projects
+        ├── 22.4.1 — Build a Complete Mamdani Decision-Making System
+        ├── 22.4.2 — Implement a Sugeno Nonlinear Function Approximator
+        ├── 22.4.3 — Build and Compare Mamdani and Tsukamoto Inference Systems
+        ├── 22.4.4 — Design a Closed-Loop Fuzzy Temperature Controller
+        ├── 22.4.5 — Build a Fuzzy Gain-Scheduled PID Controller
+        ├── 22.4.6 — Implement an Interval Type-2 Fuzzy Inference System
+        ├── 22.4.7 — Train an Adaptive Neuro-Fuzzy Inference System
+        ├── 22.4.8 — Build a Fuzzy C-Means Clustering and Rule Extraction Pipeline
+        ├── 22.4.9 — Build a Fuzzy Multi-Criteria Decision Support System
+        ├── 22.4.10 — Optimize and Deploy a Production Fuzzy Inference Service
+        └── 22.4.11 — Validate Accuracy, Interpretability, Robustness and Operational Safety
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
