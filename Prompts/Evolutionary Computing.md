@@ -1239,3 +1239,1108 @@ Lesson 11.5 — Advanced Genetic Programming Representations
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Evolutionary Computing
+
+create lesson 12.1 section:
+```
+12. Constrained Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.1 — Constraint Representation and Feasibility
+│   │   ├── 12.1.1 — Hard and Soft Constraints
+│   │   ├── 12.1.2 — Equality and Inequality Constraint Functions
+│   │   ├── 12.1.3 — Variable Bounds
+│   │   ├── 12.1.4 — Feasible Search Regions
+│   │   ├── 12.1.5 — Measuring Constraint Violation
+│   │   ├── 12.1.6 — Normalizing Multiple Constraint Violations
+│   │   └── 12.1.7 — Optimization across Disconnected Feasible Regions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 12.2 section:
+```
+12. Constrained Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.2 — Penalty-Based Constraint Handling
+│   │   ├── 12.2.1 — Penalizing Infeasible Candidate Solutions
+│   │   ├── 12.2.2 — Static Penalty Functions
+│   │   ├── 12.2.3 — Dynamic Penalty Functions
+│   │   ├── 12.2.4 — Adaptive Penalty Functions
+│   │   ├── 12.2.5 — Penalty Magnitude and Objective Scaling
+│   │   ├── 12.2.6 — Augmented Lagrangian Approaches
+│   │   └── 12.2.7 — Diagnosing Penalty-Induced Search Failure
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 12.3 section:
+```
+12. Constrained Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.3 — Feasibility Rules and Solution Repair
+│   │   ├── 12.3.1 — Feasibility-First Selection
+│   │   ├── 12.3.2 — Deb's Constraint Handling Rules
+│   │   ├── 12.3.3 — Epsilon-Constraint Handling
+│   │   ├── 12.3.4 — Stochastic Ranking
+│   │   ├── 12.3.5 — Clipping, Reflection and Resampling at Boundaries
+│   │   ├── 12.3.6 — Projection and Problem-Specific Repair
+│   │   └── 12.3.7 — Repair-Induced Bias and Feasibility Preservation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 12.4 section:
+```
+12. Constrained Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.4 — Constrained and Mixed-Variable Evolutionary Algorithms
+│       ├── 12.4.1 — Feasibility-Preserving Encodings
+│       ├── 12.4.2 — Constraint-Aware Crossover and Mutation
+│       ├── 12.4.3 — Decoders and Indirect Solution Representations
+│       ├── 12.4.4 — Integer and Continuous Variable Combinations
+│       ├── 12.4.5 — Categorical and Conditional Decision Variables
+│       ├── 12.4.6 — Optimizing Objectives under Multiple Constraints
+│       └── 12.4.7 — Comparing Constraint Handling Strategies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 13.1 section:
+```
+13. Multi-Objective Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Multi-Objective Optimization Foundations
+│   │   ├── 13.1.1 — Single and Multiple Objective Functions
+│   │   ├── 13.1.2 — Conflicting Optimization Objectives
+│   │   ├── 13.1.3 — Decision Space versus Objective Space
+│   │   ├── 13.1.4 — Pareto Dominance
+│   │   ├── 13.1.5 — Dominated and Nondominated Solutions
+│   │   ├── 13.1.6 — Pareto Optimal Set and Pareto Front
+│   │   ├── 13.1.7 — Ideal and Nadir Objective Values
+│   │   └── 13.1.8 — Interpreting Trade-Offs between Competing Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 13.2 section:
+```
+13. Multi-Objective Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Scalarization and Pareto Ranking
+│   │   ├── 13.2.1 — Weighted-Sum Objective Aggregation
+│   │   ├── 13.2.2 — Objective Normalization
+│   │   ├── 13.2.3 — Tchebycheff Scalarization
+│   │   ├── 13.2.4 — Epsilon-Constraint Scalarization
+│   │   ├── 13.2.5 — Nondominated Sorting
+│   │   ├── 13.2.6 — Pareto Rank Assignment
+│   │   ├── 13.2.7 — Maintaining External Nondominated Archives
+│   │   └── 13.2.8 — Limitations of Weighted-Sum Optimization on Nonconvex Fronts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 13.3 section:
+```
+13. Multi-Objective Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Nondominated Sorting Genetic Algorithm II
+│   │   ├── 13.3.1 — NSGA-II Population Architecture
+│   │   ├── 13.3.2 — Fast Nondominated Sorting
+│   │   ├── 13.3.3 — Crowding Distance Calculation
+│   │   ├── 13.3.4 — Crowded Tournament Selection
+│   │   ├── 13.3.5 — Genetic Variation and Offspring Generation
+│   │   ├── 13.3.6 — Parent-Offspring Population Combination
+│   │   ├── 13.3.7 — Elitist Environmental Selection
+│   │   └── 13.3.8 — Implementing and Visualizing NSGA-II
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 13.4 section:
+```
+13. Multi-Objective Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Advanced Multi-Objective Evolutionary Algorithms
+│   │   ├── 13.4.1 — Strength Pareto Evolutionary Algorithm 2
+│   │   ├── 13.4.2 — Fitness Strength and Density Estimation
+│   │   ├── 13.4.3 — Multi-Objective Evolutionary Algorithm Based on Decomposition
+│   │   ├── 13.4.4 — Reference Weight Vectors and Neighborhoods
+│   │   ├── 13.4.5 — Indicator-Based Evolutionary Selection
+│   │   ├── 13.4.6 — Hypervolume Contribution and SMS-EMOA
+│   │   └── 13.4.7 — Comparing Dominance, Decomposition and Indicator-Based Methods
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 13.5 section:
+```
+13. Multi-Objective Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Many-Objective Optimization and Decision Support
+│       ├── 13.5.1 — Dominance Resistance in High-Dimensional Objective Spaces
+│       ├── 13.5.2 — Reference Directions
+│       ├── 13.5.3 — NSGA-III Objective Normalization
+│       ├── 13.5.4 — Reference Direction Association and Niching
+│       ├── 13.5.5 — Reference-Vector-Guided Evolution
+│       ├── 13.5.6 — Preference-Based Multi-Objective Optimization
+│       ├── 13.5.7 — Knee-Point and Compromise Solution Selection
+│       └── 13.5.8 — Communicating Pareto Trade-Offs to Decision-Makers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Evolutionary Computing
+
+create lesson 14.1 section:
+```
+14. Diversity Preservation and Quality-Diversity Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Measuring Evolutionary Population Diversity
+│   │   ├── 14.1.1 — Genotypic and Phenotypic Diversity
+│   │   ├── 14.1.2 — Hamming Distance between Binary Chromosomes
+│   │   ├── 14.1.3 — Euclidean Distance between Continuous Solutions
+│   │   ├── 14.1.4 — Permutation Distance Measures
+│   │   ├── 14.1.5 — Allele Frequency and Population Entropy
+│   │   ├── 14.1.6 — Pairwise Distance and Population Dispersion
+│   │   └── 14.1.7 — Detecting Diversity Collapse during Evolution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 14.2 section:
+```
+14. Diversity Preservation and Quality-Diversity Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Niching and Multimodal Optimization
+│   │   ├── 14.2.1 — Discovering Multiple Optima
+│   │   ├── 14.2.2 — Fitness Sharing
+│   │   ├── 14.2.3 — Sharing Radius and Niche Counts
+│   │   ├── 14.2.4 — Deterministic Crowding
+│   │   ├── 14.2.5 — Restricted Tournament Replacement
+│   │   ├── 14.2.6 — Clearing and Speciation Methods
+│   │   └── 14.2.7 — Maintaining Multiple Distinct High-Quality Solutions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 14.3 section:
+```
+14. Diversity Preservation and Quality-Diversity Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Novelty Search and Behavioral Exploration
+│   │   ├── 14.3.1 — Limitations of Objective-Driven Search
+│   │   ├── 14.3.2 — Behavior Descriptors
+│   │   ├── 14.3.3 — Behavioral Distance Functions
+│   │   ├── 14.3.4 — Nearest-Neighbor Novelty Scores
+│   │   ├── 14.3.5 — Novelty Archives
+│   │   ├── 14.3.6 — Novelty-Based Selection
+│   │   └── 14.3.7 — Combining Novelty and Objective Fitness
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 14.4 section:
+```
+14. Diversity Preservation and Quality-Diversity Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Quality-Diversity Optimization
+│       ├── 14.4.1 — Searching for Diverse High-Quality Solutions
+│       ├── 14.4.2 — Behavior and Feature Spaces
+│       ├── 14.4.3 — MAP-Elites Archive Structure
+│       ├── 14.4.4 — Behavior Descriptor Discretization
+│       ├── 14.4.5 — Cell-Based Elite Replacement
+│       ├── 14.4.6 — CVT-MAP-Elites and Higher-Dimensional Descriptor Spaces
+│       ├── 14.4.7 — Archive Coverage, Quality and QD-Score
+│       └── 14.4.8 — Building and Evaluating a Quality-Diversity Search System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 15.1 section:
+```
+15. Coevolution and Dynamic Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Cooperative Coevolution
+    │   ├── 15.1.1 — Decomposing Problems into Interacting Components
+    │   ├── 15.1.2 — Independent Component Populations
+    │   ├── 15.1.3 — Context Vectors and Collaborator Selection
+    │   ├── 15.1.4 — Evaluating Combined Candidate Solutions
+    │   ├── 15.1.5 — Component-Level Credit Assignment
+    │   ├── 15.1.6 — Variable Grouping and Differential Grouping
+    │   └── 15.1.7 — Cooperative Coevolution for Large-Scale Optimization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 15.2 section:
+```
+15. Coevolution and Dynamic Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Competitive Coevolution
+    │   ├── 15.2.1 — Interdependent Competitive Fitness
+    │   ├── 15.2.2 — Evaluating Individuals against Opponents
+    │   ├── 15.2.3 — Competitive Arms Races
+    │   ├── 15.2.4 — Red Queen Dynamics
+    │   ├── 15.2.5 — Historical Opponent Archives
+    │   ├── 15.2.6 — Cycling, Disengagement and Relativistic Fitness
+    │   └── 15.2.7 — Evaluating Progress against Independent Benchmarks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 15.3 section:
+```
+15. Coevolution and Dynamic Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Dynamic and Time-Varying Optimization
+    │   ├── 15.3.1 — Changing Objective Functions and Constraints
+    │   ├── 15.3.2 — Detecting Environmental Changes
+    │   ├── 15.3.3 — Tracking Moving Optima
+    │   ├── 15.3.4 — Random Immigrant Strategies
+    │   ├── 15.3.5 — Memory-Based Evolutionary Search
+    │   ├── 15.3.6 — Triggered Restarts and Diversity Recovery
+    │   └── 15.3.7 — Measuring Adaptation Speed and Offline Performance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 15.4 section:
+```
+15. Coevolution and Dynamic Evolutionary Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Noisy, Uncertain and Robust Evolutionary Optimization
+        ├── 15.4.1 — Noisy Objective Function Evaluations
+        ├── 15.4.2 — Uncertain Decision Variables and Environmental Parameters
+        ├── 15.4.3 — Repeated Fitness Sampling and Confidence Estimates
+        ├── 15.4.4 — Adaptive Resampling and Evaluation Budget Allocation
+        ├── 15.4.5 — Expected-Fitness Optimization
+        ├── 15.4.6 — Worst-Case and Risk-Sensitive Objectives
+        ├── 15.4.7 — Robust Solution Neighborhoods and Perturbation Testing
+        └── 15.4.8 — Distinguishing Robust Solutions from Noise-Induced Winners
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 16.1 section:
+```
+16. Estimation of Distribution Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Probabilistic Population-Based Search
+│   │   ├── 16.1.1 — Limitations of Traditional Crossover and Mutation
+│   │   ├── 16.1.2 — Selected Individuals as Statistical Samples
+│   │   ├── 16.1.3 — Probability Models over Candidate Solutions
+│   │   ├── 16.1.4 — Learning Distributions from High-Fitness Individuals
+│   │   ├── 16.1.5 — Sampling New Candidate Solutions
+│   │   ├── 16.1.6 — Distribution Update and Population Replacement
+│   │   └── 16.1.7 — Estimation of Distribution Algorithm Workflow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 16.2 section:
+```
+16. Estimation of Distribution Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Univariate Estimation of Distribution Algorithms
+│   │   ├── 16.2.1 — Independent Probability Models for Decision Variables
+│   │   ├── 16.2.2 — Bernoulli Parameter Estimation
+│   │   ├── 16.2.3 — Population-Based Incremental Learning
+│   │   ├── 16.2.4 — Univariate Marginal Distribution Algorithm
+│   │   ├── 16.2.5 — Compact Genetic Algorithm
+│   │   ├── 16.2.6 — Probability Smoothing and Update Rates
+│   │   └── 16.2.7 — Implementing Binary Probabilistic Search
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Evolutionary Computing
+
+create lesson 16.3 section:
+```
+16. Estimation of Distribution Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Multivariate Models and Linkage Learning
+│   │   ├── 16.3.1 — Dependencies between Decision Variables
+│   │   ├── 16.3.2 — Mutual Information and Dependency Estimation
+│   │   ├── 16.3.3 — Bivariate Dependency Models
+│   │   ├── 16.3.4 — Tree-Structured Probability Models
+│   │   ├── 16.3.5 — Bayesian Network Representation and Factorization
+│   │   ├── 16.3.6 — Bayesian Optimization Algorithm
+│   │   ├── 16.3.7 — Linkage Trees and Gene-Pool Optimal Mixing
+│   │   └── 16.3.8 — Learning and Exploiting Interacting Variable Groups
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 16.4 section:
+```
+16. Estimation of Distribution Algorithms
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Continuous Distribution Models and Adaptive Sampling
+│       ├── 16.4.1 — Gaussian Mean and Variance Estimation
+│       ├── 16.4.2 — Multivariate Gaussian Distribution Fitting
+│       ├── 16.4.3 — Covariance-Based Dependency Modeling
+│       ├── 16.4.4 — Mixture Distribution Models for Multimodal Search
+│       ├── 16.4.5 — Cross-Entropy Method
+│       ├── 16.4.6 — Distribution Collapse and Regularization
+│       └── 16.4.7 — Comparing Distribution Learning and Evolution Strategy Approaches
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 17.1 section:
+```
+17. Memetic, Hybrid and Surrogate-Assisted Evolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Memetic Algorithms and Evolutionary Local Search
+│   │   ├── 17.1.1 — Combining Population Search with Individual Improvement
+│   │   ├── 17.1.2 — Local Neighborhood Structures
+│   │   ├── 17.1.3 — First-Improvement and Best-Improvement Local Search
+│   │   ├── 17.1.4 — Lamarckian and Baldwinian Learning
+│   │   ├── 17.1.5 — Selecting Individuals for Local Refinement
+│   │   ├── 17.1.6 — Local Search Frequency and Computational Budget
+│   │   └── 17.1.7 — Implementing and Evaluating a Memetic Algorithm
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 17.2 section:
+```
+17. Memetic, Hybrid and Surrogate-Assisted Evolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Hybrid Metaheuristic Optimization
+│   │   ├── 17.2.1 — Complementary Global and Local Search Mechanisms
+│   │   ├── 17.2.2 — Evolutionary Search with Gradient-Based Refinement
+│   │   ├── 17.2.3 — Simulated Annealing and Probabilistic Acceptance
+│   │   ├── 17.2.4 — Tabu Search and Search Memory
+│   │   ├── 17.2.5 — Particle Swarm Optimization Position and Velocity Updates
+│   │   ├── 17.2.6 — Hybrid Evolutionary and Swarm Search Architectures
+│   │   └── 17.2.7 — Validating Hybrid Algorithms against Individual Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 17.3 section:
+```
+17. Memetic, Hybrid and Surrogate-Assisted Evolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Surrogate Models for Expensive Fitness Evaluation
+│   │   ├── 17.3.1 — Computationally Expensive Objective Functions
+│   │   ├── 17.3.2 — Training Approximate Fitness Predictors
+│   │   ├── 17.3.3 — Polynomial Response Surface Models
+│   │   ├── 17.3.4 — Radial Basis Function Surrogates
+│   │   ├── 17.3.5 — Gaussian Process Mean and Uncertainty Predictions
+│   │   ├── 17.3.6 — Neural Network Fitness Surrogates
+│   │   ├── 17.3.7 — Surrogate Validation and Prediction Error
+│   │   └── 17.3.8 — Balancing True Fitness Evaluations and Approximate Predictions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 17.4 section:
+```
+17. Memetic, Hybrid and Surrogate-Assisted Evolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Advanced Surrogate-Assisted Evolutionary Algorithms
+│       ├── 17.4.1 — Initial Design of Experiments
+│       ├── 17.4.2 — Infill Sampling and Candidate Evaluation
+│       ├── 17.4.3 — Expected Improvement and Uncertainty-Guided Sampling
+│       ├── 17.4.4 — Trust Regions and Local Surrogate Models
+│       ├── 17.4.5 — Multi-Fidelity Fitness Evaluations
+│       ├── 17.4.6 — Model Management and Surrogate Retraining
+│       ├── 17.4.7 — Surrogate-Assisted Multi-Objective Optimization
+│       └── 17.4.8 — Preventing Optimization of Surrogate Prediction Errors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 18.1 section:
+```
+18. Evolutionary Machine Learning and Neuroevolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Evolutionary Optimization in Machine Learning
+    │   ├── 18.1.1 — Data, Features, Targets and Predictive Models
+    │   ├── 18.1.2 — Training, Validation and Test Datasets
+    │   ├── 18.1.3 — Evolutionary Feature Selection
+    │   ├── 18.1.4 — Evolving Feature Transformations
+    │   ├── 18.1.5 — Hyperparameter Optimization
+    │   ├── 18.1.6 — Evolutionary Model and Pipeline Selection
+    │   ├── 18.1.7 — Multi-Objective Accuracy and Model Complexity Optimization
+    │   └── 18.1.8 — Preventing Validation Overfitting and Test Data Leakage
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 18.2 section:
+```
+18. Evolutionary Machine Learning and Neuroevolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Neural Network Foundations for Neuroevolution
+    │   ├── 18.2.1 — Artificial Neurons and Weighted Inputs
+    │   ├── 18.2.2 — Neural Network Weights and Biases
+    │   ├── 18.2.3 — Activation Functions
+    │   ├── 18.2.4 — Input, Hidden and Output Layers
+    │   ├── 18.2.5 — Forward Propagation and Prediction
+    │   ├── 18.2.6 — Loss Functions and Gradient-Based Training
+    │   ├── 18.2.7 — Encoding Neural Parameters as Evolutionary Individuals
+    │   └── 18.2.8 — Fitness-Based versus Gradient-Based Neural Learning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 18.3 section:
+```
+18. Evolutionary Machine Learning and Neuroevolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Neuroevolution of Weights and Network Topologies
+    │   ├── 18.3.1 — Evolving Fixed-Topology Neural Network Weights
+    │   ├── 18.3.2 — Direct and Indirect Neural Network Encodings
+    │   ├── 18.3.3 — NeuroEvolution of Augmenting Topologies
+    │   ├── 18.3.4 — Node and Connection Genes
+    │   ├── 18.3.5 — Historical Innovation Numbers
+    │   ├── 18.3.6 — Structural Mutation and Topology Crossover
+    │   ├── 18.3.7 — Speciation and Compatibility Distance
+    │   ├── 18.3.8 — Incremental Network Complexification
+    │   └── 18.3.9 — Indirect Connectivity Encoding with HyperNEAT
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 18.4 section:
+```
+18. Evolutionary Machine Learning and Neuroevolution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Evolutionary Neural Architecture Search and Policy Learning
+        ├── 18.4.1 — Neural Architecture Search Spaces
+        ├── 18.4.2 — Encoding Layers, Operations and Connections
+        ├── 18.4.3 — Regularized Evolution and Age-Based Selection
+        ├── 18.4.4 — Weight Inheritance and Low-Fidelity Architecture Evaluation
+        ├── 18.4.5 — Agents, Environments, Actions and Rewards
+        ├── 18.4.6 — Evolving Neural Network Policies from Episodic Returns
+        ├── 18.4.7 — Population-Based Training and Hyperparameter Adaptation
+        ├── 18.4.8 — Comparing Evolutionary Policy Search and Reinforcement Learning
+        └── 18.4.9 — Evaluating Evolved Networks for Accuracy, Efficiency and Robustness
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Evolutionary Computing
+
+create lesson 19.1 section:
+```
+19. Evolutionary Algorithm Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Building a Modular Evolutionary Computing Framework
+│   │   ├── 19.1.1 — Problem Definition and Objective Function Interfaces
+│   │   ├── 19.1.2 — Candidate Solution and Population Data Structures
+│   │   ├── 19.1.3 — Encoding and Decoding Components
+│   │   ├── 19.1.4 — Pluggable Selection, Crossover and Mutation Operators
+│   │   ├── 19.1.5 — Fitness Evaluation and Survivor Selection Components
+│   │   ├── 19.1.6 — Termination Criteria and Evolutionary State Management
+│   │   ├── 19.1.7 — Recording Population History and Optimization Statistics
+│   │   └── 19.1.8 — Unit Testing Operators and Algorithm Invariants
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 19.2 section:
+```
+19. Evolutionary Algorithm Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Evolutionary Computing Libraries and Frameworks
+│   │   ├── 19.2.1 — Evolutionary Algorithm Construction with DEAP
+│   │   ├── 19.2.2 — Population and Operator Configuration with DEAP
+│   │   ├── 19.2.3 — Single and Multi-Objective Optimization with pymoo
+│   │   ├── 19.2.4 — Differential Evolution with SciPy
+│   │   ├── 19.2.5 — CMA-ES Implementation with pycma
+│   │   ├── 19.2.6 — Black-Box Optimization with Nevergrad
+│   │   ├── 19.2.7 — Neuroevolution with NEAT-Python
+│   │   └── 19.2.8 — Selecting Frameworks according to Problem Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 19.3 section:
+```
+19. Evolutionary Algorithm Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Parallel and Distributed Evolutionary Algorithms
+│   │   ├── 19.3.1 — Independent Candidate Fitness Evaluations
+│   │   ├── 19.3.2 — Master-Worker Evolutionary Architecture
+│   │   ├── 19.3.3 — Vectorized Population Evaluation
+│   │   ├── 19.3.4 — Multiprocessing and Distributed Evaluation Workers
+│   │   ├── 19.3.5 — Island Model Evolutionary Algorithms
+│   │   ├── 19.3.6 — Migration Topology, Frequency and Migrant Selection
+│   │   ├── 19.3.7 — Cellular Evolutionary Algorithms
+│   │   ├── 19.3.8 — Synchronous and Asynchronous Evolution
+│   │   └── 19.3.9 — GPU-Accelerated and Distributed Population Search
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 19.4 section:
+```
+19. Evolutionary Algorithm Software and Scalable Execution
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Computational Performance and Resource Optimization
+│       ├── 19.4.1 — Time and Space Complexity of Evolutionary Operators
+│       ├── 19.4.2 — Objective Evaluation as a Computational Bottleneck
+│       ├── 19.4.3 — Duplicate Candidate Detection
+│       ├── 19.4.4 — Fitness Caching and Cache Validity
+│       ├── 19.4.5 — Incremental Fitness Evaluation
+│       ├── 19.4.6 — Population Memory Management
+│       ├── 19.4.7 — Worker Load Balancing and Communication Overhead
+│       └── 19.4.8 — Measuring Parallel Speedup and Optimization Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 20.1 section:
+```
+20. Benchmarking, Experimentation and Algorithm Evaluation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Evolutionary Optimization Benchmark Problems
+│   │   ├── 20.1.1 — OneMax and Binary Optimization Benchmarks
+│   │   ├── 20.1.2 — Sphere and Rosenbrock Functions
+│   │   ├── 20.1.3 — Rastrigin, Ackley and Griewank Functions
+│   │   ├── 20.1.4 — Shifted, Rotated and Ill-Conditioned Functions
+│   │   ├── 20.1.5 — Traveling Salesman and Knapsack Benchmarks
+│   │   ├── 20.1.6 — ZDT and DTLZ Multi-Objective Test Problems
+│   │   ├── 20.1.7 — WFG, CEC and BBOB Benchmark Suites
+│   │   └── 20.1.8 — Matching Benchmark Characteristics to Algorithm Capabilities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 20.2 section:
+```
+20. Benchmarking, Experimentation and Algorithm Evaluation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Evolutionary Algorithm Performance Metrics
+│   │   ├── 20.2.1 — Best, Mean and Median Objective Values
+│   │   ├── 20.2.2 — Objective Error and Optimality Gap
+│   │   ├── 20.2.3 — Number of Fitness Evaluations
+│   │   ├── 20.2.4 — Time-to-Target and Expected Running Time
+│   │   ├── 20.2.5 — Success Rate and Solution Feasibility Rate
+│   │   ├── 20.2.6 — Hypervolume and Reference Point Selection
+│   │   ├── 20.2.7 — Generational Distance and Inverted Generational Distance
+│   │   ├── 20.2.8 — Spread and Epsilon Indicators
+│   │   └── 20.2.9 — Choosing Metrics for Convergence, Diversity and Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 20.3 section:
+```
+20. Benchmarking, Experimentation and Algorithm Evaluation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Reliable Experimental Design and Statistical Comparison
+│   │   ├── 20.3.1 — Independent Runs with Controlled Random Seeds
+│   │   ├── 20.3.2 — Equal Evaluation and Computational Budgets
+│   │   ├── 20.3.3 — Separating Algorithm Tuning from Final Evaluation
+│   │   ├── 20.3.4 — Confidence Intervals and Bootstrap Resampling
+│   │   ├── 20.3.5 — Paired Comparisons and Wilcoxon Signed-Rank Test
+│   │   ├── 20.3.6 — Friedman Test and Multiple Algorithm Comparisons
+│   │   ├── 20.3.7 — Multiple-Comparison Corrections
+│   │   ├── 20.3.8 — Effect Sizes and Practical Significance
+│   │   └── 20.3.9 — Reporting Reproducible Optimization Results
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 20.4 section:
+```
+20. Benchmarking, Experimentation and Algorithm Evaluation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — Algorithm Configuration and Selection
+│       ├── 20.4.1 — Identifying Problem Characteristics
+│       ├── 20.4.2 — Exploratory Landscape Analysis
+│       ├── 20.4.3 — No Free Lunch Theorems and Their Assumptions
+│       ├── 20.4.4 — Grid, Random and Automated Parameter Configuration
+│       ├── 20.4.5 — Racing-Based Configuration and Early Elimination
+│       ├── 20.4.6 — Algorithm Portfolios and Hyper-Heuristics
+│       ├── 20.4.7 — Operator Ablation and Sensitivity Analysis
+│       └── 20.4.8 — Selecting Algorithms based on Empirical Evidence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 21.1 section:
+```
+21. Applied Evolutionary Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Combinatorial Optimization Applications
+│   │   ├── 21.1.1 — Formulating the Knapsack Problem
+│   │   ├── 21.1.2 — Binary Candidate Encoding and Capacity Constraints
+│   │   ├── 21.1.3 — Traveling Salesman Problem Representation
+│   │   ├── 21.1.4 — Vehicle Routing with Capacity and Time Constraints
+│   │   ├── 21.1.5 — Job-Shop Scheduling and Resource Allocation
+│   │   ├── 21.1.6 — Graph Coloring and Assignment Problems
+│   │   ├── 21.1.7 — Problem-Specific Decoders and Local Search
+│   │   └── 21.1.8 — Comparing Evolutionary Search with Exact and Heuristic Baselines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 21.2 section:
+```
+21. Applied Evolutionary Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Engineering Design and Continuous Optimization
+│   │   ├── 21.2.1 — Engineering Decision Variables and Design Constraints
+│   │   ├── 21.2.2 — Mechanical Design Parameter Optimization
+│   │   ├── 21.2.3 — Structural Weight and Strength Trade-Offs
+│   │   ├── 21.2.4 — Control System Parameter Tuning
+│   │   ├── 21.2.5 — Simulation-Based Design Evaluation
+│   │   ├── 21.2.6 — Surrogate-Assisted Engineering Optimization
+│   │   ├── 21.2.7 — Robust Design under Manufacturing Tolerances
+│   │   └── 21.2.8 — Validating Evolved Designs against Physical Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Evolutionary Computing
+
+create lesson 21.3 section:
+```
+21. Applied Evolutionary Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Evolutionary Robotics and Artificial Life
+│   │   ├── 21.3.1 — Robot Body, Sensor and Actuator Representations
+│   │   ├── 21.3.2 — Encoding Robot Control Policies
+│   │   ├── 21.3.3 — Simulation-Based Behavioral Fitness
+│   │   ├── 21.3.4 — Evolving Locomotion and Navigation Behaviors
+│   │   ├── 21.3.5 — Joint Evolution of Morphology and Control
+│   │   ├── 21.3.6 — Artificial Ecosystems and Digital Organisms
+│   │   ├── 21.3.7 — Open-Ended Evolution and Its Limitations
+│   │   ├── 21.3.8 — Simulation-to-Real Transfer
+│   │   └── 21.3.9 — Safety Constraints and Controlled Physical Validation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 21.4 section:
+```
+21. Applied Evolutionary Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Data Science, Scientific Discovery and Business Applications
+│       ├── 21.4.1 — Evolutionary Feature Selection for Predictive Models
+│       ├── 21.4.2 — Symbolic Regression for Interpretable Scientific Models
+│       ├── 21.4.3 — Parameter Estimation in Scientific Simulations
+│       ├── 21.4.4 — Evolutionary Data Clustering
+│       ├── 21.4.5 — Multi-Objective Supply Chain Optimization
+│       ├── 21.4.6 — Resource Scheduling and Energy Management
+│       ├── 21.4.7 — Automated Design Space Exploration
+│       └── 21.4.8 — Evaluating Practical Value, Constraints and Solution Reliability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 22.1 section:
+```
+22. Production Evolutionary Systems and End-to-End Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Production Evolutionary Optimization Architecture
+    │   ├── 22.1.1 — Defining Optimization Requirements and Acceptance Criteria
+    │   ├── 22.1.2 — Problem Configuration and Objective Versioning
+    │   ├── 22.1.3 — Optimization Job Submission and Scheduling
+    │   ├── 22.1.4 — Distributed Candidate Evaluation Pipelines
+    │   ├── 22.1.5 — Simulation Isolation, Timeouts and Evaluation Failure Handling
+    │   ├── 22.1.6 — Population Checkpointing and Random State Preservation
+    │   ├── 22.1.7 — Optimization Result Storage and Pareto Archive Management
+    │   ├── 22.1.8 — Monitoring Fitness, Feasibility, Diversity and Resource Budgets
+    │   ├── 22.1.9 — Independent Solution Verification and Human Approval
+    │   └── 22.1.10 — Reproducibility, Operational Safety and Controlled Rollback
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 22.2 section:
+```
+22. Production Evolutionary Systems and End-to-End Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — End-to-End Evolutionary Computing Projects
+    │   ├── 22.2.1 — Build a Binary Genetic Algorithm for Knapsack Optimization
+    │   ├── 22.2.2 — Build a Permutation Genetic Algorithm for Route Optimization
+    │   ├── 22.2.3 — Implement and Compare Evolution Strategies and CMA-ES
+    │   ├── 22.2.4 — Build an Adaptive Differential Evolution Optimizer
+    │   ├── 22.2.5 — Build a Genetic Programming Symbolic Regression System
+    │   ├── 22.2.6 — Implement NSGA-II for Constrained Multi-Objective Optimization
+    │   ├── 22.2.7 — Build a MAP-Elites Quality-Diversity System
+    │   ├── 22.2.8 — Build a Surrogate-Assisted Engineering Optimizer
+    │   ├── 22.2.9 — Evolve a Neural Network Controller using NEAT
+    │   └── 22.2.10 — Benchmark Multiple Evolutionary Algorithms on Common Problems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Evolutionary Computing
+
+create lesson 22.3 section:
+```
+22. Production Evolutionary Systems and End-to-End Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Production-Ready Evolutionary Computing Capstone
+        ├── 22.3.1 — Define a Complex Real-World Optimization Problem
+        ├── 22.3.2 — Identify Decision Variables, Objectives and Constraints
+        ├── 22.3.3 — Establish Exact, Random and Heuristic Baselines
+        ├── 22.3.4 — Design Appropriate Candidate Representations
+        ├── 22.3.5 — Select and Configure Evolutionary Algorithms
+        ├── 22.3.6 — Implement Reliable Fitness Evaluation and Constraint Handling
+        ├── 22.3.7 — Execute Controlled Comparative Optimization Experiments
+        ├── 22.3.8 — Analyze Convergence, Diversity and Objective Trade-Offs
+        ├── 22.3.9 — Validate Robustness and Independent Solution Feasibility
+        ├── 22.3.10 — Deploy a Reproducible Evolutionary Optimization Service
+        └── 22.3.11 — Document Results, Assumptions and Operational Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
