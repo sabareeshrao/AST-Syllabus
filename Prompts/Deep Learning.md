@@ -3655,3 +3655,859 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 ===
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 31.1 section:
+```
+31. Deep Learning Computational Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.1 — Hardware for Neural Network Computation
+│   │   ├── 31.1.1 — CPU and GPU Execution Architectures
+│   │   ├── 31.1.2 — Sequential and Parallel Computation
+│   │   ├── 31.1.3 — Matrix Multiplication Acceleration
+│   │   ├── 31.1.4 — GPU Compute Units and Tensor Cores
+│   │   ├── 31.1.5 — TPUs and Specialized AI Accelerators
+│   │   ├── 31.1.6 — Compute Throughput and FLOPS
+│   │   └── 31.1.7 — Selecting Hardware for Deep Learning Workloads
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 31.2 section:
+```
+31. Deep Learning Computational Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.2 — Device Memory and Data Movement
+│   │   ├── 31.2.1 — Host Memory and Device Memory
+│   │   ├── 31.2.2 — GPU Memory Hierarchy
+│   │   ├── 31.2.3 — Global, Shared and Register Memory
+│   │   ├── 31.2.4 — Memory Bandwidth and Latency
+│   │   ├── 31.2.5 — Host-to-Device and Device-to-Host Transfers
+│   │   ├── 31.2.6 — Pinned Memory and Asynchronous Transfers
+│   │   └── 31.2.7 — Compute-Bound and Memory-Bound Operations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 31.3 section:
+```
+31. Deep Learning Computational Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.3 — Numerical Precision and Mixed-Precision Training
+│   │   ├── 31.3.1 — Floating-Point Number Representation
+│   │   ├── 31.3.2 — FP32 and FP16 Formats
+│   │   ├── 31.3.3 — BF16, TF32 and FP8 Computation
+│   │   ├── 31.3.4 — Dynamic Range and Numerical Precision
+│   │   ├── 31.3.5 — Floating-Point Overflow and Underflow
+│   │   ├── 31.3.6 — Automatic Mixed Precision
+│   │   ├── 31.3.7 — Static and Dynamic Loss Scaling
+│   │   └── 31.3.8 — Higher-Precision Accumulation and Stability Validation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 31.4 section:
+```
+31. Deep Learning Computational Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.4 — Training Memory Optimization
+│   │   ├── 31.4.1 — Parameter Memory Calculation
+│   │   ├── 31.4.2 — Gradient Memory Calculation
+│   │   ├── 31.4.3 — Optimizer State Memory Calculation
+│   │   ├── 31.4.4 — Intermediate Activation Memory
+│   │   ├── 31.4.5 — Activation Checkpointing and Recomputation
+│   │   ├── 31.4.6 — CPU and Storage Offloading
+│   │   ├── 31.4.7 — Memory Fragmentation and Allocator Behavior
+│   │   └── 31.4.8 — Estimating and Diagnosing Peak Training Memory
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 31.5 section:
+```
+31. Deep Learning Computational Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.5 — Deep Learning Profiling and Computational Optimization
+│       ├── 31.5.1 — Measuring Step Time and Training Throughput
+│       ├── 31.5.2 — CPU and GPU Utilization
+│       ├── 31.5.3 — Data Loading and Prefetching Bottlenecks
+│       ├── 31.5.4 — Kernel Launch Overhead
+│       ├── 31.5.5 — Operator and Kernel Fusion
+│       ├── 31.5.6 — Graph Compilation and Execution Optimization
+│       └── 31.5.7 — Profiling and Validating Performance Improvements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 32.1 section:
+```
+32. Distributed Deep Learning and Large-Scale Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.1 — Distributed Training Foundations
+│   │   ├── 32.1.1 — Single-Device Training Limitations
+│   │   ├── 32.1.2 — Multi-GPU and Multi-Node Architectures
+│   │   ├── 32.1.3 — Processes, Workers and Ranks
+│   │   ├── 32.1.4 — Communication Backends
+│   │   ├── 32.1.5 — Collective Communication Operations
+│   │   ├── 32.1.6 — All-Reduce, All-Gather and Reduce-Scatter
+│   │   └── 32.1.7 — Communication Bandwidth and Synchronization Costs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 32.2 section:
+```
+32. Distributed Deep Learning and Large-Scale Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.2 — Data Parallel Training
+│   │   ├── 32.2.1 — Replicating Model Parameters
+│   │   ├── 32.2.2 — Partitioning Training Mini-Batches
+│   │   ├── 32.2.3 — Local Forward and Backward Computation
+│   │   ├── 32.2.4 — Gradient Synchronization
+│   │   ├── 32.2.5 — Global Batch Size and Gradient Averaging
+│   │   ├── 32.2.6 — Distributed Data Parallel Implementation
+│   │   └── 32.2.7 — Synchronous and Asynchronous Data Parallelism
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 32.3 section:
+```
+32. Distributed Deep Learning and Large-Scale Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.3 — Model and Tensor Parallelism
+│   │   ├── 32.3.1 — Models Exceeding Individual Device Memory
+│   │   ├── 32.3.2 — Partitioning Neural Network Layers
+│   │   ├── 32.3.3 — Row-Wise and Column-Wise Tensor Partitioning
+│   │   ├── 32.3.4 — Distributed Matrix Multiplication
+│   │   ├── 32.3.5 — Attention and Feedforward Tensor Parallelism
+│   │   ├── 32.3.6 — Sequence and Context Parallelism
+│   │   └── 32.3.7 — Expert Parallelism in Mixture-of-Experts Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 32.4 section:
+```
+32. Distributed Deep Learning and Large-Scale Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.4 — Pipeline Parallelism and Parameter Sharding
+│   │   ├── 32.4.1 — Pipeline Stage Partitioning
+│   │   ├── 32.4.2 — Micro-Batch Scheduling
+│   │   ├── 32.4.3 — Pipeline Bubbles and Device Idle Time
+│   │   ├── 32.4.4 — Forward-Backward Pipeline Schedules
+│   │   ├── 32.4.5 — ZeRO Optimizer State Partitioning
+│   │   ├── 32.4.6 — Gradient and Parameter Sharding
+│   │   ├── 32.4.7 — Fully Sharded Data Parallel Training
+│   │   └── 32.4.8 — Combining Multiple Parallelism Dimensions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 32.5 section:
+```
+32. Distributed Deep Learning and Large-Scale Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.5 — Large-Scale Training Reliability and Scaling
+│       ├── 32.5.1 — Strong and Weak Scaling
+│       ├── 32.5.2 — Scaling Efficiency and Communication Overlap
+│       ├── 32.5.3 — Model, Data and Compute Scaling Relationships
+│       ├── 32.5.4 — Compute Budget Allocation
+│       ├── 32.5.5 — Distributed Checkpointing
+│       ├── 32.5.6 — Worker Failures and Fault Recovery
+│       ├── 32.5.7 — Training Divergence at Scale
+│       └── 32.5.8 — Measuring Distributed Training Cost and Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 33.1 section:
+```
+33. Neural Network Compression and Efficient Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 33.1 — Model Efficiency and Resource Measurement
+│   │   ├── 33.1.1 — Model Parameter Count
+│   │   ├── 33.1.2 — Multiply-Accumulate Operations
+│   │   ├── 33.1.3 — Model Storage Size
+│   │   ├── 33.1.4 — Runtime Activation Memory
+│   │   ├── 33.1.5 — Latency, Throughput and Energy Consumption
+│   │   └── 33.1.6 — Accuracy-Efficiency Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 33.2 section:
+```
+33. Neural Network Compression and Efficient Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 33.2 — Neural Network Pruning and Sparsity
+│   │   ├── 33.2.1 — Redundant Neural Network Parameters
+│   │   ├── 33.2.2 — Magnitude-Based Pruning
+│   │   ├── 33.2.3 — Unstructured Sparsity
+│   │   ├── 33.2.4 — Structured Channel and Layer Pruning
+│   │   ├── 33.2.5 — One-Shot and Iterative Pruning
+│   │   ├── 33.2.6 — Fine-Tuning Pruned Networks
+│   │   └── 33.2.7 — Hardware Support and Realized Sparse Speedups
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 33.3 section:
+```
+33. Neural Network Compression and Efficient Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 33.3 — Neural Network Quantization
+│   │   ├── 33.3.1 — Floating-Point versus Integer Representation
+│   │   ├── 33.3.2 — Quantization Range and Resolution
+│   │   ├── 33.3.3 — Scale and Zero-Point Calculation
+│   │   ├── 33.3.4 — Symmetric and Asymmetric Quantization
+│   │   ├── 33.3.5 — Per-Tensor, Per-Channel and Group-Wise Quantization
+│   │   ├── 33.3.6 — Static and Dynamic Post-Training Quantization
+│   │   ├── 33.3.7 — Quantization-Aware Training
+│   │   ├── 33.3.8 — Low-Bit Weight Quantization
+│   │   └── 33.3.9 — Calibration and Quantization Error Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 33.4 section:
+```
+33. Neural Network Compression and Efficient Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 33.4 — Knowledge Distillation
+│   │   ├── 33.4.1 — Teacher and Student Networks
+│   │   ├── 33.4.2 — Hard Targets and Soft Targets
+│   │   ├── 33.4.3 — Temperature-Scaled Teacher Probabilities
+│   │   ├── 33.4.4 — Distillation Loss and Temperature Scaling
+│   │   ├── 33.4.5 — Feature and Intermediate Layer Distillation
+│   │   ├── 33.4.6 — Self-Distillation and Online Distillation
+│   │   └── 33.4.7 — Training and Evaluating Compact Student Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 33.5 section:
+```
+33. Neural Network Compression and Efficient Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 33.5 — Efficient Architecture Design and Factorization
+│       ├── 33.5.1 — Low-Rank Weight Matrix Factorization
+│       ├── 33.5.2 — Singular Value Decomposition for Compression
+│       ├── 33.5.3 — Tensor Decomposition Methods
+│       ├── 33.5.4 — Parameter Sharing and Weight Tying
+│       ├── 33.5.5 — Neural Architecture Search
+│       ├── 33.5.6 — Hardware-Aware Architecture Search
+│       └── 33.5.7 — Combining Compression and Efficient Model Design
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 34.1 section:
+```
+34. Deep Learning Inference and Model Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 34.1 — Preparing Neural Networks for Inference
+│   │   ├── 34.1.1 — Training and Inference Execution Differences
+│   │   ├── 34.1.2 — Disabling Dropout and Gradient Tracking
+│   │   ├── 34.1.3 — Preserving Normalization Statistics
+│   │   ├── 34.1.4 — Freezing Model Parameters
+│   │   ├── 34.1.5 — Folding Batch Normalization into Linear Operations
+│   │   └── 34.1.6 — Validating Prediction Equivalence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 34.2 section:
+```
+34. Deep Learning Inference and Model Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 34.2 — Model Serialization and Graph Export
+│   │   ├── 34.2.1 — Model Weights and Architecture Configurations
+│   │   ├── 34.2.2 — Safe Model Artifact Serialization
+│   │   ├── 34.2.3 — Computational Graph Capture and Export
+│   │   ├── 34.2.4 — ONNX Model Representation
+│   │   ├── 34.2.5 — Static and Dynamic Input Shapes
+│   │   ├── 34.2.6 — Unsupported Operators and Export Compatibility
+│   │   └── 34.2.7 — Cross-Runtime Numerical Verification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 34.3 section:
+```
+34. Deep Learning Inference and Model Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 34.3 — Inference Runtimes and Execution Optimization
+│   │   ├── 34.3.1 — Native Framework Inference
+│   │   ├── 34.3.2 — ONNX Runtime
+│   │   ├── 34.3.3 — TensorRT Execution Optimization
+│   │   ├── 34.3.4 — OpenVINO and CPU Inference Optimization
+│   │   ├── 34.3.5 — Graph Rewriting and Constant Folding
+│   │   ├── 34.3.6 — Memory Reuse and Operator Scheduling
+│   │   └── 34.3.7 — Benchmarking Optimized Inference Runtimes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 34.4 section:
+```
+34. Deep Learning Inference and Model Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 34.4 — Model Serving Architecture
+│   │   ├── 34.4.1 — Online and Offline Inference
+│   │   ├── 34.4.2 — Synchronous and Asynchronous Predictions
+│   │   ├── 34.4.3 — Model Serving API Contracts
+│   │   ├── 34.4.4 — Static, Dynamic and Continuous Batching
+│   │   ├── 34.4.5 — Concurrent Requests and Resource Scheduling
+│   │   ├── 34.4.6 — Model Replicas and Autoscaling
+│   │   ├── 34.4.7 — Preprocessing and Postprocessing Pipelines
+│   │   └── 34.4.8 — Latency Percentiles and Serving Load Tests
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 34.5 section:
+```
+34. Deep Learning Inference and Model Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 34.5 — Edge and On-Device Deep Learning
+│       ├── 34.5.1 — Edge Device Resource Constraints
+│       ├── 34.5.2 — On-Device versus Cloud Inference
+│       ├── 34.5.3 — Mobile Inference Runtimes
+│       ├── 34.5.4 — Embedded Accelerators and TinyML
+│       ├── 34.5.5 — Quantized Model Deployment
+│       ├── 34.5.6 — Energy and Thermal Constraints
+│       └── 34.5.7 — Evaluating On-Device Accuracy, Latency and Reliability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 35.1 section:
+```
+35. Explainability, Robustness and Responsible Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 35.1 — Neural Network Interpretability Foundations
+│   │   ├── 35.1.1 — Black-Box Prediction and Interpretability
+│   │   ├── 35.1.2 — Intrinsic and Post-Hoc Explanations
+│   │   ├── 35.1.3 — Local and Global Explanations
+│   │   ├── 35.1.4 — Feature Importance and Attribution
+│   │   ├── 35.1.5 — Explanation Fidelity and Stability
+│   │   └── 35.1.6 — Limitations of Associational Explanations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 35.2 section:
+```
+35. Explainability, Robustness and Responsible Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 35.2 — Gradient-Based and Perturbation-Based Explanations
+│   │   ├── 35.2.1 — Input Gradient Saliency Maps
+│   │   ├── 35.2.2 — Gradient-Input Attribution
+│   │   ├── 35.2.3 — Integrated Gradients
+│   │   ├── 35.2.4 — SmoothGrad
+│   │   ├── 35.2.5 — Class Activation Mapping and Grad-CAM
+│   │   ├── 35.2.6 — Occlusion Sensitivity
+│   │   ├── 35.2.7 — LIME and SHAP-Based Feature Attribution
+│   │   └── 35.2.8 — Attribution Sanity Checks and Baseline Sensitivity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 35.3 section:
+```
+35. Explainability, Robustness and Responsible Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 35.3 — Internal Representation and Mechanistic Analysis
+│   │   ├── 35.3.1 — Inspecting Neuron and Layer Activations
+│   │   ├── 35.3.2 — Feature Visualization
+│   │   ├── 35.3.3 — Activation Maximization
+│   │   ├── 35.3.4 — Linear Probes and Concept Representations
+│   │   ├── 35.3.5 — Network Ablation and Causal Interventions
+│   │   ├── 35.3.6 — Sparse Autoencoders for Feature Discovery
+│   │   └── 35.3.7 — Limitations of Mechanistic Interpretability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 35.4 section:
+```
+35. Explainability, Robustness and Responsible Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 35.4 — Adversarial Robustness and Model Security
+│   │   ├── 35.4.1 — Natural Perturbations and Adversarial Examples
+│   │   ├── 35.4.2 — Perturbation Budgets and Threat Models
+│   │   ├── 35.4.3 — Gradient-Based Adversarial Robustness Testing
+│   │   ├── 35.4.4 — Adversarial Training
+│   │   ├── 35.4.5 — Certified Robustness and Randomized Smoothing
+│   │   ├── 35.4.6 — Training Data Poisoning and Backdoor Risks
+│   │   └── 35.4.7 — Defensive Testing and Robustness Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 35.5 section:
+```
+35. Explainability, Robustness and Responsible Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 35.5 — Fairness, Privacy and Trustworthy Predictions
+│       ├── 35.5.1 — Dataset Representation and Sampling Bias
+│       ├── 35.5.2 — Subgroup Performance Evaluation
+│       ├── 35.5.3 — Fairness Metrics and Their Trade-Offs
+│       ├── 35.5.4 — Confidence Calibration and Selective Prediction
+│       ├── 35.5.5 — Membership Inference and Memorization Risks
+│       ├── 35.5.6 — Differential Privacy and DP-SGD
+│       ├── 35.5.7 — Federated Learning and Privacy Limitations
+│       └── 35.5.8 — Model Documentation and Responsible Release Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 36.1 section:
+```
+36. Deep Learning Experimentation and Production Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 36.1 — Deep Learning Project and Experiment Architecture
+│   │   ├── 36.1.1 — Defining the Prediction Problem
+│   │   ├── 36.1.2 — Translating Requirements into Learning Objectives
+│   │   ├── 36.1.3 — Establishing Simple Baseline Models
+│   │   ├── 36.1.4 — Configuration-Driven Experiments
+│   │   ├── 36.1.5 — Experiment Metrics and Artifact Tracking
+│   │   ├── 36.1.6 — Model and Dataset Versioning
+│   │   └── 36.1.7 — Reproducible Experiment Comparison
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 36.2 section:
+```
+36. Deep Learning Experimentation and Production Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 36.2 — Reliable Model Evaluation and Testing
+│   │   ├── 36.2.1 — Representative Held-Out Evaluation Datasets
+│   │   ├── 36.2.2 — Multiple Training Seeds
+│   │   ├── 36.2.3 — Confidence Intervals and Bootstrap Evaluation
+│   │   ├── 36.2.4 — Paired Model Comparisons
+│   │   ├── 36.2.5 — Ablation Studies
+│   │   ├── 36.2.6 — Unit Tests for Layers and Loss Functions
+│   │   ├── 36.2.7 — Integration and End-to-End Model Tests
+│   │   └── 36.2.8 — Regression Tests and Deployment Acceptance Criteria
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 36.3 section:
+```
+36. Deep Learning Experimentation and Production Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 36.3 — Automated Deep Learning Pipelines
+│   │   ├── 36.3.1 — Data Ingestion and Validation
+│   │   ├── 36.3.2 — Reproducible Preprocessing Pipelines
+│   │   ├── 36.3.3 — Automated Training Workflows
+│   │   ├── 36.3.4 — Evaluation and Model Approval Gates
+│   │   ├── 36.3.5 — Model Registry and Artifact Management
+│   │   ├── 36.3.6 — Continuous Integration for Model Code
+│   │   └── 36.3.7 — Controlled Deployment and Retraining Workflows
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 36.4 section:
+```
+36. Deep Learning Experimentation and Production Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 36.4 — Production Model Monitoring
+│   │   ├── 36.4.1 — Input Data Quality Monitoring
+│   │   ├── 36.4.2 — Feature and Embedding Distribution Monitoring
+│   │   ├── 36.4.3 — Prediction Distribution Changes
+│   │   ├── 36.4.4 — Data Drift and Concept Drift
+│   │   ├── 36.4.5 — Performance Monitoring with Delayed Labels
+│   │   ├── 36.4.6 — Latency, Throughput and Resource Monitoring
+│   │   └── 36.4.7 — Defining Alerts and Investigating Model Degradation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 36.5 section:
+```
+36. Deep Learning Experimentation and Production Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 36.5 — Model Lifecycle Management and Reliability
+│       ├── 36.5.1 — Model Versioning and Release Management
+│       ├── 36.5.2 — Shadow Deployment
+│       ├── 36.5.3 — Canary Releases and Controlled Rollouts
+│       ├── 36.5.4 — A/B Testing of Model Versions
+│       ├── 36.5.5 — Fallback Models and Prediction Abstention
+│       ├── 36.5.6 — Model Rollback and Incident Recovery
+│       ├── 36.5.7 — Retraining Triggers and Feedback Loops
+│       └── 36.5.8 — Managing Model Cost, Quality and Operational Risk
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Deep Learning
+
+create lesson 37.1 section:
+```
+37. End-to-End Deep Learning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 37.1 — Building Neural Networks from First Principles
+    │   ├── 37.1.1 — Implement a Tensor-Based Neural Network Library
+    │   ├── 37.1.2 — Build an Automatic Differentiation Engine
+    │   ├── 37.1.3 — Implement Dense Layers and Activation Functions
+    │   ├── 37.1.4 — Implement SGD, Momentum and Adam
+    │   ├── 37.1.5 — Build a Complete Training Loop
+    │   ├── 37.1.6 — Verify Gradients Numerically
+    │   └── 37.1.7 — Compare Results with an Established Deep Learning Framework
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 37.2 section:
+```
+37. End-to-End Deep Learning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 37.2 — Building Computer Vision Neural Networks
+    │   ├── 37.2.1 — Prepare and Validate Image Datasets
+    │   ├── 37.2.2 — Build and Train a CNN Classifier
+    │   ├── 37.2.3 — Train a Residual Network
+    │   ├── 37.2.4 — Fine-Tune a Pretrained Vision Model
+    │   ├── 37.2.5 — Build a U-Net Segmentation Model
+    │   ├── 37.2.6 — Evaluate Classification and Segmentation Performance
+    │   └── 37.2.7 — Inspect Learned Features and Model Failure Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 37.3 section:
+```
+37. End-to-End Deep Learning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 37.3 — Building Sequential and Structured Neural Networks
+    │   ├── 37.3.1 — Construct a Temporal Dataset without Future Leakage
+    │   ├── 37.3.2 — Train an LSTM Forecasting Model
+    │   ├── 37.3.3 — Compare Recurrent and Temporal Convolutional Models
+    │   ├── 37.3.4 — Implement a Small Transformer Sequence Model
+    │   ├── 37.3.5 — Train a Graph Neural Network
+    │   ├── 37.3.6 — Explore Physics-Informed Neural Networks and Neural Operators
+    │   └── 37.3.7 — Evaluate Models against Appropriate Task-Specific Baselines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 37.4 section:
+```
+37. End-to-End Deep Learning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 37.4 — Building Generative and Representation Learning Systems
+    │   ├── 37.4.1 — Train an Autoencoder for Representation Learning
+    │   ├── 37.4.2 — Build a Variational Autoencoder
+    │   ├── 37.4.3 — Train a Small Generative Adversarial Network
+    │   ├── 37.4.4 — Build a Denoising Diffusion Model
+    │   ├── 37.4.5 — Train a Contrastive Embedding Model
+    │   ├── 37.4.6 — Evaluate Generative Quality and Representation Transfer
+    │   └── 37.4.7 — Compare Generative Architectures and Training Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Deep Learning
+
+create lesson 37.5 section:
+```
+37. End-to-End Deep Learning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 37.5 — Production-Ready Deep Learning Capstone
+        ├── 37.5.1 — Define Requirements and Evaluation Criteria
+        ├── 37.5.2 — Establish Dataset and Model Baselines
+        ├── 37.5.3 — Design and Optimize a Neural Network
+        ├── 37.5.4 — Profile Training and Inference Performance
+        ├── 37.5.5 — Compress and Export the Trained Model
+        ├── 37.5.6 — Deploy a Reliable Inference Service
+        ├── 37.5.7 — Implement Monitoring and Model Quality Checks
+        ├── 37.5.8 — Validate Rollback and Retraining Procedures
+        └── 37.5.9 — Document and Evaluate the Complete Deep Learning System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
