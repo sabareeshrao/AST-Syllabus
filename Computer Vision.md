@@ -2,6 +2,22 @@
 
 **AST-style hierarchical knowledge tree | Independent curriculum | Beginner to advanced**
 
+**Status:** Complete — all six parts.
+
+- Sections: 32
+- Lessons: 160
+- Sublessons: 1083
+
+| Part | Sections | Lessons |
+|---|---|---:|
+| I — Computer Vision, Image Formation and Mathematical Foundations | 01–05 | 25 |
+| II — Digital Image Processing and Classical Visual Features | 06–10 | 25 |
+| III — Visual Geometry, 3D Reconstruction and Classical Recognition | 11–15 | 25 |
+| IV — Deep Learning and Modern Computer Vision Architectures | 16–21 | 30 |
+| V — Advanced Visual Intelligence and Multimodal Systems | 22–27 | 30 |
+| VI — Evaluation, Optimization, Deployment and Production Engineering | 28–32 | 25 |
+| Total | 32 | 160 |
+
 ## Lesson generation rules
 
 - Generate one lesson group for each node beginning with `Lesson <section.lesson ID> —`.
@@ -958,4 +974,556 @@ Computer Vision
         ├── 21.5.5 — Dense Prediction Transformer Architecture
         ├── 21.5.6 — Adapter Modules and Low-Rank Adaptation
         └── 21.5.7 — Evaluating Transformer Transfer across Visual Tasks
+```
+
+## Part V — Advanced Visual Intelligence and Multimodal Systems
+
+```text
+Computer Vision
+│
+├── 22. Generative Computer Vision and Neural Image Restoration
+│   │
+│   ├── Lesson 22.1 — Autoencoders and Latent Visual Representations
+│   │   ├── 22.1.1 — Learning Compact Image Representations
+│   │   ├── 22.1.2 — Encoder, Bottleneck and Decoder Architecture
+│   │   ├── 22.1.3 — Image Reconstruction Objectives
+│   │   ├── 22.1.4 — Convolutional and Denoising Autoencoders
+│   │   ├── 22.1.5 — Variational Autoencoder Latent Distributions
+│   │   ├── 22.1.6 — Reparameterization Trick and ELBO
+│   │   └── 22.1.7 — Latent Space Sampling and Image Reconstruction
+│   │
+│   ├── Lesson 22.2 — Generative Adversarial Networks for Images
+│   │   ├── 22.2.1 — Generator and Discriminator Architecture
+│   │   ├── 22.2.2 — Adversarial Minimax Objective
+│   │   ├── 22.2.3 — Alternating Generator and Discriminator Training
+│   │   ├── 22.2.4 — DCGAN and Conditional Image Generation
+│   │   ├── 22.2.5 — Wasserstein GAN and Gradient Penalty
+│   │   ├── 22.2.6 — StyleGAN and Style-Based Image Synthesis
+│   │   └── 22.2.7 — Mode Collapse and Adversarial Training Stability
+│   │
+│   ├── Lesson 22.3 — Diffusion Models for Visual Generation
+│   │   ├── 22.3.1 — Forward Noise Addition Process
+│   │   ├── 22.3.2 — Noise Schedules and Noisy Image Distributions
+│   │   ├── 22.3.3 — Reverse Denoising Process
+│   │   ├── 22.3.4 — Noise Prediction Training Objective
+│   │   ├── 22.3.5 — U-Net and Diffusion Transformer Denoisers
+│   │   ├── 22.3.6 — DDPM and DDIM Sampling
+│   │   ├── 22.3.7 — Latent Diffusion and Text Conditioning
+│   │   └── 22.3.8 — Classifier-Free Guidance and Generation Trade-Offs
+│   │
+│   ├── Lesson 22.4 — Neural Image Restoration and Super-Resolution
+│   │   ├── 22.4.1 — Paired and Unpaired Degradation Models
+│   │   ├── 22.4.2 — Neural Image Denoising
+│   │   ├── 22.4.3 — Learned Deblurring and Low-Light Enhancement
+│   │   ├── 22.4.4 — Single-Image Super-Resolution
+│   │   ├── 22.4.5 — Subpixel Convolution and Pixel Shuffle
+│   │   ├── 22.4.6 — SRGAN, ESRGAN and Transformer-Based Restoration
+│   │   └── 22.4.7 — Perceptual Quality versus Faithful Reconstruction
+│   │
+│   └── Lesson 22.5 — Image Translation, Inpainting and Controlled Editing
+│       ├── 22.5.1 — Paired Image-to-Image Translation
+│       ├── 22.5.2 — Pix2Pix and Conditional Adversarial Learning
+│       ├── 22.5.3 — CycleGAN and Cycle Consistency
+│       ├── 22.5.4 — Mask-Based Inpainting and Outpainting
+│       ├── 22.5.5 — Spatial Conditioning with Depth, Edges and Pose
+│       ├── 22.5.6 — Image Colorization and Neural Style Transfer
+│       └── 22.5.7 — Evaluating Visual Fidelity, Diversity and Edit Consistency
+│
+├── 23. Self-Supervised Learning, Visual Foundation Models and Multimodal Vision
+│   │
+│   ├── Lesson 23.1 — Self-Supervised Visual Representation Learning
+│   │   ├── 23.1.1 — Learning Visual Features without Manual Labels
+│   │   ├── 23.1.2 — Pretext Tasks and Visual Invariance
+│   │   ├── 23.1.3 — Positive and Negative Augmented Image Pairs
+│   │   ├── 23.1.4 — Contrastive Loss and InfoNCE
+│   │   ├── 23.1.5 — SimCLR Architecture
+│   │   ├── 23.1.6 — MoCo and Momentum Encoders
+│   │   └── 23.1.7 — Evaluating Learned Visual Representations
+│   │
+│   ├── Lesson 23.2 — Masked Image Modeling and Self-Distillation
+│   │   ├── 23.2.1 — Random Image Patch Masking
+│   │   ├── 23.2.2 — Masked Autoencoder Pretraining
+│   │   ├── 23.2.3 — Pixel and Visual Token Reconstruction Targets
+│   │   ├── 23.2.4 — BYOL and Negative-Free Representation Learning
+│   │   ├── 23.2.5 — DINO Teacher-Student Self-Distillation
+│   │   ├── 23.2.6 — DINOv2 and General-Purpose Visual Features
+│   │   └── 23.2.7 — Linear Probing, Fine-Tuning and Dense Feature Evaluation
+│   │
+│   ├── Lesson 23.3 — Vision-Language Representation Learning
+│   │   ├── 23.3.1 — Image-Text Training Pairs
+│   │   ├── 23.3.2 — Text Tokenization and Text Embeddings
+│   │   ├── 23.3.3 — Independent Image and Text Encoders
+│   │   ├── 23.3.4 — Shared Multimodal Embedding Space
+│   │   ├── 23.3.5 — CLIP Contrastive Image-Text Learning
+│   │   ├── 23.3.6 — Sigmoid-Based Image-Text Matching Objectives
+│   │   └── 23.3.7 — Zero-Shot Image Classification and Cross-Modal Retrieval
+│   │
+│   ├── Lesson 23.4 — Open-Vocabulary Detection and Visual Grounding
+│   │   ├── 23.4.1 — Fixed-Category versus Open-Vocabulary Recognition
+│   │   ├── 23.4.2 — Natural Language Object Queries
+│   │   ├── 23.4.3 — Region-Level Image-Text Alignment
+│   │   ├── 23.4.4 — Referring Expression Comprehension
+│   │   ├── 23.4.5 — Grounding DINO and Language-Conditioned Detection
+│   │   ├── 23.4.6 — Combining Grounded Detection with Promptable Segmentation
+│   │   └── 23.4.7 — Evaluating Open-Vocabulary Recognition and Grounding
+│   │
+│   └── Lesson 23.5 — Multimodal Language Models for Visual Understanding
+│       ├── 23.5.1 — Visual Encoders and Language Model Decoders
+│       ├── 23.5.2 — Visual Token Projection and Modality Alignment
+│       ├── 23.5.3 — Image Captioning and Visual Question Answering
+│       ├── 23.5.4 — Cross-Attention and Query-Based Modality Connectors
+│       ├── 23.5.5 — Multimodal Instruction Fine-Tuning
+│       ├── 23.5.6 — Multi-Image and Interleaved Visual Contexts
+│       ├── 23.5.7 — Spatial Reasoning and Visual Hallucinations
+│       └── 23.5.8 — Evaluating Grounded Multimodal Visual Responses
+│
+├── 24. Deep Video Understanding and Temporal Visual Learning
+│   │
+│   ├── Lesson 24.1 — Video Dataset and Temporal Representation
+│   │   ├── 24.1.1 — Videos as Spatiotemporal Tensors
+│   │   ├── 24.1.2 — Frame, Clip and Shot Representations
+│   │   ├── 24.1.3 — Uniform and Adaptive Frame Sampling
+│   │   ├── 24.1.4 — Temporal Windows and Frame Stride
+│   │   ├── 24.1.5 — Synchronized Video Augmentation
+│   │   └── 24.1.6 — Preventing Temporal Dataset Leakage
+│   │
+│   ├── Lesson 24.2 — Neural Motion Estimation
+│   │   ├── 24.2.1 — Learning Image Correspondences from Data
+│   │   ├── 24.2.2 — Feature Correlation and Matching Cost Volumes
+│   │   ├── 24.2.3 — Differentiable Feature Warping
+│   │   ├── 24.2.4 — FlowNet and PWC-Net Architectures
+│   │   ├── 24.2.5 — RAFT All-Pairs Correlation and Iterative Refinement
+│   │   └── 24.2.6 — Supervised and Self-Supervised Optical Flow Learning
+│   │
+│   ├── Lesson 24.3 — Convolutional Video Action Recognition
+│   │   ├── 24.3.1 — Appearance and Motion Information
+│   │   ├── 24.3.2 — Two-Stream Video Recognition
+│   │   ├── 24.3.3 — Three-Dimensional Convolution
+│   │   ├── 24.3.4 — C3D and Inflated 3D Convolution
+│   │   ├── 24.3.5 — SlowFast Multi-Rate Video Features
+│   │   └── 24.3.6 — Clip-Level Training and Video-Level Prediction Aggregation
+│   │
+│   ├── Lesson 24.4 — Temporal Transformers and Video Foundation Models
+│   │   ├── 24.4.1 — Spatial and Temporal Tokenization
+│   │   ├── 24.4.2 — Tubelet Embeddings
+│   │   ├── 24.4.3 — Factorized Spatiotemporal Attention
+│   │   ├── 24.4.4 — TimeSformer and Video Vision Transformers
+│   │   ├── 24.4.5 — VideoMAE and Masked Video Pretraining
+│   │   └── 24.4.6 — Efficient Long-Video Context Processing
+│   │
+│   └── Lesson 24.5 — Advanced Video Understanding and Generation
+│       ├── 24.5.1 — Temporal Action Localization
+│       ├── 24.5.2 — Frame-Level Action Segmentation
+│       ├── 24.5.3 — Video Captioning and Video Question Answering
+│       ├── 24.5.4 — Temporal Grounding of Language Queries
+│       ├── 24.5.5 — Video Frame Interpolation and Prediction
+│       ├── 24.5.6 — Temporally Conditioned Video Generation
+│       └── 24.5.7 — Evaluating Temporal Consistency and Video Understanding
+│
+├── 25. Object Tracking, Pose Estimation and Visual Interaction
+│   │
+│   ├── Lesson 25.1 — Single-Object Visual Tracking
+│   │   ├── 25.1.1 — Object Detection versus Object Tracking
+│   │   ├── 25.1.2 — Initial Target Localization
+│   │   ├── 25.1.3 — Template-Based and Correlation Filter Tracking
+│   │   ├── 25.1.4 — Siamese Neural Tracking
+│   │   ├── 25.1.5 — Transformer-Based Target Tracking
+│   │   └── 25.1.6 — Occlusion, Target Drift and Reacquisition
+│   │
+│   ├── Lesson 25.2 — Probabilistic State Estimation for Visual Tracking
+│   │   ├── 25.2.1 — Object Position, Velocity and Hidden State
+│   │   ├── 25.2.2 — State Transition and Measurement Models
+│   │   ├── 25.2.3 — Process Noise and Measurement Noise
+│   │   ├── 25.2.4 — Kalman Filter Prediction and Correction
+│   │   ├── 25.2.5 — Extended Kalman and Particle Filtering Concepts
+│   │   └── 25.2.6 — Numerical Object Trajectory Estimation
+│   │
+│   ├── Lesson 25.3 — Multi-Object Tracking and Data Association
+│   │   ├── 25.3.1 — Tracking-by-Detection Architecture
+│   │   ├── 25.3.2 — Intersection-over-Union and Appearance Matching
+│   │   ├── 25.3.3 — Association Cost Matrix
+│   │   ├── 25.3.4 — Hungarian Assignment Algorithm
+│   │   ├── 25.3.5 — Track Initialization, Confirmation and Termination
+│   │   ├── 25.3.6 — SORT, DeepSORT and ByteTrack
+│   │   └── 25.3.7 — MOTA, IDF1 and HOTA Tracking Metrics
+│   │
+│   ├── Lesson 25.4 — Human Pose and Keypoint Estimation
+│   │   ├── 25.4.1 — Anatomical Landmarks and Skeleton Representation
+│   │   ├── 25.4.2 — Coordinate Regression and Keypoint Heatmaps
+│   │   ├── 25.4.3 — Top-Down and Bottom-Up Pose Estimation
+│   │   ├── 25.4.4 — Part Affinity Fields and Keypoint Association
+│   │   ├── 25.4.5 — High-Resolution and Transformer Pose Models
+│   │   ├── 25.4.6 — Object Keypoint Similarity and PCK Evaluation
+│   │   └── 25.4.7 — Temporal Pose Smoothing and Missing Keypoint Handling
+│   │
+│   └── Lesson 25.5 — Three-Dimensional Pose and Video Object Segmentation
+│       ├── 25.5.1 — Lifting Two-Dimensional Keypoints into 3D
+│       ├── 25.5.2 — Multi-View Pose Triangulation
+│       ├── 25.5.3 — Skeletal Constraints and Human Body Models
+│       ├── 25.5.4 — Hand Pose and Gesture Recognition
+│       ├── 25.5.5 — Video Object Mask Propagation
+│       ├── 25.5.6 — Memory-Based Video Segmentation and SAM 2 Concepts
+│       └── 25.5.7 — Evaluating 3D Pose Error and Temporal Mask Consistency
+│
+├── 26. Deep Three-Dimensional Computer Vision
+│   │
+│   ├── Lesson 26.1 — Learned Monocular and Stereo Depth Estimation
+│   │   ├── 26.1.1 — Monocular Depth Ambiguity and Visual Depth Cues
+│   │   ├── 26.1.2 — Relative versus Metric Depth
+│   │   ├── 26.1.3 — Encoder-Decoder Depth Prediction
+│   │   ├── 26.1.4 — Learned Stereo Matching Cost Volumes
+│   │   ├── 26.1.5 — Photometric Reprojection and Self-Supervised Depth
+│   │   ├── 26.1.6 — Visual Foundation Models for Depth Estimation
+│   │   └── 26.1.7 — Absolute Relative Error, RMSE and Depth Threshold Metrics
+│   │
+│   ├── Lesson 26.2 — Deep Learning on Point Clouds and 3D Structures
+│   │   ├── 26.2.1 — Unordered Point Sets and Permutation Invariance
+│   │   ├── 26.2.2 — PointNet Feature Extraction and Symmetric Pooling
+│   │   ├── 26.2.3 — PointNet++ Hierarchical Neighborhood Learning
+│   │   ├── 26.2.4 — Graph-Based Point Cloud Learning
+│   │   ├── 26.2.5 — Voxel Networks and Sparse 3D Convolution
+│   │   └── 26.2.6 — Point Cloud Classification and Semantic Segmentation
+│   │
+│   ├── Lesson 26.3 — Three-Dimensional Object Detection and Sensor Fusion
+│   │   ├── 26.3.1 — Three-Dimensional Bounding Boxes and Orientation
+│   │   ├── 26.3.2 — LiDAR-Based Object Detection
+│   │   ├── 26.3.3 — Monocular and Multi-Camera 3D Detection
+│   │   ├── 26.3.4 — Bird's-Eye-View Feature Representation
+│   │   ├── 26.3.5 — Camera-LiDAR Calibration and Feature Fusion
+│   │   ├── 26.3.6 — Early, Intermediate and Late Sensor Fusion
+│   │   └── 26.3.7 — Three-Dimensional IoU and Detection Evaluation
+│   │
+│   ├── Lesson 26.4 — Neural Implicit Representations and NeRF
+│   │   ├── 26.4.1 — Explicit versus Implicit Scene Representations
+│   │   ├── 26.4.2 — Coordinate-Based Neural Networks
+│   │   ├── 26.4.3 — Neural Radiance Fields
+│   │   ├── 26.4.4 — Camera Ray Sampling and Volume Density
+│   │   ├── 26.4.5 — Differentiable Volume Rendering
+│   │   ├── 26.4.6 — Radiance Field Optimization from Multi-View Images
+│   │   └── 26.4.7 — Novel View Synthesis and NeRF Limitations
+│   │
+│   └── Lesson 26.5 — Gaussian Splatting and Learned 3D Reconstruction
+│       ├── 26.5.1 — Three-Dimensional Gaussian Scene Primitives
+│       ├── 26.5.2 — Gaussian Position, Covariance, Opacity and Appearance
+│       ├── 26.5.3 — Differentiable Splatting and Alpha Compositing
+│       ├── 26.5.4 — Gaussian Optimization, Densification and Pruning
+│       ├── 26.5.5 — Comparing NeRF, Gaussian Splatting and Mesh-Based Rendering
+│       ├── 26.5.6 — Learned Single-View and Multi-View Reconstruction
+│       └── 26.5.7 — Chamfer Distance, Novel View Quality and Geometric Accuracy
+│
+└── 27. Specialized Computer Vision and Intelligent Visual Applications
+    │
+    ├── Lesson 27.1 — Optical Character Recognition and Document Intelligence
+    │   ├── 27.1.1 — Document Image Preprocessing and Deskewing
+    │   ├── 27.1.2 — Text Region Detection
+    │   ├── 27.1.3 — Character and Sequence Recognition
+    │   ├── 27.1.4 — Connectionist Temporal Classification
+    │   ├── 27.1.5 — CRNN and Transformer-Based Text Recognition
+    │   ├── 27.1.6 — Document Layout, Tables and Reading Order
+    │   └── 27.1.7 — Character Error Rate and Structured Document Extraction
+    │
+    ├── Lesson 27.2 — Industrial Inspection and Visual Anomaly Detection
+    │   ├── 27.2.1 — Surface Defects and Manufacturing Quality
+    │   ├── 27.2.2 — Controlled Illumination and Image Acquisition
+    │   ├── 27.2.3 — Supervised Defect Detection and Segmentation
+    │   ├── 27.2.4 — One-Class and Reconstruction-Based Anomaly Detection
+    │   ├── 27.2.5 — Patch-Level Feature Distribution Modeling
+    │   ├── 27.2.6 — PaDiM and PatchCore Anomaly Detection
+    │   └── 27.2.7 — False Rejects, Missed Defects and Operational Thresholds
+    │
+    ├── Lesson 27.3 — Medical and Scientific Image Analysis
+    │   ├── 27.3.1 — X-Ray, CT, MRI and Microscopy Image Characteristics
+    │   ├── 27.3.2 — DICOM and Volumetric Image Representation
+    │   ├── 27.3.3 — Two-Dimensional and Three-Dimensional Image Segmentation
+    │   ├── 27.3.4 — Lesion and Cell Detection
+    │   ├── 27.3.5 — Medical Image Registration
+    │   ├── 27.3.6 — Patient-Level Dataset Splitting and Domain Shift
+    │   └── 27.3.7 — Clinical Validation Requirements and Diagnostic Limitations
+    │
+    ├── Lesson 27.4 — Remote Sensing and Geospatial Computer Vision
+    │   ├── 27.4.1 — Satellite and Aerial Image Acquisition
+    │   ├── 27.4.2 — Multispectral and Hyperspectral Image Representation
+    │   ├── 27.4.3 — Spatial Resolution and Geographic Coordinates
+    │   ├── 27.4.4 — Land-Cover Classification and Segmentation
+    │   ├── 27.4.5 — Oriented Bounding Boxes and Small Object Detection
+    │   ├── 27.4.6 — Multi-Temporal Change Detection
+    │   └── 27.4.7 — Geographic Dataset Splitting and Spatial Generalization
+    │
+    └── Lesson 27.5 — Visual Perception for Robotics and Autonomous Systems
+        ├── 27.5.1 — Perception, Planning and Control Interfaces
+        ├── 27.5.2 — Scene Understanding and Traversable Space
+        ├── 27.5.3 — Object Localization and Six-Degree-of-Freedom Pose
+        ├── 27.5.4 — Visual Servoing and Manipulation Perception
+        ├── 27.5.5 — Multi-Sensor Environmental Perception
+        ├── 27.5.6 — Simulation and Synthetic Visual Training Data
+        ├── 27.5.7 — Simulation-to-Real Perception Transfer
+        └── 27.5.8 — Perception Uncertainty, Fail-Safe Design and Controlled Validation
+```
+
+## Part VI — Evaluation, Optimization, Deployment and Production Engineering
+
+```text
+Computer Vision
+│
+├── 28. Computer Vision Evaluation and Experimental Methodology
+│   │
+│   ├── Lesson 28.1 — Visual Benchmarks and Task-Specific Evaluation
+│   │   ├── 28.1.1 — MNIST, CIFAR and ImageNet Classification Benchmarks
+│   │   ├── 28.1.2 — Pascal VOC and COCO Detection Benchmarks
+│   │   ├── 28.1.3 — ADE20K and Cityscapes Segmentation Benchmarks
+│   │   ├── 28.1.4 — KITTI and nuScenes Three-Dimensional Vision Benchmarks
+│   │   ├── 28.1.5 — Kinetics and UCF101 Video Recognition Benchmarks
+│   │   ├── 28.1.6 — MOTChallenge Tracking Benchmarks
+│   │   ├── 28.1.7 — Visual Question Answering and Image-Text Benchmarks
+│   │   └── 28.1.8 — Selecting Representative Benchmarks and Detecting Contamination
+│   │
+│   ├── Lesson 28.2 — Visual Metric Learning, Retrieval and Verification
+│   │   ├── 28.2.1 — Learned Image Embeddings and Similarity Spaces
+│   │   ├── 28.2.2 — Siamese and Triplet Network Architectures
+│   │   ├── 28.2.3 — Contrastive, Triplet and Angular Margin Losses
+│   │   ├── 28.2.4 — Hard Positive and Negative Sample Mining
+│   │   ├── 28.2.5 — Approximate Nearest-Neighbor Image Indexing
+│   │   ├── 28.2.6 — Recall@K, Mean Average Precision and Retrieval Ranking
+│   │   ├── 28.2.7 — Face Verification and False Match-Nonmatch Trade-Offs
+│   │   └── 28.2.8 — Biometric Consent, Fairness and Verification Limitations
+│   │
+│   ├── Lesson 28.3 — Vision Model Confidence and Uncertainty
+│   │   ├── 28.3.1 — Prediction Scores versus Reliable Confidence
+│   │   ├── 28.3.2 — Probability Calibration and Reliability Diagrams
+│   │   ├── 28.3.3 — Expected Calibration Error and Brier Score
+│   │   ├── 28.3.4 — Temperature Scaling
+│   │   ├── 28.3.5 — Aleatoric and Epistemic Visual Uncertainty
+│   │   ├── 28.3.6 — Deep Ensembles and Monte Carlo Dropout
+│   │   ├── 28.3.7 — Out-of-Distribution Image Detection
+│   │   └── 28.3.8 — Selective Prediction and Uncertainty-Aware Abstention
+│   │
+│   ├── Lesson 28.4 — Visual Interpretability and Failure Analysis
+│   │   ├── 28.4.1 — Visualizing Learned Convolutional Filters
+│   │   ├── 28.4.2 — Intermediate Feature Map Analysis
+│   │   ├── 28.4.3 — Class Activation Mapping and Grad-CAM
+│   │   ├── 28.4.4 — Integrated Gradients and Occlusion Sensitivity
+│   │   ├── 28.4.5 — Vision Transformer Attention Visualization
+│   │   ├── 28.4.6 — Background Bias and Shortcut Learning
+│   │   ├── 28.4.7 — False Positive, False Negative and Localization Error Analysis
+│   │   └── 28.4.8 — Explanation Fidelity and Interpretability Limitations
+│   │
+│   └── Lesson 28.5 — Rigorous Vision Experimentation and Statistical Analysis
+│       ├── 28.5.1 — Establishing Classical and Neural Baselines
+│       ├── 28.5.2 — Repeated Experiments and Random Seed Control
+│       ├── 28.5.3 — Confidence Intervals and Bootstrap Resampling
+│       ├── 28.5.4 — Paired Model Comparisons
+│       ├── 28.5.5 — Ablation Studies and Component-Level Evaluation
+│       ├── 28.5.6 — Evaluation across Object Sizes and Visual Conditions
+│       ├── 28.5.7 — Separating Hyperparameter Tuning from Final Testing
+│       └── 28.5.8 — Reporting Reproducible Vision Model Performance
+│
+├── 29. Efficient Vision Training and Model Optimization
+│   │
+│   ├── Lesson 29.1 — Computational Infrastructure for Computer Vision
+│   │   ├── 29.1.1 — CPU and GPU Image Computation
+│   │   ├── 29.1.2 — Parallel Tensor and Matrix Operations
+│   │   ├── 29.1.3 — NCHW and NHWC Tensor Memory Layouts
+│   │   ├── 29.1.4 — Model Parameter, Gradient and Optimizer State Memory
+│   │   ├── 29.1.5 — Intermediate Feature Map and Activation Memory
+│   │   ├── 29.1.6 — FP32, FP16 and BF16 Numerical Formats
+│   │   └── 29.1.7 — Estimating Vision Model Memory and Compute Requirements
+│   │
+│   ├── Lesson 29.2 — Efficient Image Data Pipelines and Distributed Training
+│   │   ├── 29.2.1 — Image Decoding and Data Loading Bottlenecks
+│   │   ├── 29.2.2 — Parallel DataLoader Workers and Prefetching
+│   │   ├── 29.2.3 — Pinned Memory and Asynchronous Device Transfers
+│   │   ├── 29.2.4 — Mixed-Precision Training and Loss Scaling
+│   │   ├── 29.2.5 — Gradient Accumulation and Activation Checkpointing
+│   │   ├── 29.2.6 — Distributed Data Parallel Training
+│   │   ├── 29.2.7 — Parameter and Optimizer State Sharding
+│   │   └── 29.2.8 — Profiling Training Throughput and Device Utilization
+│   │
+│   ├── Lesson 29.3 — Vision Model Compression and Knowledge Distillation
+│   │   ├── 29.3.1 — Teacher and Student Vision Networks
+│   │   ├── 29.3.2 — Temperature-Scaled Soft Target Distillation
+│   │   ├── 29.3.3 — Feature Map and Attention Distillation
+│   │   ├── 29.3.4 — Structured and Unstructured Parameter Pruning
+│   │   ├── 29.3.5 — Channel and Filter Pruning
+│   │   ├── 29.3.6 — Low-Rank Weight Decomposition
+│   │   └── 29.3.7 — Measuring Compression, Accuracy and Real Hardware Speedup
+│   │
+│   ├── Lesson 29.4 — Quantization and Optimized Vision Inference
+│   │   ├── 29.4.1 — Floating-Point and Integer Tensor Representation
+│   │   ├── 29.4.2 — Quantization Scale and Zero-Point
+│   │   ├── 29.4.3 — Symmetric and Asymmetric Quantization
+│   │   ├── 29.4.4 — Per-Tensor and Per-Channel Quantization
+│   │   ├── 29.4.5 — Post-Training Quantization and Calibration
+│   │   ├── 29.4.6 — Quantization-Aware Training
+│   │   ├── 29.4.7 — Operator Fusion and Reduced Memory Movement
+│   │   └── 29.4.8 — Evaluating Quantized Vision Model Reliability
+│   │
+│   └── Lesson 29.5 — High-Resolution and Resource-Constrained Vision
+│       ├── 29.5.1 — Resolution versus Accuracy and Computational Cost
+│       ├── 29.5.2 — Image Tiling and Sliding-Window Inference
+│       ├── 29.5.3 — Overlapping Tile Predictions and Boundary Merging
+│       ├── 29.5.4 — Small Object Detection under Memory Constraints
+│       ├── 29.5.5 — Dynamic Resolution and Adaptive Computation
+│       ├── 29.5.6 — Efficient Attention and Visual Token Reduction
+│       └── 29.5.7 — Optimizing Vision Models for Latency, Memory and Energy
+│
+├── 30. Computer Vision Software Architecture and Deployment
+│   │
+│   ├── Lesson 30.1 — Computer Vision Libraries and Development Frameworks
+│   │   ├── 30.1.1 — Numerical Image Processing with NumPy and SciPy
+│   │   ├── 30.1.2 — Classical Vision and Video Processing with OpenCV
+│   │   ├── 30.1.3 — Scientific Image Analysis with scikit-image
+│   │   ├── 30.1.4 — Deep Visual Learning with PyTorch and Keras
+│   │   ├── 30.1.5 — Vision Models and Transforms with Torchvision and timm
+│   │   ├── 30.1.6 — Augmentation Pipelines with Albumentations
+│   │   ├── 30.1.7 — Object Detection and Segmentation Frameworks
+│   │   └── 30.1.8 — Three-Dimensional Processing with Open3D and COLMAP
+│   │
+│   ├── Lesson 30.2 — Production Vision Processing Pipeline Architecture
+│   │   ├── 30.2.1 — Visual System Requirements and Input Contracts
+│   │   ├── 30.2.2 — Camera, File and Stream Ingestion
+│   │   ├── 30.2.3 — Input Validation and Image Decoding
+│   │   ├── 30.2.4 — Deterministic Preprocessing and Model Input Construction
+│   │   ├── 30.2.5 — Model Inference and Prediction Postprocessing
+│   │   ├── 30.2.6 — Mapping Predictions to Original Image Coordinates
+│   │   ├── 30.2.7 — Structured Output Schemas and Visualization
+│   │   └── 30.2.8 — Modular Pipeline Components and Failure Handling
+│   │
+│   ├── Lesson 30.3 — Vision Model Serialization and Runtime Deployment
+│   │   ├── 30.3.1 — Model Weights and Architecture Configuration
+│   │   ├── 30.3.2 — Preprocessing Metadata and Label Mapping
+│   │   ├── 30.3.3 — Safe Model Artifact Serialization
+│   │   ├── 30.3.4 — Computational Graph Export and ONNX
+│   │   ├── 30.3.5 — ONNX Runtime and TensorRT
+│   │   ├── 30.3.6 — Static and Dynamic Input Shapes
+│   │   ├── 30.3.7 — Numerical Equivalence across Inference Runtimes
+│   │   └── 30.3.8 — Containerized and Reproducible Vision Deployment
+│   │
+│   ├── Lesson 30.4 — Real-Time Video Analytics and Scalable Vision Serving
+│   │   ├── 30.4.1 — Live Camera and RTSP Stream Ingestion
+│   │   ├── 30.4.2 — Frame Buffers, Queues and Backpressure
+│   │   ├── 30.4.3 — Frame Sampling and Frame-Dropping Strategies
+│   │   ├── 30.4.4 — Parallel Video Decoding and Inference Workers
+│   │   ├── 30.4.5 — Multi-Camera and Multi-Stream Batching
+│   │   ├── 30.4.6 — Integrating Detection, Tracking and Temporal Analytics
+│   │   ├── 30.4.7 — Inference Service Replication and Autoscaling
+│   │   └── 30.4.8 — Measuring End-to-End Latency, FPS and Throughput
+│   │
+│   └── Lesson 30.5 — Edge and Embedded Computer Vision
+│       ├── 30.5.1 — Edge versus Cloud Visual Processing
+│       ├── 30.5.2 — Embedded CPUs, GPUs and Neural Accelerators
+│       ├── 30.5.3 — Mobile Vision Model Deployment
+│       ├── 30.5.4 — OpenVINO, Core ML and LiteRT Concepts
+│       ├── 30.5.5 — Hardware-Aware Model and Operator Selection
+│       ├── 30.5.6 — Memory, Thermal and Power Constraints
+│       ├── 30.5.7 — Offline Inference and Intermittent Connectivity
+│       └── 30.5.8 — Benchmarking Vision Systems on Target Devices
+│
+├── 31. Reliable, Responsible and Maintainable Computer Vision
+│   │
+│   ├── Lesson 31.1 — Visual Robustness and Domain Adaptation
+│   │   ├── 31.1.1 — Domain Shift in Real-World Images
+│   │   ├── 31.1.2 — Illumination, Weather and Sensor Distribution Changes
+│   │   ├── 31.1.3 — Image Corruption and Perturbation Benchmarks
+│   │   ├── 31.1.4 — Supervised and Unsupervised Domain Adaptation
+│   │   ├── 31.1.5 — Domain Randomization and Synthetic Data
+│   │   ├── 31.1.6 — Test-Time Adaptation and Update Risks
+│   │   └── 31.1.7 — Evaluating Robustness under Unseen Visual Conditions
+│   │
+│   ├── Lesson 31.2 — Data-Centric Vision Model Improvement
+│   │   ├── 31.2.1 — Identifying Dataset Coverage Gaps
+│   │   ├── 31.2.2 — Visual Label Noise Detection and Correction
+│   │   ├── 31.2.3 — Hard Example Mining
+│   │   ├── 31.2.4 — Active Learning for Image Annotation
+│   │   ├── 31.2.5 — Weakly Supervised and Semi-Supervised Vision
+│   │   ├── 31.2.6 — Pseudo-Labeling and Confidence Thresholding
+│   │   ├── 31.2.7 — Synthetic Image Generation for Training
+│   │   └── 31.2.8 — Validating Dataset Improvements on Independent Test Sets
+│   │
+│   ├── Lesson 31.3 — Visual Privacy, Fairness and Responsible Deployment
+│   │   ├── 31.3.1 — Privacy Risks in Visual Data Collection
+│   │   ├── 31.3.2 — Consent and Data Minimization
+│   │   ├── 31.3.3 — Image Redaction and Identity Anonymization
+│   │   ├── 31.3.4 — Demographic and Environmental Dataset Bias
+│   │   ├── 31.3.5 — Subgroup Performance and Fairness Evaluation
+│   │   ├── 31.3.6 — Image Licensing and Training Data Provenance
+│   │   ├── 31.3.7 — Synthetic Media Detection and Provenance Limitations
+│   │   └── 31.3.8 — Human Oversight and High-Stakes Vision Application Boundaries
+│   │
+│   ├── Lesson 31.4 — Vision System Security and Operational Safety
+│   │   ├── 31.4.1 — Untrusted Image Inputs and Malformed Files
+│   │   ├── 31.4.2 — Adversarial Visual Perturbations and Physical Robustness
+│   │   ├── 31.4.3 — Training Data Integrity and Model Supply Chain Risks
+│   │   ├── 31.4.4 — Visual Prompt Injection in Multimodal Systems
+│   │   ├── 31.4.5 — Input Sanitization and Resource Limits
+│   │   ├── 31.4.6 — Confidence-Based Fallback and Safe Failure Behavior
+│   │   ├── 31.4.7 — Independent Validation and Human Review
+│   │   └── 31.4.8 — Documenting Threat Models and Operational Limitations
+│   │
+│   └── Lesson 31.5 — Monitoring and Continuous Vision Model Improvement
+│       ├── 31.5.1 — Monitoring Image Quality and Camera Health
+│       ├── 31.5.2 — Feature Distribution and Prediction Drift
+│       ├── 31.5.3 — Production Annotation and Delayed Ground Truth
+│       ├── 31.5.4 — Monitoring Detection Counts and Confidence Distributions
+│       ├── 31.5.5 — Model, Dataset and Preprocessing Versioning
+│       ├── 31.5.6 — Automated Regression Testing and Model Registries
+│       ├── 31.5.7 — Shadow Deployment and Canary Releases
+│       ├── 31.5.8 — Controlled Retraining, Rollback and Incident Response
+│       └── 31.5.9 — Maintaining Vision System Reliability throughout Its Lifecycle
+│
+└── 32. End-to-End Computer Vision Engineering Projects
+    │
+    ├── Lesson 32.1 — Building Classical Image Processing and Vision Systems
+    │   ├── 32.1.1 — Build a Digital Image Enhancement Pipeline
+    │   ├── 32.1.2 — Implement Spatial Convolution and Edge Detection
+    │   ├── 32.1.3 — Build a Morphological Object Counting System
+    │   ├── 32.1.4 — Build a Classical Foreground Segmentation Pipeline
+    │   ├── 32.1.5 — Implement Local Feature Matching
+    │   ├── 32.1.6 — Build a Perspective-Corrected Document Scanner
+    │   ├── 32.1.7 — Construct a Multi-Image Panorama Stitching System
+    │   └── 32.1.8 — Compare Classical Methods under Controlled Visual Conditions
+    │
+    ├── Lesson 32.2 — Building Camera Geometry and Three-Dimensional Vision Systems
+    │   ├── 32.2.1 — Calibrate a Camera and Correct Lens Distortion
+    │   ├── 32.2.2 — Estimate Camera Pose from Visual Correspondences
+    │   ├── 32.2.3 — Build a Stereo Depth Estimation Pipeline
+    │   ├── 32.2.4 — Reconstruct a Sparse Three-Dimensional Scene
+    │   ├── 32.2.5 — Implement Point Cloud Registration
+    │   ├── 32.2.6 — Build a Visual Odometry Prototype
+    │   ├── 32.2.7 — Train a Neural Scene Representation for Novel View Synthesis
+    │   └── 32.2.8 — Validate Reprojection, Depth and Reconstruction Accuracy
+    │
+    ├── Lesson 32.3 — Building Deep Learning Visual Recognition Systems
+    │   ├── 32.3.1 — Implement and Train a Convolutional Image Classifier
+    │   ├── 32.3.2 — Fine-Tune a Pretrained Residual Network
+    │   ├── 32.3.3 — Build a Custom Object Detection Dataset
+    │   ├── 32.3.4 — Train and Evaluate an Object Detector
+    │   ├── 32.3.5 — Implement a U-Net Semantic Segmentation Model
+    │   ├── 32.3.6 — Build an Instance Segmentation Pipeline
+    │   ├── 32.3.7 — Implement a Small Vision Transformer
+    │   └── 32.3.8 — Compare Accuracy, Computational Cost and Generalization
+    │
+    ├── Lesson 32.4 — Building Advanced Visual and Multimodal Applications
+    │   ├── 32.4.1 — Build an Image Similarity and Semantic Search Engine
+    │   ├── 32.4.2 — Build a Zero-Shot Vision-Language Classifier
+    │   ├── 32.4.3 — Build an Open-Vocabulary Object Detection System
+    │   ├── 32.4.4 — Build a Promptable Image Segmentation Application
+    │   ├── 32.4.5 — Build a Real-Time Multi-Object Tracking Pipeline
+    │   ├── 32.4.6 — Build a Human Pose and Motion Analysis Application
+    │   ├── 32.4.7 — Build an Optical Character Recognition Pipeline
+    │   ├── 32.4.8 — Build an Industrial Visual Anomaly Detection System
+    │   ├── 32.4.9 — Build a Grounded Visual Question Answering Application
+    │   └── 32.4.10 — Evaluate Visual Predictions, Grounding and Failure Cases
+    │
+    └── Lesson 32.5 — Production-Ready Computer Vision Engineering Capstone
+        ├── 32.5.1 — Define a Complex Real-World Visual Perception Problem
+        ├── 32.5.2 — Design Image Acquisition and Annotation Requirements
+        ├── 32.5.3 — Establish Classical and Pretrained Model Baselines
+        ├── 32.5.4 — Design a Modular Visual Processing Architecture
+        ├── 32.5.5 — Train and Adapt Task-Specific Vision Models
+        ├── 32.5.6 — Integrate Detection, Segmentation, Tracking and Visual Reasoning
+        ├── 32.5.7 — Conduct Comprehensive Evaluation and Ablation Studies
+        ├── 32.5.8 — Optimize Model Latency, Memory and Energy Consumption
+        ├── 32.5.9 — Deploy a Scalable Cloud or Edge Vision System
+        ├── 32.5.10 — Implement Monitoring, Regression Testing and Controlled Updates
+        └── 32.5.11 — Document Performance, Privacy, Safety and Operational Limitations
 ```
