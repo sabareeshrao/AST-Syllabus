@@ -335,3 +335,339 @@ Artificial General Intelligence (AGI)
         ├── 7.5.6 — Verification against Examples and Formal Specifications
         └── 7.5.7 — Evaluating Novel Problem Solving without Memorized Solutions
 ```
+
+## Part III — Generalization, Representation Learning and Foundation Models
+
+```text
+Artificial General Intelligence (AGI)
+│
+├── 08. Generalization, Transfer Learning and Meta-Learning
+│   │
+│   ├── Lesson 8.1 — Generalization from First Principles
+│   │   ├── 8.1.1 — Training Experience and Unseen Problems
+│   │   ├── 8.1.2 — In-Distribution and Out-of-Distribution Generalization
+│   │   ├── 8.1.3 — Interpolation and Extrapolation
+│   │   ├── 8.1.4 — Inductive Bias and the No-Free-Lunch Principle
+│   │   ├── 8.1.5 — Sample Complexity and Learning Efficiency
+│   │   ├── 8.1.6 — Statistical Learning Theory and PAC Learning Foundations
+│   │   └── 8.1.7 — Measuring Generalization beyond Familiar Task Distributions
+│   │
+│   ├── Lesson 8.2 — Transfer Learning and Domain Adaptation
+│   │   ├── 8.2.1 — Source and Target Task Distributions
+│   │   ├── 8.2.2 — Reusing Learned Features across Tasks
+│   │   ├── 8.2.3 — Frozen Representations and Model Fine-Tuning
+│   │   ├── 8.2.4 — Covariate Shift, Label Shift and Concept Shift
+│   │   ├── 8.2.5 — Positive and Negative Knowledge Transfer
+│   │   ├── 8.2.6 — Domain-Invariant Representation Learning
+│   │   └── 8.2.7 — Evaluating Cross-Domain Adaptation with Limited Target Data
+│   │
+│   ├── Lesson 8.3 — Meta-Learning and Learning to Learn
+│   │   ├── 8.3.1 — Distributions over Learning Tasks
+│   │   ├── 8.3.2 — Support Sets and Query Sets
+│   │   ├── 8.3.3 — Episodic Meta-Training
+│   │   ├── 8.3.4 — Metric-Based Meta-Learning and Prototypical Networks
+│   │   ├── 8.3.5 — Model-Agnostic Meta-Learning
+│   │   ├── 8.3.6 — Inner-Loop and Outer-Loop Optimization
+│   │   └── 8.3.7 — Measuring Adaptation Speed on Independently Held-Out Tasks
+│   │
+│   ├── Lesson 8.4 — Zero-Shot, Few-Shot and Compositional Generalization
+│   │   ├── 8.4.1 — Learning from Limited or No Task-Specific Examples
+│   │   ├── 8.4.2 — Shared Semantic Representations across Concepts
+│   │   ├── 8.4.3 — Combining Previously Learned Skills in New Ways
+│   │   ├── 8.4.4 — Systematic Generalization and Novel Concept Combinations
+│   │   ├── 8.4.5 — Relational Abstraction and Variable Binding
+│   │   ├── 8.4.6 — Modular and Compositional Learning Architectures
+│   │   └── 8.4.7 — Distinguishing Genuine Novelty from Training Data Familiarity
+│   │
+│   └── Lesson 8.5 — Multitask Learning and Skill Transfer
+│       ├── 8.5.1 — Shared and Task-Specific Neural Parameters
+│       ├── 8.5.2 — Task Conditioning and Task Embeddings
+│       ├── 8.5.3 — Joint Training across Multiple Objectives
+│       ├── 8.5.4 — Gradient Conflicts and Negative Transfer
+│       ├── 8.5.5 — Mixture-of-Experts and Modular Skill Routing
+│       ├── 8.5.6 — Skill Recombination across Previously Unseen Tasks
+│       └── 8.5.7 — Evaluating Breadth of Competence and Cross-Task Interference
+│
+├── 09. Representation Learning, Concept Formation and Multimodal Intelligence
+│   │
+│   ├── Lesson 9.1 — Learning Useful Representations
+│   │   ├── 9.1.1 — Raw Observations and Latent Features
+│   │   ├── 9.1.2 — Feature Extraction and Dimensionality Reduction
+│   │   ├── 9.1.3 — Autoencoders and Reconstruction Objectives
+│   │   ├── 9.1.4 — Variational Latent Variable Models
+│   │   ├── 9.1.5 — Disentangled and Factorized Representations
+│   │   └── 9.1.6 — Evaluating Representation Usefulness for Downstream Tasks
+│   │
+│   ├── Lesson 9.2 — Self-Supervised and Predictive Representation Learning
+│   │   ├── 9.2.1 — Constructing Learning Signals from Unlabeled Data
+│   │   ├── 9.2.2 — Masked Input Prediction
+│   │   ├── 9.2.3 — Contrastive Learning and Positive-Negative Pairs
+│   │   ├── 9.2.4 — Similarity Matrices and InfoNCE Objectives
+│   │   ├── 9.2.5 — Noncontrastive Learning and Representation Collapse
+│   │   ├── 9.2.6 — Predictive Coding and Latent Prediction Objectives
+│   │   └── 9.2.7 — Comparing Learned Representations across Multiple Tasks
+│   │
+│   ├── Lesson 9.3 — Concept Learning and Object-Centric Intelligence
+│   │   ├── 9.3.1 — Categories, Attributes and Concept Boundaries
+│   │   ├── 9.3.2 — Prototype-Based and Distributional Concepts
+│   │   ├── 9.3.3 — Hierarchical Concept Acquisition
+│   │   ├── 9.3.4 — Object-Centric Representations and Slot Attention
+│   │   ├── 9.3.5 — Entity Persistence and Relational Structure
+│   │   ├── 9.3.6 — Compositional Scene and Event Representations
+│   │   └── 9.3.7 — Testing Concept Transfer across Contexts and Object Combinations
+│   │
+│   ├── Lesson 9.4 — Multimodal Perception and Representation Alignment
+│   │   ├── 9.4.1 — Text, Image, Audio, Video and Sensor Modalities
+│   │   ├── 9.4.2 — Modality-Specific Neural Encoders
+│   │   ├── 9.4.3 — Shared Embedding Spaces and Cross-Modal Alignment
+│   │   ├── 9.4.4 — Contrastive Image-Text Learning
+│   │   ├── 9.4.5 — Feature Fusion and Cross-Attention
+│   │   ├── 9.4.6 — Spatial and Temporal Multimodal Grounding
+│   │   └── 9.4.7 — Reasoning from Complementary and Conflicting Modalities
+│   │
+│   └── Lesson 9.5 — Abstract Representations and Hierarchical Intelligence
+│       ├── 9.5.1 — Low-Level Features and High-Level Concepts
+│       ├── 9.5.2 — Hierarchical Abstraction across Spatial and Temporal Scales
+│       ├── 9.5.3 — Relational and Graph-Based Representations
+│       ├── 9.5.4 — Learning Invariances and Equivariances
+│       ├── 9.5.5 — Task-Relevant Information Bottlenecks
+│       ├── 9.5.6 — Representation Reuse across Different Environments
+│       └── 9.5.7 — Measuring Whether Abstraction Improves Novel Problem Solving
+│
+└── 10. Foundation Models and General-Purpose Neural Intelligence
+    │
+    ├── Lesson 10.1 — Language Modeling and Transformer Architecture
+    │   ├── 10.1.1 — Text Tokenization and Vocabulary Construction
+    │   ├── 10.1.2 — Token Embeddings and Positional Representations
+    │   ├── 10.1.3 — Query, Key and Value Computation
+    │   ├── 10.1.4 — Scaled Dot-Product and Multi-Head Attention
+    │   ├── 10.1.5 — Transformer Blocks and Residual Connections
+    │   ├── 10.1.6 — Causal Attention and Next-Token Prediction
+    │   └── 10.1.7 — Implementing a Small Autoregressive Transformer
+    │
+    ├── Lesson 10.2 — Foundation Model Pretraining and Scaling
+    │   ├── 10.2.1 — Large-Scale Self-Supervised Pretraining
+    │   ├── 10.2.2 — Model Parameters, Dataset Size and Training Computation
+    │   ├── 10.2.3 — Empirical Neural Scaling Laws
+    │   ├── 10.2.4 — Compute-Optimal Training Trade-Offs
+    │   ├── 10.2.5 — Dense and Sparse Mixture-of-Experts Architectures
+    │   ├── 10.2.6 — Multimodal Foundation Model Training
+    │   └── 10.2.7 — Interpreting Scaling Trends without Assuming Guaranteed AGI
+    │
+    ├── Lesson 10.3 — In-Context Learning and Foundation Model Adaptation
+    │   ├── 10.3.1 — Task Conditioning through Natural Language
+    │   ├── 10.3.2 — Zero-Shot and Few-Shot Prompting
+    │   ├── 10.3.3 — In-Context Adaptation without Parameter Updates
+    │   ├── 10.3.4 — Supervised Instruction Fine-Tuning
+    │   ├── 10.3.5 — Parameter-Efficient Adaptation and Low-Rank Updates
+    │   ├── 10.3.6 — Preference-Based Model Adaptation
+    │   └── 10.3.7 — Distinguishing Contextual Adaptation from Persistent Learning
+    │
+    ├── Lesson 10.4 — Reasoning-Oriented Inference and Test-Time Computation
+    │   ├── 10.4.1 — Direct Prediction versus Intermediate Problem Solving
+    │   ├── 10.4.2 — Structured Reasoning and Task Decomposition
+    │   ├── 10.4.3 — Multiple Candidate Generation and Self-Consistency
+    │   ├── 10.4.4 — Search over Intermediate Solutions
+    │   ├── 10.4.5 — Verifier-Guided and Tool-Assisted Reasoning
+    │   ├── 10.4.6 — Test-Time Compute and Reasoning Budget Allocation
+    │   └── 10.4.7 — Measuring Reasoning Accuracy independently of Generated Explanations
+    │
+    └── Lesson 10.5 — Capabilities and Limitations of General-Purpose Foundation Models
+        ├── 10.5.1 — Cross-Domain Language and Knowledge Competence
+        ├── 10.5.2 — Apparent Emergent Capabilities and Measurement Effects
+        ├── 10.5.3 — Hallucination and Unreliable Knowledge Recall
+        ├── 10.5.4 — Compositional, Causal and Spatial Reasoning Limitations
+        ├── 10.5.5 — Context Constraints and Persistent Memory Limitations
+        ├── 10.5.6 — Distribution Shift and Long-Horizon Task Reliability
+        └── 10.5.7 — Assessing Foundation Models as Components of Broader Intelligence Architectures
+```
+
+## Part IV — World Models, Planning, Continual Learning and Autonomous Intelligence
+
+```text
+Artificial General Intelligence (AGI)
+│
+├── 11. Sequential Decision-Making and Reinforcement Learning
+│   │
+│   ├── Lesson 11.1 — Intelligent Agents and Interactive Environments
+│   │   ├── 11.1.1 — Agents, Environments and Objectives
+│   │   ├── 11.1.2 — Environment States and Observations
+│   │   ├── 11.1.3 — Discrete and Continuous Action Spaces
+│   │   ├── 11.1.4 — Deterministic and Stochastic State Transitions
+│   │   ├── 11.1.5 — Fully and Partially Observable Environments
+│   │   └── 11.1.6 — Observation-Decision-Action-Feedback Loops
+│   │
+│   ├── Lesson 11.2 — Markov Decision Processes and Decision Theory
+│   │   ├── 11.2.1 — Markov Property and State Sufficiency
+│   │   ├── 11.2.2 — Transition Probability and Reward Functions
+│   │   ├── 11.2.3 — Policies, Returns and Discount Factors
+│   │   ├── 11.2.4 — State-Value and Action-Value Functions
+│   │   ├── 11.2.5 — Bellman Expectation and Optimality Equations
+│   │   ├── 11.2.6 — Policy Iteration and Value Iteration
+│   │   └── 11.2.7 — Numerical Formulation of Sequential Decision Problems
+│   │
+│   ├── Lesson 11.3 — Model-Free Reinforcement Learning
+│   │   ├── 11.3.1 — Learning from Environment Interaction
+│   │   ├── 11.3.2 — Exploration and Exploitation
+│   │   ├── 11.3.3 — Monte Carlo and Temporal-Difference Learning
+│   │   ├── 11.3.4 — SARSA and Q-Learning
+│   │   ├── 11.3.5 — Deep Q-Networks and Experience Replay
+│   │   ├── 11.3.6 — Policy Gradients and Actor-Critic Learning
+│   │   └── 11.3.7 — Implementing and Evaluating Learned Decision Policies
+│   │
+│   ├── Lesson 11.4 — Decision-Making under Partial Observability
+│   │   ├── 11.4.1 — Hidden States and Incomplete Observations
+│   │   ├── 11.4.2 — Observation Histories and State Estimation
+│   │   ├── 11.4.3 — Belief State Representation and Bayesian Updates
+│   │   ├── 11.4.4 — Partially Observable Markov Decision Processes
+│   │   ├── 11.4.5 — Recurrent and Memory-Augmented Policies
+│   │   ├── 11.4.6 — Information-Seeking Actions and Value of Information
+│   │   └── 11.4.7 — Evaluating Decisions under State Uncertainty
+│   │
+│   └── Lesson 11.5 — Hierarchical and Generalizable Reinforcement Learning
+│       ├── 11.5.1 — Primitive Actions and Temporally Extended Skills
+│       ├── 11.5.2 — Options, Initiation Sets and Termination Functions
+│       ├── 11.5.3 — Hierarchical Policies and Subgoal Selection
+│       ├── 11.5.4 — Goal-Conditioned Value Functions and Policies
+│       ├── 11.5.5 — Universal Value Function Approximators
+│       ├── 11.5.6 — Hindsight Experience Replay and Skill Reuse
+│       └── 11.5.7 — Evaluating Behavioral Transfer across Novel Goals and Environments
+│
+├── 12. World Models and Model-Based Intelligence
+│   │
+│   ├── Lesson 12.1 — World Models from First Principles
+│   │   ├── 12.1.1 — Observations versus Internal Environment Representations
+│   │   ├── 12.1.2 — Environment Dynamics and Action Effects
+│   │   ├── 12.1.3 — State Transition and Observation Models
+│   │   ├── 12.1.4 — Learning Predictive Models from Experience
+│   │   ├── 12.1.5 — Predicting Possible Future Environment States
+│   │   └── 12.1.6 — Distinguishing Predictive Models from Complete Models of Reality
+│   │
+│   ├── Lesson 12.2 — Latent Dynamics and Predictive World Model Architectures
+│   │   ├── 12.2.1 — Encoding Observations into Latent States
+│   │   ├── 12.2.2 — Action-Conditioned Latent State Transitions
+│   │   ├── 12.2.3 — Deterministic and Stochastic Latent Dynamics
+│   │   ├── 12.2.4 — Recurrent State-Space Models
+│   │   ├── 12.2.5 — Joint Embedding Predictive Architectures
+│   │   ├── 12.2.6 — Prediction Objectives in Observation and Representation Spaces
+│   │   └── 12.2.7 — Comparing Predictive Accuracy and Task-Relevant Abstraction
+│   │
+│   ├── Lesson 12.3 — Model-Based Reinforcement Learning
+│   │   ├── 12.3.1 — Learning Environment Models and Decision Policies
+│   │   ├── 12.3.2 — Dyna-Style Learning from Real and Simulated Experience
+│   │   ├── 12.3.3 — Planning through Learned Dynamics
+│   │   ├── 12.3.4 — Model Predictive Control
+│   │   ├── 12.3.5 — MuZero and Planning in Learned Representations
+│   │   ├── 12.3.6 — Dreamer and Latent Imagination-Based Learning
+│   │   └── 12.3.7 — Comparing Model-Based and Model-Free Sample Efficiency
+│   │
+│   ├── Lesson 12.4 — Generative, Spatial and Temporal World Models
+│   │   ├── 12.4.1 — Generative Modeling of Environment Observations
+│   │   ├── 12.4.2 — Autoregressive State and Observation Prediction
+│   │   ├── 12.4.3 — Diffusion-Based Spatiotemporal Prediction
+│   │   ├── 12.4.4 — Object Dynamics and Spatial Relationship Modeling
+│   │   ├── 12.4.5 — Action-Conditioned Interactive Environment Generation
+│   │   ├── 12.4.6 — Long-Horizon Prediction and Temporal Consistency
+│   │   └── 12.4.7 — Distinguishing Visual Plausibility from Correct Environment Dynamics
+│   │
+│   └── Lesson 12.5 — World Model Reliability and Generalization
+│       ├── 12.5.1 — One-Step Prediction versus Multi-Step Rollouts
+│       ├── 12.5.2 — Compounding Model Prediction Errors
+│       ├── 12.5.3 — Epistemic and Aleatoric Uncertainty
+│       ├── 12.5.4 — Model Ensembles and Uncertainty-Aware Planning
+│       ├── 12.5.5 — Distribution Shift and Model Exploitation
+│       ├── 12.5.6 — Causal and Physical Consistency of Learned Dynamics
+│       └── 12.5.7 — Evaluating World Models on Unseen Actions and Environment Conditions
+│
+├── 13. General-Purpose Planning, Search and Agentic Reasoning
+│   │
+│   ├── Lesson 13.1 — Formal Problem Solving and State-Space Planning
+│   │   ├── 13.1.1 — Initial States, Goal States and Available Actions
+│   │   ├── 13.1.2 — Action Preconditions and Effects
+│   │   ├── 13.1.3 — State-Space and Search Tree Representation
+│   │   ├── 13.1.4 — Plan Feasibility, Cost and Optimality
+│   │   ├── 13.1.5 — STRIPS and Planning Domain Definition Language
+│   │   └── 13.1.6 — Constructing Domain-Independent Planning Problems
+│   │
+│   ├── Lesson 13.2 — Classical and Heuristic Search Algorithms
+│   │   ├── 13.2.1 — Breadth-First and Depth-First Search
+│   │   ├── 13.2.2 — Uniform-Cost Search
+│   │   ├── 13.2.3 — Greedy Best-First Search and Heuristics
+│   │   ├── 13.2.4 — A-Star Search and Admissible Heuristics
+│   │   ├── 13.2.5 — Monte Carlo Tree Search
+│   │   ├── 13.2.6 — Neural-Guided Search and Learned Heuristics
+│   │   └── 13.2.7 — Comparing Search Completeness, Optimality and Computational Cost
+│   │
+│   ├── Lesson 13.3 — Hierarchical and Adaptive Planning
+│   │   ├── 13.3.1 — Goal Decomposition and Subgoal Dependencies
+│   │   ├── 13.3.2 — Hierarchical Task Network Planning
+│   │   ├── 13.3.3 — Temporal Constraints and Resource-Aware Scheduling
+│   │   ├── 13.3.4 — Conditional and Contingent Plans
+│   │   ├── 13.3.5 — Dynamic Replanning under Unexpected Events
+│   │   ├── 13.3.6 — Execution Monitoring and Plan Repair
+│   │   └── 13.3.7 — Combining Long-Horizon Objectives with Short-Horizon Control
+│   │
+│   ├── Lesson 13.4 — Language Model-Based Autonomous Problem Solving
+│   │   ├── 13.4.1 — Translating Natural Language Goals into Structured Tasks
+│   │   ├── 13.4.2 — Language Models as Probabilistic Decision Components
+│   │   ├── 13.4.3 — ReAct and Interleaved Reasoning-Action Loops
+│   │   ├── 13.4.4 — Plan-and-Execute Architectures
+│   │   ├── 13.4.5 — Structured Tool Calling and External Computation
+│   │   ├── 13.4.6 — State Tracking and Independent Outcome Verification
+│   │   └── 13.4.7 — Bounded Agent Autonomy and Explicit Termination Conditions
+│   │
+│   └── Lesson 13.5 — Metareasoning and Computational Resource Allocation
+│       ├── 13.5.1 — Choosing between Reasoning, Searching and Acting
+│       ├── 13.5.2 — Expected Value of Additional Computation
+│       ├── 13.5.3 — Bounded Rationality and Anytime Algorithms
+│       ├── 13.5.4 — Adaptive Search Depth and Reasoning Budgets
+│       ├── 13.5.5 — Selecting Specialized Solvers for Subproblems
+│       ├── 13.5.6 — Confidence-Based Abstention and Human Escalation
+│       └── 13.5.7 — Measuring Decision Quality under Fixed Computational Budgets
+│
+└── 14. Continual Learning, Lifelong Adaptation and Skill Acquisition
+    │
+    ├── Lesson 14.1 — Continual Learning Foundations
+    │   ├── 14.1.1 — Static Training versus Sequential Learning
+    │   ├── 14.1.2 — Task-Incremental, Domain-Incremental and Class-Incremental Learning
+    │   ├── 14.1.3 — Catastrophic Forgetting
+    │   ├── 14.1.4 — Stability-Plasticity Dilemma
+    │   ├── 14.1.5 — Forward Transfer and Backward Transfer
+    │   └── 14.1.6 — Measuring Knowledge Retention across Sequential Tasks
+    │
+    ├── Lesson 14.2 — Continual Learning Algorithms and Memory Replay
+    │   ├── 14.2.1 — Experience Replay and Representative Sample Selection
+    │   ├── 14.2.2 — Generative Replay
+    │   ├── 14.2.3 — Elastic Weight Consolidation
+    │   ├── 14.2.4 — Learning without Forgetting and Knowledge Distillation
+    │   ├── 14.2.5 — Parameter Isolation and Expandable Architectures
+    │   ├── 14.2.6 — Continual Representation Learning
+    │   └── 14.2.7 — Comparing Adaptation, Memory Requirements and Forgetting
+    │
+    ├── Lesson 14.3 — Active Learning, Curiosity and Intrinsic Motivation
+    │   ├── 14.3.1 — Passive Observation versus Active Information Acquisition
+    │   ├── 14.3.2 — Uncertainty-Based Sample Selection
+    │   ├── 14.3.3 — Expected Information Gain and Bayesian Experimental Design
+    │   ├── 14.3.4 — Intrinsic Rewards and Novelty-Based Exploration
+    │   ├── 14.3.5 — Prediction Error-Based Curiosity
+    │   ├── 14.3.6 — The Noisy-TV Problem and Unproductive Exploration
+    │   └── 14.3.7 — Evaluating Information Acquisition under Bounded Exploration
+    │
+    ├── Lesson 14.4 — Autonomous Skill Discovery and Developmental Learning
+    │   ├── 14.4.1 — Learning Reusable Behavioral Skills
+    │   ├── 14.4.2 — Unsupervised Skill Discovery
+    │   ├── 14.4.3 — Goal Generation within Defined Learning Environments
+    │   ├── 14.4.4 — Automatic Curriculum Learning
+    │   ├── 14.4.5 — Skill Composition and Hierarchical Reuse
+    │   ├── 14.4.6 — Developmental Stages of Computational Learning Systems
+    │   └── 14.4.7 — Testing Whether Acquired Skills Transfer to New Problems
+    │
+    └── Lesson 14.5 — Controlled Continual Adaptation of Integrated Intelligence Systems
+        ├── 14.5.1 — Context, Memory and Parameter-Level Adaptation
+        ├── 14.5.2 — Validated Experience and Persistent Knowledge Updates
+        ├── 14.5.3 — Detecting New Task Distributions and Capability Gaps
+        ├── 14.5.4 — Offline Learning from Verified Task Outcomes
+        ├── 14.5.5 — Adaptation Candidate Testing in Isolated Environments
+        ├── 14.5.6 — Preventing Capability Regression and Uncontrolled Modification
+        └── 14.5.7 — Designing Reversible and Human-Supervised Learning Updates
+```
