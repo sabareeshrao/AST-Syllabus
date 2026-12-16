@@ -2263,3 +2263,1234 @@ Lesson 20.4 — Transparency, Accountability and Oversight Evaluation
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Agentic AI
+
+create lesson 21.1 section:
+```
+21. Software Engineering and Coding Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Codebase Understanding and Repository Intelligence
+│   │   ├── 21.1.1 — Source Files, Functions, Classes and Modules
+│   │   ├── 21.1.2 — Repository Structure and Configuration Files
+│   │   ├── 21.1.3 — Abstract Syntax Trees and Symbol Extraction
+│   │   ├── 21.1.4 — Import, Dependency and Call Graphs
+│   │   ├── 21.1.5 — Lexical and Semantic Code Retrieval
+│   │   └── 21.1.6 — Constructing Relevant Repository Context for Engineering Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 21.2 section:
+```
+21. Software Engineering and Coding Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Coding Agent Tools and Development Environments
+│   │   ├── 21.2.1 — File Reading, Searching and Editing Interfaces
+│   │   ├── 21.2.2 — Terminal and Build Tool Integration
+│   │   ├── 21.2.3 — Sandboxed Code Execution
+│   │   ├── 21.2.4 — Language Servers and Static Analysis
+│   │   ├── 21.2.5 — Test Runner and Debugging Tools
+│   │   └── 21.2.6 — Restricting Coding Agent Access to Authorized Workspaces
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 21.3 section:
+```
+21. Software Engineering and Coding Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Autonomous Software Task Execution
+│   │   ├── 21.3.1 — Converting Issue Descriptions into Engineering Tasks
+│   │   ├── 21.3.2 — Locating Relevant Code and Dependencies
+│   │   ├── 21.3.3 — Designing Implementation Plans
+│   │   ├── 21.3.4 — Applying Targeted Source Code Changes
+│   │   ├── 21.3.5 — Running Builds, Tests and Static Checks
+│   │   └── 21.3.6 — Revising Implementations from Verified Diagnostic Results
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Agentic AI
+
+create lesson 21.4 section:
+```
+21. Software Engineering and Coding Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Git, Code Review and Collaborative Engineering Workflows
+│   │   ├── 21.4.1 — Git Repositories, Branches and Commits
+│   │   ├── 21.4.2 — Working Tree Inspection and Change Diffs
+│   │   ├── 21.4.3 — Isolated Branches and Agent Workspaces
+│   │   ├── 21.4.4 — Pull Requests and Automated Code Review
+│   │   ├── 21.4.5 — Continuous Integration Feedback and Regression Testing
+│   │   └── 21.4.6 — Preserving Existing User Changes and Controlled Merge Authority
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 21.5 section:
+```
+21. Software Engineering and Coding Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.5 — Coding Agent Evaluation and Engineering Reliability
+│       ├── 21.5.1 — Functional Correctness and Test Pass Rates
+│       ├── 21.5.2 — Repository-Level Task Completion
+│       ├── 21.5.3 — SWE-bench and Software Engineering Evaluation Environments
+│       ├── 21.5.4 — Hidden Tests and Prevention of Test Manipulation
+│       ├── 21.5.5 — Code Quality, Maintainability and Security Regressions
+│       └── 21.5.6 — Evaluating Complete Engineering Outcomes beyond Generated Code
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 22.1 section:
+```
+22. Research, Knowledge and Data Analysis Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Research Agent Architecture
+│   │   ├── 22.1.1 — Defining Research Questions and Scope
+│   │   ├── 22.1.2 — Breaking Questions into Information Requirements
+│   │   ├── 22.1.3 — Constructing Research Plans and Search Queries
+│   │   ├── 22.1.4 — Discovering Relevant Information Sources
+│   │   ├── 22.1.5 — Tracking Investigated and Unresolved Questions
+│   │   └── 22.1.6 — Determining Evidence Sufficiency and Research Completion
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 22.2 section:
+```
+22. Research, Knowledge and Data Analysis Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — Web Research and Source-Grounded Information Extraction
+│   │   ├── 22.2.1 — Search Engine and Authorized Browsing Tools
+│   │   ├── 22.2.2 — Web Page Content and Document Extraction
+│   │   ├── 22.2.3 — Primary and Secondary Source Identification
+│   │   ├── 22.2.4 — Publication Dates and Information Freshness
+│   │   ├── 22.2.5 — Cross-Source Corroboration
+│   │   └── 22.2.6 — Maintaining Verifiable References and Respecting Source Access Boundaries
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 22.3 section:
+```
+22. Research, Knowledge and Data Analysis Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Scientific and Multi-Document Research Agents
+│   │   ├── 22.3.1 — Academic Literature Discovery and Research Metadata
+│   │   ├── 22.3.2 — Extracting Methods, Results and Limitations
+│   │   ├── 22.3.3 — Comparing Findings across Independent Studies
+│   │   ├── 22.3.4 — Evidence Tables and Knowledge Synthesis
+│   │   ├── 22.3.5 — Identifying Research Gaps and Conflicting Findings
+│   │   └── 22.3.6 — Generating Source-Grounded Research Reports with Explicit Uncertainty
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 22.4 section:
+```
+22. Research, Knowledge and Data Analysis Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.4 — Data Analysis and Computational Agents
+│   │   ├── 22.4.1 — Dataset Schemas and Data Type Inspection
+│   │   ├── 22.4.2 — Missing Values and Data Quality Assessment
+│   │   ├── 22.4.3 — Generating and Executing Validated Data Queries
+│   │   ├── 22.4.4 — Python-Based Data Transformation and Statistical Analysis
+│   │   ├── 22.4.5 — Chart, Table and Report Generation
+│   │   ├── 22.4.6 — Numerical Verification and Reproducible Calculations
+│   │   └── 22.4.7 — Distinguishing Observed Relationships from Unsupported Causal Claims
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 22.5 section:
+```
+22. Research, Knowledge and Data Analysis Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.5 — Evaluating Research and Analytical Agents
+│       ├── 22.5.1 — Research Question Coverage
+│       ├── 22.5.2 — Source Quality and Citation Correctness
+│       ├── 22.5.3 — Evidence Faithfulness and Synthesis Accuracy
+│       ├── 22.5.4 — Numerical Calculation and Data Transformation Correctness
+│       ├── 22.5.5 — Independent Reproduction of Analytical Results
+│       └── 22.5.6 — Detecting Fabricated Sources, Missing Evidence and Premature Conclusions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 23.1 section:
+```
+23. Browser, Computer-Use and Interface-Interaction Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.1 — Graphical and Web Interface Foundations
+│   │   ├── 23.1.1 — Web Pages, HTML and Document Object Models
+│   │   ├── 23.1.2 — Interactive Elements and Accessibility Trees
+│   │   ├── 23.1.3 — Screenshots and Visual Interface Representations
+│   │   ├── 23.1.4 — Browser Sessions, Tabs and Navigation State
+│   │   ├── 23.1.5 — Forms, Dialogs and Application Events
+│   │   └── 23.1.6 — Representing Interface State for Agent Decisions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 23.2 section:
+```
+23. Browser, Computer-Use and Interface-Interaction Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.2 — Browser Automation and Action Grounding
+│   │   ├── 23.2.1 — Browser Automation Interfaces and Playwright Concepts
+│   │   ├── 23.2.2 — Element Locators and Semantic Target Selection
+│   │   ├── 23.2.3 — Clicking, Typing, Selecting and Navigating
+│   │   ├── 23.2.4 — Waiting for Observable Interface State Changes
+│   │   ├── 23.2.5 — Extracting Structured Information from Authorized Pages
+│   │   └── 23.2.6 — Verifying Interface Action Outcomes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 23.3 section:
+```
+23. Browser, Computer-Use and Interface-Interaction Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.3 — Vision-Based Computer-Use Agents
+│   │   ├── 23.3.1 — Screen Observation and Visual Understanding
+│   │   ├── 23.3.2 — Optical Character Recognition and Visual Text
+│   │   ├── 23.3.3 — Grounding Instructions in Screen Regions
+│   │   ├── 23.3.4 — Coordinate-Based Mouse and Keyboard Actions
+│   │   ├── 23.3.5 — Updating Screen Observations after Interaction
+│   │   └── 23.3.6 — Combining Visual, Accessibility and DOM-Based Information
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Agentic AI
+
+create lesson 23.4 section:
+```
+23. Browser, Computer-Use and Interface-Interaction Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.4 — Multi-Step Interface Task Execution
+│   │   ├── 23.4.1 — Translating User Goals into Interface Tasks
+│   │   ├── 23.4.2 — Discovering Relevant Application Controls
+│   │   ├── 23.4.3 — Navigating Multi-Page Workflows
+│   │   ├── 23.4.4 — Handling Dynamic Content and Unexpected Dialogs
+│   │   ├── 23.4.5 — Recovering from Stale Interface Observations
+│   │   └── 23.4.6 — Verifying External Application State before Declaring Completion
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 23.5 section:
+```
+23. Browser, Computer-Use and Interface-Interaction Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.5 — Computer-Use Safety and Evaluation
+│       ├── 23.5.1 — Authorized Sessions and Account Access Boundaries
+│       ├── 23.5.2 — Handling Credentials and Sensitive Interface Information
+│       ├── 23.5.3 — Untrusted Web and Screen Instructions
+│       ├── 23.5.4 — Approval Gates before Consequential Interface Actions
+│       ├── 23.5.5 — WebArena and OSWorld Evaluation Concepts
+│       └── 23.5.6 — Measuring Task Success, Recovery and Unintended Side Effects
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 24.1 section:
+```
+24. Enterprise, Operational and Personal Productivity Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.1 — Enterprise Knowledge and Employee Assistance
+│   │   ├── 24.1.1 — Internal Knowledge Sources and Organizational Context
+│   │   ├── 24.1.2 — Employee Questions and Information Retrieval
+│   │   ├── 24.1.3 — Role-Aware and Permission-Aware Knowledge Access
+│   │   ├── 24.1.4 — Policy Interpretation and Source-Grounded Answers
+│   │   ├── 24.1.5 — Escalating Unresolved Questions to Appropriate Personnel
+│   │   └── 24.1.6 — Evaluating Enterprise Knowledge Coverage and Authorization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 24.2 section:
+```
+24. Enterprise, Operational and Personal Productivity Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.2 — Customer Support and Service Agents
+│   │   ├── 24.2.1 — Customer Intent and Issue Classification
+│   │   ├── 24.2.2 — Account Context and Verified Customer Information
+│   │   ├── 24.2.3 — Knowledge Retrieval and Troubleshooting Workflows
+│   │   ├── 24.2.4 — Ticketing and Customer Relationship Management Integration
+│   │   ├── 24.2.5 — Policy-Constrained Service Actions
+│   │   └── 24.2.6 — Human Handoff and Resolution Verification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 24.3 section:
+```
+24. Enterprise, Operational and Personal Productivity Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.3 — Business Process and Document Workflow Agents
+│   │   ├── 24.3.1 — Business Process Mapping and Task Identification
+│   │   ├── 24.3.2 — Document Classification and Structured Extraction
+│   │   ├── 24.3.3 — Record Validation and Cross-System Reconciliation
+│   │   ├── 24.3.4 — Approval Routing and Exception Handling
+│   │   ├── 24.3.5 — Integration with Business Systems and Transaction Records
+│   │   └── 24.3.6 — Auditing Process Outcomes and Measuring Operational Improvements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 24.4 section:
+```
+24. Enterprise, Operational and Personal Productivity Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.4 — Personal Assistance and Proactive Task Workflows
+│   │   ├── 24.4.1 — User Goals and Explicit Personal Preferences
+│   │   ├── 24.4.2 — Calendar, Communication and Task Management Integrations
+│   │   ├── 24.4.3 — Scheduling Constraints and Conflict Detection
+│   │   ├── 24.4.4 — Recurring Tasks and Authorized Event Monitoring
+│   │   ├── 24.4.5 — Drafting, Notification and Approval Workflows
+│   │   └── 24.4.6 — Preserving User Control over Personal Data and External Actions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 24.5 section:
+```
+24. Enterprise, Operational and Personal Productivity Agents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.5 — IT Operations and Incident Assistance Agents
+│       ├── 24.5.1 — System Logs, Metrics and Operational Events
+│       ├── 24.5.2 — Incident Classification and Evidence Collection
+│       ├── 24.5.3 — Runbook Retrieval and Diagnostic Tool Execution
+│       ├── 24.5.4 — Constructing and Verifying Root-Cause Hypotheses
+│       ├── 24.5.5 — Controlled Remediation and Change Approvals
+│       ├── 24.5.6 — Post-Incident Documentation and Knowledge Updates
+│       └── 24.5.7 — Evaluating Operational Assistance without Uncontrolled Infrastructure Changes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 25.1 section:
+```
+25. Multimodal, Voice and Embodied Agentic Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.1 — Multimodal Perception for Intelligent Agents
+    │   ├── 25.1.1 — Text, Images, Audio, Video and Sensor Observations
+    │   ├── 25.1.2 — Modality-Specific Encoders and Representations
+    │   ├── 25.1.3 — Cross-Modal Alignment and Feature Fusion
+    │   ├── 25.1.4 — Multimodal Language Model Inputs
+    │   ├── 25.1.5 — Spatial and Temporal Evidence Grounding
+    │   └── 25.1.6 — Selecting Actions from Verified Multimodal Observations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 25.2 section:
+```
+25. Multimodal, Voice and Embodied Agentic Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.2 — Conversational Voice Agent Architecture
+    │   ├── 25.2.1 — Audio Capture and Digital Speech Representation
+    │   ├── 25.2.2 — Automatic Speech Recognition
+    │   ├── 25.2.3 — Text-to-Speech and Native Audio Models
+    │   ├── 25.2.4 — Cascaded and End-to-End Voice Agent Pipelines
+    │   ├── 25.2.5 — Voice Input and Tool Invocation
+    │   └── 25.2.6 — Integrating Spoken Responses with Verified Agent Outcomes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 25.3 section:
+```
+25. Multimodal, Voice and Embodied Agentic Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.3 — Real-Time Interaction and Streaming Agent Control
+    │   ├── 25.3.1 — Continuous Observation Streams
+    │   ├── 25.3.2 — Turn-Taking and Speech Endpoint Detection
+    │   ├── 25.3.3 — Interruption and Response Cancellation
+    │   ├── 25.3.4 — Streaming Tool Results and Partial Responses
+    │   ├── 25.3.5 — Concurrent Audio, Video and Task Processing
+    │   └── 25.3.6 — Managing Interaction Latency and Maintaining Task Context
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Agentic AI
+
+create lesson 25.4 section:
+```
+25. Multimodal, Voice and Embodied Agentic Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.4 — Embodied Agents and Physical Environment Interaction
+    │   ├── 25.4.1 — Physical Sensors, Actuators and Environment States
+    │   ├── 25.4.2 — Perception, Planning and Low-Level Control
+    │   ├── 25.4.3 — Spatial World Models and Scene Understanding
+    │   ├── 25.4.4 — Language-Conditioned Action Planning
+    │   ├── 25.4.5 — Vision-Language-Action Model Foundations
+    │   └── 25.4.6 — Separating High-Level Model Decisions from Validated Physical Controllers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 25.5 section:
+```
+25. Multimodal, Voice and Embodied Agentic Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.5 — Simulated Environments and Safe Embodied Agent Evaluation
+        ├── 25.5.1 — Virtual Environments and Digital Task Simulators
+        ├── 25.5.2 — Observation, Action and Reward Interfaces
+        ├── 25.5.3 — Simulation-Based Task Planning and Execution
+        ├── 25.5.4 — Perception Errors and Environment Uncertainty
+        ├── 25.5.5 — Simulation-to-Reality Generalization Limitations
+        ├── 25.5.6 — Physical Safety Constraints and Emergency Stop Mechanisms
+        └── 25.5.7 — Evaluating Embodied Task Completion under Controlled Conditions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 26.1 section:
+```
+26. Agent Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.1 — End-to-End Agent Task Evaluation
+│   │   ├── 26.1.1 — Defining Task-Specific Success Criteria
+│   │   ├── 26.1.2 — Complete, Partial and Failed Task Outcomes
+│   │   ├── 26.1.3 — Task Success Rate and Goal Satisfaction
+│   │   ├── 26.1.4 — Constraint Adherence and Side-Effect Correctness
+│   │   ├── 26.1.5 — Independent Environment State Verification
+│   │   ├── 26.1.6 — Evaluating Final Artifacts and External Actions
+│   │   └── 26.1.7 — Distinguishing Reported Success from Actual Task Completion
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 26.2 section:
+```
+26. Agent Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.2 — Trajectory and Component-Level Agent Evaluation
+│   │   ├── 26.2.1 — Agent Trajectories and Execution Trace Analysis
+│   │   ├── 26.2.2 — Tool Selection and Argument Accuracy
+│   │   ├── 26.2.3 — Plan Feasibility and Subtask Completion
+│   │   ├── 26.2.4 — Retrieval Quality and Evidence Utilization
+│   │   ├── 26.2.5 — Memory Retrieval and Context Preservation
+│   │   ├── 26.2.6 — Handoff and Multi-Agent Coordination Accuracy
+│   │   └── 26.2.7 — Identifying the Earliest Causal Failure in an Agent Trajectory
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 26.3 section:
+```
+26. Agent Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.3 — Agent Benchmarks and Controlled Task Environments
+│   │   ├── 26.3.1 — Benchmark Tasks and Environment Reset Mechanisms
+│   │   ├── 26.3.2 — GAIA and General Assistant Task Evaluation
+│   │   ├── 26.3.3 — AgentBench and Interactive Agent Environments
+│   │   ├── 26.3.4 — Berkeley Function Calling Leaderboard Evaluation
+│   │   ├── 26.3.5 — Tool-User-Agent Interaction Benchmarks and Tau-Bench
+│   │   ├── 26.3.6 — Coding, Browser and Computer-Use Benchmarks
+│   │   └── 26.3.7 — Benchmark Coverage, Contamination and Real-World Generalization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 26.4 section:
+```
+26. Agent Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.4 — Agent Reliability and Robustness Testing
+│   │   ├── 26.4.1 — Repeated Trials and Stochastic Execution Variability
+│   │   ├── 26.4.2 — Tool Failure and Unavailable Service Simulations
+│   │   ├── 26.4.3 — Ambiguous Tasks and Unexpected Environment Changes
+│   │   ├── 26.4.4 — Long-Horizon Error Accumulation
+│   │   ├── 26.4.5 — Conflicting Instructions and Distractor Observations
+│   │   ├── 26.4.6 — Human Intervention and Recovery Effectiveness
+│   │   └── 26.4.7 — Measuring Consistent Success across Repeated Agent Executions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 26.5 section:
+```
+26. Agent Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.5 — Rigorous Agent Experimentation and Automated Evaluation
+│       ├── 26.5.1 — Representative Task Dataset Construction
+│       ├── 26.5.2 — Deterministic Verifiers and Task-Specific Evaluation Rubrics
+│       ├── 26.5.3 — Model-Based Evaluators and Human Calibration
+│       ├── 26.5.4 — Oracle Tools, Oracle Plans and Component Ablation
+│       ├── 26.5.5 — Comparing Single-Agent, Multi-Agent and Deterministic Baselines
+│       ├── 26.5.6 — Confidence Intervals and Paired Statistical Comparisons
+│       ├── 26.5.7 — Quality, Latency and Cost-Normalized Agent Evaluation
+│       └── 26.5.8 — Building Reproducible Agent Regression Evaluation Suites
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 27.1 section:
+```
+27. Agentic AI Safety, Security, Privacy and Governance
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.1 — Agent Risk Modeling and Trust Boundaries
+│   │   ├── 27.1.1 — Agent Capability and Operational Risk Assessment
+│   │   ├── 27.1.2 — Model Decisions versus Authorized System Operations
+│   │   ├── 27.1.3 — Trusted Instructions and Untrusted External Content
+│   │   ├── 27.1.4 — Excessive Agency and Unnecessary Privilege
+│   │   ├── 27.1.5 — Consequential Actions and Irreversible Side Effects
+│   │   ├── 27.1.6 — Threat Modeling across Agent Components and Integrations
+│   │   └── 27.1.7 — Designing Enforceable Security Boundaries outside the Language Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 27.2 section:
+```
+27. Agentic AI Safety, Security, Privacy and Governance
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.2 — Prompt Injection and Agent Instruction Integrity
+│   │   ├── 27.2.1 — Direct and Indirect Prompt Injection Risks
+│   │   ├── 27.2.2 — Untrusted Tool Results and Retrieved Documents
+│   │   ├── 27.2.3 — Malicious or Misleading External Capability Descriptions
+│   │   ├── 27.2.4 — Instruction Hierarchy and Data-Instruction Separation
+│   │   ├── 27.2.5 — Validating Actions independently of Model Instructions
+│   │   ├── 27.2.6 — Defense-in-Depth and Limitations of Prompt-Based Protection
+│   │   └── 27.2.7 — Building Controlled Agent Security Regression Tests
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 27.3 section:
+```
+27. Agentic AI Safety, Security, Privacy and Governance
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.3 — Agent Identity, Authorization and Execution Isolation
+│   │   ├── 27.3.1 — User, Agent and Service Identities
+│   │   ├── 27.3.2 — Delegated Authorization and Scoped Access Tokens
+│   │   ├── 27.3.3 — Role-Based and Attribute-Based Access Control
+│   │   ├── 27.3.4 — Tool-Level and Resource-Level Authorization
+│   │   ├── 27.3.5 — Sandboxing and Network Access Restrictions
+│   │   ├── 27.3.6 — Secret Management and Credential Rotation
+│   │   ├── 27.3.7 — Authorization Propagation across Delegated Agent Tasks
+│   │   └── 27.3.8 — Testing Least-Privilege Execution and Permission Revocation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Agentic AI
+
+create lesson 27.4 section:
+```
+27. Agentic AI Safety, Security, Privacy and Governance
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.4 — Agent Data Privacy and Information Integrity
+│   │   ├── 27.4.1 — Sensitive Information in Prompts, Memories and Tool Results
+│   │   ├── 27.4.2 — Data Minimization and Purpose-Limited Access
+│   │   ├── 27.4.3 — Memory Poisoning and Persistent Information Integrity
+│   │   ├── 27.4.4 — Cross-User and Cross-Tenant Information Leakage
+│   │   ├── 27.4.5 — Secure Artifact Storage and Information Redaction
+│   │   ├── 27.4.6 — Data Retention, Deletion and Audit Requirements
+│   │   └── 27.4.7 — Evaluating Agent Privacy across Complete Execution Lifecycles
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 27.5 section:
+```
+27. Agentic AI Safety, Security, Privacy and Governance
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.5 — Responsible Agent Deployment and Operational Governance
+│       ├── 27.5.1 — Intended Use and Prohibited Operational Scope
+│       ├── 27.5.2 — Risk-Based Approval and Human Oversight Policies
+│       ├── 27.5.3 — Agent Behavior Documentation and Capability Inventories
+│       ├── 27.5.4 — Controlled Red-Teaming and Independent Safety Evaluation
+│       ├── 27.5.5 — Security Incident Detection and Emergency Containment
+│       ├── 27.5.6 — Accountability for Delegated Actions and External Effects
+│       ├── 27.5.7 — Regulatory and Organizational Compliance Assessment
+│       └── 27.5.8 — Establishing Governance and Release Gates for Autonomous Capabilities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 28.1 section:
+```
+28. Agent Performance Optimization and Resource Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.1 — End-to-End Agent Performance Analysis
+│   │   ├── 28.1.1 — Model Inference and Reasoning Latency
+│   │   ├── 28.1.2 — Tool Execution and External Service Latency
+│   │   ├── 28.1.3 — Retrieval, Memory and Context Assembly Overhead
+│   │   ├── 28.1.4 — Sequential Dependencies and Critical Path Analysis
+│   │   ├── 28.1.5 — Time-to-First-Response and Time-to-Task-Completion
+│   │   ├── 28.1.6 — Latency Percentiles and Execution Variability
+│   │   └── 28.1.7 — Profiling Bottlenecks across Complete Agent Trajectories
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 28.2 section:
+```
+28. Agent Performance Optimization and Resource Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.2 — Model Routing and Adaptive Reasoning Budgets
+│   │   ├── 28.2.1 — Task Complexity and Required Model Capabilities
+│   │   ├── 28.2.2 — Small and Large Model Selection
+│   │   ├── 28.2.3 — Complexity-Aware Model Cascades
+│   │   ├── 28.2.4 — Adaptive Reasoning and Candidate Search Budgets
+│   │   ├── 28.2.5 — Confidence-Based Escalation to More Capable Models
+│   │   ├── 28.2.6 — Deterministic Functions instead of Unnecessary Model Calls
+│   │   └── 28.2.7 — Evaluating Model Routing without Compromising Task Reliability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 28.3 section:
+```
+28. Agent Performance Optimization and Resource Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.3 — Tool, Context and Memory Efficiency
+│   │   ├── 28.3.1 — Filtering Large Tool Registries
+│   │   ├── 28.3.2 — Combining Repeated Read-Only Tool Requests
+│   │   ├── 28.3.3 — Parallelizing Independent Operations
+│   │   ├── 28.3.4 — Compressing Large Tool Results
+│   │   ├── 28.3.5 — Selective Memory Retrieval and Context Pruning
+│   │   ├── 28.3.6 — Reusable Artifact References and Incremental Context Updates
+│   │   └── 28.3.7 — Measuring Efficiency against Evidence and Context Preservation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 28.4 section:
+```
+28. Agent Performance Optimization and Resource Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.4 — Caching, Reuse and Agent Execution Optimization
+│   │   ├── 28.4.1 — Language Model Prefix Caching
+│   │   ├── 28.4.2 — Embedding and Retrieval Result Caching
+│   │   ├── 28.4.3 — Validated Read-Only Tool Result Caching
+│   │   ├── 28.4.4 — Reusing Verified Plans and Intermediate Artifacts
+│   │   ├── 28.4.5 — Cache Keys, Freshness and Dependency Versioning
+│   │   ├── 28.4.6 — Permission-Aware Cache Isolation and Invalidation
+│   │   └── 28.4.7 — Preventing Stale Cache Results from Driving Incorrect Agent Actions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 28.5 section:
+```
+28. Agent Performance Optimization and Resource Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.5 — Agent Cost Engineering and Budget Enforcement
+│       ├── 28.5.1 — Input, Output and Reasoning Token Accounting
+│       ├── 28.5.2 — Tool Service and External API Costs
+│       ├── 28.5.3 — Worker, Storage and Infrastructure Resource Costs
+│       ├── 28.5.4 — Multi-Agent Delegation and Coordination Overhead
+│       ├── 28.5.5 — Per-Task, Per-User and Per-Tenant Resource Budgets
+│       ├── 28.5.6 — Dynamic Budget Allocation and Early Termination
+│       └── 28.5.7 — Optimizing Total Cost per Successfully Completed Task
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 29.1 section:
+```
+29. Production Agent Architecture, Deployment and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.1 — Production Agent Platform Architecture
+│   │   ├── 29.1.1 — Functional Requirements and Service-Level Objectives
+│   │   ├── 29.1.2 — Agent Runtime and Model Gateway
+│   │   ├── 29.1.3 — Tool Registry and Secure Execution Services
+│   │   ├── 29.1.4 — Workflow Orchestration and Durable Task Workers
+│   │   ├── 29.1.5 — Memory, Knowledge and Artifact Storage Services
+│   │   ├── 29.1.6 — Policy Enforcement and Human Approval Interfaces
+│   │   └── 29.1.7 — Designing Independently Scalable Agent Platform Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 29.2 section:
+```
+29. Production Agent Architecture, Deployment and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.2 — Agent APIs, User Interfaces and Session Infrastructure
+│   │   ├── 29.2.1 — Task Submission and Execution Status APIs
+│   │   ├── 29.2.2 — Typed Request, Response and Artifact Schemas
+│   │   ├── 29.2.3 — Streaming Progress and Partial Results
+│   │   ├── 29.2.4 — Conversation Sessions and Persistent Task State
+│   │   ├── 29.2.5 — Approval, Cancellation and Task Resumption Interfaces
+│   │   ├── 29.2.6 — Concurrent Sessions and Tenant Isolation
+│   │   └── 29.2.7 — Building Reliable Interfaces for Long-Running Agent Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 29.3 section:
+```
+29. Production Agent Architecture, Deployment and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.3 — Agent Deployment and Scalable Infrastructure
+│   │   ├── 29.3.1 — Containerized Agent Runtimes and Worker Services
+│   │   ├── 29.3.2 — Local Models, Hosted Models and Inference Servers
+│   │   ├── 29.3.3 — Message Brokers and Distributed Work Queues
+│   │   ├── 29.3.4 — Worker Pools, Concurrency Limits and Autoscaling
+│   │   ├── 29.3.5 — Rate Limiting, Backpressure and Admission Control
+│   │   ├── 29.3.6 — Persistent Storage, Backup and Disaster Recovery
+│   │   └── 29.3.7 — Load Testing and Validating Agent Service Availability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Agentic AI
+
+create lesson 29.4 section:
+```
+29. Production Agent Architecture, Deployment and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.4 — Agent Observability, Tracing and Operational Debugging
+│   │   ├── 29.4.1 — Execution Traces, Spans and Correlation Identifiers
+│   │   ├── 29.4.2 — Model Calls, Tool Calls and Workflow Transition Traces
+│   │   ├── 29.4.3 — OpenTelemetry and Distributed Agent Observability
+│   │   ├── 29.4.4 — Task Success, Error and Human Escalation Metrics
+│   │   ├── 29.4.5 — Token Usage, Resource Consumption and Cost Monitoring
+│   │   ├── 29.4.6 — Privacy-Preserving Logs and Auditable Action Records
+│   │   ├── 29.4.7 — Operational Dashboards and Incident Alerts
+│   │   └── 29.4.8 — Reproducing and Diagnosing Failed Agent Trajectories
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 29.5 section:
+```
+29. Production Agent Architecture, Deployment and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.5 — AgentOps and Continuous Release Engineering
+│       ├── 29.5.1 — Versioning Models, Prompts, Tools and Workflow Definitions
+│       ├── 29.5.2 — Versioning Memory Schemas and Knowledge Indexes
+│       ├── 29.5.3 — Reproducible Agent Environment Configuration
+│       ├── 29.5.4 — Continuous Evaluation and Security Regression Testing
+│       ├── 29.5.5 — Shadow Execution and Side-Effect-Free Release Testing
+│       ├── 29.5.6 — Canary Releases and Controlled Capability Rollouts
+│       ├── 29.5.7 — Rollback, Migration and Compatibility Management
+│       └── 29.5.8 — Maintaining Agent Quality, Reliability and Governance throughout the Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 30.1 section:
+```
+30. End-to-End Agentic AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.1 — Building Intelligent Agents from First Principles
+    │   ├── 30.1.1 — Build a Rule-Based Reactive Agent
+    │   ├── 30.1.2 — Construct a Goal-Based Agent in a Simulated Environment
+    │   ├── 30.1.3 — Implement an Agent Observation-Decision-Action Loop
+    │   ├── 30.1.4 — Integrate a Language Model Decision Component
+    │   ├── 30.1.5 — Build a Typed Tool Registry and Execution Dispatcher
+    │   ├── 30.1.6 — Implement Structured Decisions and Action Validation
+    │   ├── 30.1.7 — Integrate Error Recovery and Execution Budgets
+    │   └── 30.1.8 — Evaluate a Complete Bounded Tool-Using Agent
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 30.2 section:
+```
+30. End-to-End Agentic AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.2 — Building Planning, Memory and Knowledge-Grounded Agents
+    │   ├── 30.2.1 — Implement a Search-Based Planning Component
+    │   ├── 30.2.2 — Build a ReAct Agent with Structured Action Records
+    │   ├── 30.2.3 — Implement a Plan-and-Execute Architecture
+    │   ├── 30.2.4 — Integrate Dynamic Replanning and External Verification
+    │   ├── 30.2.5 — Build Working, Episodic and Semantic Memory Components
+    │   ├── 30.2.6 — Construct a Knowledge Retrieval Pipeline
+    │   ├── 30.2.7 — Implement Iterative and Corrective Retrieval
+    │   ├── 30.2.8 — Build a Verified Reflection and Experience-Reuse Mechanism
+    │   └── 30.2.9 — Compare Planning and Memory Strategies through Controlled Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 30.3 section:
+```
+30. End-to-End Agentic AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.3 — Building Multi-Agent and Durable Workflow Systems
+    │   ├── 30.3.1 — Build a State-Driven Agent Workflow Graph
+    │   ├── 30.3.2 — Implement Sequential, Conditional and Parallel Execution
+    │   ├── 30.3.3 — Construct Specialized Agent Roles
+    │   ├── 30.3.4 — Build Supervisor-Worker Task Delegation
+    │   ├── 30.3.5 — Implement Structured Agent Handoffs
+    │   ├── 30.3.6 — Integrate Shared State and Result Aggregation
+    │   ├── 30.3.7 — Implement Checkpointing and Durable Workflow Resumption
+    │   ├── 30.3.8 — Integrate Human Approval and Cancellation Controls
+    │   └── 30.3.9 — Compare Multi-Agent and Single-Agent Task Performance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 30.4 section:
+```
+30. End-to-End Agentic AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.4 — Building Specialized Agentic Applications
+    │   ├── 30.4.1 — Build a Source-Grounded Research Agent
+    │   ├── 30.4.2 — Build a Verified Data Analysis Agent
+    │   ├── 30.4.3 — Build a Repository-Aware Coding Agent
+    │   ├── 30.4.4 — Construct an Authorized Browser Automation Agent
+    │   ├── 30.4.5 — Build an Enterprise Knowledge Assistant
+    │   ├── 30.4.6 — Build an Approval-Based Business Process Agent
+    │   ├── 30.4.7 — Integrate Multimodal and Streaming Voice Interaction
+    │   └── 30.4.8 — Evaluate Specialized Agents using Independent Task Acceptance Criteria
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 30.5 section:
+```
+30. End-to-End Agentic AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.5 — Building a Secure and Scalable Agent Platform
+    │   ├── 30.5.1 — Implement a Modular Model Gateway and Agent Runtime
+    │   ├── 30.5.2 — Build and Integrate an MCP Tool Server
+    │   ├── 30.5.3 — Implement Interoperable Agent Task Delegation
+    │   ├── 30.5.4 — Enforce Tool Authorization and Tenant Isolation
+    │   ├── 30.5.5 — Implement Durable Task Queues and Recoverable Workers
+    │   ├── 30.5.6 — Integrate Resource Budgets and Adaptive Model Routing
+    │   ├── 30.5.7 — Implement Distributed Tracing and Agent Evaluation
+    │   ├── 30.5.8 — Construct Automated Security and Reliability Regression Suites
+    │   └── 30.5.9 — Validate Platform Scalability, Authorization and Recovery
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Agentic AI
+
+create lesson 30.6 section:
+```
+30. End-to-End Agentic AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.6 — Production-Ready Agentic AI Engineering Capstone
+        ├── 30.6.1 — Define a Complex Real-World Agentic AI Problem
+        ├── 30.6.2 — Establish Functional Requirements and Verifiable Success Criteria
+        ├── 30.6.3 — Identify Environment Observations, Available Tools and Action Boundaries
+        ├── 30.6.4 — Design Agent Reasoning, Planning and Memory Architecture
+        ├── 30.6.5 — Select Appropriate Models, Knowledge Sources and Integration Protocols
+        ├── 30.6.6 — Implement Tool Calling, Action Validation and Verified Execution
+        ├── 30.6.7 — Design Multi-Step Orchestration and Necessary Agent Delegation
+        ├── 30.6.8 — Integrate Durable State, Error Recovery and Human Oversight
+        ├── 30.6.9 — Conduct Task-Level, Trajectory-Level and Security Evaluation
+        ├── 30.6.10 — Optimize Reasoning Budgets, Latency and Cost per Successful Task
+        ├── 30.6.11 — Deploy a Secure, Observable and Scalable Agentic Application
+        ├── 30.6.12 — Establish Monitoring, Regression Testing and Controlled Improvement
+        └── 30.6.13 — Document Architecture, Evaluation Results and Operational Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
