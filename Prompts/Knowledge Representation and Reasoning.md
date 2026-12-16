@@ -1745,3 +1745,873 @@ Lesson 16.4 — Qualitative Spatial and Commonsense Reasoning
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 17.1 section:
+```
+17. Probability Theory and Bayesian Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Foundations of Uncertain Knowledge
+│   │   ├── 17.1.1 — Incomplete Knowledge and Uncertain Observations
+│   │   ├── 17.1.2 — Epistemic and Aleatoric Uncertainty
+│   │   ├── 17.1.3 — Sample Spaces, Events and Probability Axioms
+│   │   ├── 17.1.4 — Random Variables and Possible Outcomes
+│   │   ├── 17.1.5 — Probability Distributions and Normalization
+│   │   └── 17.1.6 — Distinguishing Logical Truth from Probabilistic Belief
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 17.2 section:
+```
+17. Probability Theory and Bayesian Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Joint, Marginal and Conditional Probability
+│   │   ├── 17.2.1 — Joint Probability Distributions
+│   │   ├── 17.2.2 — Marginalization and Summation over Hidden Variables
+│   │   ├── 17.2.3 — Conditional Probability
+│   │   ├── 17.2.4 — Product Rule and Probability Chain Rule
+│   │   ├── 17.2.5 — Independence and Conditional Independence
+│   │   └── 17.2.6 — Calculating Probabilities from Structured Knowledge Tables
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 17.3 section:
+```
+17. Probability Theory and Bayesian Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Bayesian Reasoning and Evidence Updating
+│   │   ├── 17.3.1 — Prior Probabilities and Hypotheses
+│   │   ├── 17.3.2 — Likelihood and Evidence Probabilities
+│   │   ├── 17.3.3 — Bayes' Theorem and Posterior Distributions
+│   │   ├── 17.3.4 — Bayesian Odds and Likelihood Ratios
+│   │   ├── 17.3.5 — Sequential Evidence Updating
+│   │   ├── 17.3.6 — Dependent Evidence and Double Counting
+│   │   └── 17.3.7 — Performing Numerical Bayesian Inference from First Principles
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 17.4 section:
+```
+17. Probability Theory and Bayesian Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Statistical Estimation and Information Theory
+│   │   ├── 17.4.1 — Expectation, Variance and Covariance
+│   │   ├── 17.4.2 — Bernoulli, Categorical and Gaussian Distributions
+│   │   ├── 17.4.3 — Likelihood Functions and Maximum Likelihood Estimation
+│   │   ├── 17.4.4 — Maximum A Posteriori and Bayesian Estimation
+│   │   ├── 17.4.5 — Shannon Entropy and Conditional Entropy
+│   │   ├── 17.4.6 — Mutual Information and Information Gain
+│   │   └── 17.4.7 — Quantifying Uncertainty and the Informational Value of Observations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 17.5 section:
+```
+17. Probability Theory and Bayesian Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.5 — Approximate Inference and Decisions under Uncertainty
+│       ├── 17.5.1 — Sampling from Probability Distributions
+│       ├── 17.5.2 — Monte Carlo Estimation and Sampling Error
+│       ├── 17.5.3 — Importance Sampling and Weighted Evidence
+│       ├── 17.5.4 — Decision Alternatives and Utility Functions
+│       ├── 17.5.5 — Expected Utility and Decision Costs
+│       ├── 17.5.6 — Expected Value of Information
+│       └── 17.5.7 — Selecting Decisions while Accounting for Uncertain Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 18.1 section:
+```
+18. Probabilistic Graphical Models and Structured Inference
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Bayesian Networks from First Principles
+│   │   ├── 18.1.1 — Random Variables and Directed Acyclic Graphs
+│   │   ├── 18.1.2 — Conditional Probability Tables
+│   │   ├── 18.1.3 — Joint Distribution Factorization
+│   │   ├── 18.1.4 — Chains, Forks and Colliders
+│   │   ├── 18.1.5 — D-Separation and Conditional Independence
+│   │   ├── 18.1.6 — Markov Blankets
+│   │   └── 18.1.7 — Constructing Bayesian Networks from Structured Domain Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 18.2 section:
+```
+18. Probabilistic Graphical Models and Structured Inference
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Exact Inference in Probabilistic Graphical Models
+│   │   ├── 18.2.1 — Query, Evidence and Hidden Variables
+│   │   ├── 18.2.2 — Inference by Enumeration
+│   │   ├── 18.2.3 — Factors and Factor Multiplication
+│   │   ├── 18.2.4 — Variable Elimination and Elimination Ordering
+│   │   ├── 18.2.5 — Belief Propagation on Trees
+│   │   ├── 18.2.6 — Junction Tree Algorithms and Treewidth
+│   │   └── 18.2.7 — Calculating Posterior Beliefs through Factor-Based Inference
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 18.3 section:
+```
+18. Probabilistic Graphical Models and Structured Inference
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Undirected Graphical Models and Approximate Inference
+│   │   ├── 18.3.1 — Markov Random Fields
+│   │   ├── 18.3.2 — Cliques and Potential Functions
+│   │   ├── 18.3.3 — Partition Functions and Probability Normalization
+│   │   ├── 18.3.4 — Factor Graphs and Sum-Product Message Passing
+│   │   ├── 18.3.5 — Loopy Belief Propagation
+│   │   ├── 18.3.6 — Markov Chain Monte Carlo and Gibbs Sampling
+│   │   ├── 18.3.7 — Variational Inference and Approximate Distributions
+│   │   └── 18.3.8 — Comparing Exact and Approximate Inference by Accuracy and Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 18.4 section:
+```
+18. Probabilistic Graphical Models and Structured Inference
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Dynamic Probabilistic Knowledge and Model Learning
+│       ├── 18.4.1 — Markov Chains and Time-Dependent Random Variables
+│       ├── 18.4.2 — Hidden Markov Models
+│       ├── 18.4.3 — Filtering, Prediction and Smoothing
+│       ├── 18.4.4 — Forward-Backward and Viterbi Algorithms
+│       ├── 18.4.5 — Dynamic Bayesian Networks
+│       ├── 18.4.6 — Parameter Learning and Expectation-Maximization
+│       ├── 18.4.7 — Bayesian Network Structure Learning
+│       └── 18.4.8 — Evaluating Structured Probabilistic Models on Independent Observations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 19.1 section:
+```
+19. Probabilistic Logic and Causal Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Statistical Relational Learning and Probabilistic Logic
+│   │   ├── 19.1.1 — Limitations of Deterministic Logical Knowledge
+│   │   ├── 19.1.2 — Uncertain Facts and Probabilistic Relationships
+│   │   ├── 19.1.3 — Relational Random Variables and Ground Instances
+│   │   ├── 19.1.4 — Distribution Semantics
+│   │   ├── 19.1.5 — Possible-World Probabilities
+│   │   └── 19.1.6 — Combining Relational Knowledge with Probabilistic Inference
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 19.2 section:
+```
+19. Probabilistic Logic and Causal Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Probabilistic Logic Programming
+│   │   ├── 19.2.1 — Probabilistic Facts and Deterministic Rules
+│   │   ├── 19.2.2 — Annotated Disjunctions
+│   │   ├── 19.2.3 — Query Probabilities and Evidence Conditioning
+│   │   ├── 19.2.4 — Multiple Proof Paths and Overlapping Explanations
+│   │   ├── 19.2.5 — Weighted Model Counting and Knowledge Compilation
+│   │   ├── 19.2.6 — Parameter Learning in Probabilistic Logic Programs
+│   │   └── 19.2.7 — Building and Querying Probabilistic Knowledge Bases with ProbLog
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 19.3 section:
+```
+19. Probabilistic Logic and Causal Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Markov Logic Networks and Soft Logical Constraints
+│   │   ├── 19.3.1 — Weighted First-Order Logic Formulas
+│   │   ├── 19.3.2 — Ground Formulas and Markov Network Construction
+│   │   ├── 19.3.3 — Log-Linear Probability Models
+│   │   ├── 19.3.4 — Marginal and Maximum A Posteriori Inference
+│   │   ├── 19.3.5 — Formula Weight Learning
+│   │   ├── 19.3.6 — Probabilistic Soft Logic and Continuous Truth Relaxations
+│   │   └── 19.3.7 — Comparing Probabilistic Logic Programs and Weighted Logical Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 19.4 section:
+```
+19. Probabilistic Logic and Causal Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Structural Causal Models and Interventional Reasoning
+│   │   ├── 19.4.1 — Statistical Association versus Causal Relationships
+│   │   ├── 19.4.2 — Causal Graphs and Structural Equations
+│   │   ├── 19.4.3 — Endogenous and Exogenous Variables
+│   │   ├── 19.4.4 — Confounding, Mediation and Collider Bias
+│   │   ├── 19.4.5 — Observational and Interventional Distributions
+│   │   ├── 19.4.6 — The Do-Operator and Backdoor Adjustment
+│   │   └── 19.4.7 — Reasoning about the Effects of Interventions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 19.5 section:
+```
+19. Probabilistic Logic and Causal Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.5 — Counterfactual Reasoning and Causal Discovery
+│       ├── 19.5.1 — Observed Outcomes and Alternative Possible Outcomes
+│       ├── 19.5.2 — Abduction-Action-Prediction Procedure
+│       ├── 19.5.3 — Counterfactual Queries in Structural Causal Models
+│       ├── 19.5.4 — Identifiability and Causal Assumptions
+│       ├── 19.5.5 — Constraint-Based and Score-Based Causal Discovery
+│       ├── 19.5.6 — Integrating Domain Knowledge into Causal Model Construction
+│       └── 19.5.7 — Testing Causal and Counterfactual Conclusions under Controlled Assumptions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 20.1 section:
+```
+20. Fuzzy, Possibilistic and Evidence-Based Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Fuzzy Knowledge Representation
+    │   ├── 20.1.1 — Crisp Sets and Fuzzy Sets
+    │   ├── 20.1.2 — Membership Degrees and Linguistic Variables
+    │   ├── 20.1.3 — Membership Function Construction
+    │   ├── 20.1.4 — Fuzzy Union, Intersection and Complement
+    │   ├── 20.1.5 — T-Norms, T-Conorms and Fuzzy Implications
+    │   └── 20.1.6 — Representing Vagueness without Interpreting Membership as Probability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 20.2 section:
+```
+20. Fuzzy, Possibilistic and Evidence-Based Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Fuzzy Logical Inference
+    │   ├── 20.2.1 — Multivalued and Graded Logical Truth
+    │   ├── 20.2.2 — Gödel, Łukasiewicz and Product Fuzzy Logics
+    │   ├── 20.2.3 — Fuzzy IF-THEN Knowledge Rules
+    │   ├── 20.2.4 — Fuzzy Modus Ponens and Approximate Reasoning
+    │   ├── 20.2.5 — Mamdani and Sugeno Inference Principles
+    │   ├── 20.2.6 — Fuzzy Relations and Relation Composition
+    │   └── 20.2.7 — Deriving Graded Conclusions from Imprecise Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 20.3 section:
+```
+20. Fuzzy, Possibilistic and Evidence-Based Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Possibility Theory and Possibilistic Logic
+    │   ├── 20.3.1 — Possibility Distributions
+    │   ├── 20.3.2 — Possibility and Necessity Measures
+    │   ├── 20.3.3 — Ordinal Uncertainty and Knowledge Priorities
+    │   ├── 20.3.4 — Necessity-Weighted Logical Formulas
+    │   ├── 20.3.5 — Possibilistic Entailment
+    │   ├── 20.3.6 — Inconsistency Degrees and Preferred Conclusions
+    │   └── 20.3.7 — Comparing Possibilistic, Fuzzy and Probabilistic Representations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 20.4 section:
+```
+20. Fuzzy, Possibilistic and Evidence-Based Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — Evidence Theory and Alternative Uncertainty Models
+        ├── 20.4.1 — Frames of Discernment and Hypothesis Sets
+        ├── 20.4.2 — Basic Probability Assignments
+        ├── 20.4.3 — Belief and Plausibility Functions
+        ├── 20.4.4 — Dempster's Rule of Evidence Combination
+        ├── 20.4.5 — Conflicting Evidence and Combination Assumptions
+        ├── 20.4.6 — Certainty Factors and Heuristic Confidence Models
+        ├── 20.4.7 — Imprecise Probabilities and Belief Intervals
+        └── 20.4.8 — Selecting Uncertainty Representations according to Evidence and Reasoning Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 21.1 section:
+```
+21. Neural Knowledge Representations and Neuro-Symbolic Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Neural Representation Learning Foundations
+│   │   ├── 21.1.1 — Scalars, Vectors, Matrices and Embeddings
+│   │   ├── 21.1.2 — Vector Distance and Similarity Measures
+│   │   ├── 21.1.3 — Artificial Neurons, Weights and Activation Functions
+│   │   ├── 21.1.4 — Loss Functions, Derivatives and Gradient-Based Optimization
+│   │   ├── 21.1.5 — Supervised and Self-Supervised Representation Learning
+│   │   ├── 21.1.6 — Training, Validation and Test Data
+│   │   ├── 21.1.7 — Attention Mechanisms and Transformer Representations
+│   │   └── 21.1.8 — Comparing Distributed Neural Representations with Explicit Symbolic Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 21.2 section:
+```
+21. Neural Knowledge Representations and Neuro-Symbolic Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Knowledge Graph Embeddings and Learned Relational Reasoning
+│   │   ├── 21.2.1 — Entity and Relationship Vector Representations
+│   │   ├── 21.2.2 — Triple Scoring and Knowledge Graph Completion
+│   │   ├── 21.2.3 — TransE and Translation-Based Embeddings
+│   │   ├── 21.2.4 — DistMult and ComplEx Bilinear Models
+│   │   ├── 21.2.5 — RotatE and Complex-Space Relationship Modeling
+│   │   ├── 21.2.6 — Negative Sampling and Embedding Training Objectives
+│   │   ├── 21.2.7 — Relational Graph Neural Networks and Message Passing
+│   │   └── 21.2.8 — Distinguishing Predicted Relationships from Logically Entailed Facts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 21.3 section:
+```
+21. Neural Knowledge Representations and Neuro-Symbolic Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Neuro-Symbolic Learning and Differentiable Reasoning
+│   │   ├── 21.3.1 — Symbol Grounding and Neural Concept Recognition
+│   │   ├── 21.3.2 — Extracting Logical Predicates from Neural Predictions
+│   │   ├── 21.3.3 — Differentiable Logical Operators
+│   │   ├── 21.3.4 — Logic Tensor Networks
+│   │   ├── 21.3.5 — Neural Logic Programming and Soft Unification
+│   │   ├── 21.3.6 — DeepProbLog and Neural-Probabilistic Logic Integration
+│   │   ├── 21.3.7 — Logical Constraints as Neural Training Objectives
+│   │   └── 21.3.8 — Evaluating Logical Consistency and Compositional Generalization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 21.4 section:
+```
+21. Neural Knowledge Representations and Neuro-Symbolic Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Language Models and Symbolic Reasoning Integration
+│       ├── 21.4.1 — Tokenization, Language Modeling and Autoregressive Generation
+│       ├── 21.4.2 — Implicit Parametric Knowledge and Explicit External Knowledge
+│       ├── 21.4.3 — Translating Natural Language into Logical Formulas
+│       ├── 21.4.4 — Semantic Parsing and Structured Query Generation
+│       ├── 21.4.5 — Language Model Integration with SAT, SMT and Logic Solvers
+│       ├── 21.4.6 — Knowledge Graph Retrieval and GraphRAG Principles
+│       ├── 21.4.7 — Independent Proof Verification and Evidence-Grounded Generation
+│       └── 21.4.8 — Preventing Unverified Neural Predictions from Becoming Authoritative Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 22.1 section:
+```
+22. Knowledge Acquisition, Integration and Knowledge Quality
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Knowledge Engineering and Domain Modeling
+│   │   ├── 22.1.1 — Knowledge Requirements and Domain Boundaries
+│   │   ├── 22.1.2 — Expert Interviews and Knowledge Elicitation
+│   │   ├── 22.1.3 — Domain Vocabulary and Concept Identification
+│   │   ├── 22.1.4 — Competency Questions and Expected Inferences
+│   │   ├── 22.1.5 — Selecting Logical Languages and Knowledge Structures
+│   │   ├── 22.1.6 — Formalizing Domain Assumptions and Constraints
+│   │   └── 22.1.7 — Validating Knowledge Models with Domain Experts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 22.2 section:
+```
+22. Knowledge Acquisition, Integration and Knowledge Quality
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — Automated Knowledge Extraction and Knowledge Discovery
+│   │   ├── 22.2.1 — Structured and Unstructured Knowledge Sources
+│   │   ├── 22.2.2 — Named Entity Recognition and Entity Extraction
+│   │   ├── 22.2.3 — Relationship and Event Extraction
+│   │   ├── 22.2.4 — Open Information Extraction
+│   │   ├── 22.2.5 — Inductive Logic Programming and Rule Learning
+│   │   ├── 22.2.6 — Knowledge Graph Link Prediction and Rule Discovery
+│   │   ├── 22.2.7 — Language Model-Assisted Knowledge Extraction
+│   │   └── 22.2.8 — Validating Extracted Facts and Learned Rules before Knowledge Integration
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 22.3 section:
+```
+22. Knowledge Acquisition, Integration and Knowledge Quality
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Ontology Alignment and Knowledge Base Integration
+│   │   ├── 22.3.1 — Heterogeneous Schemas and Conceptual Differences
+│   │   ├── 22.3.2 — Entity Resolution and Duplicate Detection
+│   │   ├── 22.3.3 — Lexical, Structural and Semantic Ontology Matching
+│   │   ├── 22.3.4 — Schema Mapping and Concept Alignment
+│   │   ├── 22.3.5 — Ontology Merging and Modular Knowledge Reuse
+│   │   ├── 22.3.6 — Resolving Conflicting Facts and Incompatible Definitions
+│   │   └── 22.3.7 — Verifying Integrated Knowledge without Creating Unintended Logical Consequences
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 22.4 section:
+```
+22. Knowledge Acquisition, Integration and Knowledge Quality
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.4 — Knowledge Provenance, Evolution and Governance
+│       ├── 22.4.1 — Source Identifiers and Evidence Provenance
+│       ├── 22.4.2 — PROV-O and Provenance Representation
+│       ├── 22.4.3 — Temporal Validity and Versioned Knowledge Assertions
+│       ├── 22.4.4 — Knowledge Base Updates and Ontology Evolution
+│       ├── 22.4.5 — Fact Retraction and Incremental Truth Maintenance
+│       ├── 22.4.6 — Knowledge Ownership and Access Permissions
+│       ├── 22.4.7 — Data Licensing, Privacy and Sensitive Knowledge
+│       └── 22.4.8 — Maintaining Traceable and Governed Knowledge throughout Its Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 23.1 section:
+```
+23. Knowledge Reasoning Infrastructure, Verification and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.1 — Knowledge Base Storage and Reasoning Infrastructure
+│   │   ├── 23.1.1 — Persistent Knowledge Storage and Schema Design
+│   │   ├── 23.1.2 — RDF Triple Stores and Graph Databases
+│   │   ├── 23.1.3 — Triple Indexes and Graph Query Execution
+│   │   ├── 23.1.4 — RDFLib and Programmatic RDF Processing
+│   │   ├── 23.1.5 — Apache Jena and RDF4J Semantic Infrastructure
+│   │   ├── 23.1.6 — Property Graph Queries and Cypher
+│   │   ├── 23.1.7 — Integrating External Logical and Probabilistic Reasoners
+│   │   └── 23.1.8 — Selecting Knowledge Infrastructure according to Semantic and Performance Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 23.2 section:
+```
+23. Knowledge Reasoning Infrastructure, Verification and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.2 — Reasoning System Verification and Experimental Evaluation
+│   │   ├── 23.2.1 — Knowledge Base Verification versus Domain Validation
+│   │   ├── 23.2.2 — Competency Question-Based Evaluation
+│   │   ├── 23.2.3 — Logical Consistency and Satisfiability Tests
+│   │   ├── 23.2.4 — Entailment, Nonentailment and Expected Inference Tests
+│   │   ├── 23.2.5 — Knowledge Coverage and Redundancy Detection
+│   │   ├── 23.2.6 — Precision, Recall and Ranking Metrics for Learned Knowledge
+│   │   ├── 23.2.7 — Filtered Link Prediction Evaluation and Data Leakage Prevention
+│   │   └── 23.2.8 — Constructing Reproducible Knowledge and Reasoning Regression Suites
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 23.3 section:
+```
+23. Knowledge Reasoning Infrastructure, Verification and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.3 — Explainable, Secure and Reliable Knowledge Reasoning
+│   │   ├── 23.3.1 — Proof Trees and Logical Justifications
+│   │   ├── 23.3.2 — Minimal Explanations and Axiom Dependencies
+│   │   ├── 23.3.3 — Explaining Inconsistency and Unsatisfiable Concepts
+│   │   ├── 23.3.4 — Communicating Uncertainty and Alternative Conclusions
+│   │   ├── 23.3.5 — Untrusted Knowledge Sources and Knowledge Poisoning
+│   │   ├── 23.3.6 — Permission-Aware Querying and Inference Disclosure
+│   │   ├── 23.3.7 — Recognizing Unsupported Conclusions and Out-of-Scope Queries
+│   │   └── 23.3.8 — Establishing Human Oversight and Independent Reasoning Verification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 23.4 section:
+```
+23. Knowledge Reasoning Infrastructure, Verification and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.4 — Scalable Reasoning Services and Knowledge Lifecycle Management
+│       ├── 23.4.1 — Knowledge Service APIs and Typed Query Interfaces
+│       ├── 23.4.2 — Separating Knowledge Storage, Querying and Inference Services
+│       ├── 23.4.3 — Materialization, Query Rewriting and Hybrid Reasoning
+│       ├── 23.4.4 — Incremental Inference and Dependency-Based Cache Invalidation
+│       ├── 23.4.5 — Distributed Knowledge Processing and Federated Query Optimization
+│       ├── 23.4.6 — Reasoning Latency, Throughput and Memory Profiling
+│       ├── 23.4.7 — Knowledge Versioning, Deployment and Rollback
+│       ├── 23.4.8 — Monitoring Query Failures, Inconsistencies and Knowledge Freshness
+│       └── 23.4.9 — Maintaining Reliable Knowledge Reasoning Services in Production
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 24.1 section:
+```
+24. End-to-End Knowledge Representation and Reasoning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.1 — Building Formal Logic and Automated Inference Systems
+    │   ├── 24.1.1 — Implement a Propositional Formula Parser
+    │   ├── 24.1.2 — Construct Truth Tables and Logical Models
+    │   ├── 24.1.3 — Implement Logical Normal Form Transformations
+    │   ├── 24.1.4 — Build a Propositional Resolution Theorem Prover
+    │   ├── 24.1.5 — Implement a Basic DPLL SAT Solver
+    │   ├── 24.1.6 — Implement First-Order Term Unification
+    │   ├── 24.1.7 — Construct Forward and Backward-Chaining Reasoners
+    │   └── 24.1.8 — Verify Logical Conclusions using Independent Models and Solvers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 24.2 section:
+```
+24. End-to-End Knowledge Representation and Reasoning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.2 — Building an Ontology-Driven Knowledge Graph
+    │   ├── 24.2.1 — Define a Domain Vocabulary and Competency Questions
+    │   ├── 24.2.2 — Construct RDF Facts and Semantic Relationships
+    │   ├── 24.2.3 — Model Class Hierarchies and OWL Restrictions
+    │   ├── 24.2.4 — Execute RDFS and OWL Entailment
+    │   ├── 24.2.5 — Construct SPARQL Queries and Property Paths
+    │   ├── 24.2.6 — Validate RDF Data with SHACL Shapes
+    │   ├── 24.2.7 — Integrate Multiple Knowledge Sources and Provenance
+    │   ├── 24.2.8 — Implement Ontology Consistency and Entailment Tests
+    │   └── 24.2.9 — Deploy a Queryable and Explainable Semantic Knowledge Base
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 24.3 section:
+```
+24. End-to-End Knowledge Representation and Reasoning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.3 — Building Adaptive, Temporal and Nonmonotonic Reasoning Systems
+    │   ├── 24.3.1 — Construct a Knowledge Base with Defaults and Exceptions
+    │   ├── 24.3.2 — Implement Dependency-Based Truth Maintenance
+    │   ├── 24.3.3 — Construct Competing Arguments and Evaluate Argumentation Extensions
+    │   ├── 24.3.4 — Encode a Nonmonotonic Problem with Answer Set Programming
+    │   ├── 24.3.5 — Model Events and Time-Dependent Facts
+    │   ├── 24.3.6 — Implement Situation or Event Calculus-Based Reasoning
+    │   ├── 24.3.7 — Encode Action Preconditions and Planning Constraints
+    │   ├── 24.3.8 — Verify Temporal Properties of a Transition System
+    │   └── 24.3.9 — Evaluate Reasoning Correctness after Knowledge and Environment Changes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 24.4 section:
+```
+24. End-to-End Knowledge Representation and Reasoning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.4 — Building Uncertainty-Aware and Neuro-Symbolic Reasoning Systems
+    │   ├── 24.4.1 — Construct a Bayesian Network from Domain Knowledge
+    │   ├── 24.4.2 — Implement Exact and Approximate Probabilistic Inference
+    │   ├── 24.4.3 — Build a Probabilistic Logic Program
+    │   ├── 24.4.4 — Construct a Structural Causal Model
+    │   ├── 24.4.5 — Implement Fuzzy or Evidence-Based Reasoning
+    │   ├── 24.4.6 — Train and Evaluate Knowledge Graph Embeddings
+    │   ├── 24.4.7 — Integrate Neural Predictions with Symbolic Constraints
+    │   ├── 24.4.8 — Build a Language Model Interface to a Formal Reasoning Engine
+    │   └── 24.4.9 — Compare Symbolic, Probabilistic, Neural and Hybrid Reasoning Baselines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 24.5 section:
+```
+24. End-to-End Knowledge Representation and Reasoning Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.5 — Comprehensive Knowledge Representation and Reasoning Capstone
+        ├── 24.5.1 — Define a Complex Real-World Knowledge Reasoning Problem
+        ├── 24.5.2 — Establish Domain Boundaries and Verifiable Competency Requirements
+        ├── 24.5.3 — Acquire and Validate Knowledge from Authoritative Sources
+        ├── 24.5.4 — Design Formal Concepts, Relations, Axioms and Knowledge Constraints
+        ├── 24.5.5 — Select Appropriate Logical Languages and Reasoning Semantics
+        ├── 24.5.6 — Construct a Structured and Versioned Knowledge Base
+        ├── 24.5.7 — Implement Deductive, Defeasible or Probabilistic Reasoning as Required
+        ├── 24.5.8 — Integrate Temporal, Causal and Contextual Knowledge where Appropriate
+        ├── 24.5.9 — Implement Knowledge Queries, Justifications and Proof Verification
+        ├── 24.5.10 — Conduct Consistency, Entailment and Independent Domain Validation
+        ├── 24.5.11 — Evaluate Reasoning Accuracy, Expressiveness and Computational Cost
+        ├── 24.5.12 — Deploy a Secure and Observable Knowledge Reasoning Service
+        ├── 24.5.13 — Establish Knowledge Governance, Regression Testing and Controlled Updates
+        └── 24.5.14 — Document Formal Semantics, Architecture, Experimental Results and Reasoning Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
