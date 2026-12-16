@@ -359,3 +359,367 @@ Multi-Agent Systems
         ├── 8.5.6 — Recovering from Agent Failure during Task Execution
         └── 8.5.7 — Evaluating Allocation Efficiency, Fairness and System Resilience
 ```
+
+## Part III — Game Theory, Negotiation, Collective Intelligence and Planning
+
+```text
+Multi-Agent Systems
+│
+├── 09. Game Theory and Strategic Multi-Agent Decision-Making
+│   │
+│   ├── Lesson 9.1 — Game Theory Foundations
+│   │   ├── 9.1.1 — Players, Actions and Strategies
+│   │   ├── 9.1.2 — Preferences, Utilities and Payoffs
+│   │   ├── 9.1.3 — Normal-Form and Extensive-Form Games
+│   │   ├── 9.1.4 — Simultaneous and Sequential Games
+│   │   ├── 9.1.5 — Zero-Sum, General-Sum and Common-Payoff Games
+│   │   └── 9.1.6 — Representing Multi-Agent Interactions with Payoff Matrices
+│   │
+│   ├── Lesson 9.2 — Strategic Equilibria and Rational Agent Behavior
+│   │   ├── 9.2.1 — Dominant and Dominated Strategies
+│   │   ├── 9.2.2 — Best-Response Functions
+│   │   ├── 9.2.3 — Pure and Mixed Strategies
+│   │   ├── 9.2.4 — Nash Equilibrium
+│   │   ├── 9.2.5 — Correlated Equilibrium
+│   │   ├── 9.2.6 — Pareto Efficiency and Social Welfare
+│   │   └── 9.2.7 — Calculating Equilibria in Finite Strategic Games
+│   │
+│   ├── Lesson 9.3 — Sequential and Repeated Strategic Interactions
+│   │   ├── 9.3.1 — Game Trees and Information Sets
+│   │   ├── 9.3.2 — Backward Induction
+│   │   ├── 9.3.3 — Subgame-Perfect Nash Equilibrium
+│   │   ├── 9.3.4 — Repeated Games and Discounted Payoffs
+│   │   ├── 9.3.5 — Prisoner's Dilemma and Reciprocity
+│   │   └── 9.3.6 — Emergence and Stability of Cooperation over Repeated Interactions
+│   │
+│   ├── Lesson 9.4 — Bayesian Games and Incomplete Information
+│   │   ├── 9.4.1 — Private Agent Information and Hidden Types
+│   │   ├── 9.4.2 — Beliefs over Opponent Characteristics
+│   │   ├── 9.4.3 — Expected Payoffs under Uncertainty
+│   │   ├── 9.4.4 — Bayesian Nash Equilibrium
+│   │   ├── 9.4.5 — Signaling and Information Revelation
+│   │   └── 9.4.6 — Strategic Decisions with Incomplete Knowledge of Other Agents
+│   │
+│   └── Lesson 9.5 — Cooperative and Evolutionary Game Theory
+│       ├── 9.5.1 — Coalitional Games and Characteristic Functions
+│       ├── 9.5.2 — Coalition Values and Payoff Allocation
+│       ├── 9.5.3 — The Core and Coalition Stability
+│       ├── 9.5.4 — Shapley Value and Marginal Contributions
+│       ├── 9.5.5 — Evolutionarily Stable Strategies
+│       ├── 9.5.6 — Replicator Dynamics
+│       └── 9.5.7 — Simulating Strategic Adaptation across Agent Populations
+│
+├── 10. Negotiation, Auctions and Mechanism Design
+│   │
+│   ├── Lesson 10.1 — Automated Negotiation Foundations
+│   │   ├── 10.1.1 — Negotiating Agents and Conflicting Objectives
+│   │   ├── 10.1.2 — Negotiation Issues and Feasible Agreements
+│   │   ├── 10.1.3 — Agent Preferences and Utility Functions
+│   │   ├── 10.1.4 — Offers, Counteroffers and Acceptance Decisions
+│   │   ├── 10.1.5 — Reservation Values and Negotiation Deadlines
+│   │   └── 10.1.6 — Modeling a Bilateral Automated Negotiation
+│   │
+│   ├── Lesson 10.2 — Negotiation Strategies and Bargaining Models
+│   │   ├── 10.2.1 — Competitive and Integrative Negotiation
+│   │   ├── 10.2.2 — Time-Dependent Concession Strategies
+│   │   ├── 10.2.3 — Opponent Modeling and Preference Estimation
+│   │   ├── 10.2.4 — Alternating-Offers Bargaining
+│   │   ├── 10.2.5 — Nash Bargaining Solution
+│   │   └── 10.2.6 — Evaluating Agreement Quality and Negotiation Efficiency
+│   │
+│   ├── Lesson 10.3 — Auction Mechanisms and Market-Based Allocation
+│   │   ├── 10.3.1 — Bidders, Sellers and Private Valuations
+│   │   ├── 10.3.2 — English and Dutch Auctions
+│   │   ├── 10.3.3 — First-Price Sealed-Bid Auctions
+│   │   ├── 10.3.4 — Second-Price Vickrey Auctions
+│   │   ├── 10.3.5 — Combinatorial Auctions and Bundle Valuations
+│   │   ├── 10.3.6 — Double Auctions and Continuous Market Coordination
+│   │   └── 10.3.7 — Simulating Auction-Based Multi-Agent Resource Allocation
+│   │
+│   ├── Lesson 10.4 — Mechanism Design and Incentive Alignment
+│   │   ├── 10.4.1 — Designing Rules for Self-Interested Participants
+│   │   ├── 10.4.2 — Incentive Compatibility
+│   │   ├── 10.4.3 — Individual Rationality and Participation Constraints
+│   │   ├── 10.4.4 — Social Choice and Collective Decision Rules
+│   │   ├── 10.4.5 — Vickrey-Clarke-Groves Mechanism Principles
+│   │   └── 10.4.6 — Evaluating Efficiency, Truthfulness and Budget Trade-Offs
+│   │
+│   └── Lesson 10.5 — Trust, Reputation and Conflict Resolution
+│       ├── 10.5.1 — Agent Reliability and Historical Interaction Outcomes
+│       ├── 10.5.2 — Direct Trust and Reputation-Based Trust
+│       ├── 10.5.3 — Probabilistic Trust Updating
+│       ├── 10.5.4 — Reputation Manipulation and Collusion Risks
+│       ├── 10.5.5 — Mediation, Arbitration and Conflict Resolution Rules
+│       └── 10.5.6 — Designing Accountable Negotiation and Trust Mechanisms
+│
+├── 11. Swarm Intelligence and Emergent Collective Behavior
+│   │
+│   ├── Lesson 11.1 — Self-Organization and Collective Intelligence
+│   │   ├── 11.1.1 — Local Rules and Global Patterns
+│   │   ├── 11.1.2 — Positive and Negative Feedback
+│   │   ├── 11.1.3 — Decentralized Adaptation
+│   │   ├── 11.1.4 — Emergence and Nonlinear Collective Dynamics
+│   │   ├── 11.1.5 — Measuring Individual versus Population Behavior
+│   │   └── 11.1.6 — Simulating Emergence from Simple Agent Rules
+│   │
+│   ├── Lesson 11.2 — Flocking and Collective Motion
+│   │   ├── 11.2.1 — Agent Position, Velocity and Neighborhoods
+│   │   ├── 11.2.2 — Separation and Collision Avoidance
+│   │   ├── 11.2.3 — Alignment and Cohesion
+│   │   ├── 11.2.4 — Boids Flocking Model
+│   │   ├── 11.2.5 — Vicsek Model and Collective Alignment
+│   │   └── 11.2.6 — Analyzing Flocking Stability and Population-Level Order
+│   │
+│   ├── Lesson 11.3 — Ant Colony Optimization
+│   │   ├── 11.3.1 — Artificial Ants and Graph-Based Solution Construction
+│   │   ├── 11.3.2 — Pheromone Trails and Heuristic Information
+│   │   ├── 11.3.3 — Probabilistic Path Selection
+│   │   ├── 11.3.4 — Pheromone Reinforcement and Evaporation
+│   │   ├── 11.3.5 — Exploration and Premature Convergence
+│   │   └── 11.3.6 — Implementing Ant Colony Optimization for Combinatorial Search
+│   │
+│   ├── Lesson 11.4 — Particle Swarm and Population-Based Optimization
+│   │   ├── 11.4.1 — Particles as Candidate Solutions
+│   │   ├── 11.4.2 — Position and Velocity Update Equations
+│   │   ├── 11.4.3 — Personal Best and Neighborhood Best Solutions
+│   │   ├── 11.4.4 — Inertia, Cognitive and Social Coefficients
+│   │   ├── 11.4.5 — Global-Best and Local-Best Swarm Topologies
+│   │   ├── 11.4.6 — Artificial Bee Colony and Other Population-Based Methods
+│   │   └── 11.4.7 — Evaluating Convergence and Diversity in Swarm Optimization
+│   │
+│   └── Lesson 11.5 — Collective Exploration and Distributed Spatial Organization
+│       ├── 11.5.1 — Distributed Exploration and Environmental Coverage
+│       ├── 11.5.2 — Collective Foraging and Resource Discovery
+│       ├── 11.5.3 — Formation Control and Neighbor-Based Positioning
+│       ├── 11.5.4 — Distributed Pattern Formation
+│       ├── 11.5.5 — Population Density and Communication Constraints
+│       ├── 11.5.6 — Collective Robustness under Agent Loss
+│       └── 11.5.7 — Evaluating Swarm Behavior in Controlled Simulations
+│
+└── 12. Cooperative Planning and Multi-Agent Pathfinding
+    │
+    ├── Lesson 12.1 — Multi-Agent Planning Foundations
+    │   ├── 12.1.1 — Individual and Joint State Representations
+    │   ├── 12.1.2 — Individual Actions and Joint Action Spaces
+    │   ├── 12.1.3 — Action Preconditions, Effects and Dependencies
+    │   ├── 12.1.4 — Shared Goals and Individual Subgoals
+    │   ├── 12.1.5 — Joint Plan Feasibility and Execution Cost
+    │   └── 12.1.6 — Combinatorial Growth of Joint Planning Problems
+    │
+    ├── Lesson 12.2 — Centralized and Distributed Cooperative Planning
+    │   ├── 12.2.1 — Centralized Joint Plan Construction
+    │   ├── 12.2.2 — Independent Local Plan Generation
+    │   ├── 12.2.3 — Distributed Plan Coordination
+    │   ├── 12.2.4 — Partial-Order Planning and Concurrent Actions
+    │   ├── 12.2.5 — Multi-Agent Hierarchical Task Networks
+    │   └── 12.2.6 — Resolving Conflicting Plans and Shared Resource Dependencies
+    │
+    ├── Lesson 12.3 — Multi-Agent Pathfinding Problem Formulation
+    │   ├── 12.3.1 — Agents, Start Locations and Goal Locations
+    │   ├── 12.3.2 — Graph-Based Space and Discrete Time
+    │   ├── 12.3.3 — Vertex and Edge Conflicts
+    │   ├── 12.3.4 — Waiting Actions and Movement Constraints
+    │   ├── 12.3.5 — Sum-of-Costs and Makespan Objectives
+    │   └── 12.3.6 — Evaluating Collision-Free Joint Path Feasibility
+    │
+    ├── Lesson 12.4 — Multi-Agent Pathfinding Algorithms
+    │   ├── 12.4.1 — Joint-State Search
+    │   ├── 12.4.2 — Prioritized Planning and Reservation Tables
+    │   ├── 12.4.3 — Cooperative A-Star and Space-Time Search
+    │   ├── 12.4.4 — Conflict-Based Search
+    │   ├── 12.4.5 — Conflict Trees and Constraint Generation
+    │   ├── 12.4.6 — Bounded-Suboptimal and Anytime Pathfinding
+    │   └── 12.4.7 — Comparing Completeness, Optimality and Scalability
+    │
+    └── Lesson 12.5 — Dynamic Planning and Distributed Execution
+        ├── 12.5.1 — Online Planning under Changing Environment Conditions
+        ├── 12.5.2 — Local Collision Avoidance and Reciprocal Velocity Obstacles
+        ├── 12.5.3 — Receding-Horizon Cooperative Planning
+        ├── 12.5.4 — Dynamic Replanning after Agent and Resource Failures
+        ├── 12.5.5 — Coordinating Plans under Partial Observability
+        ├── 12.5.6 — Plan Monitoring and Execution Verification
+        └── 12.5.7 — Building and Evaluating a Cooperative Multi-Agent Navigation Simulator
+```
+
+## Part IV — Multi-Agent Reinforcement Learning and Adaptive Systems
+
+```text
+Multi-Agent Systems
+│
+├── 13. Machine Learning and Reinforcement Learning Foundations
+│   │
+│   ├── Lesson 13.1 — Machine Learning for Adaptive Agents
+│   │   ├── 13.1.1 — Samples, Features and Target Variables
+│   │   ├── 13.1.2 — Supervised, Unsupervised and Self-Supervised Learning
+│   │   ├── 13.1.3 — Parameters, Hyperparameters and Objective Functions
+│   │   ├── 13.1.4 — Training, Validation and Test Environments
+│   │   ├── 13.1.5 — Generalization and Distribution Shift
+│   │   └── 13.1.6 — Learning Agent Behavior from Observations and Demonstrations
+│   │
+│   ├── Lesson 13.2 — Neural Networks and Differentiable Decision Models
+│   │   ├── 13.2.1 — Artificial Neurons, Weights and Biases
+│   │   ├── 13.2.2 — Activation Functions and Hidden Layers
+│   │   ├── 13.2.3 — Forward Propagation and Loss Functions
+│   │   ├── 13.2.4 — Backpropagation and Automatic Differentiation
+│   │   ├── 13.2.5 — Gradient-Based Optimization and Adam
+│   │   └── 13.2.6 — Implementing Neural Agent Policies with PyTorch
+│   │
+│   ├── Lesson 13.3 — Sequential Decision-Making and Markov Decision Processes
+│   │   ├── 13.3.1 — States, Observations and Actions
+│   │   ├── 13.3.2 — Markov Property and Transition Probabilities
+│   │   ├── 13.3.3 — Rewards, Returns and Discount Factors
+│   │   ├── 13.3.4 — Deterministic and Stochastic Policies
+│   │   ├── 13.3.5 — State-Value and Action-Value Functions
+│   │   ├── 13.3.6 — Bellman Expectation and Optimality Equations
+│   │   └── 13.3.7 — Policy Iteration and Value Iteration
+│   │
+│   ├── Lesson 13.4 — Model-Free Reinforcement Learning
+│   │   ├── 13.4.1 — Exploration and Exploitation
+│   │   ├── 13.4.2 — Monte Carlo Learning
+│   │   ├── 13.4.3 — Temporal-Difference Learning
+│   │   ├── 13.4.4 — SARSA and Q-Learning
+│   │   ├── 13.4.5 — Deep Q-Networks and Experience Replay
+│   │   ├── 13.4.6 — Target Networks and Training Stability
+│   │   └── 13.4.7 — Implementing and Evaluating a Value-Based Learning Agent
+│   │
+│   └── Lesson 13.5 — Policy Gradient and Actor-Critic Learning
+│       ├── 13.5.1 — Parameterized Stochastic Policies
+│       ├── 13.5.2 — Expected Return and Policy Gradient Objectives
+│       ├── 13.5.3 — REINFORCE and Variance Reduction
+│       ├── 13.5.4 — Advantage Functions and Actor-Critic Architecture
+│       ├── 13.5.5 — Generalized Advantage Estimation
+│       ├── 13.5.6 — Proximal Policy Optimization
+│       └── 13.5.7 — Comparing Value-Based and Policy-Based Learning
+│
+├── 14. Mathematical Foundations of Multi-Agent Reinforcement Learning
+│   │
+│   ├── Lesson 14.1 — From Single-Agent to Multi-Agent Reinforcement Learning
+│   │   ├── 14.1.1 — Multiple Learning Agents in a Shared Environment
+│   │   ├── 14.1.2 — Individual Observations and Joint Environment States
+│   │   ├── 14.1.3 — Joint Actions and Coupled Transition Dynamics
+│   │   ├── 14.1.4 — Individual Rewards and Shared Team Rewards
+│   │   ├── 14.1.5 — Interdependent Agent Policies
+│   │   └── 14.1.6 — Why Single-Agent Reinforcement Learning Assumptions Can Fail
+│   │
+│   ├── Lesson 14.2 — Markov Games and Stochastic Games
+│   │   ├── 14.2.1 — Multi-Agent State and Action Spaces
+│   │   ├── 14.2.2 — Joint Transition and Reward Functions
+│   │   ├── 14.2.3 — Individual and Joint Policies
+│   │   ├── 14.2.4 — Multi-Agent Value Functions
+│   │   ├── 14.2.5 — Cooperative and Competitive Markov Games
+│   │   └── 14.2.6 — Formulating Sequential Strategic Interactions Mathematically
+│   │
+│   ├── Lesson 14.3 — Decentralized Partially Observable Decision Processes
+│   │   ├── 14.3.1 — Hidden States and Local Observations
+│   │   ├── 14.3.2 — Observation Histories and Belief States
+│   │   ├── 14.3.3 — Partially Observable Markov Decision Processes
+│   │   ├── 14.3.4 — Decentralized POMDP Formulation
+│   │   ├── 14.3.5 — Joint Policy Optimization under Decentralized Information
+│   │   └── 14.3.6 — Complexity and Information Limitations of Decentralized Decisions
+│   │
+│   ├── Lesson 14.4 — Core Challenges of Multi-Agent Learning
+│   │   ├── 14.4.1 — Environment Nonstationarity from Changing Agent Policies
+│   │   ├── 14.4.2 — Multi-Agent Credit Assignment
+│   │   ├── 14.4.3 — Joint Action Space Explosion
+│   │   ├── 14.4.4 — Coordination Failures and Relative Overgeneralization
+│   │   ├── 14.4.5 — Partial Observability and Information Asymmetry
+│   │   └── 14.4.6 — Equilibrium Selection and Learning Stability
+│   │
+│   └── Lesson 14.5 — Multi-Agent Training and Execution Paradigms
+│       ├── 14.5.1 — Independent Agent Training
+│       ├── 14.5.2 — Fully Centralized Learning and Execution
+│       ├── 14.5.3 — Centralized Training with Decentralized Execution
+│       ├── 14.5.4 — Parameter Sharing among Agents
+│       ├── 14.5.5 — Homogeneous and Heterogeneous Policy Networks
+│       └── 14.5.6 — Comparing Information Requirements during Training and Deployment
+│
+├── 15. Cooperative Multi-Agent Reinforcement Learning Algorithms
+│   │
+│   ├── Lesson 15.1 — Independent Multi-Agent Learning
+│   │   ├── 15.1.1 — Treating Other Agents as Part of the Environment
+│   │   ├── 15.1.2 — Independent Q-Learning
+│   │   ├── 15.1.3 — Independent Deep Q-Networks
+│   │   ├── 15.1.4 — Independent Policy Gradient and IPPO
+│   │   ├── 15.1.5 — Experience Replay under Changing Agent Policies
+│   │   └── 15.1.6 — Evaluating Independent Learning as a Multi-Agent Baseline
+│   │
+│   ├── Lesson 15.2 — Value Decomposition Networks
+│   │   ├── 15.2.1 — Joint Action-Value Functions
+│   │   ├── 15.2.2 — Individual Agent Utility Functions
+│   │   ├── 15.2.3 — Additive Value Decomposition
+│   │   ├── 15.2.4 — Individual-Global-Max Consistency
+│   │   ├── 15.2.5 — Centralized Temporal-Difference Training
+│   │   └── 15.2.6 — Implementing Value Decomposition Networks
+│   │
+│   ├── Lesson 15.3 — QMIX and Advanced Value Factorization
+│   │   ├── 15.3.1 — Limitations of Additive Value Decomposition
+│   │   ├── 15.3.2 — Monotonic Mixing Networks
+│   │   ├── 15.3.3 — State-Conditioned Hypernetworks
+│   │   ├── 15.3.4 — Centralized Value Training and Local Greedy Action Selection
+│   │   ├── 15.3.5 — QTRAN and QPLEX Factorization Principles
+│   │   └── 15.3.6 — Comparing Expressivity and Decentralized Action Consistency
+│   │
+│   ├── Lesson 15.4 — Centralized Critic and Multi-Agent Actor-Critic Algorithms
+│   │   ├── 15.4.1 — Local Actors and Centralized Critics
+│   │   ├── 15.4.2 — Multi-Agent Deep Deterministic Policy Gradient
+│   │   ├── 15.4.3 — Counterfactual Multi-Agent Policy Gradients
+│   │   ├── 15.4.4 — Multi-Agent Proximal Policy Optimization
+│   │   ├── 15.4.5 — Joint Observations and Critic Input Construction
+│   │   ├── 15.4.6 — Agent Masks and Variable Population Handling
+│   │   └── 15.4.7 — Implementing and Comparing Centralized-Critic Architectures
+│   │
+│   └── Lesson 15.5 — Reward Design and Multi-Agent Credit Assignment
+│       ├── 15.5.1 — Shared Rewards and Individual Agent Contributions
+│       ├── 15.5.2 — Sparse and Dense Team Reward Signals
+│       ├── 15.5.3 — Difference Rewards
+│       ├── 15.5.4 — Counterfactual Baselines
+│       ├── 15.5.5 — Potential-Based Reward Shaping
+│       ├── 15.5.6 — Shapley-Inspired Credit Assignment
+│       └── 15.5.7 — Evaluating Incentive Alignment and Unintended Reward Exploitation
+│
+└── 16. Competitive, Communicating and Generalizable Learning Agents
+    │
+    ├── Lesson 16.1 — Competitive and Mixed-Motive Multi-Agent Learning
+    │   ├── 16.1.1 — Adversarial and General-Sum Learning Environments
+    │   ├── 16.1.2 — Minimax and Equilibrium-Based Learning
+    │   ├── 16.1.3 — Self-Play and Opponent Sampling
+    │   ├── 16.1.4 — Fictitious Play and Neural Fictitious Self-Play
+    │   ├── 16.1.5 — Population-Based and League Training
+    │   └── 16.1.6 — Evaluating Exploitability and Strategic Robustness
+    │
+    ├── Lesson 16.2 — Opponent Modeling and Social Learning
+    │   ├── 16.2.1 — Inferring Other Agents' Policies from Observations
+    │   ├── 16.2.2 — Opponent Type and Intent Estimation
+    │   ├── 16.2.3 — Behavioral Prediction and Belief Updating
+    │   ├── 16.2.4 — Learning Best Responses to Other Agents
+    │   ├── 16.2.5 — Recursive Reasoning and Learning-Aware Opponent Models
+    │   └── 16.2.6 — Evaluating Adaptation to Previously Unseen Opponents
+    │
+    ├── Lesson 16.3 — Learning Inter-Agent Communication
+    │   ├── 16.3.1 — Communication as an Additional Agent Action
+    │   ├── 16.3.2 — Differentiable Message Passing
+    │   ├── 16.3.3 — Discrete Communication and Policy Gradient Learning
+    │   ├── 16.3.4 — CommNet and DIAL Architecture Principles
+    │   ├── 16.3.5 — Attention-Based Communication and Learned Recipients
+    │   ├── 16.3.6 — Emergent Communication Protocols
+    │   └── 16.3.7 — Evaluating Communication Usefulness, Grounding and Bandwidth
+    │
+    ├── Lesson 16.4 — Graph Neural Networks and Scalable Agent Policies
+    │   ├── 16.4.1 — Agent Graphs and Node Feature Representations
+    │   ├── 16.4.2 — Graph Neural Network Message Passing
+    │   ├── 16.4.3 — Neighbor Aggregation and Graph Attention
+    │   ├── 16.4.4 — Permutation-Invariant and Equivariant Policies
+    │   ├── 16.4.5 — Dynamic Graphs and Variable Agent Populations
+    │   ├── 16.4.6 — Mean-Field Multi-Agent Reinforcement Learning
+    │   └── 16.4.7 — Evaluating Policy Generalization across Population Sizes
+    │
+    └── Lesson 16.5 — Advanced Multi-Agent Learning and Experimentation
+        ├── 16.5.1 — Multi-Agent Imitation Learning and Expert Trajectories
+        ├── 16.5.2 — Offline Multi-Agent Reinforcement Learning
+        ├── 16.5.3 — Curriculum Learning and Environment Randomization
+        ├── 16.5.4 — Zero-Shot Coordination and Ad Hoc Teamwork
+        ├── 16.5.5 — PettingZoo and Parallel or Sequential Agent Environments
+        ├── 16.5.6 — Cooperative and Competitive Benchmark Environments
+        ├── 16.5.7 — Repeated-Seed Evaluation and Policy Checkpointing
+        └── 16.5.8 — Building a Reproducible Multi-Agent Learning Experiment
+```
