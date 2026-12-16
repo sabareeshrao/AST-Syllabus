@@ -2650,3 +2650,1221 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 ===
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 23.1 section:
+```
+23. Transfer Learning and Generative Model Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.1 — Working with Pretrained Generative Models
+│   │   ├── 23.1.1 — Model Checkpoints and Architecture Configurations
+│   │   ├── 23.1.2 — Base Models and Task-Adapted Models
+│   │   ├── 23.1.3 — Tokenizer, Encoder and Decoder Compatibility
+│   │   ├── 23.1.4 — Loading and Inspecting Pretrained Parameters
+│   │   ├── 23.1.5 — Model Hubs, Model Cards and Usage Licenses
+│   │   └── 23.1.6 — Establishing Pretrained Model Evaluation Baselines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 23.2 section:
+```
+23. Transfer Learning and Generative Model Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.2 — Supervised Fine-Tuning and Domain Adaptation
+│   │   ├── 23.2.1 — Full Parameter and Partial Parameter Fine-Tuning
+│   │   ├── 23.2.2 — Domain-Adaptive Continued Pretraining
+│   │   ├── 23.2.3 — Instruction, Input and Target Output Examples
+│   │   ├── 23.2.4 — Supervised Instruction Fine-Tuning
+│   │   ├── 23.2.5 — Response-Only Loss Masking
+│   │   ├── 23.2.6 — Learning Rate Selection and Data Mixture Design
+│   │   └── 23.2.7 — Evaluating Catastrophic Forgetting and Domain Generalization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 23.3 section:
+```
+23. Transfer Learning and Generative Model Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.3 — Parameter-Efficient Fine-Tuning
+│   │   ├── 23.3.1 — Computational Cost of Full Model Adaptation
+│   │   ├── 23.3.2 — Frozen Backbones and Trainable Adapter Modules
+│   │   ├── 23.3.3 — Low-Rank Matrix Factorization
+│   │   ├── 23.3.4 — LoRA Weight Updates and Scaling
+│   │   ├── 23.3.5 — Rank Selection and Target Module Selection
+│   │   ├── 23.3.6 — Prompt Tuning and Prefix Tuning
+│   │   └── 23.3.7 — Comparing Trainable Parameter Counts and Adaptation Quality
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 23.4 section:
+```
+23. Transfer Learning and Generative Model Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.4 — Quantized Fine-Tuning and Model Composition
+│   │   ├── 23.4.1 — Quantized Base Model Weight Representation
+│   │   ├── 23.4.2 — Quantization Scale and Zero-Point
+│   │   ├── 23.4.3 — Four-Bit Quantization and NormalFloat Representation
+│   │   ├── 23.4.4 — QLoRA Training Architecture
+│   │   ├── 23.4.5 — Adapter Loading, Switching and Merging
+│   │   ├── 23.4.6 — Weight Interpolation and Model Merging
+│   │   └── 23.4.7 — Evaluating Combined Models and Compatibility Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 23.5 section:
+```
+23. Transfer Learning and Generative Model Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.5 — Fine-Tuning Image, Audio and Multimodal Generators
+│       ├── 23.5.1 — Preparing Modality-Specific Adaptation Datasets
+│       ├── 23.5.2 — Fine-Tuning Diffusion Denoisers and Velocity Networks
+│       ├── 23.5.3 — Adapting Conditioning Encoders and Projection Layers
+│       ├── 23.5.4 — Low-Rank Adaptation of Visual and Audio Generators
+│       ├── 23.5.5 — Multimodal Instruction Fine-Tuning
+│       ├── 23.5.6 — Preventing Concept Overfitting and Training Example Replication
+│       └── 23.5.7 — Evaluating Adaptation across Prompts, Subjects and Modalities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 24.1 section:
+```
+24. Generative Model Alignment and Preference Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.1 — Alignment and Preference Learning Foundations
+│   │   ├── 24.1.1 — Pretraining Objectives versus Desired Model Behavior
+│   │   ├── 24.1.2 — Human Instructions and Output Preferences
+│   │   ├── 24.1.3 — Pairwise Preference Comparisons
+│   │   ├── 24.1.4 — Preference Dataset Construction
+│   │   ├── 24.1.5 — Subjective Preferences and Annotator Disagreement
+│   │   └── 24.1.6 — Defining Helpfulness, Reliability and Behavioral Constraints
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 24.2 section:
+```
+24. Generative Model Alignment and Preference Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.2 — Reward Modeling and Reinforcement Learning Foundations
+│   │   ├── 24.2.1 — Agents, States, Actions and Rewards
+│   │   ├── 24.2.2 — Language Generation as Sequential Decision-Making
+│   │   ├── 24.2.3 — Policies and Expected Returns
+│   │   ├── 24.2.4 — Policy Gradient Estimation
+│   │   ├── 24.2.5 — Value Functions and Advantage Estimates
+│   │   ├── 24.2.6 — Bradley-Terry Preference Modeling
+│   │   └── 24.2.7 — Training and Evaluating Learned Reward Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 24.3 section:
+```
+24. Generative Model Alignment and Preference Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.3 — Reinforcement Learning from Feedback
+│   │   ├── 24.3.1 — Supervised Fine-Tuning before Reinforcement Learning
+│   │   ├── 24.3.2 — Generating Candidate Responses from a Trainable Policy
+│   │   ├── 24.3.3 — Reward Model Scoring
+│   │   ├── 24.3.4 — Reference Policies and KL Regularization
+│   │   ├── 24.3.5 — Proximal Policy Optimization
+│   │   ├── 24.3.6 — Group Relative Policy Optimization
+│   │   ├── 24.3.7 — Reinforcement Learning from Verifiable Rewards
+│   │   └── 24.3.8 — Reward Hacking and Behavioral Regression
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 24.4 section:
+```
+24. Generative Model Alignment and Preference Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.4 — Direct Preference Optimization and Alternative Objectives
+│   │   ├── 24.4.1 — Preferred and Rejected Response Pairs
+│   │   ├── 24.4.2 — Implicit Rewards and Reference Model Log-Probabilities
+│   │   ├── 24.4.3 — Deriving the Direct Preference Optimization Objective
+│   │   ├── 24.4.4 — Preference Temperature and Regularization
+│   │   ├── 24.4.5 — Identity Preference Optimization and Related Alternatives
+│   │   ├── 24.4.6 — Offline and Online Preference Data
+│   │   └── 24.4.7 — Comparing Direct Preference Learning with Reinforcement Learning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 24.5 section:
+```
+24. Generative Model Alignment and Preference Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.5 — Feedback-Based Adaptation across Generative Modalities
+│       ├── 24.5.1 — Human and AI-Generated Feedback
+│       ├── 24.5.2 — Rejection Sampling and Selected-Output Fine-Tuning
+│       ├── 24.5.3 — Visual Preference and Aesthetic Reward Models
+│       ├── 24.5.4 — Preference Optimization for Diffusion Models
+│       ├── 24.5.5 — Speech Naturalness and Audio Preference Learning
+│       ├── 24.5.6 — Multi-Objective Alignment and Competing Preferences
+│       └── 24.5.7 — Evaluating Alignment without Overfitting Reward Proxies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 25.1 section:
+```
+25. Knowledge-Grounded and Tool-Augmented Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.1 — Grounding Generative Models in External Information
+│   │   ├── 25.1.1 — Parametric Knowledge and External Knowledge Sources
+│   │   ├── 25.1.2 — Knowledge Freshness and Model Limitations
+│   │   ├── 25.1.3 — Unsupported Claims and Generative Hallucinations
+│   │   ├── 25.1.4 — Evidence-Based Context Construction
+│   │   ├── 25.1.5 — Source Attribution and Citation Generation
+│   │   └── 25.1.6 — Distinguishing Grounded Responses from Plausible Fabrications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 25.2 section:
+```
+25. Knowledge-Grounded and Tool-Augmented Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.2 — Retrieval-Augmented Generation
+│   │   ├── 25.2.1 — Document Ingestion and Text Chunking
+│   │   ├── 25.2.2 — Dense Embeddings and Similarity Search
+│   │   ├── 25.2.3 — Lexical, Semantic and Hybrid Retrieval
+│   │   ├── 25.2.4 — Reranking and Relevant Context Selection
+│   │   ├── 25.2.5 — Constructing Retrieval-Conditioned Model Inputs
+│   │   ├── 25.2.6 — Generating Answers with Supporting Evidence
+│   │   └── 25.2.7 — Separating Retrieval Failures from Generation Failures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 25.3 section:
+```
+25. Knowledge-Grounded and Tool-Augmented Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.3 — Tool Calling and Executable Generative Outputs
+│   │   ├── 25.3.1 — Generative Models and External Computational Tools
+│   │   ├── 25.3.2 — Tool Descriptions and Typed Input Schemas
+│   │   ├── 25.3.3 — Structured Tool Selection and Argument Generation
+│   │   ├── 25.3.4 — Validating and Executing Tool Requests
+│   │   ├── 25.3.5 — Incorporating Tool Results into Generation Context
+│   │   ├── 25.3.6 — Error Recovery and Bounded Tool Execution
+│   │   └── 25.3.7 — Permissions, Approval and Verification of External Actions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 25.4 section:
+```
+25. Knowledge-Grounded and Tool-Augmented Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.4 — Multi-Step and Agentic Generative Workflows
+│   │   ├── 25.4.1 — Single-Call Generation versus Multi-Step Workflows
+│   │   ├── 25.4.2 — Task Decomposition and Workflow State
+│   │   ├── 25.4.3 — Routing and Model Selection
+│   │   ├── 25.4.4 — Iterative Generation, Evaluation and Refinement
+│   │   ├── 25.4.5 — External Memory and Context Management
+│   │   ├── 25.4.6 — Human Approval and Workflow Termination Conditions
+│   │   └── 25.4.7 — Evaluating End-to-End Task Completion and Failure Propagation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 25.5 section:
+```
+25. Knowledge-Grounded and Tool-Augmented Generation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.5 — Multimodal Retrieval-Grounded Generation
+│       ├── 25.5.1 — Indexing Text, Images, Audio and Video
+│       ├── 25.5.2 — Cross-Modal Embedding-Based Retrieval
+│       ├── 25.5.3 — Retrieving Visual References and Acoustic Examples
+│       ├── 25.5.4 — Conditioning Generation on Retrieved Media
+│       ├── 25.5.5 — Reference Selection and Multimodal Context Assembly
+│       ├── 25.5.6 — Evidence Attribution across Modalities
+│       └── 25.5.7 — Evaluating Reference Relevance and Generated Output Grounding
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 26.1 section:
+```
+26. Generative Model Evaluation and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.1 — Distribution-Level Generative Evaluation
+│   │   ├── 26.1.1 — Evaluating Learned Distributions versus Individual Samples
+│   │   ├── 26.1.2 — Held-Out Log-Likelihood and Bits per Dimension
+│   │   ├── 26.1.3 — Inception Score and Its Limitations
+│   │   ├── 26.1.4 — Fréchet Inception Distance
+│   │   ├── 26.1.5 — Kernel Inception Distance and Maximum Mean Discrepancy
+│   │   ├── 26.1.6 — Generative Precision, Recall and Distribution Coverage
+│   │   ├── 26.1.7 — Detecting Mode Collapse and Training Sample Memorization
+│   │   └── 26.1.8 — Sample Size, Feature Extractor Choice and Evaluation Bias
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 26.2 section:
+```
+26. Generative Model Evaluation and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.2 — Evaluating Language and Structured Generation
+│   │   ├── 26.2.1 — Perplexity and Token-Level Likelihood
+│   │   ├── 26.2.2 — BLEU, ROUGE and Reference-Based Text Metrics
+│   │   ├── 26.2.3 — Semantic Similarity and Learned Evaluation Metrics
+│   │   ├── 26.2.4 — Factual Correctness and Evidence Faithfulness
+│   │   ├── 26.2.5 — Instruction Following and Constraint Satisfaction
+│   │   ├── 26.2.6 — Structured Output Validity and Functional Code Correctness
+│   │   ├── 26.2.7 — Model-Based Evaluation and Judge Bias
+│   │   └── 26.2.8 — Human Evaluation of Language Quality and Task Completion
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 26.3 section:
+```
+26. Generative Model Evaluation and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.3 — Evaluating Image, Audio, Video and Three-Dimensional Generation
+│   │   ├── 26.3.1 — PSNR, SSIM and Perceptual Image Similarity
+│   │   ├── 26.3.2 — LPIPS and Visual Feature-Based Distances
+│   │   ├── 26.3.3 — Image-Text Similarity and Compositional Prompt Adherence
+│   │   ├── 26.3.4 — Mean Opinion Score and Speech Intelligibility
+│   │   ├── 26.3.5 — Fréchet Audio Distance and Audio-Text Alignment
+│   │   ├── 26.3.6 — Fréchet Video Distance and Temporal Consistency
+│   │   ├── 26.3.7 — Chamfer Distance and Multi-View Geometry Consistency
+│   │   └── 26.3.8 — Human Perceptual Evaluation and Modality-Specific Metric Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 26.4 section:
+```
+26. Generative Model Evaluation and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.4 — Rigorous Generative AI Experimentation
+│       ├── 26.4.1 — Establishing Comparable Generative Baselines
+│       ├── 26.4.2 — Controlled Prompt Sets and Independent Test Datasets
+│       ├── 26.4.3 — Random Seed Control and Multiple Generated Samples
+│       ├── 26.4.4 — Confidence Intervals and Bootstrap Resampling
+│       ├── 26.4.5 — Pairwise Human Preference Experiments
+│       ├── 26.4.6 — Ablation Studies and Sensitivity Analysis
+│       ├── 26.4.7 — Evaluating Quality, Latency and Cost under Equal Budgets
+│       └── 26.4.8 — Reproducible Reporting and Avoiding Cherry-Picked Generations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 27.1 section:
+```
+27. Applied Generative AI and Synthetic Data Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.1 — Synthetic Tabular and Structured Data Generation
+    │   ├── 27.1.1 — Numerical, Categorical and Mixed-Type Data
+    │   ├── 27.1.2 — Learning Marginal and Joint Feature Distributions
+    │   ├── 27.1.3 — Conditional Tabular GANs
+    │   ├── 27.1.4 — Variational and Diffusion-Based Tabular Generation
+    │   ├── 27.1.5 — Schema Constraints and Statistical Dependency Preservation
+    │   ├── 27.1.6 — Evaluating Synthetic Data Utility and Privacy
+    │   └── 27.1.7 — Testing Synthetic Data against Independent Real-World Data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 27.2 section:
+```
+27. Applied Generative AI and Synthetic Data Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.2 — Synthetic Data for Machine Learning Improvement
+    │   ├── 27.2.1 — Generative Data Augmentation versus Classical Augmentation
+    │   ├── 27.2.2 — Generating Examples for Underrepresented Classes
+    │   ├── 27.2.3 — Synthetic Labels, Instructions and Question-Answer Pairs
+    │   ├── 27.2.4 — Teacher-Generated Training Examples
+    │   ├── 27.2.5 — Synthetic Example Filtering and Quality Scoring
+    │   ├── 27.2.6 — Mixing Synthetic and Real Training Data
+    │   └── 27.2.7 — Distribution Drift, Recursive Training Risks and Model Collapse
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 27.3 section:
+```
+27. Applied Generative AI and Synthetic Data Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.3 — Generative AI for Scientific Discovery and Design
+    │   ├── 27.3.1 — Representing Scientific Structures and Design Variables
+    │   ├── 27.3.2 — Molecular Graphs and Sequence-Based Representations
+    │   ├── 27.3.3 — Property-Conditioned Molecular Generation
+    │   ├── 27.3.4 — Protein Sequence and Structure Generation Concepts
+    │   ├── 27.3.5 — Generative Materials and Engineering Design Exploration
+    │   ├── 27.3.6 — Surrogate Objectives and Feasibility Constraints
+    │   └── 27.3.7 — Independent Scientific Validation and Dual-Use Risk Screening
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 27.4 section:
+```
+27. Applied Generative AI and Synthetic Data Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.4 — Generative AI for Enterprise and Knowledge Work
+    │   ├── 27.4.1 — Document Drafting and Summarization
+    │   ├── 27.4.2 — Structured Information Extraction
+    │   ├── 27.4.3 — Knowledge-Grounded Question Answering
+    │   ├── 27.4.4 — Software Development and Test Generation
+    │   ├── 27.4.5 — Natural Language Interfaces to Structured Data
+    │   ├── 27.4.6 — Human Review and Approval Workflows
+    │   └── 27.4.7 — Measuring Business Utility and Error Reduction
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 27.5 section:
+```
+27. Applied Generative AI and Synthetic Data Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.5 — Creative Generative AI and Content Production Workflows
+        ├── 27.5.1 — Translating Creative Requirements into Generation Constraints
+        ├── 27.5.2 — Text, Image and Layout Generation
+        ├── 27.5.3 — Reference-Based Visual Design and Brand Consistency
+        ├── 27.5.4 — Speech, Sound and Video Content Production
+        ├── 27.5.5 — Iterative Editing and Multimodal Asset Composition
+        ├── 27.5.6 — Version Control and Reproducible Asset Generation
+        └── 27.5.7 — Human Creative Direction, Originality and Content Usage Rights
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 28.1 section:
+```
+28. Generative AI Training Infrastructure and Distributed Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.1 — Computational Infrastructure for Generative Models
+│   │   ├── 28.1.1 — CPU, GPU and Neural Accelerator Computation
+│   │   ├── 28.1.2 — Parallel Matrix and Tensor Operations
+│   │   ├── 28.1.3 — Memory Hierarchies and Data Movement
+│   │   ├── 28.1.4 — Model Parameter and Gradient Memory
+│   │   ├── 28.1.5 — Optimizer State and Intermediate Activation Memory
+│   │   ├── 28.1.6 — FP32, FP16, BF16 and FP8 Numerical Formats
+│   │   └── 28.1.7 — Estimating Model Training Memory and Computational Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 28.2 section:
+```
+28. Generative AI Training Infrastructure and Distributed Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.2 — Efficient Large-Scale Generative Training
+│   │   ├── 28.2.1 — Mixed-Precision Training and Loss Scaling
+│   │   ├── 28.2.2 — Mini-Batch Size and Effective Batch Size
+│   │   ├── 28.2.3 — Gradient Accumulation
+│   │   ├── 28.2.4 — Activation Checkpointing and Recomputation
+│   │   ├── 28.2.5 — Optimizer State Optimization
+│   │   ├── 28.2.6 — Exponential Moving Average Model Parameters
+│   │   ├── 28.2.7 — Fused Operations and Computational Kernel Efficiency
+│   │   └── 28.2.8 — Profiling Training Throughput and Memory Utilization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 28.3 section:
+```
+28. Generative AI Training Infrastructure and Distributed Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.3 — Distributed Generative Model Training
+│   │   ├── 28.3.1 — Data Parallelism and Gradient Synchronization
+│   │   ├── 28.3.2 — Distributed Data Parallel Training
+│   │   ├── 28.3.3 — Fully Sharded Data Parallel Training
+│   │   ├── 28.3.4 — Tensor and Pipeline Parallelism
+│   │   ├── 28.3.5 — Sequence and Context Parallelism
+│   │   ├── 28.3.6 — Expert Parallelism for Mixture-of-Experts Models
+│   │   ├── 28.3.7 — Collective Communication and Interconnect Bottlenecks
+│   │   └── 28.3.8 — Selecting Parallelization Strategies for Generative Architectures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 28.4 section:
+```
+28. Generative AI Training Infrastructure and Distributed Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.4 — Large-Scale Generative Data Pipelines
+│   │   ├── 28.4.1 — Distributed Dataset Storage and Sharding
+│   │   ├── 28.4.2 — Streaming Training Data from Large Corpora
+│   │   ├── 28.4.3 — Parallel Tokenization and Media Preprocessing
+│   │   ├── 28.4.4 — Sequence Packing and Resolution Bucketing
+│   │   ├── 28.4.5 — Caching Text Embeddings and Encoded Media Latents
+│   │   ├── 28.4.6 — Data Prefetching and Device Transfer Overlap
+│   │   ├── 28.4.7 — Distributed Sampling and Training Data Mixtures
+│   │   └── 28.4.8 — Measuring and Resolving Input Pipeline Bottlenecks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 28.5 section:
+```
+28. Generative AI Training Infrastructure and Distributed Computing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.5 — Training Reliability and Experiment Management
+│       ├── 28.5.1 — Experiment Configuration and Hyperparameter Tracking
+│       ├── 28.5.2 — Model Checkpointing and Optimizer State Preservation
+│       ├── 28.5.3 — Resuming Distributed Training after Failures
+│       ├── 28.5.4 — Monitoring Loss Curves and Gradient Statistics
+│       ├── 28.5.5 — Detecting Numerical Overflow and Training Divergence
+│       ├── 28.5.6 — Periodic Sample Generation and Validation
+│       ├── 28.5.7 — Dataset, Code and Environment Versioning
+│       └── 28.5.8 — Managing Training Compute Budgets and Reproducibility
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 29.1 section:
+```
+29. Generative Model Inference and Computational Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.1 — Autoregressive Language Model Inference
+│   │   ├── 29.1.1 — Prompt Processing and Prefill Computation
+│   │   ├── 29.1.2 — Autoregressive Decode Computation
+│   │   ├── 29.1.3 — Key-Value Cache Construction
+│   │   ├── 29.1.4 — Key-Value Cache Memory Calculation
+│   │   ├── 29.1.5 — Multi-Query and Grouped-Query Attention
+│   │   ├── 29.1.6 — Paged Attention and Cache Memory Management
+│   │   ├── 29.1.7 — Prefix Caching and Shared Context Reuse
+│   │   └── 29.1.8 — Measuring Time-to-First-Token and Inter-Token Latency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 29.2 section:
+```
+29. Generative Model Inference and Computational Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.2 — Generative Model Compression and Quantization
+│   │   ├── 29.2.1 — Floating-Point and Integer Model Representations
+│   │   ├── 29.2.2 — Symmetric and Asymmetric Quantization
+│   │   ├── 29.2.3 — Per-Tensor, Per-Channel and Group-Wise Quantization
+│   │   ├── 29.2.4 — Post-Training Quantization and Calibration
+│   │   ├── 29.2.5 — Quantization-Aware Training
+│   │   ├── 29.2.6 — Weight-Only and Activation Quantization
+│   │   ├── 29.2.7 — GPTQ, AWQ and Low-Bit Model Formats
+│   │   └── 29.2.8 — Evaluating Quantization Quality, Memory Savings and Actual Speedup
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 29.3 section:
+```
+29. Generative Model Inference and Computational Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.3 — Efficient Attention and Accelerated Sequence Generation
+│   │   ├── 29.3.1 — Attention Time and Memory Complexity
+│   │   ├── 29.3.2 — IO-Aware FlashAttention
+│   │   ├── 29.3.3 — Sliding-Window and Sparse Attention
+│   │   ├── 29.3.4 — Long-Context Inference and Cache Compression
+│   │   ├── 29.3.5 — Draft Models and Speculative Decoding
+│   │   ├── 29.3.6 — Candidate Verification and Acceptance-Rejection Sampling
+│   │   ├── 29.3.7 — Medusa-Style and Multi-Token Prediction Approaches
+│   │   └── 29.3.8 — Measuring Sequence Generation Speed and Output Quality
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 29.4 section:
+```
+29. Generative Model Inference and Computational Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.4 — Efficient Image, Audio and Video Generation
+│   │   ├── 29.4.1 — Denoiser Function Evaluations and Sampling Cost
+│   │   ├── 29.4.2 — Reduced Sampling Steps and Solver Selection
+│   │   ├── 29.4.3 — Efficient Latent-Space Computation
+│   │   ├── 29.4.4 — Batched Classifier-Free Guidance
+│   │   ├── 29.4.5 — Attention and Feature Caching Approximations
+│   │   ├── 29.4.6 — Tiled Decoding and Model Component Offloading
+│   │   ├── 29.4.7 — Temporal Chunking and Streaming Media Generation
+│   │   └── 29.4.8 — Evaluating Speed, Memory and Perceptual Quality Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 29.5 section:
+```
+29. Generative Model Inference and Computational Optimization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 29.5 — Model Deployment Formats and Inference Runtimes
+│       ├── 29.5.1 — Safe Model Serialization and Safetensors
+│       ├── 29.5.2 — Computational Graph Export and ONNX
+│       ├── 29.5.3 — Optimized Runtime Execution and Operator Fusion
+│       ├── 29.5.4 — Language Model Serving with vLLM and SGLang
+│       ├── 29.5.5 — Local Model Inference and llama.cpp
+│       ├── 29.5.6 — Diffusion Pipelines and Optimized Media Inference
+│       ├── 29.5.7 — Mobile and Embedded Generative Model Deployment
+│       └── 29.5.8 — Validating Numerical and Functional Equivalence across Runtimes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 30.1 section:
+```
+30. Production Generative AI Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.1 — Generative AI Software Libraries and Development Frameworks
+│   │   ├── 30.1.1 — Numerical and Neural Computing with NumPy and PyTorch
+│   │   ├── 30.1.2 — Pretrained Language Models with Hugging Face Transformers
+│   │   ├── 30.1.3 — Diffusion and Flow-Based Generation with Diffusers
+│   │   ├── 30.1.4 — Dataset Processing and Tokenization Libraries
+│   │   ├── 30.1.5 — Fine-Tuning with PEFT and TRL
+│   │   ├── 30.1.6 — Local Visual Generation Workflows and ComfyUI
+│   │   ├── 30.1.7 — Hosted Model APIs and Provider SDKs
+│   │   └── 30.1.8 — Selecting Compatible Models, Libraries and Execution Environments
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 30.2 section:
+```
+30. Production Generative AI Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.2 — Generative Application and API Design
+│   │   ├── 30.2.1 — Defining Application Requirements and Acceptance Criteria
+│   │   ├── 30.2.2 — Input Validation and Multimodal Input Handling
+│   │   ├── 30.2.3 — Prompt Templates and Conditioning Configuration
+│   │   ├── 30.2.4 — Model Abstraction and Provider-Independent Interfaces
+│   │   ├── 30.2.5 — Generation Parameter and Output Schema Validation
+│   │   ├── 30.2.6 — Synchronous, Asynchronous and Streaming APIs
+│   │   ├── 30.2.7 — Generated Artifact Storage and Retrieval
+│   │   └── 30.2.8 — Error Handling, Timeouts and Idempotent Request Processing
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 30.3 section:
+```
+30. Production Generative AI Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.3 — Scalable Generative Model Serving
+│   │   ├── 30.3.1 — Request Queues and Concurrent Inference Workers
+│   │   ├── 30.3.2 — Static, Dynamic and Continuous Batching
+│   │   ├── 30.3.3 — Separating Prefill and Decode Resources
+│   │   ├── 30.3.4 — Model Replication and Distributed Inference
+│   │   ├── 30.3.5 — GPU Scheduling and Resource Isolation
+│   │   ├── 30.3.6 — Backpressure, Rate Limits and Admission Control
+│   │   ├── 30.3.7 — Autoscaling and Cold-Start Management
+│   │   └── 30.3.8 — Load Testing and End-to-End Service Reliability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 30.4 section:
+```
+30. Production Generative AI Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.4 — Generative AI Cost and Resource Management
+│   │   ├── 30.4.1 — Input and Output Token Consumption
+│   │   ├── 30.4.2 — Image Resolution, Video Duration and Media Generation Cost
+│   │   ├── 30.4.3 — Hosted API Costs versus Self-Hosted Infrastructure Costs
+│   │   ├── 30.4.4 — GPU Utilization and Inference Cost per Request
+│   │   ├── 30.4.5 — Model Routing and Complexity-Aware Execution
+│   │   ├── 30.4.6 — Exact and Semantic Result Caching
+│   │   ├── 30.4.7 — Request Budgets and Generation Length Limits
+│   │   └── 30.4.8 — Measuring Cost per Successful Task
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 30.5 section:
+```
+30. Production Generative AI Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 30.5 — Monitoring and Lifecycle Management
+│       ├── 30.5.1 — Monitoring Request Volume, Latency and Failure Rates
+│       ├── 30.5.2 — Tracking Generation Quality and User Feedback
+│       ├── 30.5.3 — Prompt, Model and Dataset Versioning
+│       ├── 30.5.4 — Generation Traceability and Privacy-Preserving Logging
+│       ├── 30.5.5 — Automated Evaluation and Regression Testing
+│       ├── 30.5.6 — Detecting Distribution Shift and Behavioral Drift
+│       ├── 30.5.7 — Shadow Deployment, Canary Releases and A/B Testing
+│       ├── 30.5.8 — Model Fallback, Rollback and Incident Response
+│       └── 30.5.9 — Maintaining Generative Applications throughout Their Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 31.1 section:
+```
+31. Generative AI Safety, Security, Privacy and Responsible Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.1 — Generative Model Reliability and Uncertainty
+│   │   ├── 31.1.1 — Hallucinations and Unsupported Generative Outputs
+│   │   ├── 31.1.2 — Model Confidence versus Factual Correctness
+│   │   ├── 31.1.3 — Epistemic and Aleatoric Uncertainty
+│   │   ├── 31.1.4 — Semantic Uncertainty across Generated Candidates
+│   │   ├── 31.1.5 — Evidence Verification and External Validation
+│   │   ├── 31.1.6 — Abstention, Clarification and Human Escalation
+│   │   └── 31.1.7 — Reliability Boundaries in High-Stakes Generative Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Generative AI
+
+create lesson 31.2 section:
+```
+31. Generative AI Safety, Security, Privacy and Responsible Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.2 — Bias, Fairness and Harmful Content Mitigation
+│   │   ├── 31.2.1 — Dataset Bias and Representational Harm
+│   │   ├── 31.2.2 — Stereotypes and Unequal Generative Performance
+│   │   ├── 31.2.3 — Cultural, Linguistic and Demographic Evaluation
+│   │   ├── 31.2.4 — Content Safety Classification
+│   │   ├── 31.2.5 — Safe Completion and Refusal Behavior
+│   │   ├── 31.2.6 — Over-Refusal and Under-Refusal Trade-Offs
+│   │   ├── 31.2.7 — Controlled Safety Evaluation and Red-Teaming
+│   │   └── 31.2.8 — Measuring Safety Improvements without Unnecessary Capability Loss
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 31.3 section:
+```
+31. Generative AI Safety, Security, Privacy and Responsible Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.3 — Generative AI Application Security
+│   │   ├── 31.3.1 — Trust Boundaries in Generative Applications
+│   │   ├── 31.3.2 — Direct and Indirect Prompt Injection
+│   │   ├── 31.3.3 — Untrusted Text, Image and Audio Inputs
+│   │   ├── 31.3.4 — Sensitive Information Disclosure and Data Exfiltration Risks
+│   │   ├── 31.3.5 — Data Poisoning and Model Supply Chain Risks
+│   │   ├── 31.3.6 — Tool Permission Isolation and Least-Privilege Execution
+│   │   ├── 31.3.7 — Sandboxing Generated Code and Validating External Actions
+│   │   ├── 31.3.8 — Output Handling and Downstream Application Security
+│   │   └── 31.3.9 — Threat Modeling, Defensive Testing and Incident Management
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 31.4 section:
+```
+31. Generative AI Safety, Security, Privacy and Responsible Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.4 — Privacy, Copyright and Generative Content Authenticity
+│   │   ├── 31.4.1 — Personally Identifiable Information in Training Data
+│   │   ├── 31.4.2 — Memorization and Training Data Extraction Risks
+│   │   ├── 31.4.3 — Data Minimization and Differential Privacy Foundations
+│   │   ├── 31.4.4 — Training Data Licensing and Content Provenance
+│   │   ├── 31.4.5 — Consented Voice, Likeness and Subject Personalization
+│   │   ├── 31.4.6 — Synthetic Media Disclosure and Impersonation Risks
+│   │   ├── 31.4.7 — Watermarking and Content Credentials
+│   │   └── 31.4.8 — Authenticity Detection Limitations and Independent Verification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 31.5 section:
+```
+31. Generative AI Safety, Security, Privacy and Responsible Deployment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 31.5 — Generative AI Governance and Operational Assurance
+│       ├── 31.5.1 — Defining Intended Use and Prohibited Use
+│       ├── 31.5.2 — Generative Application Risk Assessment
+│       ├── 31.5.3 — Model Cards and Dataset Documentation
+│       ├── 31.5.4 — Documenting Evaluation Results and Known Limitations
+│       ├── 31.5.5 — Human Oversight and Approval Responsibilities
+│       ├── 31.5.6 — Access Control, Audit Trails and Data Retention
+│       ├── 31.5.7 — Regulatory and Organizational Compliance Assessment
+│       ├── 31.5.8 — Independent Safety and Reliability Validation
+│       └── 31.5.9 — Controlled Release and Continuous Risk Management
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 32.1 section:
+```
+32. End-to-End Generative AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.1 — Building Foundational Generative Models from Scratch
+    │   ├── 32.1.1 — Build a Gaussian Mixture Sample Generator
+    │   ├── 32.1.2 — Implement an Autoregressive Sequence Generator
+    │   ├── 32.1.3 — Implement a Variational Autoencoder
+    │   ├── 32.1.4 — Train a Conditional Generative Adversarial Network
+    │   ├── 32.1.5 — Implement RealNVP Normalizing Flow Layers
+    │   ├── 32.1.6 — Build a Vector-Quantized Autoencoder
+    │   ├── 32.1.7 — Visualize Learned Probability Distributions and Latent Spaces
+    │   └── 32.1.8 — Compare Generative Architectures under Controlled Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 32.2 section:
+```
+32. End-to-End Generative AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.2 — Building Diffusion and Flow Matching Generators
+    │   ├── 32.2.1 — Implement Gaussian Forward Diffusion
+    │   ├── 32.2.2 — Derive and Implement a DDPM Training Objective
+    │   ├── 32.2.3 — Train a Time-Conditioned U-Net Denoiser
+    │   ├── 32.2.4 — Implement DDPM and DDIM Samplers
+    │   ├── 32.2.5 — Build a Class-Conditioned Diffusion Generator
+    │   ├── 32.2.6 — Implement a Small Diffusion Transformer
+    │   ├── 32.2.7 — Train a Continuous-Time Flow Matching Model
+    │   ├── 32.2.8 — Build a Latent-Space Generative Pipeline
+    │   └── 32.2.9 — Compare Sampling Efficiency, Diversity and Output Fidelity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 32.3 section:
+```
+32. End-to-End Generative AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.3 — Building Language and Knowledge-Grounded Generative Applications
+    │   ├── 32.3.1 — Train a Small Autoregressive Transformer
+    │   ├── 32.3.2 — Fine-Tune a Pretrained Language Model with LoRA
+    │   ├── 32.3.3 — Build a Preference-Optimized Language Model
+    │   ├── 32.3.4 — Build a Schema-Constrained Data Extraction System
+    │   ├── 32.3.5 — Build a Retrieval-Augmented Question Answering Application
+    │   ├── 32.3.6 — Build a Sandboxed Code Generation and Validation Pipeline
+    │   ├── 32.3.7 — Build a Tool-Augmented Generative Workflow
+    │   └── 32.3.8 — Evaluate Correctness, Grounding and End-to-End Task Success
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 32.4 section:
+```
+32. End-to-End Generative AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.4 — Building Multimodal Generative AI Applications
+    │   ├── 32.4.1 — Build a Text-to-Image Generation Pipeline
+    │   ├── 32.4.2 — Build a Spatially Controlled Image Editing Application
+    │   ├── 32.4.3 — Fine-Tune a Visual Generator for an Authorized Subject
+    │   ├── 32.4.4 — Build a Text-to-Speech Generation Application
+    │   ├── 32.4.5 — Build a Text-Conditioned Sound Generation Pipeline
+    │   ├── 32.4.6 — Build an Image-to-Video Generation Application
+    │   ├── 32.4.7 — Build a Multi-View Three-Dimensional Generation Prototype
+    │   ├── 32.4.8 — Build a Synthetic Data Generation and Validation Pipeline
+    │   ├── 32.4.9 — Integrate Text and Media Generation into a Unified Workflow
+    │   └── 32.4.10 — Evaluate Multimodal Quality, Consistency and Resource Consumption
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Generative AI
+
+create lesson 32.5 section:
+```
+32. End-to-End Generative AI Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 32.5 — Production-Ready Generative AI Engineering Capstone
+        ├── 32.5.1 — Define a Complex Real-World Generative Application
+        ├── 32.5.2 — Establish Functional Requirements and Evaluation Criteria
+        ├── 32.5.3 — Collect and Validate Representative Training and Test Data
+        ├── 32.5.4 — Select Generative Architectures and Establish Baselines
+        ├── 32.5.5 — Train, Adapt and Optimize Generative Models
+        ├── 32.5.6 — Integrate Conditioning, Retrieval and Validation Components
+        ├── 32.5.7 — Conduct Comprehensive Quality and Reliability Evaluation
+        ├── 32.5.8 — Optimize Inference Latency, Memory and Generation Cost
+        ├── 32.5.9 — Implement Secure and Scalable Generative Model Serving
+        ├── 32.5.10 — Implement Monitoring, Safety Controls and Regression Testing
+        └── 32.5.11 — Document Experimental Results, Risks and Operational Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
