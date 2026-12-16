@@ -60,6 +60,9 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
+---
+
+
 create lesson 3.1 Level 1 Beginner friendly only
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -119,6 +122,9 @@ create lesson 4.5 Level 1 Beginner friendly only
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+---
+
 
 create lesson 5.1 Level 1 Beginner friendly only
 
@@ -180,6 +186,9 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
+---
+
+
 create lesson 7.1 Level 1 Beginner friendly only
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -239,6 +248,9 @@ create lesson 8.5 Level 1 Beginner friendly only
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+---
+
 
 create lesson 9.1 Level 1 Beginner friendly only
 
@@ -300,6 +312,9 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
+---
+
+
 create lesson 11.1 Level 1 Beginner friendly only
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -359,6 +374,9 @@ create lesson 12.5 Level 1 Beginner friendly only
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+---
+
 
 create lesson 13.1 Level 1 Beginner friendly only
 
@@ -420,6 +438,9 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
+---
+
+
 create lesson 15.1 Level 1 Beginner friendly only
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -479,6 +500,9 @@ create lesson 16.5 Level 1 Beginner friendly only
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+---
+
 
 create lesson 17.1 Level 1 Beginner friendly only
 
@@ -540,6 +564,9 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
+---
+
+
 create lesson 19.1 Level 1 Beginner friendly only
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -599,6 +626,9 @@ create lesson 20.5 Level 1 Beginner friendly only
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+---
+
 
 create lesson 21.1 Level 1 Beginner friendly only
 
@@ -660,6 +690,9 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
+---
+
+
 create lesson 23.1 Level 1 Beginner friendly only
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -719,3 +752,6 @@ create lesson 24.5 Level 1 Beginner friendly only
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+---
+
