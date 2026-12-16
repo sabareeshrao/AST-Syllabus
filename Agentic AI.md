@@ -431,3 +431,435 @@ Agentic AI
         ├── 10.4.6 — Implementing Budgets, Error Recovery and Termination
         └── 10.4.7 — Testing a Complete Multi-Step Tool-Using Agent
 ```
+
+## Part III — Reasoning, Planning, Memory, Retrieval and Agent Learning
+
+```text
+Agentic AI
+│
+├── 11. Language Model Reasoning and Agent Decision Strategies
+│   │
+│   ├── Lesson 11.1 — Reasoning for Goal-Directed Agents
+│   │   ├── 11.1.1 — Distinguishing Perception, Reasoning and Action
+│   │   ├── 11.1.2 — Deductive, Inductive and Abductive Reasoning
+│   │   ├── 11.1.3 — Decomposing Complex Problems into Subproblems
+│   │   ├── 11.1.4 — Intermediate Results and Derived Conclusions
+│   │   ├── 11.1.5 — Reasoning under Incomplete Information
+│   │   └── 11.1.6 — Distinguishing Plausible Explanations from Valid Decisions
+│   │
+│   ├── Lesson 11.2 — Reasoning-Oriented Language Model Inference
+│   │   ├── 11.2.1 — Direct Prediction versus Intermediate Computation
+│   │   ├── 11.2.2 — Chain-of-Thought Prompting Concepts
+│   │   ├── 11.2.3 — Structured Problem Decomposition
+│   │   ├── 11.2.4 — Self-Consistency and Multiple Candidate Solutions
+│   │   ├── 11.2.5 — Reasoning Token Budgets and Test-Time Scaling
+│   │   └── 11.2.6 — Evaluating Reasoning Outcomes without Assuming Faithful Internal Explanations
+│   │
+│   ├── Lesson 11.3 — ReAct and Interleaved Reasoning-Action Architectures
+│   │   ├── 11.3.1 — Combining Decision Generation with Environment Interaction
+│   │   ├── 11.3.2 — Reasoning, Action and Observation Cycles
+│   │   ├── 11.3.3 — Selecting Actions from Current Evidence
+│   │   ├── 11.3.4 — Updating Decisions after Tool Observations
+│   │   ├── 11.3.5 — Structured ReAct Execution Loops
+│   │   └── 11.3.6 — Evaluating ReAct against Direct Answering and Fixed Workflows
+│   │
+│   ├── Lesson 11.4 — Candidate Search and Verifier-Guided Reasoning
+│   │   ├── 11.4.1 — Generating Alternative Decisions
+│   │   ├── 11.4.2 — Best-of-N Candidate Selection
+│   │   ├── 11.4.3 — Tree-of-Thoughts Search Concepts
+│   │   ├── 11.4.4 — Graph-Based Reasoning and Shared Intermediate Results
+│   │   ├── 11.4.5 — External Verifiers and Candidate Scoring
+│   │   └── 11.4.6 — Balancing Search Breadth, Reasoning Depth and Computational Cost
+│   │
+│   └── Lesson 11.5 — Neuro-Symbolic and Tool-Assisted Reasoning
+│       ├── 11.5.1 — Combining Language Models with Formal Rules
+│       ├── 11.5.2 — Calculator and Symbolic Mathematics Tools
+│       ├── 11.5.3 — Logic Solvers and Constraint Validation
+│       ├── 11.5.4 — Program-Aided Reasoning and Sandboxed Computation
+│       ├── 11.5.5 — Evidence-Based Candidate Verification
+│       └── 11.5.6 — Designing Reasoning Systems with Independently Checkable Results
+│
+├── 12. Agent Planning, Search and Task Decomposition
+│   │
+│   ├── Lesson 12.1 — Formal Planning Foundations
+│   │   ├── 12.1.1 — Initial States and Goal States
+│   │   ├── 12.1.2 — Actions, Preconditions and Effects
+│   │   ├── 12.1.3 — State-Space Representation
+│   │   ├── 12.1.4 — Feasible Action Sequences
+│   │   ├── 12.1.5 — Plan Cost and Goal Satisfaction
+│   │   └── 12.1.6 — Constructing a Formal Planning Problem
+│   │
+│   ├── Lesson 12.2 — Search Algorithms for Agent Planning
+│   │   ├── 12.2.1 — Search Trees and Frontier Expansion
+│   │   ├── 12.2.2 — Breadth-First and Depth-First Search
+│   │   ├── 12.2.3 — Uniform-Cost Search
+│   │   ├── 12.2.4 — Heuristic Functions and Greedy Best-First Search
+│   │   ├── 12.2.5 — A-Star Search and Heuristic Properties
+│   │   ├── 12.2.6 — Monte Carlo Tree Search
+│   │   └── 12.2.7 — Comparing Planning Algorithms by Completeness, Cost and Efficiency
+│   │
+│   ├── Lesson 12.3 — Symbolic and Hierarchical Planning
+│   │   ├── 12.3.1 — STRIPS-Style Action Representation
+│   │   ├── 12.3.2 — Planning Domain Definition Language
+│   │   ├── 12.3.3 — Goal Decomposition and Subgoal Dependencies
+│   │   ├── 12.3.4 — Hierarchical Task Networks
+│   │   ├── 12.3.5 — Constraint-Based Scheduling and Resource Allocation
+│   │   └── 12.3.6 — Connecting Model-Generated Goals to Deterministic Planning Systems
+│   │
+│   ├── Lesson 12.4 — Language Model-Based Planning Architectures
+│   │   ├── 12.4.1 — Natural Language Plans and Structured Task Graphs
+│   │   ├── 12.4.2 — Plan-and-Execute Architecture
+│   │   ├── 12.4.3 — Planner and Executor Responsibility Separation
+│   │   ├── 12.4.4 — Dependency-Aware Task Scheduling
+│   │   ├── 12.4.5 — Parallelizable and Sequential Subtasks
+│   │   └── 12.4.6 — Validating Plan Feasibility against Actual Tool Capabilities
+│   │
+│   └── Lesson 12.5 — Dynamic Replanning and Execution-Aware Control
+│       ├── 12.5.1 — Detecting Deviations from Expected Task Progress
+│       ├── 12.5.2 — Comparing Predicted and Observed Action Effects
+│       ├── 12.5.3 — Updating Remaining Tasks after New Information
+│       ├── 12.5.4 — Receding-Horizon Planning
+│       ├── 12.5.5 — Recovering from Failed Dependencies and Unavailable Resources
+│       ├── 12.5.6 — Preserving Completed Work during Replanning
+│       └── 12.5.7 — Evaluating Plan Quality and Recovery under Changing Environments
+│
+├── 13. Agent Memory and Persistent Knowledge Management
+│   │
+│   ├── Lesson 13.1 — Memory Architecture for Intelligent Agents
+│   │   ├── 13.1.1 — Stateless Model Inference and External Agent State
+│   │   ├── 13.1.2 — Working Memory and Active Task Context
+│   │   ├── 13.1.3 — Episodic Memory and Past Experiences
+│   │   ├── 13.1.4 — Semantic Memory and Persistent Facts
+│   │   ├── 13.1.5 — Procedural Memory and Reusable Skills
+│   │   └── 13.1.6 — Separating Agent Memory from Model Parameter Knowledge
+│   │
+│   ├── Lesson 13.2 — Short-Term Memory and Conversation State
+│   │   ├── 13.2.1 — Message Histories and Conversation Roles
+│   │   ├── 13.2.2 — Current Task Variables and Intermediate Results
+│   │   ├── 13.2.3 — Tool Observations and Execution Histories
+│   │   ├── 13.2.4 — Sliding Context Windows
+│   │   ├── 13.2.5 — Conversation and Trajectory Summarization
+│   │   └── 13.2.6 — Preserving Unresolved Tasks and Important User Constraints
+│   │
+│   ├── Lesson 13.3 — Long-Term Memory Storage and Retrieval
+│   │   ├── 13.3.1 — Persistent Structured and Unstructured Memory Records
+│   │   ├── 13.3.2 — Key-Value, Relational and Vector-Based Memory Storage
+│   │   ├── 13.3.3 — Semantic Indexing of Agent Experiences
+│   │   ├── 13.3.4 — Relevance, Recency and Importance-Based Retrieval
+│   │   ├── 13.3.5 — Metadata, Source Provenance and Confidence
+│   │   └── 13.3.6 — Selecting Useful Memories for Current Agent Decisions
+│   │
+│   ├── Lesson 13.4 — Memory Writing, Updating and Consolidation
+│   │   ├── 13.4.1 — Determining Which Observations Should Become Memories
+│   │   ├── 13.4.2 — Extracting Facts and Reusable Experiences
+│   │   ├── 13.4.3 — Duplicate Memory Detection
+│   │   ├── 13.4.4 — Contradictory Memories and Revision History
+│   │   ├── 13.4.5 — Consolidation and Expiration Policies
+│   │   └── 13.4.6 — Preventing Unsupported Inferences from Becoming Persistent Facts
+│   │
+│   └── Lesson 13.5 — Memory Privacy, Personalization and Evaluation
+│       ├── 13.5.1 — User Preferences and Explicitly Authorized Personalization
+│       ├── 13.5.2 — Session-Level, User-Level and Organization-Level Memory
+│       ├── 13.5.3 — Access Control and Memory Namespace Isolation
+│       ├── 13.5.4 — Sensitive Information Minimization
+│       ├── 13.5.5 — Memory Correction, Deletion and Retention
+│       ├── 13.5.6 — Detecting Stale, Irrelevant and Poisoned Memories
+│       └── 13.5.7 — Evaluating Memory Accuracy and Its Effect on Agent Task Success
+│
+├── 14. Knowledge Retrieval and Evidence-Grounded Agents
+│   │
+│   ├── Lesson 14.1 — External Knowledge and Retrieval Foundations
+│   │   ├── 14.1.1 — Parametric versus External Knowledge
+│   │   ├── 14.1.2 — Documents, Chunks and Source Metadata
+│   │   ├── 14.1.3 — Text Embeddings and Semantic Similarity
+│   │   ├── 14.1.4 — Vector Indexes and Nearest-Neighbor Search
+│   │   ├── 14.1.5 — Keyword Retrieval and BM25
+│   │   └── 14.1.6 — Retrieval-Augmented Generation for Agent Decisions
+│   │
+│   ├── Lesson 14.2 — Building Agent Knowledge Retrieval Pipelines
+│   │   ├── 14.2.1 — Document Ingestion and Text Extraction
+│   │   ├── 14.2.2 — Chunking and Context Preservation
+│   │   ├── 14.2.3 — Embedding Generation and Knowledge Indexing
+│   │   ├── 14.2.4 — Hybrid Retrieval and Candidate Reranking
+│   │   ├── 14.2.5 — Evidence Selection and Context Assembly
+│   │   └── 14.2.6 — Exposing a Grounded Retrieval Pipeline as an Agent Tool
+│   │
+│   ├── Lesson 14.3 — Agent-Directed and Iterative Retrieval
+│   │   ├── 14.3.1 — Determining Whether Retrieval Is Necessary
+│   │   ├── 14.3.2 — Query Rewriting and Information Need Decomposition
+│   │   ├── 14.3.3 — Routing Queries to Appropriate Knowledge Sources
+│   │   ├── 14.3.4 — Multi-Hop Retrieval and Intermediate Evidence
+│   │   ├── 14.3.5 — Corrective Retrieval and Evidence Sufficiency Assessment
+│   │   └── 14.3.6 — Controlling Retrieval Iterations and Stopping Conditions
+│   │
+│   ├── Lesson 14.4 — Structured, Graph and Federated Knowledge Access
+│   │   ├── 14.4.1 — Relational Database Schemas and Structured Queries
+│   │   ├── 14.4.2 — Validated Read-Only SQL Execution
+│   │   ├── 14.4.3 — Knowledge Graph Entities and Relationships
+│   │   ├── 14.4.4 — Graph Traversal and Multi-Hop Knowledge Retrieval
+│   │   ├── 14.4.5 — Federated Search across Independent Knowledge Systems
+│   │   └── 14.4.6 — Combining Structured Results with Retrieved Documents
+│   │
+│   └── Lesson 14.5 — Grounded Agent Decisions and Evidence Verification
+│       ├── 14.5.1 — Evidence Relevance, Authority and Freshness
+│       ├── 14.5.2 — Linking Claims and Decisions to Original Sources
+│       ├── 14.5.3 — Distinguishing Observed Facts from Generated Assumptions
+│       ├── 14.5.4 — Resolving Conflicting Knowledge and Missing Evidence
+│       ├── 14.5.5 — Citation and Source Reference Validation
+│       └── 14.5.6 — Abstaining or Escalating when Required Evidence Is Unavailable
+│
+└── 15. Agent Reflection, Adaptation and Learning from Experience
+    │
+    ├── Lesson 15.1 — Reflection and Self-Evaluation Architectures
+    │   ├── 15.1.1 — Comparing Intended and Actual Task Outcomes
+    │   ├── 15.1.2 — Critic and Evaluator Components
+    │   ├── 15.1.3 — Self-Refine and Iterative Revision
+    │   ├── 15.1.4 — Reflexion and Experience-Based Feedback
+    │   ├── 15.1.5 — External Validation versus Model Self-Assessment
+    │   └── 15.1.6 — Preventing Unproductive Self-Correction Loops
+    │
+    ├── Lesson 15.2 — Experience Replay and Reusable Agent Skills
+    │   ├── 15.2.1 — Recording Task Trajectories and Outcomes
+    │   ├── 15.2.2 — Extracting Successful Action Patterns
+    │   ├── 15.2.3 — Learning from Failed Execution Examples
+    │   ├── 15.2.4 — Skill Libraries and Reusable Procedures
+    │   ├── 15.2.5 — Matching New Tasks to Prior Experiences
+    │   └── 15.2.6 — Validating Reused Skills under Changed Preconditions
+    │
+    ├── Lesson 15.3 — Supervised Learning and Preference-Based Agent Adaptation
+    │   ├── 15.3.1 — Expert Demonstrations and Agent Training Trajectories
+    │   ├── 15.3.2 — Behavior Cloning and Action Prediction
+    │   ├── 15.3.3 — Fine-Tuning Language Models for Tool Use
+    │   ├── 15.3.4 — Preferred and Rejected Agent Trajectories
+    │   ├── 15.3.5 — Reward Modeling and Preference Optimization
+    │   └── 15.3.6 — Evaluating Adapted Agents on Independent Task Environments
+    │
+    ├── Lesson 15.4 — Reinforcement Learning for Language Model Agents
+    │   ├── 15.4.1 — Defining Rewards over Complete Agent Trajectories
+    │   ├── 15.4.2 — Intermediate and Terminal Task Rewards
+    │   ├── 15.4.3 — Credit Assignment across Multi-Step Actions
+    │   ├── 15.4.4 — Policy Optimization with Environment Rollouts
+    │   ├── 15.4.5 — Verifiable Rewards and Sandboxed Training Environments
+    │   ├── 15.4.6 — Reward Hacking and Proxy Objective Failure
+    │   └── 15.4.7 — Evaluating Learned Policies under Operational Constraints
+    │
+    └── Lesson 15.5 — Continual Agent Improvement and Controlled Adaptation
+        ├── 15.5.1 — Distinguishing Context Updates from Parameter Updates
+        ├── 15.5.2 — Updating Prompts and Skill Libraries from Validated Feedback
+        ├── 15.5.3 — Offline Trajectory Analysis and Failure Clustering
+        ├── 15.5.4 — Generating and Verifying New Training Examples
+        ├── 15.5.5 — Testing Adaptation Candidates against Existing Baselines
+        ├── 15.5.6 — Preventing Capability Regression and Uncontrolled Self-Modification
+        └── 15.5.7 — Establishing Approval and Release Gates for Agent Improvements
+```
+
+## Part IV — Workflow Orchestration, Multi-Agent Systems and Human Oversight
+
+```text
+Agentic AI
+│
+├── 16. Agentic Workflow Architecture and Orchestration
+│   │
+│   ├── Lesson 16.1 — Workflow-Based Agentic System Design
+│   │   ├── 16.1.1 — Tasks, Steps and Execution Dependencies
+│   │   ├── 16.1.2 — Deterministic and Model-Controlled Workflow Nodes
+│   │   ├── 16.1.3 — Data Flow versus Control Flow
+│   │   ├── 16.1.4 — Workflow Inputs, Outputs and Shared State
+│   │   ├── 16.1.5 — Explicit Task Boundaries and Completion Criteria
+│   │   └── 16.1.6 — Choosing Workflows instead of Unnecessary Agent Autonomy
+│   │
+│   ├── Lesson 16.2 — Sequential, Conditional and Parallel Workflow Patterns
+│   │   ├── 16.2.1 — Prompt Chaining and Sequential Execution
+│   │   ├── 16.2.2 — Conditional Branching and Model-Based Routing
+│   │   ├── 16.2.3 — Independent Parallel Task Execution
+│   │   ├── 16.2.4 — Fan-Out and Fan-In Coordination
+│   │   ├── 16.2.5 — Aggregating Partial Results
+│   │   └── 16.2.6 — Selecting Workflow Patterns according to Task Dependencies
+│   │
+│   ├── Lesson 16.3 — Graph-Based Agent Orchestration
+│   │   ├── 16.3.1 — Directed Graphs and Workflow Nodes
+│   │   ├── 16.3.2 — Directed Acyclic Graph Execution
+│   │   ├── 16.3.3 — Cyclic Graphs and Iterative Agent Control
+│   │   ├── 16.3.4 — Conditional Edges and Dynamic Transitions
+│   │   ├── 16.3.5 — State Reducers and Concurrent State Updates
+│   │   └── 16.3.6 — Building a State-Driven Agent Workflow Graph
+│   │
+│   ├── Lesson 16.4 — Orchestrator-Worker and Evaluator-Optimizer Patterns
+│   │   ├── 16.4.1 — Centralized Task Decomposition
+│   │   ├── 16.4.2 — Dynamic Worker Assignment
+│   │   ├── 16.4.3 — Worker Input Contracts and Result Aggregation
+│   │   ├── 16.4.4 — Evaluator and Generator Responsibility Separation
+│   │   ├── 16.4.5 — Iterative Optimization with Explicit Acceptance Criteria
+│   │   └── 16.4.6 — Comparing Orchestration Patterns under Controlled Resource Budgets
+│   │
+│   └── Lesson 16.5 — Agent Orchestration Frameworks and Runtime Selection
+│       ├── 16.5.1 — Custom Agent Runtime and Framework-Based Development
+│       ├── 16.5.2 — LangGraph State and Graph Execution
+│       ├── 16.5.3 — OpenAI Agents SDK Tool Use and Handoffs
+│       ├── 16.5.4 — CrewAI Agent Roles, Tasks and Flows
+│       ├── 16.5.5 — Microsoft Agent Framework and Multi-Agent Orchestration Concepts
+│       ├── 16.5.6 — Framework Adapter Design and Dependency Versioning
+│       └── 16.5.7 — Selecting Frameworks by Control, Observability and Runtime Requirements
+│
+├── 17. Durable Execution, State Management and Workflow Recovery
+│   │
+│   ├── Lesson 17.1 — Agent State Modeling and Persistence
+│   │   ├── 17.1.1 — Execution IDs and Task Correlation
+│   │   ├── 17.1.2 — Typed Workflow State and State Transitions
+│   │   ├── 17.1.3 — Persistent Task Metadata and Intermediate Artifacts
+│   │   ├── 17.1.4 — State Serialization and Version Compatibility
+│   │   ├── 17.1.5 — Event Histories and State Reconstruction
+│   │   └── 17.1.6 — Designing Recoverable Agent Execution State
+│   │
+│   ├── Lesson 17.2 — Checkpointing and Durable Workflow Execution
+│   │   ├── 17.2.1 — Volatile Execution State and Process Failure
+│   │   ├── 17.2.2 — Saving State at Durable Execution Boundaries
+│   │   ├── 17.2.3 — Checkpoint Storage and Recovery
+│   │   ├── 17.2.4 — Deterministic Replay and Recorded External Results
+│   │   ├── 17.2.5 — Durable Workflow Engines and Temporal-Style Execution
+│   │   └── 17.2.6 — Resuming Interrupted Agent Tasks without Repeating Completed Work
+│   │
+│   ├── Lesson 17.3 — Asynchronous and Event-Driven Agent Workflows
+│   │   ├── 17.3.1 — Background Workers and Persistent Task Queues
+│   │   ├── 17.3.2 — Events, Messages and Subscription-Based Triggers
+│   │   ├── 17.3.3 — Scheduled and Condition-Triggered Execution
+│   │   ├── 17.3.4 — Waiting for External Results and Human Responses
+│   │   ├── 17.3.5 — Webhooks and Correlated Workflow Resumption
+│   │   └── 17.3.6 — Designing Long-Running Agent Workflows without Blocking Model Sessions
+│   │
+│   ├── Lesson 17.4 — Concurrency and Distributed Agent Task Coordination
+│   │   ├── 17.4.1 — Concurrent Workers and Shared Resource Contention
+│   │   ├── 17.4.2 — Race Conditions and Atomic State Updates
+│   │   ├── 17.4.3 — Optimistic Concurrency and Version Checks
+│   │   ├── 17.4.4 — Task Leases, Locks and Ownership
+│   │   ├── 17.4.5 — At-Least-Once Delivery and Duplicate Task Processing
+│   │   └── 17.4.6 — Testing Concurrent Execution and State Consistency
+│   │
+│   └── Lesson 17.5 — Transactional Boundaries and Compensating Actions
+│       ├── 17.5.1 — External Side Effects and Partial Workflow Completion
+│       ├── 17.5.2 — Idempotency Keys and Action Deduplication
+│       ├── 17.5.3 — Saga-Style Workflow Compensation
+│       ├── 17.5.4 — Reversible versus Irreversible Actions
+│       ├── 17.5.5 — Reconciling Uncertain External Execution Outcomes
+│       ├── 17.5.6 — Cancellation and Graceful Task Termination
+│       └── 17.5.7 — Validating Recovery without Assuming Every Action Can Be Undone
+│
+├── 18. Multi-Agent Architecture and Task Delegation
+│   │
+│   ├── Lesson 18.1 — Multi-Agent System Foundations
+│   │   ├── 18.1.1 — Multiple Agents within a Shared Task Environment
+│   │   ├── 18.1.2 — Homogeneous and Heterogeneous Agent Roles
+│   │   ├── 18.1.3 — Cooperative, Competitive and Mixed-Motive Interactions
+│   │   ├── 18.1.4 — Local Agent Goals and Global System Objectives
+│   │   ├── 18.1.5 — Centralized and Decentralized Control
+│   │   └── 18.1.6 — Identifying Tasks that Actually Benefit from Multiple Agents
+│   │
+│   ├── Lesson 18.2 — Role-Based Agent Teams and Specialization
+│   │   ├── 18.2.1 — Agent Responsibilities and Capability Boundaries
+│   │   ├── 18.2.2 — Researcher, Planner, Executor and Reviewer Roles
+│   │   ├── 18.2.3 — Model and Tool Selection for Specialized Agents
+│   │   ├── 18.2.4 — Independent Agent Context and Memory
+│   │   ├── 18.2.5 — Role-Specific Permissions and Resource Budgets
+│   │   └── 18.2.6 — Preventing Redundant Work and Overlapping Responsibilities
+│   │
+│   ├── Lesson 18.3 — Supervisor and Hierarchical Agent Architectures
+│   │   ├── 18.3.1 — Supervisor-Agent Decision Responsibilities
+│   │   ├── 18.3.2 — Selecting Specialized Worker Agents
+│   │   ├── 18.3.3 — Hierarchical Task Decomposition
+│   │   ├── 18.3.4 — Worker Progress and Completion Reporting
+│   │   ├── 18.3.5 — Nested Agent Teams and Supervisory Escalation
+│   │   └── 18.3.6 — Managing Supervisor Bottlenecks and Error Propagation
+│   │
+│   ├── Lesson 18.4 — Agent Handoffs and Dynamic Delegation
+│   │   ├── 18.4.1 — Delegation versus Transfer of Task Control
+│   │   ├── 18.4.2 — Agent Capability Registries
+│   │   ├── 18.4.3 — Routing Tasks based on Goals and Required Expertise
+│   │   ├── 18.4.4 — Structured Handoff Context and Task Contracts
+│   │   ├── 18.4.5 — Returning Control and Results to Parent Agents
+│   │   └── 18.4.6 — Preserving User Constraints and Authorization during Handoffs
+│   │
+│   └── Lesson 18.5 — Decentralized and Collaborative Agent Architectures
+│       ├── 18.5.1 — Peer-to-Peer Agent Interactions
+│       ├── 18.5.2 — Shared Blackboard and Common Knowledge Spaces
+│       ├── 18.5.3 — Contract-Net Task Allocation
+│       ├── 18.5.4 — Dynamic Agent Coalition Formation
+│       ├── 18.5.5 — Distributed Consensus and Conflict Resolution
+│       └── 18.5.6 — Evaluating Decentralized Coordination against Centralized Control
+│
+├── 19. Multi-Agent Communication, Coordination and Collective Reasoning
+│   │
+│   ├── Lesson 19.1 — Agent Communication and Message Design
+│   │   ├── 19.1.1 — Requests, Responses and Notifications
+│   │   ├── 19.1.2 — Typed Agent Messages and Communication Envelopes
+│   │   ├── 19.1.3 — Sender Identity and Conversation Correlation
+│   │   ├── 19.1.4 — Task Progress and Artifact Exchange
+│   │   ├── 19.1.5 — Synchronous and Asynchronous Agent Communication
+│   │   └── 19.1.6 — Validating Inter-Agent Communication Contracts
+│   │
+│   ├── Lesson 19.2 — Shared Knowledge and Coordination State
+│   │   ├── 19.2.1 — Private versus Shared Agent Information
+│   │   ├── 19.2.2 — Shared Task Boards and Coordination Records
+│   │   ├── 19.2.3 — Global Progress and Dependency Tracking
+│   │   ├── 19.2.4 — Concurrent Updates and Information Consistency
+│   │   ├── 19.2.5 — Evidence Provenance across Agent Contributions
+│   │   └── 19.2.6 — Preventing Cross-Agent Information Loss and Unauthorized Disclosure
+│   │
+│   ├── Lesson 19.3 — Collaborative Reasoning and Multi-Agent Verification
+│   │   ├── 19.3.1 — Independent Candidate Solution Generation
+│   │   ├── 19.3.2 — Debate and Critique-Based Agent Interactions
+│   │   ├── 19.3.3 — Majority Voting and Weighted Result Aggregation
+│   │   ├── 19.3.4 — Specialist Review and External Verification
+│   │   ├── 19.3.5 — Correlated Errors and False Consensus
+│   │   └── 19.3.6 — Evaluating Collective Reasoning against Single-Agent Baselines
+│   │
+│   ├── Lesson 19.4 — Game Theory and Strategic Agent Interactions
+│   │   ├── 19.4.1 — Players, Strategies and Payoff Functions
+│   │   ├── 19.4.2 — Cooperative and Noncooperative Games
+│   │   ├── 19.4.3 — Dominant Strategies and Best Responses
+│   │   ├── 19.4.4 — Nash Equilibrium and Coordination Problems
+│   │   ├── 19.4.5 — Negotiation, Bargaining and Mechanism Design
+│   │   └── 19.4.6 — Modeling Conflicting Agent Incentives and Resource Allocation
+│   │
+│   └── Lesson 19.5 — Multi-Agent Learning and Emergent Behavior
+│       ├── 19.5.1 — Learning in Environments with Multiple Adaptive Agents
+│       ├── 19.5.2 — Nonstationarity and Multi-Agent Credit Assignment
+│       ├── 19.5.3 — Independent Learning and Centralized Training
+│       ├── 19.5.4 — Decentralized Execution and Communication Learning
+│       ├── 19.5.5 — Coordination Failures and Emergent Collective Behavior
+│       └── 19.5.6 — Evaluating Multi-Agent Policies in Controlled Simulated Environments
+│
+└── 20. Human-in-the-Loop Control and Agent Oversight
+    │
+    ├── Lesson 20.1 — Human-Agent Collaboration Models
+    │   ├── 20.1.1 — Human-in-the-Loop and Human-on-the-Loop Control
+    │   ├── 20.1.2 — Assisted, Delegated and Supervised Task Execution
+    │   ├── 20.1.3 — User Intent and Delegated Authority
+    │   ├── 20.1.4 — Clarification and Preference Collection
+    │   ├── 20.1.5 — Appropriate Human Escalation
+    │   └── 20.1.6 — Designing Collaboration around Task Risk and User Control
+    │
+    ├── Lesson 20.2 — Approval Gates and Consequential Action Control
+    │   ├── 20.2.1 — Classifying Read-Only and State-Changing Actions
+    │   ├── 20.2.2 — Identifying Financial, Privacy and Operational Consequences
+    │   ├── 20.2.3 — Presenting Proposed Actions and Expected Effects
+    │   ├── 20.2.4 — Explicit Approval, Rejection and Modification
+    │   ├── 20.2.5 — Binding Approvals to Specific Validated Actions
+    │   └── 20.2.6 — Preventing Approval Reuse and Unapproved Scope Expansion
+    │
+    ├── Lesson 20.3 — Interruptible Workflows and User Intervention
+    │   ├── 20.3.1 — Pausing at Controlled Execution Boundaries
+    │   ├── 20.3.2 — Persisting State while Awaiting Human Input
+    │   ├── 20.3.3 — Editing Plans and Correcting Agent Assumptions
+    │   ├── 20.3.4 — Resuming after Approval or Additional Information
+    │   ├── 20.3.5 — Cancellation, Revocation and Emergency Stop Controls
+    │   └── 20.3.6 — Handling Changes in Environment State before Approved Execution
+    │
+    └── Lesson 20.4 — Transparency, Accountability and Oversight Evaluation
+        ├── 20.4.1 — Communicating Task Progress and Verified Results
+        ├── 20.4.2 — Explaining Proposed Actions and Supporting Evidence
+        ├── 20.4.3 — Recording Decision, Approval and Execution Histories
+        ├── 20.4.4 — Communicating Uncertainty and Partial Completion
+        ├── 20.4.5 — Measuring Human Intervention and Approval Burden
+        ├── 20.4.6 — Evaluating Oversight Effectiveness and User Control
+        └── 20.4.7 — Designing Accountable Human-Agent Operational Processes
+```
