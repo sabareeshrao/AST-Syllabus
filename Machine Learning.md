@@ -1081,4 +1081,1079 @@ Machine Learning
 │       ├── 25.3.5 — Analyzing Residuals and Prediction Errors
 │       └── 25.3.6 — Selecting and Documenting the Final Model
 │
+├── 26. Classification Foundations
+│   │
+│   ├── Lesson 26.1 — Classification Problem Representation
+│   │   ├── 26.1.1 — Discrete Target Variables
+│   │   ├── 26.1.2 — Binary Classification
+│   │   ├── 26.1.3 — Multiclass Classification
+│   │   ├── 26.1.4 — Multilabel Classification
+│   │   └── 26.1.5 — Class Labels, Scores and Probabilities
+│   │
+│   ├── Lesson 26.2 — Decision Boundaries and Linear Separability
+│   │   ├── 26.2.1 — Feature Space Partitioning
+│   │   ├── 26.2.2 — Linear Decision Functions
+│   │   ├── 26.2.3 — Separating Lines and Hyperplanes
+│   │   ├── 26.2.4 — Linearly Separable and Overlapping Classes
+│   │   └── 26.2.5 — Nonlinear Decision Boundaries
+│   │
+│   └── Lesson 26.3 — Classification Loss and Decision Rules
+│       ├── 26.3.1 — Zero-One Classification Loss
+│       ├── 26.3.2 — Surrogate Loss Functions
+│       ├── 26.3.3 — Class Probability Estimation
+│       ├── 26.3.4 — Decision Thresholds
+│       ├── 26.3.5 — Cost-Sensitive Classification Decisions
+│       └── 26.3.6 — Generative versus Discriminative Classification
+│
+├── 27. Logistic Regression
+│   │
+│   ├── Lesson 27.1 — Logistic Regression Model Construction
+│   │   ├── 27.1.1 — Limitations of Linear Regression for Classification
+│   │   ├── 27.1.2 — Probability and Odds
+│   │   ├── 27.1.3 — Log-Odds and Logit Function
+│   │   ├── 27.1.4 — Deriving the Sigmoid Function
+│   │   ├── 27.1.5 — Linear Predictor to Probability Mapping
+│   │   └── 27.1.6 — Logistic Regression Decision Boundaries
+│   │
+│   ├── Lesson 27.2 — Logistic Regression Loss Derivation
+│   │   ├── 27.2.1 — Bernoulli Target Distribution
+│   │   ├── 27.2.2 — Single-Sample Likelihood
+│   │   ├── 27.2.3 — Dataset Likelihood
+│   │   ├── 27.2.4 — Log-Likelihood Derivation
+│   │   ├── 27.2.5 — Binary Cross-Entropy Loss
+│   │   └── 27.2.6 — Numerically Stable Logistic Loss
+│   │
+│   ├── Lesson 27.3 — Logistic Regression Optimization
+│   │   ├── 27.3.1 — Sigmoid Derivative
+│   │   ├── 27.3.2 — Binary Cross-Entropy Gradient Derivation
+│   │   ├── 27.3.3 — Vectorized Gradient Computation
+│   │   ├── 27.3.4 — Gradient Descent Training
+│   │   ├── 27.3.5 — Hessian and Convexity
+│   │   ├── 27.3.6 — Newton and Iteratively Reweighted Least Squares
+│   │   └── 27.3.7 — Implementing Logistic Regression from Scratch
+│   │
+│   ├── Lesson 27.4 — Regularized Logistic Regression
+│   │   ├── 27.4.1 — Complete and Quasi-Complete Separation
+│   │   ├── 27.4.2 — L2-Regularized Logistic Loss
+│   │   ├── 27.4.3 — L1-Regularized Logistic Loss
+│   │   ├── 27.4.4 — Elastic Net Logistic Regression
+│   │   └── 27.4.5 — Regularization Strength and Solver Compatibility
+│   │
+│   ├── Lesson 27.5 — Multinomial Logistic Regression
+│   │   ├── 27.5.1 — Class Logits
+│   │   ├── 27.5.2 — Softmax Function Derivation
+│   │   ├── 27.5.3 — Categorical Target Distribution
+│   │   ├── 27.5.4 — Multiclass Cross-Entropy
+│   │   ├── 27.5.5 — Softmax Loss Gradient
+│   │   ├── 27.5.6 — Stable Softmax and Log-Sum-Exp
+│   │   └── 27.5.7 — Implementing Multinomial Logistic Regression
+│   │
+│   └── Lesson 27.6 — Practical Logistic Regression
+│       ├── 27.6.1 — Preparing Classification Features
+│       ├── 27.6.2 — LogisticRegression Estimator
+│       ├── 27.6.3 — predict, predict_proba and decision_function
+│       ├── 27.6.4 — Interpreting Coefficients and Odds Ratios
+│       ├── 27.6.5 — Class Weighting
+│       └── 27.6.6 — Decision Threshold Selection Using Validation Data
+│
+├── 28. Instance-Based Learning and Nearest Neighbors
+│   │
+│   ├── Lesson 28.1 — Instance-Based Learning Foundations
+│   │   ├── 28.1.1 — Learning by Similarity
+│   │   ├── 28.1.2 — Lazy versus Eager Learning
+│   │   ├── 28.1.3 — Local Neighborhoods
+│   │   ├── 28.1.4 — Distance and Similarity Functions
+│   │   └── 28.1.5 — Locality Assumptions
+│   │
+│   ├── Lesson 28.2 — K-Nearest Neighbors Classification
+│   │   ├── 28.2.1 — Selecting the Number of Neighbors
+│   │   ├── 28.2.2 — Computing Sample Distances
+│   │   ├── 28.2.3 — Identifying Nearest Training Samples
+│   │   ├── 28.2.4 — Majority Voting and Tie Handling
+│   │   ├── 28.2.5 — Distance-Weighted Voting
+│   │   └── 28.2.6 — Implementing KNN Classification from Scratch
+│   │
+│   ├── Lesson 28.3 — K-Nearest Neighbors Regression
+│   │   ├── 28.3.1 — Local Target Averaging
+│   │   ├── 28.3.2 — Distance-Weighted Regression
+│   │   ├── 28.3.3 — Neighborhood Size and Smoothness
+│   │   └── 28.3.4 — Local Regression Limitations and Extrapolation
+│   │
+│   ├── Lesson 28.4 — Efficient Nearest Neighbor Search
+│   │   ├── 28.4.1 — Brute-Force Neighbor Search
+│   │   ├── 28.4.2 — KD-Tree Construction and Search
+│   │   ├── 28.4.3 — Ball Trees
+│   │   ├── 28.4.4 — Distance-Based Pruning
+│   │   └── 28.4.5 — Search Complexity and High-Dimensional Limitations
+│   │
+│   └── Lesson 28.5 — Practical Nearest Neighbor Models
+│       ├── 28.5.1 — KNeighborsClassifier and KNeighborsRegressor
+│       ├── 28.5.2 — Feature Scaling and Distance Metric Selection
+│       ├── 28.5.3 — Neighborhood Size Validation
+│       ├── 28.5.4 — High-Dimensional Distance Concentration
+│       └── 28.5.5 — Memory Requirements and Inference Cost
+│
+├── 29. Naive Bayes and Generative Classification
+│   │
+│   ├── Lesson 29.1 — Bayesian Classification Foundations
+│   │   ├── 29.1.1 — Class Priors
+│   │   ├── 29.1.2 — Class-Conditional Feature Distributions
+│   │   ├── 29.1.3 — Posterior Class Probabilities
+│   │   ├── 29.1.4 — Maximum A Posteriori Class Prediction
+│   │   └── 29.1.5 — Conditional Independence Assumption
+│   │
+│   ├── Lesson 29.2 — Naive Bayes Classifier Derivation
+│   │   ├── 29.2.1 — Applying Bayes' Theorem to Classification
+│   │   ├── 29.2.2 — Factoring Class-Conditional Likelihoods
+│   │   ├── 29.2.3 — Estimating Class Priors
+│   │   ├── 29.2.4 — Feature Likelihood Estimation
+│   │   ├── 29.2.5 — Log-Probability Computation
+│   │   └── 29.2.6 — Implementing Naive Bayes from Scratch
+│   │
+│   ├── Lesson 29.3 — Gaussian Naive Bayes
+│   │   ├── 29.3.1 — Continuous Feature Likelihoods
+│   │   ├── 29.3.2 — Class-Specific Means and Variances
+│   │   ├── 29.3.3 — Gaussian Log-Density Calculation
+│   │   ├── 29.3.4 — Variance Smoothing
+│   │   └── 29.3.5 — Gaussian Naive Bayes Implementation
+│   │
+│   ├── Lesson 29.4 — Discrete Naive Bayes Variants
+│   │   ├── 29.4.1 — Bernoulli Naive Bayes
+│   │   ├── 29.4.2 — Multinomial Naive Bayes
+│   │   ├── 29.4.3 — Categorical Naive Bayes
+│   │   ├── 29.4.4 — Laplace and Lidstone Smoothing
+│   │   ├── 29.4.5 — Complement Naive Bayes
+│   │   └── 29.4.6 — Selecting a Variant Based on Feature Representation
+│   │
+│   ├── Lesson 29.5 — Linear Discriminant Analysis
+│   │   ├── 29.5.1 — Gaussian Class-Conditional Modeling
+│   │   ├── 29.5.2 — Shared Covariance Assumption
+│   │   ├── 29.5.3 — Deriving Linear Discriminant Functions
+│   │   ├── 29.5.4 — Fisher's Discriminant Criterion
+│   │   ├── 29.5.5 — Within-Class and Between-Class Scatter
+│   │   └── 29.5.6 — LDA Classification and Supervised Projection
+│   │
+│   └── Lesson 29.6 — Quadratic and Regularized Discriminant Analysis
+│       ├── 29.6.1 — Class-Specific Covariance Matrices
+│       ├── 29.6.2 — Quadratic Discriminant Function Derivation
+│       ├── 29.6.3 — Nonlinear Gaussian Decision Boundaries
+│       ├── 29.6.4 — Covariance Shrinkage and Regularization
+│       └── 29.6.5 — Comparing LDA, QDA and Logistic Regression
+│
+├── 30. Perceptrons and Support Vector Machines
+│   │
+│   ├── Lesson 30.1 — Perceptron Learning Algorithm
+│   │   ├── 30.1.1 — Linear Threshold Units
+│   │   ├── 30.1.2 — Signed Class Predictions
+│   │   ├── 30.1.3 — Perceptron Loss
+│   │   ├── 30.1.4 — Deriving the Perceptron Update Rule
+│   │   ├── 30.1.5 — Perceptron Convergence Conditions
+│   │   └── 30.1.6 — Implementing a Perceptron from Scratch
+│   │
+│   ├── Lesson 30.2 — Maximum-Margin Classification
+│   │   ├── 30.2.1 — Separating Hyperplanes
+│   │   ├── 30.2.2 — Functional and Geometric Margins
+│   │   ├── 30.2.3 — Point-to-Hyperplane Distance
+│   │   ├── 30.2.4 — Support Vectors
+│   │   └── 30.2.5 — Maximizing the Classification Margin
+│   │
+│   ├── Lesson 30.3 — Hard-Margin SVM Derivation
+│   │   ├── 30.3.1 — Margin Constraints
+│   │   ├── 30.3.2 — Deriving the Primal Optimization Problem
+│   │   ├── 30.3.3 — Lagrangian Construction
+│   │   ├── 30.3.4 — Deriving the Dual Optimization Problem
+│   │   ├── 30.3.5 — KKT Conditions and Support Vector Identification
+│   │   └── 30.3.6 — Recovering the Decision Function
+│   │
+│   ├── Lesson 30.4 — Soft-Margin Support Vector Machines
+│   │   ├── 30.4.1 — Nonseparable Training Data
+│   │   ├── 30.4.2 — Slack Variables
+│   │   ├── 30.4.3 — Soft-Margin Optimization Objective
+│   │   ├── 30.4.4 — Hinge Loss Derivation
+│   │   ├── 30.4.5 — Regularization Parameter C
+│   │   └── 30.4.6 — Linear SVM Implementation and Optimization
+│   │
+│   ├── Lesson 30.5 — Kernel Methods
+│   │   ├── 30.5.1 — Nonlinear Feature Mappings
+│   │   ├── 30.5.2 — Inner Products in Transformed Feature Spaces
+│   │   ├── 30.5.3 — Kernel Trick
+│   │   ├── 30.5.4 — Linear and Polynomial Kernels
+│   │   ├── 30.5.5 — Radial Basis Function Kernel
+│   │   ├── 30.5.6 — Positive Semidefinite Kernel Matrices
+│   │   └── 30.5.7 — Kernel Parameters and Feature Space Geometry
+│   │
+│   ├── Lesson 30.6 — Nonlinear SVM Training and Prediction
+│   │   ├── 30.6.1 — Kernelized Dual Objective
+│   │   ├── 30.6.2 — Sequential Minimal Optimization Concepts
+│   │   ├── 30.6.3 — Kernelized Decision Functions
+│   │   ├── 30.6.4 — C and Gamma Interactions
+│   │   ├── 30.6.5 — Support Vector Sparsity
+│   │   └── 30.6.6 — Computational and Memory Scaling of Kernel SVMs
+│   │
+│   ├── Lesson 30.7 — Support Vector Regression
+│   │   ├── 30.7.1 — Epsilon-Insensitive Loss
+│   │   ├── 30.7.2 — Epsilon-Tube Geometry
+│   │   ├── 30.7.3 — Slack Variables and Regression Constraints
+│   │   ├── 30.7.4 — SVR Primal and Dual Formulations
+│   │   └── 30.7.5 — Practical Linear and Kernel SVR
+│   │
+│   └── Lesson 30.8 — Practical SVM and Kernel Approximation
+│       ├── 30.8.1 — SVC and LinearSVC
+│       ├── 30.8.2 — Scaling and Hyperparameter Selection
+│       ├── 30.8.3 — Decision Scores versus Probabilities
+│       ├── 30.8.4 — Random Fourier Features
+│       ├── 30.8.5 — Nyström Kernel Approximation
+│       └── 30.8.6 — Comparing Linear and Nonlinear SVM Models
+│
+├── 31. Multiclass, Multilabel and Structured Classification
+│   │
+│   ├── Lesson 31.1 — Multiclass Classification Strategies
+│   │   ├── 31.1.1 — Native Multiclass Learning
+│   │   ├── 31.1.2 — One-versus-Rest Classification
+│   │   ├── 31.1.3 — One-versus-One Classification
+│   │   ├── 31.1.4 — Error-Correcting Output Codes
+│   │   └── 31.1.5 — Class Score Aggregation and Decision Rules
+│   │
+│   ├── Lesson 31.2 — Multilabel and Multioutput Learning
+│   │   ├── 31.2.1 — Multiple Simultaneous Target Labels
+│   │   ├── 31.2.2 — Binary Relevance
+│   │   ├── 31.2.3 — Classifier Chains
+│   │   ├── 31.2.4 — Label Powerset
+│   │   ├── 31.2.5 — Modeling Label Dependencies
+│   │   └── 31.2.6 — Multioutput Prediction Interfaces
+│   │
+│   ├── Lesson 31.3 — Ordinal Classification
+│   │   ├── 31.3.1 — Ordered Target Categories
+│   │   ├── 31.3.2 — Ordinal versus Nominal Classification
+│   │   ├── 31.3.3 — Cumulative Threshold Models
+│   │   ├── 31.3.4 — Ordinal Logistic Regression
+│   │   └── 31.3.5 — Order-Aware Errors and Evaluation
+│   │
+│   └── Lesson 31.4 — Classification Model Comparison Project
+│       ├── 31.4.1 — Defining a Classification Task
+│       ├── 31.4.2 — Constructing Leakage-Safe Pipelines
+│       ├── 31.4.3 — Comparing Linear and Instance-Based Classifiers
+│       ├── 31.4.4 — Comparing Generative and Margin-Based Classifiers
+│       ├── 31.4.5 — Analyzing Decision Boundaries and Errors
+│       └── 31.4.6 — Selecting a Model Based on Prediction Costs
+│
+├── 32. Decision Tree Learning
+│   │
+│   ├── Lesson 32.1 — Decision Tree Fundamentals
+│   │   ├── 32.1.1 — Root, Internal and Leaf Nodes
+│   │   ├── 32.1.2 — Feature-Based Splitting
+│   │   ├── 32.1.3 — Decision Paths and Prediction Rules
+│   │   ├── 32.1.4 — Recursive Partitioning of Feature Space
+│   │   └── 32.1.5 — Classification and Regression Trees
+│   │
+│   ├── Lesson 32.2 — Classification Impurity Measures
+│   │   ├── 32.2.1 — Class Proportions within a Node
+│   │   ├── 32.2.2 — Gini Impurity Derivation
+│   │   ├── 32.2.3 — Entropy-Based Impurity
+│   │   ├── 32.2.4 — Misclassification Error
+│   │   ├── 32.2.5 — Weighted Child Impurity
+│   │   └── 32.2.6 — Information Gain and Impurity Reduction
+│   │
+│   ├── Lesson 32.3 — Classification Tree Construction
+│   │   ├── 32.3.1 — Candidate Features and Split Thresholds
+│   │   ├── 32.3.2 — Sorting Numerical Feature Values
+│   │   ├── 32.3.3 — Evaluating Candidate Splits
+│   │   ├── 32.3.4 — Greedy Split Selection
+│   │   ├── 32.3.5 — Recursive Tree Growth
+│   │   └── 32.3.6 — Leaf Class and Probability Estimation
+│   │
+│   ├── Lesson 32.4 — Regression Tree Construction
+│   │   ├── 32.4.1 — Continuous Targets within Tree Nodes
+│   │   ├── 32.4.2 — Squared Error and Variance Reduction
+│   │   ├── 32.4.3 — Deriving Regression Split Objectives
+│   │   ├── 32.4.4 — Mean and Median Leaf Predictions
+│   │   └── 32.4.5 — Piecewise-Constant Regression Functions
+│   │
+│   ├── Lesson 32.5 — Classical Decision Tree Algorithms
+│   │   ├── 32.5.1 — ID3 Algorithm
+│   │   ├── 32.5.2 — C4.5 and Gain Ratio
+│   │   ├── 32.5.3 — CART Binary Splitting
+│   │   ├── 32.5.4 — Numerical and Categorical Feature Splits
+│   │   └── 32.5.5 — Comparing Tree Construction Strategies
+│   │
+│   ├── Lesson 32.6 — Decision Tree Regularization and Pruning
+│   │   ├── 32.6.1 — Tree Depth and Model Complexity
+│   │   ├── 32.6.2 — Minimum Split and Leaf Sample Constraints
+│   │   ├── 32.6.3 — Minimum Impurity Decrease
+│   │   ├── 32.6.4 — Pre-Pruning
+│   │   ├── 32.6.5 — Cost-Complexity Post-Pruning
+│   │   └── 32.6.6 — Selecting Pruning Strength with Validation Data
+│   │
+│   └── Lesson 32.7 — Practical Decision Tree Implementation
+│       ├── 32.7.1 — Implementing Recursive Splitting from Scratch
+│       ├── 32.7.2 — DecisionTreeClassifier and DecisionTreeRegressor
+│       ├── 32.7.3 — Missing Values and Categorical Feature Handling
+│       ├── 32.7.4 — Visualizing Learned Tree Structures
+│       ├── 32.7.5 — Impurity-Based Feature Importance
+│       └── 32.7.6 — Tree Instability and Prediction Limitations
+│
+├── 33. Ensemble Foundations and Bagging
+│   │
+│   ├── Lesson 33.1 — Ensemble Learning Principles
+│   │   ├── 33.1.1 — Combining Multiple Predictive Models
+│   │   ├── 33.1.2 — Weak and Strong Learners
+│   │   ├── 33.1.3 — Prediction Diversity
+│   │   ├── 33.1.4 — Correlation between Model Errors
+│   │   └── 33.1.5 — Bias and Variance in Ensemble Predictions
+│   │
+│   ├── Lesson 33.2 — Bagging and Bootstrap Aggregation
+│   │   ├── 33.2.1 — Bootstrap Training Samples
+│   │   ├── 33.2.2 — Independently Training Base Estimators
+│   │   ├── 33.2.3 — Voting and Averaging
+│   │   ├── 33.2.4 — Variance Reduction Derivation
+│   │   ├── 33.2.5 — Out-of-Bag Observations
+│   │   └── 33.2.6 — Implementing Bagging from Scratch
+│   │
+│   ├── Lesson 33.3 — Random Forest Algorithm
+│   │   ├── 33.3.1 — Combining Bootstrap Samples and Decision Trees
+│   │   ├── 33.3.2 — Random Feature Selection at Splits
+│   │   ├── 33.3.3 — Tree Decorrelation
+│   │   ├── 33.3.4 — Forest Training and Prediction
+│   │   ├── 33.3.5 — Number of Trees and Feature Subset Size
+│   │   └── 33.3.6 — Random Forest Bias–Variance Behavior
+│   │
+│   ├── Lesson 33.4 — Random Forest Evaluation and Interpretation
+│   │   ├── 33.4.1 — Out-of-Bag Error Estimation
+│   │   ├── 33.4.2 — Tree Depth and Leaf Constraints
+│   │   ├── 33.4.3 — Impurity-Based Importance Bias
+│   │   ├── 33.4.4 — Permutation-Based Importance
+│   │   └── 33.4.5 — Computational Cost and Parallel Training
+│   │
+│   └── Lesson 33.5 — Randomized Trees and Practical Bagging
+│       ├── 33.5.1 — Random Subspace and Random Patches Methods
+│       ├── 33.5.2 — Extremely Randomized Trees
+│       ├── 33.5.3 — ExtraTrees versus Random Forest
+│       ├── 33.5.4 — BaggingClassifier and BaggingRegressor
+│       ├── 33.5.5 — RandomForestClassifier and RandomForestRegressor
+│       └── 33.5.6 — Comparing Ensemble Diversity and Generalization
+│
+├── 34. Adaptive Boosting
+│   │
+│   ├── Lesson 34.1 — Boosting Learning Mechanism
+│   │   ├── 34.1.1 — Sequential versus Independent Estimator Training
+│   │   ├── 34.1.2 — Weak Learner Assumptions
+│   │   ├── 34.1.3 — Focusing on Difficult Observations
+│   │   ├── 34.1.4 — Weighted Training Examples
+│   │   └── 34.1.5 — Additive Ensemble Models
+│   │
+│   ├── Lesson 34.2 — AdaBoost Mathematical Derivation
+│   │   ├── 34.2.1 — Initial Sample Weight Distribution
+│   │   ├── 34.2.2 — Weighted Classification Error
+│   │   ├── 34.2.3 — Exponential Loss
+│   │   ├── 34.2.4 — Deriving Weak Learner Weights
+│   │   ├── 34.2.5 — Updating Observation Weights
+│   │   └── 34.2.6 — Normalization and Final Weighted Prediction
+│   │
+│   └── Lesson 34.3 — Practical AdaBoost and Its Limitations
+│       ├── 34.3.1 — Decision Stumps as Weak Learners
+│       ├── 34.3.2 — Implementing Binary AdaBoost from Scratch
+│       ├── 34.3.3 — Multiclass AdaBoost and SAMME
+│       ├── 34.3.4 — AdaBoost Regression Variants
+│       ├── 34.3.5 — Learning Rate and Estimator Count
+│       └── 34.3.6 — Sensitivity to Outliers and Noisy Labels
+│
+├── 35. Gradient Boosting Machines
+│   │
+│   ├── Lesson 35.1 — Additive Models and Functional Gradient Descent
+│   │   ├── 35.1.1 — Additive Prediction Functions
+│   │   ├── 35.1.2 — Stagewise Function Approximation
+│   │   ├── 35.1.3 — Optimization in Function Space
+│   │   ├── 35.1.4 — Negative Loss Gradients
+│   │   └── 35.1.5 — Pseudo-Residuals
+│   │
+│   ├── Lesson 35.2 — Gradient Boosting for Regression
+│   │   ├── 35.2.1 — Initial Constant Prediction
+│   │   ├── 35.2.2 — Deriving Squared Loss Pseudo-Residuals
+│   │   ├── 35.2.3 — Training a Tree on Pseudo-Residuals
+│   │   ├── 35.2.4 — Leaf Value Optimization
+│   │   ├── 35.2.5 — Learning Rate and Additive Updates
+│   │   └── 35.2.6 — Implementing Gradient Boosting Regression
+│   │
+│   ├── Lesson 35.3 — Gradient Boosting for Classification
+│   │   ├── 35.3.1 — Initial Log-Odds Prediction
+│   │   ├── 35.3.2 — Logistic Loss Gradients
+│   │   ├── 35.3.3 — Classification Pseudo-Residuals
+│   │   ├── 35.3.4 — Leaf Output Optimization
+│   │   ├── 35.3.5 — Additive Logit Updates
+│   │   └── 35.3.6 — Multiclass Gradient Boosting
+│   │
+│   ├── Lesson 35.4 — Gradient Boosting Regularization
+│   │   ├── 35.4.1 — Shrinkage and Learning Rate
+│   │   ├── 35.4.2 — Number and Depth of Trees
+│   │   ├── 35.4.3 — Stochastic Gradient Boosting
+│   │   ├── 35.4.4 — Row and Feature Subsampling
+│   │   └── 35.4.5 — Early Stopping with Independent Validation Data
+│   │
+│   └── Lesson 35.5 — Efficient Gradient Boosting Implementation
+│       ├── 35.5.1 — GradientBoostingClassifier and GradientBoostingRegressor
+│       ├── 35.5.2 — Histogram-Based Feature Binning
+│       ├── 35.5.3 — Histogram-Based Split Search
+│       ├── 35.5.4 — Missing Value Routing
+│       ├── 35.5.5 — HistGradientBoosting Estimators
+│       └── 35.5.6 — Comparing Exact and Histogram-Based Training
+│
+├── 36. Modern Gradient-Boosted Tree Systems
+│   │
+│   ├── Lesson 36.1 — XGBoost Objective and Second-Order Approximation
+│   │   ├── 36.1.1 — Regularized Additive Tree Objective
+│   │   ├── 36.1.2 — First-Order and Second-Order Loss Derivatives
+│   │   ├── 36.1.3 — Second-Order Taylor Expansion
+│   │   ├── 36.1.4 — Deriving Optimal Leaf Weights
+│   │   ├── 36.1.5 — Deriving Split Gain
+│   │   └── 36.1.6 — Tree Complexity and Leaf Regularization
+│   │
+│   ├── Lesson 36.2 — XGBoost Architecture and Training
+│   │   ├── 36.2.1 — DMatrix and Efficient Data Representation
+│   │   ├── 36.2.2 — Exact, Approximate and Histogram Split Methods
+│   │   ├── 36.2.3 — Sparsity-Aware Split Finding
+│   │   ├── 36.2.4 — Missing Value Default Directions
+│   │   ├── 36.2.5 — Parallel and GPU-Accelerated Computation
+│   │   └── 36.2.6 — Practical XGBoost Training and Early Stopping
+│   │
+│   ├── Lesson 36.3 — LightGBM Architecture
+│   │   ├── 36.3.1 — Histogram-Based Gradient Boosting
+│   │   ├── 36.3.2 — Leaf-Wise Tree Growth
+│   │   ├── 36.3.3 — Gradient-Based One-Side Sampling
+│   │   ├── 36.3.4 — Exclusive Feature Bundling
+│   │   ├── 36.3.5 — Categorical Feature Handling
+│   │   └── 36.3.6 — Leaf Constraints and Overfitting Prevention
+│   │
+│   ├── Lesson 36.4 — CatBoost Architecture
+│   │   ├── 36.4.1 — High-Cardinality Categorical Features
+│   │   ├── 36.4.2 — Ordered Target Statistics
+│   │   ├── 36.4.3 — Prediction Shift and Target Leakage
+│   │   ├── 36.4.4 — Ordered Boosting
+│   │   ├── 36.4.5 — Symmetric Tree Structures
+│   │   └── 36.4.6 — Practical CatBoost Training
+│   │
+│   └── Lesson 36.5 — Comparing Modern Boosted Tree Systems
+│       ├── 36.5.1 — Tree Growth Strategy Comparison
+│       ├── 36.5.2 — Missing and Categorical Data Handling
+│       ├── 36.5.3 — Objectives and Hyperparameter Differences
+│       ├── 36.5.4 — Monotonic and Interaction Constraints
+│       ├── 36.5.5 — Training Speed, Memory and Inference Trade-Offs
+│       └── 36.5.6 — Fair Benchmarking on Identical Data Splits
+│
+├── 37. Model Combination and Advanced Ensemble Strategies
+│   │
+│   ├── Lesson 37.1 — Voting and Averaging Ensembles
+│   │   ├── 37.1.1 — Hard Voting
+│   │   ├── 37.1.2 — Soft Probability Voting
+│   │   ├── 37.1.3 — Weighted Model Voting
+│   │   ├── 37.1.4 — Regression Prediction Averaging
+│   │   └── 37.1.5 — Validation-Based Ensemble Weight Selection
+│   │
+│   ├── Lesson 37.2 — Stacking and Blending
+│   │   ├── 37.2.1 — Base Models and Meta-Models
+│   │   ├── 37.2.2 — Out-of-Fold Prediction Generation
+│   │   ├── 37.2.3 — Constructing Meta-Model Training Data
+│   │   ├── 37.2.4 — Stacking Training and Inference Workflow
+│   │   ├── 37.2.5 — Holdout-Based Blending
+│   │   └── 37.2.6 — Preventing Meta-Model Training Leakage
+│   │
+│   └── Lesson 37.3 — Ensemble Learning Comparison Project
+│       ├── 37.3.1 — Establishing a Single-Model Baseline
+│       ├── 37.3.2 — Comparing Bagging and Random Forests
+│       ├── 37.3.3 — Comparing Adaptive and Gradient Boosting
+│       ├── 37.3.4 — Constructing a Stacked Ensemble
+│       ├── 37.3.5 — Comparing Error Diversity and Model Complexity
+│       └── 37.3.6 — Selecting an Ensemble under Resource Constraints
+│
+├── 38. Unsupervised Learning Foundations
+│   │
+│   ├── Lesson 38.1 — Learning Without Target Labels
+│   │   ├── 38.1.1 — Structure Discovery in Unlabeled Data
+│   │   ├── 38.1.2 — Similarity and Dissimilarity
+│   │   ├── 38.1.3 — Latent Variables
+│   │   ├── 38.1.4 — Clustering, Density Estimation and Representation Learning
+│   │   └── 38.1.5 — Challenges of Unsupervised Evaluation
+│   │
+│   └── Lesson 38.2 — Geometry of Unsupervised Learning
+│       ├── 38.2.1 — Feature Space Geometry
+│       ├── 38.2.2 — Pairwise Distance Matrices
+│       ├── 38.2.3 — Cosine, Jaccard and Mixed-Data Similarities
+│       ├── 38.2.4 — Feature Scale and Distance Distortion
+│       ├── 38.2.5 — High-Dimensional Distance Concentration
+│       └── 38.2.6 — Selecting Similarity Measures for Data Types
+│
+├── 39. Centroid-Based and Partitioning Clustering
+│   │
+│   ├── Lesson 39.1 — K-Means Clustering
+│   │   ├── 39.1.1 — Cluster Centroids
+│   │   ├── 39.1.2 — Within-Cluster Sum of Squares
+│   │   ├── 39.1.3 — Cluster Assignment Step
+│   │   ├── 39.1.4 — Deriving the Centroid Update
+│   │   ├── 39.1.5 — Lloyd's Algorithm
+│   │   └── 39.1.6 — Alternating Minimization and Convergence
+│   │
+│   ├── Lesson 39.2 — K-Means Initialization and Optimization
+│   │   ├── 39.2.1 — Random Centroid Initialization
+│   │   ├── 39.2.2 — Local Minima and Initialization Sensitivity
+│   │   ├── 39.2.3 — K-Means++ Initialization
+│   │   ├── 39.2.4 — Multiple Initialization Runs
+│   │   ├── 39.2.5 — Empty Cluster Handling
+│   │   └── 39.2.6 — Implementing K-Means from Scratch
+│   │
+│   ├── Lesson 39.3 — Selecting the Number of Clusters
+│   │   ├── 39.3.1 — Inertia and Cluster Compactness
+│   │   ├── 39.3.2 — Elbow Method
+│   │   ├── 39.3.3 — Silhouette Score
+│   │   ├── 39.3.4 — Gap Statistic
+│   │   └── 39.3.5 — Cluster Stability and Domain Interpretability
+│   │
+│   └── Lesson 39.4 — Partitioning Clustering Variants
+│       ├── 39.4.1 — Mini-Batch K-Means
+│       ├── 39.4.2 — K-Medoids and Medoid Selection
+│       ├── 39.4.3 — Partitioning Around Medoids
+│       ├── 39.4.4 — K-Medians
+│       ├── 39.4.5 — K-Modes and K-Prototypes
+│       └── 39.4.6 — Comparing Robustness, Geometry and Scalability
+│
+├── 40. Hierarchical, Density-Based and Graph Clustering
+│   │
+│   ├── Lesson 40.1 — Hierarchical Clustering
+│   │   ├── 40.1.1 — Nested Cluster Structures
+│   │   ├── 40.1.2 — Agglomerative Clustering
+│   │   ├── 40.1.3 — Divisive Clustering
+│   │   ├── 40.1.4 — Dendrogram Construction
+│   │   └── 40.1.5 — Cutting Hierarchies into Flat Clusters
+│   │
+│   ├── Lesson 40.2 — Hierarchical Linkage Methods
+│   │   ├── 40.2.1 — Single Linkage
+│   │   ├── 40.2.2 — Complete Linkage
+│   │   ├── 40.2.3 — Average Linkage
+│   │   ├── 40.2.4 — Ward's Minimum Variance Criterion
+│   │   ├── 40.2.5 — Distance Matrix Updates
+│   │   └── 40.2.6 — Linkage Selection and Cluster Shape
+│   │
+│   ├── Lesson 40.3 — DBSCAN Clustering
+│   │   ├── 40.3.1 — Density-Based Cluster Definition
+│   │   ├── 40.3.2 — Epsilon Neighborhoods and Minimum Samples
+│   │   ├── 40.3.3 — Core, Border and Noise Points
+│   │   ├── 40.3.4 — Density Reachability and Connectivity
+│   │   ├── 40.3.5 — Cluster Expansion Algorithm
+│   │   └── 40.3.6 — Parameter Selection and Varying-Density Limitations
+│   │
+│   ├── Lesson 40.4 — OPTICS and HDBSCAN
+│   │   ├── 40.4.1 — Core Distance and Reachability Distance
+│   │   ├── 40.4.2 — OPTICS Ordering and Reachability Plots
+│   │   ├── 40.4.3 — Mutual Reachability Distance
+│   │   ├── 40.4.4 — HDBSCAN Minimum Spanning Tree
+│   │   ├── 40.4.5 — Condensed Cluster Hierarchies
+│   │   └── 40.4.6 — Cluster Stability, Noise and Membership Strength
+│   │
+│   ├── Lesson 40.5 — Spectral Clustering
+│   │   ├── 40.5.1 — Similarity Graph Construction
+│   │   ├── 40.5.2 — Adjacency and Degree Matrices
+│   │   ├── 40.5.3 — Graph Laplacian
+│   │   ├── 40.5.4 — Laplacian Eigenvectors
+│   │   ├── 40.5.5 — Spectral Embedding and Cluster Assignment
+│   │   └── 40.5.6 — Graph Connectivity and Computational Limitations
+│   │
+│   └── Lesson 40.6 — Mean Shift and Mode-Seeking Clustering
+│       ├── 40.6.1 — Local Data Density
+│       ├── 40.6.2 — Kernel-Weighted Neighborhood Means
+│       ├── 40.6.3 — Mean Shift Update Rule
+│       ├── 40.6.4 — Convergence toward Density Modes
+│       └── 40.6.5 — Bandwidth Selection and Cluster Discovery
+│
+├── 41. Mixture Models and Latent Variable Learning
+│   │
+│   ├── Lesson 41.1 — Probabilistic Mixture Models
+│   │   ├── 41.1.1 — Mixtures of Probability Distributions
+│   │   ├── 41.1.2 — Latent Component Indicators
+│   │   ├── 41.1.3 — Mixture Weights
+│   │   ├── 41.1.4 — Observed and Complete Data Likelihoods
+│   │   └── 41.1.5 — Hard versus Soft Cluster Membership
+│   │
+│   ├── Lesson 41.2 — Gaussian Mixture Models
+│   │   ├── 41.2.1 — Gaussian Component Parameters
+│   │   ├── 41.2.2 — Component Means and Covariance Matrices
+│   │   ├── 41.2.3 — Gaussian Mixture Probability Density
+│   │   ├── 41.2.4 — Posterior Component Responsibilities
+│   │   └── 41.2.5 — Gaussian Mixture Decision Boundaries
+│   │
+│   ├── Lesson 41.3 — Expectation-Maximization Algorithm
+│   │   ├── 41.3.1 — Maximum Likelihood with Hidden Variables
+│   │   ├── 41.3.2 — Jensen's Inequality and Likelihood Lower Bounds
+│   │   ├── 41.3.3 — Expected Complete Data Log-Likelihood
+│   │   ├── 41.3.4 — Expectation Step Derivation
+│   │   ├── 41.3.5 — Maximization Step Derivation
+│   │   └── 41.3.6 — Likelihood Improvement and EM Convergence
+│   │
+│   ├── Lesson 41.4 — Gaussian Mixture Training with EM
+│   │   ├── 41.4.1 — Initializing Component Parameters
+│   │   ├── 41.4.2 — Computing Responsibilities
+│   │   ├── 41.4.3 — Updating Mixture Weights
+│   │   ├── 41.4.4 — Deriving Mean and Covariance Updates
+│   │   ├── 41.4.5 — Singular Covariance and Likelihood Degeneracy
+│   │   └── 41.4.6 — Implementing Gaussian Mixture Models from Scratch
+│   │
+│   └── Lesson 41.5 — Mixture Model Selection and Evaluation
+│       ├── 41.5.1 — Full, Tied, Diagonal and Spherical Covariance
+│       ├── 41.5.2 — Model Likelihood and Parameter Count
+│       ├── 41.5.3 — Akaike Information Criterion
+│       ├── 41.5.4 — Bayesian Information Criterion
+│       ├── 41.5.5 — Bayesian Gaussian Mixtures
+│       └── 41.5.6 — Comparing Gaussian Mixtures with K-Means
+│
+├── 42. Linear Dimensionality Reduction
+│   │
+│   ├── Lesson 42.1 — Dimensionality Reduction Foundations
+│   │   ├── 42.1.1 — High-Dimensional Feature Spaces
+│   │   ├── 42.1.2 — Redundancy and Intrinsic Dimensionality
+│   │   ├── 42.1.3 — Projection and Reconstruction
+│   │   ├── 42.1.4 — Feature Extraction versus Feature Selection
+│   │   └── 42.1.5 — Information Preservation and Compression Trade-Offs
+│   │
+│   ├── Lesson 42.2 — Principal Component Analysis Geometry
+│   │   ├── 42.2.1 — Centering Observations
+│   │   ├── 42.2.2 — Projecting Data onto Candidate Directions
+│   │   ├── 42.2.3 — Projected Variance
+│   │   ├── 42.2.4 — Maximum Variance Directions
+│   │   ├── 42.2.5 — Orthogonal Principal Components
+│   │   └── 42.2.6 — Explained Variance
+│   │
+│   ├── Lesson 42.3 — Mathematical Derivation of PCA
+│   │   ├── 42.3.1 — Centered Data and Covariance Matrix
+│   │   ├── 42.3.2 — Variance Maximization Objective
+│   │   ├── 42.3.3 — Unit-Length Constraint
+│   │   ├── 42.3.4 — Lagrangian Derivation
+│   │   ├── 42.3.5 — Covariance Eigenvalues and Eigenvectors
+│   │   └── 42.3.6 — Equivalence to Minimum Reconstruction Error
+│   │
+│   ├── Lesson 42.4 — PCA Computation and Reconstruction
+│   │   ├── 42.4.1 — Eigenvalue-Based PCA Implementation
+│   │   ├── 42.4.2 — SVD-Based PCA
+│   │   ├── 42.4.3 — Selecting the Number of Components
+│   │   ├── 42.4.4 — Explained Variance Ratios
+│   │   ├── 42.4.5 — Reconstructing Original Features
+│   │   └── 42.4.6 — Whitening and Transformed Feature Covariance
+│   │
+│   ├── Lesson 42.5 — Practical PCA and Scalable Decompositions
+│   │   ├── 42.5.1 — PCA in a Training Pipeline
+│   │   ├── 42.5.2 — Centering versus Standardizing Features
+│   │   ├── 42.5.3 — Incremental PCA
+│   │   ├── 42.5.4 — Randomized SVD
+│   │   ├── 42.5.5 — Truncated SVD and Sparse Data
+│   │   └── 42.5.6 — Principal Component Interpretation and Limitations
+│   │
+│   └── Lesson 42.6 — Alternative Linear Latent Representations
+│       ├── 42.6.1 — Independent Component Analysis
+│       ├── 42.6.2 — Factor Analysis and Latent Factors
+│       ├── 42.6.3 — Nonnegative Matrix Factorization
+│       ├── 42.6.4 — Random Projections
+│       ├── 42.6.5 — Canonical Correlation Analysis
+│       └── 42.6.6 — Partial Least Squares and Supervised Projection
+│
+├── 43. Nonlinear Dimensionality Reduction and Manifold Learning
+│   │
+│   ├── Lesson 43.1 — Manifold Learning Foundations
+│   │   ├── 43.1.1 — Intrinsic versus Ambient Dimensions
+│   │   ├── 43.1.2 — Nonlinear Low-Dimensional Manifolds
+│   │   ├── 43.1.3 — Local Neighborhood Geometry
+│   │   ├── 43.1.4 — Euclidean versus Geodesic Distance
+│   │   └── 43.1.5 — Local and Global Structure Preservation
+│   │
+│   ├── Lesson 43.2 — Kernel Principal Component Analysis
+│   │   ├── 43.2.1 — Nonlinear Feature Space Projection
+│   │   ├── 43.2.2 — Kernel Matrix Construction
+│   │   ├── 43.2.3 — Centering Kernel Matrices
+│   │   ├── 43.2.4 — Kernel Eigendecomposition
+│   │   └── 43.2.5 — Nonlinear Components and Computational Limitations
+│   │
+│   ├── Lesson 43.3 — Classical Manifold Learning Algorithms
+│   │   ├── 43.3.1 — Multidimensional Scaling
+│   │   ├── 43.3.2 — Isomap and Geodesic Distance Approximation
+│   │   ├── 43.3.3 — Locally Linear Embedding
+│   │   ├── 43.3.4 — Laplacian Eigenmaps
+│   │   └── 43.3.5 — Comparing Neighborhood Preservation Objectives
+│   │
+│   ├── Lesson 43.4 — t-SNE
+│   │   ├── 43.4.1 — High-Dimensional Similarity Probabilities
+│   │   ├── 43.4.2 — Perplexity and Local Neighborhood Size
+│   │   ├── 43.4.3 — Low-Dimensional Student's t Similarities
+│   │   ├── 43.4.4 — KL Divergence Optimization
+│   │   ├── 43.4.5 — Crowding and Early Exaggeration
+│   │   └── 43.4.6 — Interpreting t-SNE Without Misreading Cluster Geometry
+│   │
+│   └── Lesson 43.5 — UMAP
+│       ├── 43.5.1 — Nearest Neighbor Graph Construction
+│       ├── 43.5.2 — Fuzzy Neighborhood Membership
+│       ├── 43.5.3 — Low-Dimensional Graph Representation
+│       ├── 43.5.4 — Cross-Entropy-Based Layout Optimization
+│       ├── 43.5.5 — Neighborhood Count and Minimum Distance
+│       └── 43.5.6 — Comparing UMAP, t-SNE and PCA
+│
+├── 44. Density Estimation and Anomaly Detection
+│   │
+│   ├── Lesson 44.1 — Probability Density Estimation
+│   │   ├── 44.1.1 — Parametric and Nonparametric Density Estimation
+│   │   ├── 44.1.2 — Histogram Density Estimation
+│   │   ├── 44.1.3 — Kernel Density Estimation
+│   │   ├── 44.1.4 — Kernel Functions and Bandwidth
+│   │   └── 44.1.5 — Density Estimation in Multiple Dimensions
+│   │
+│   ├── Lesson 44.2 — Anomaly Detection Foundations
+│   │   ├── 44.2.1 — Normal and Abnormal Observations
+│   │   ├── 44.2.2 — Point, Contextual and Collective Anomalies
+│   │   ├── 44.2.3 — Novelty Detection versus Outlier Detection
+│   │   ├── 44.2.4 — Supervised and Unsupervised Detection
+│   │   └── 44.2.5 — Anomaly Scores and Alert Thresholds
+│   │
+│   ├── Lesson 44.3 — Statistical and Distance-Based Anomaly Detection
+│   │   ├── 44.3.1 — Gaussian Tail Probability
+│   │   ├── 44.3.2 — Robust Covariance Estimation
+│   │   ├── 44.3.3 — Mahalanobis Distance-Based Detection
+│   │   ├── 44.3.4 — Nearest Neighbor Distance Scores
+│   │   └── 44.3.5 — Density and Distance Threshold Calibration
+│   │
+│   ├── Lesson 44.4 — Local Outlier Factor
+│   │   ├── 44.4.1 — Local Neighborhood Density
+│   │   ├── 44.4.2 — K-Distance and Reachability Distance
+│   │   ├── 44.4.3 — Local Reachability Density
+│   │   ├── 44.4.4 — Deriving the Local Outlier Factor
+│   │   └── 44.4.5 — Outlier and Novelty Detection Modes
+│   │
+│   ├── Lesson 44.5 — Isolation Forest
+│   │   ├── 44.5.1 — Anomaly Isolation Intuition
+│   │   ├── 44.5.2 — Random Feature and Threshold Selection
+│   │   ├── 44.5.3 — Isolation Tree Path Lengths
+│   │   ├── 44.5.4 — Expected Path Length Normalization
+│   │   ├── 44.5.5 — Deriving the Anomaly Score
+│   │   └── 44.5.6 — Contamination and Isolation Forest Implementation
+│   │
+│   ├── Lesson 44.6 — One-Class Support Vector Machines
+│   │   ├── 44.6.1 — Learning the Support of Normal Data
+│   │   ├── 44.6.2 — One-Class SVM Optimization Objective
+│   │   ├── 44.6.3 — Kernel-Based Normality Boundaries
+│   │   ├── 44.6.4 — Nu and Gamma Parameters
+│   │   └── 44.6.5 — Training on Clean versus Contaminated Data
+│   │
+│   └── Lesson 44.7 — Reconstruction and Ensemble Anomaly Detection
+│       ├── 44.7.1 — PCA Reconstruction Error
+│       ├── 44.7.2 — Autoencoder Reconstruction Concepts
+│       ├── 44.7.3 — Combining Heterogeneous Anomaly Scores
+│       ├── 44.7.4 — Threshold Selection and False Alarm Costs
+│       └── 44.7.5 — Evaluating Anomaly Detection under Limited Labels
+│
+├── 45. Association Learning and Unsupervised Evaluation
+│   │
+│   ├── Lesson 45.1 — Frequent Pattern and Association Rule Learning
+│   │   ├── 45.1.1 — Transactional Datasets and Itemsets
+│   │   ├── 45.1.2 — Support
+│   │   ├── 45.1.3 — Confidence
+│   │   ├── 45.1.4 — Lift and Leverage
+│   │   └── 45.1.5 — Association versus Causal Relationships
+│   │
+│   ├── Lesson 45.2 — Frequent Itemset Mining Algorithms
+│   │   ├── 45.2.1 — Apriori Property
+│   │   ├── 45.2.2 — Candidate Itemset Generation and Pruning
+│   │   ├── 45.2.3 — Apriori Algorithm Implementation
+│   │   ├── 45.2.4 — FP-Tree Construction
+│   │   ├── 45.2.5 — FP-Growth Algorithm
+│   │   └── 45.2.6 — Rule Generation and Multiple-Pattern Pitfalls
+│   │
+│   ├── Lesson 45.3 — Clustering Evaluation Metrics
+│   │   ├── 45.3.1 — Internal versus External Validation
+│   │   ├── 45.3.2 — Silhouette Coefficient Calculation
+│   │   ├── 45.3.3 — Davies–Bouldin Index
+│   │   ├── 45.3.4 — Calinski–Harabasz Index
+│   │   ├── 45.3.5 — Adjusted Rand Index
+│   │   ├── 45.3.6 — Normalized and Adjusted Mutual Information
+│   │   └── 45.3.7 — Cluster Stability under Resampling
+│   │
+│   └── Lesson 45.4 — Unsupervised Learning Comparison Project
+│       ├── 45.4.1 — Preparing an Unlabeled Dataset
+│       ├── 45.4.2 — Comparing Clustering Geometries
+│       ├── 45.4.3 — Comparing Linear and Nonlinear Embeddings
+│       ├── 45.4.4 — Profiling and Interpreting Discovered Clusters
+│       ├── 45.4.5 — Evaluating Anomalies and Association Rules
+│       └── 45.4.6 — Reporting Stability, Limitations and Actionable Findings
+│
+├── 46. Regression Evaluation
+│   │
+│   ├── Lesson 46.1 — Absolute and Squared Error Metrics
+│   │   ├── 46.1.1 — Prediction Residuals
+│   │   ├── 46.1.2 — Mean Absolute Error
+│   │   ├── 46.1.3 — Mean Squared Error
+│   │   ├── 46.1.4 — Root Mean Squared Error
+│   │   └── 46.1.5 — Error Metrics and Outlier Sensitivity
+│   │
+│   ├── Lesson 46.2 — Relative and Scale-Aware Error Metrics
+│   │   ├── 46.2.1 — Mean Absolute Percentage Error
+│   │   ├── 46.2.2 — Percentage Error near Zero Targets
+│   │   ├── 46.2.3 — Symmetric Mean Absolute Percentage Error
+│   │   ├── 46.2.4 — Weighted Absolute Percentage Error
+│   │   ├── 46.2.5 — Mean Absolute Scaled Error
+│   │   └── 46.2.6 — Logarithmic Error Metrics and Their Domains
+│   │
+│   ├── Lesson 46.3 — Goodness of Fit and Regression Comparison
+│   │   ├── 46.3.1 — Total and Residual Sum of Squares
+│   │   ├── 46.3.2 — Deriving R-Squared
+│   │   ├── 46.3.3 — Negative Out-of-Sample R-Squared
+│   │   ├── 46.3.4 — Adjusted R-Squared and Its Scope
+│   │   └── 46.3.5 — Goodness of Fit versus Predictive Performance
+│   │
+│   └── Lesson 46.4 — Distribution-Aware Regression Evaluation
+│       ├── 46.4.1 — Pinball Loss and Quantile Accuracy
+│       ├── 46.4.2 — Poisson and Gamma Deviance
+│       ├── 46.4.3 — Prediction Interval Coverage
+│       ├── 46.4.4 — Interval Width and Sharpness
+│       └── 46.4.5 — Selecting Metrics Based on Prediction Consequences
+│
+├── 47. Classification Evaluation
+│   │
+│   ├── Lesson 47.1 — Confusion Matrix and Basic Metrics
+│   │   ├── 47.1.1 — True Positives and True Negatives
+│   │   ├── 47.1.2 — False Positives and False Negatives
+│   │   ├── 47.1.3 — Accuracy and Error Rate
+│   │   ├── 47.1.4 — Precision and Recall
+│   │   ├── 47.1.5 — Sensitivity and Specificity
+│   │   └── 47.1.6 — Conditional Denominators and Metric Interpretation
+│   │
+│   ├── Lesson 47.2 — Balanced and Composite Classification Metrics
+│   │   ├── 47.2.1 — Balanced Accuracy
+│   │   ├── 47.2.2 — F1-Score
+│   │   ├── 47.2.3 — Generalized F-Beta Score
+│   │   ├── 47.2.4 — Matthews Correlation Coefficient
+│   │   └── 47.2.5 — Cohen's Kappa and Chance Agreement
+│   │
+│   ├── Lesson 47.3 — ROC Curves and ROC-AUC
+│   │   ├── 47.3.1 — Varying the Classification Threshold
+│   │   ├── 47.3.2 — True Positive Rate and False Positive Rate
+│   │   ├── 47.3.3 — Constructing the ROC Curve
+│   │   ├── 47.3.4 — Computing Area Under the ROC Curve
+│   │   ├── 47.3.5 — Ranking Interpretation of ROC-AUC
+│   │   └── 47.3.6 — ROC-AUC Limitations and Partial AUC
+│   │
+│   ├── Lesson 47.4 — Precision–Recall Curves
+│   │   ├── 47.4.1 — Precision and Recall Trade-Off
+│   │   ├── 47.4.2 — Constructing the Precision–Recall Curve
+│   │   ├── 47.4.3 — Average Precision
+│   │   ├── 47.4.4 — Average Precision versus Trapezoidal PR-AUC
+│   │   ├── 47.4.5 — Class Prevalence and PR Baselines
+│   │   └── 47.4.6 — Choosing ROC or Precision–Recall Analysis
+│   │
+│   ├── Lesson 47.5 — Multiclass and Multilabel Evaluation
+│   │   ├── 47.5.1 — Multiclass Confusion Matrices
+│   │   ├── 47.5.2 — Macro and Micro Averaging
+│   │   ├── 47.5.3 — Weighted Class Averaging
+│   │   ├── 47.5.4 — Multiclass ROC-AUC Strategies
+│   │   ├── 47.5.5 — Top-K Accuracy
+│   │   ├── 47.5.6 — Hamming Loss and Subset Accuracy
+│   │   └── 47.5.7 — Multilabel Jaccard and Sample-Averaged Metrics
+│   │
+│   └── Lesson 47.6 — Cost-Sensitive Evaluation and Threshold Selection
+│       ├── 47.6.1 — False Positive and False Negative Costs
+│       ├── 47.6.2 — Expected Decision Cost
+│       ├── 47.6.3 — Deriving Cost-Optimal Binary Thresholds
+│       ├── 47.6.4 — Threshold Optimization on Validation Data
+│       ├── 47.6.5 — Capacity-Constrained and Top-K Decisions
+│       └── 47.6.6 — Evaluating the Operational Decision Policy
+│
+├── 48. Probability Calibration and Predictive Uncertainty
+│   │
+│   ├── Lesson 48.1 — Evaluating Probabilistic Predictions
+│   │   ├── 48.1.1 — Confidence versus Correctness
+│   │   ├── 48.1.2 — Probability Calibration
+│   │   ├── 48.1.3 — Proper Scoring Rules
+│   │   ├── 48.1.4 — Logarithmic Loss
+│   │   └── 48.1.5 — Brier Score and Probability Error
+│   │
+│   ├── Lesson 48.2 — Calibration Diagnostics
+│   │   ├── 48.2.1 — Reliability Diagrams
+│   │   ├── 48.2.2 — Probability Binning
+│   │   ├── 48.2.3 — Expected Calibration Error
+│   │   ├── 48.2.4 — Overconfidence and Underconfidence
+│   │   └── 48.2.5 — Discrimination versus Calibration
+│   │
+│   ├── Lesson 48.3 — Probability Calibration Methods
+│   │   ├── 48.3.1 — Platt Scaling
+│   │   ├── 48.3.2 — Isotonic Regression Calibration
+│   │   ├── 48.3.3 — Temperature Scaling
+│   │   ├── 48.3.4 — Cross-Validated Calibration
+│   │   ├── 48.3.5 — Independent Calibration Data
+│   │   └── 48.3.6 — Calibration under Class Prevalence Changes
+│   │
+│   ├── Lesson 48.4 — Sources of Predictive Uncertainty
+│   │   ├── 48.4.1 — Aleatoric Uncertainty
+│   │   ├── 48.4.2 — Epistemic Uncertainty
+│   │   ├── 48.4.3 — Bayesian Parameter Uncertainty
+│   │   ├── 48.4.4 — Ensemble-Based Uncertainty
+│   │   └── 48.4.5 — Uncertainty under Distribution Shift
+│   │
+│   └── Lesson 48.5 — Conformal Prediction
+│       ├── 48.5.1 — Exchangeability Assumptions
+│       ├── 48.5.2 — Nonconformity Scores
+│       ├── 48.5.3 — Split Conformal Regression
+│       ├── 48.5.4 — Calibration Quantile and Finite-Sample Coverage
+│       ├── 48.5.5 — Conformal Classification Prediction Sets
+│       ├── 48.5.6 — Conformalized Quantile Regression
+│       └── 48.5.7 — Marginal Coverage and Conditional Coverage Limitations
+│
+├── 49. Cross-Validation and Reliable Model Selection
+│   │
+│   ├── Lesson 49.1 — Cross-Validation Foundations
+│   │   ├── 49.1.1 — Limitations of a Single Holdout Split
+│   │   ├── 49.1.2 — K-Fold Cross-Validation
+│   │   ├── 49.1.3 — Fold-Level Training and Validation
+│   │   ├── 49.1.4 — Aggregating Validation Scores
+│   │   └── 49.1.5 — Bias, Variance and Computational Trade-Offs
+│   │
+│   ├── Lesson 49.2 — Cross-Validation Variants
+│   │   ├── 49.2.1 — Stratified K-Fold
+│   │   ├── 49.2.2 — Repeated K-Fold
+│   │   ├── 49.2.3 — Leave-One-Out Cross-Validation
+│   │   ├── 49.2.4 — Group K-Fold and Stratified Group K-Fold
+│   │   ├── 49.2.5 — Time-Series and Blocked Cross-Validation
+│   │   └── 49.2.6 — Gap-Based and Purged Temporal Validation
+│   │
+│   ├── Lesson 49.3 — Nested Cross-Validation
+│   │   ├── 49.3.1 — Model Selection Bias
+│   │   ├── 49.3.2 — Inner Hyperparameter Optimization
+│   │   ├── 49.3.3 — Outer Generalization Evaluation
+│   │   ├── 49.3.4 — Nested Preprocessing and Feature Selection
+│   │   └── 49.3.5 — Implementing Nested Cross-Validation
+│   │
+│   ├── Lesson 49.4 — Learning Curves and Validation Curves
+│   │   ├── 49.4.1 — Training Sample Size versus Model Performance
+│   │   ├── 49.4.2 — Diagnosing High Bias and High Variance
+│   │   ├── 49.4.3 — Validation Performance across Hyperparameters
+│   │   ├── 49.4.4 — Data Collection versus Model Improvement
+│   │   └── 49.4.5 — Interpreting Curve Saturation and Uncertainty
+│   │
+│   └── Lesson 49.5 — Statistical Comparison of Machine Learning Models
+│       ├── 49.5.1 — Paired Predictions on Identical Test Samples
+│       ├── 49.5.2 — Bootstrap Confidence Intervals for Metric Differences
+│       ├── 49.5.3 — McNemar's Test for Paired Classifiers
+│       ├── 49.5.4 — Dependence between Cross-Validation Scores
+│       ├── 49.5.5 — Corrected Resampling and Multiple Comparisons
+│       └── 49.5.6 — Reporting Practical Significance and Reproducibility
+│
+├── 50. Hyperparameter Optimization and Automated Model Selection
+│   │
+│   ├── Lesson 50.1 — Hyperparameter Search Problem
+│   │   ├── 50.1.1 — Learned Parameters versus Hyperparameters
+│   │   ├── 50.1.2 — Continuous, Integer and Categorical Search Spaces
+│   │   ├── 50.1.3 — Conditional Hyperparameters
+│   │   ├── 50.1.4 — Validation Objective and Computational Budget
+│   │   └── 50.1.5 — Logarithmic versus Linear Search Ranges
+│   │
+│   ├── Lesson 50.2 — Grid and Random Search
+│   │   ├── 50.2.1 — Exhaustive Grid Construction
+│   │   ├── 50.2.2 — GridSearchCV
+│   │   ├── 50.2.3 — Random Hyperparameter Sampling
+│   │   ├── 50.2.4 — RandomizedSearchCV
+│   │   └── 50.2.5 — Search Efficiency in High Dimensions
+│   │
+│   ├── Lesson 50.3 — Bayesian Hyperparameter Optimization
+│   │   ├── 50.3.1 — Black-Box Optimization
+│   │   ├── 50.3.2 — Probabilistic Surrogate Models
+│   │   ├── 50.3.3 — Exploration and Exploitation
+│   │   ├── 50.3.4 — Acquisition Functions
+│   │   ├── 50.3.5 — Expected Improvement and Confidence Bounds
+│   │   └── 50.3.6 — Iterative Surrogate Updating
+│   │
+│   ├── Lesson 50.4 — Efficient Multi-Fidelity Optimization
+│   │   ├── 50.4.1 — Training Resource Budgets
+│   │   ├── 50.4.2 — Successive Halving
+│   │   ├── 50.4.3 — Hyperband
+│   │   ├── 50.4.4 — Intermediate Trial Pruning
+│   │   └── 50.4.5 — Resource Allocation and Early Ranking Reliability
+│   │
+│   └── Lesson 50.5 — Practical Optimization with Optuna and AutoML
+│       ├── 50.5.1 — Objective Functions and Study Configuration
+│       ├── 50.5.2 — Tree-Structured Parzen Estimators
+│       ├── 50.5.3 — Conditional Search Spaces
+│       ├── 50.5.4 — Trial Pruning and Experiment Tracking
+│       ├── 50.5.5 — Multiobjective Optimization and Pareto Fronts
+│       ├── 50.5.6 — Automated Model and Pipeline Selection
+│       └── 50.5.7 — Preventing Validation Overfitting during AutoML
+│
+├── 51. Explainable and Interpretable Machine Learning
+│   │
+│   ├── Lesson 51.1 — Interpretability Foundations
+│   │   ├── 51.1.1 — Interpretability versus Explainability
+│   │   ├── 51.1.2 — Intrinsic versus Post-Hoc Explanations
+│   │   ├── 51.1.3 — Global versus Local Explanations
+│   │   ├── 51.1.4 — Model-Specific versus Model-Agnostic Methods
+│   │   └── 51.1.5 — Explanation Fidelity, Stability and Usefulness
+│   │
+│   ├── Lesson 51.2 — Global Feature Importance
+│   │   ├── 51.2.1 — Coefficient-Based Interpretation
+│   │   ├── 51.2.2 — Tree Impurity-Based Importance
+│   │   ├── 51.2.3 — Permutation Feature Importance
+│   │   ├── 51.2.4 — Grouped and Conditional Permutation
+│   │   └── 51.2.5 — Correlated Feature Attribution Limitations
+│   │
+│   ├── Lesson 51.3 — Feature Effect Visualization
+│   │   ├── 51.3.1 — Partial Dependence Plots
+│   │   ├── 51.3.2 — Individual Conditional Expectation
+│   │   ├── 51.3.3 — Accumulated Local Effects
+│   │   ├── 51.3.4 — Two-Feature Interaction Visualizations
+│   │   └── 51.3.5 — Extrapolation and Correlation Pitfalls
+│   │
+│   ├── Lesson 51.4 — Local Explanation with LIME
+│   │   ├── 51.4.1 — Local Surrogate Models
+│   │   ├── 51.4.2 — Perturbation Sampling
+│   │   ├── 51.4.3 — Neighborhood Weighting
+│   │   ├── 51.4.4 — Fitting an Interpretable Local Model
+│   │   └── 51.4.5 — Explanation Stability and Local Fidelity
+│   │
+│   ├── Lesson 51.5 — Shapley Values and SHAP
+│   │   ├── 51.5.1 — Cooperative Games and Feature Coalitions
+│   │   ├── 51.5.2 — Marginal Feature Contributions
+│   │   ├── 51.5.3 — Deriving the Shapley Value Formula
+│   │   ├── 51.5.4 — Additivity and Attribution Properties
+│   │   ├── 51.5.5 — KernelSHAP and TreeSHAP
+│   │   ├── 51.5.6 — SHAP Waterfall, Beeswarm and Dependence Plots
+│   │   └── 51.5.7 — Background Distributions and Attribution Limitations
+│   │
+│   └── Lesson 51.6 — Counterfactual and Example-Based Explanations
+│       ├── 51.6.1 — Counterfactual Prediction Changes
+│       ├── 51.6.2 — Proximity, Feasibility and Actionability
+│       ├── 51.6.3 — Prototype and Criticism-Based Explanations
+│       ├── 51.6.4 — Training Sample Influence
+│       └── 51.6.5 — Distinguishing Model Explanations from Causal Claims
+│
+├── 52. Responsible Learning and Model Reliability
+│   │
+│   ├── Lesson 52.1 — Machine Learning Fairness
+│   │   ├── 52.1.1 — Sources of Historical and Sampling Bias
+│   │   ├── 52.1.2 — Representation and Measurement Bias
+│   │   ├── 52.1.3 — Demographic Parity
+│   │   ├── 52.1.4 — Equal Opportunity and Equalized Odds
+│   │   ├── 52.1.5 — Predictive Parity and Calibration across Groups
+│   │   └── 52.1.6 — Incompatible Fairness Objectives and Context
+│   │
+│   ├── Lesson 52.2 — Fairness Assessment and Mitigation
+│   │   ├── 52.2.1 — Disaggregated Performance Evaluation
+│   │   ├── 52.2.2 — Intersectional Groups and Sample Uncertainty
+│   │   ├── 52.2.3 — Proxy Variables
+│   │   ├── 52.2.4 — Preprocessing and Reweighting Approaches
+│   │   ├── 52.2.5 — In-Processing and Post-Processing Approaches
+│   │   └── 52.2.6 — Documenting Fairness Trade-Offs
+│   │
+│   ├── Lesson 52.3 — Robustness and Stress Testing
+│   │   ├── 52.3.1 — Input Noise and Missing Feature Robustness
+│   │   ├── 52.3.2 — Subpopulation and Worst-Group Performance
+│   │   ├── 52.3.3 — Distribution Shift Stress Tests
+│   │   ├── 52.3.4 — Out-of-Distribution Inputs
+│   │   └── 52.3.5 — Adversarial Robustness and Model Failure Concepts
+│   │
+│   └── Lesson 52.4 — Comprehensive Model Evaluation Project
+│       ├── 52.4.1 — Defining Metrics and Acceptance Criteria
+│       ├── 52.4.2 — Leakage-Safe Hyperparameter Search
+│       ├── 52.4.3 — Statistical Performance Comparison
+│       ├── 52.4.4 — Calibration and Uncertainty Assessment
+│       ├── 52.4.5 — Error Slice and Fairness Analysis
+│       ├── 52.4.6 — Model Explanations and Robustness Testing
+│       └── 52.4.7 — Final Holdout Evaluation and Model Documentation
+│
 ```
