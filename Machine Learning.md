@@ -2,6 +2,19 @@
 
 **AST-style hierarchical knowledge tree | Beginner → Advanced → Production Machine Learning**
 
+- **Sections:** 67
+- **Lessons:** 339
+- **Sublessons:** 1966
+- **Structure:** Subject → Section → Lesson → Numbered sublesson
+- **Prerequisites:** Included independently
+
+## Lesson generation rules
+
+- Generate exactly one lesson group for each node beginning with `Lesson <section.lesson ID> —`. Use the title after the dash.
+- Include every numbered sublesson in its parent lesson group, in tree order. Stop at the end of the lesson subtree. Numbered sublessons are required content within the group, not separate top-level lessons.
+- Do not skip, merge, split or renumber the marked lessons or their sublessons.
+- Treat Machine Learning as an independent curriculum.
+
 ## Complete syllabus tree
 
 ```text
@@ -2156,4 +2169,632 @@ Machine Learning
 │       ├── 52.4.6 — Model Explanations and Robustness Testing
 │       └── 52.4.7 — Final Holdout Evaluation and Model Documentation
 │
+├── 53. Semi-Supervised, Self-Supervised and Weakly Supervised Learning
+│   │
+│   ├── Lesson 53.1 — Semi-Supervised Learning Foundations
+│   │   ├── 53.1.1 — Labeled and Unlabeled Training Data
+│   │   ├── 53.1.2 — Label Scarcity and Annotation Cost
+│   │   ├── 53.1.3 — Smoothness Assumption
+│   │   ├── 53.1.4 — Cluster and Manifold Assumptions
+│   │   └── 53.1.5 — When Unlabeled Data Helps or Harms Learning
+│   │
+│   ├── Lesson 53.2 — Self-Training and Pseudo-Labeling
+│   │   ├── 53.2.1 — Training an Initial Supervised Model
+│   │   ├── 53.2.2 — Generating Pseudo-Labels
+│   │   ├── 53.2.3 — Confidence-Based Sample Selection
+│   │   ├── 53.2.4 — Iterative Retraining
+│   │   ├── 53.2.5 — Confirmation Bias and Error Amplification
+│   │   └── 53.2.6 — Implementing Self-Training Classifiers
+│   │
+│   ├── Lesson 53.3 — Graph-Based Semi-Supervised Learning
+│   │   ├── 53.3.1 — Similarity Graph Construction
+│   │   ├── 53.3.2 — Label Propagation
+│   │   ├── 53.3.3 — Label Spreading
+│   │   ├── 53.3.4 — Graph Smoothness and Laplacian Regularization
+│   │   └── 53.3.5 — Transductive versus Inductive Prediction
+│   │
+│   ├── Lesson 53.4 — Self-Supervised Representation Learning
+│   │   ├── 53.4.1 — Constructing Learning Signals from Raw Data
+│   │   ├── 53.4.2 — Pretext Tasks
+│   │   ├── 53.4.3 — Masked Prediction
+│   │   ├── 53.4.4 — Contrastive Learning and Positive-Negative Pairs
+│   │   ├── 53.4.5 — Representation Collapse and Prevention Concepts
+│   │   └── 53.4.6 — Evaluating Learned Representations on Downstream Tasks
+│   │
+│   └── Lesson 53.5 — Weak Supervision and Noisy Labels
+│       ├── 53.5.1 — Heuristic and Rule-Based Label Sources
+│       ├── 53.5.2 — Labeling Functions
+│       ├── 53.5.3 — Conflicting and Correlated Weak Labels
+│       ├── 53.5.4 — Probabilistic Label Aggregation
+│       ├── 53.5.5 — Positive-Unlabeled Learning
+│       └── 53.5.6 — Evaluating Models with Independently Verified Labels
+│
+├── 54. Active Learning, Online Learning and Transfer Learning
+│   │
+│   ├── Lesson 54.1 — Active Learning
+│   │   ├── 54.1.1 — Selective Label Acquisition
+│   │   ├── 54.1.2 — Pool-Based and Stream-Based Active Learning
+│   │   ├── 54.1.3 — Least-Confidence and Margin Sampling
+│   │   ├── 54.1.4 — Entropy-Based Query Selection
+│   │   ├── 54.1.5 — Query-by-Committee
+│   │   ├── 54.1.6 — Diversity and Representativeness
+│   │   └── 54.1.7 — Evaluating Label Efficiency
+│   │
+│   ├── Lesson 54.2 — Online and Incremental Learning
+│   │   ├── 54.2.1 — Batch versus Sequential Data Arrival
+│   │   ├── 54.2.2 — Incremental Parameter Updates
+│   │   ├── 54.2.3 — partial_fit Interfaces
+│   │   ├── 54.2.4 — Online SGD and Incremental Naive Bayes
+│   │   ├── 54.2.5 — Streaming Preprocessing Statistics
+│   │   └── 54.2.6 — Prequential Test-Then-Train Evaluation
+│   │
+│   ├── Lesson 54.3 — Learning from Nonstationary Data Streams
+│   │   ├── 54.3.1 — Concept Drift
+│   │   ├── 54.3.2 — Abrupt, Gradual and Recurring Changes
+│   │   ├── 54.3.3 — Sliding Windows and Forgetting Mechanisms
+│   │   ├── 54.3.4 — Drift Detection Algorithms
+│   │   ├── 54.3.5 — Adaptive Model Replacement
+│   │   └── 54.3.6 — Balancing Adaptation and Historical Knowledge
+│   │
+│   ├── Lesson 54.4 — Transfer Learning and Domain Adaptation
+│   │   ├── 54.4.1 — Source and Target Domains
+│   │   ├── 54.4.2 — Source and Target Task Relationships
+│   │   ├── 54.4.3 — Transferring Feature Representations
+│   │   ├── 54.4.4 — Instance Reweighting
+│   │   ├── 54.4.5 — Domain-Invariant Representations
+│   │   └── 54.4.6 — Negative Transfer and Target-Domain Evaluation
+│   │
+│   └── Lesson 54.5 — Multi-Task and Continual Learning
+│       ├── 54.5.1 — Related Tasks and Shared Parameters
+│       ├── 54.5.2 — Joint Learning Objectives
+│       ├── 54.5.3 — Task Weighting and Negative Transfer
+│       ├── 54.5.4 — Sequential Task Learning
+│       ├── 54.5.5 — Catastrophic Forgetting
+│       └── 54.5.6 — Replay, Regularization and Continual Evaluation Concepts
+│
+├── 55. Gaussian Processes and Bayesian Machine Learning
+│   │
+│   ├── Lesson 55.1 — Bayesian Learning and Function Priors
+│   │   ├── 55.1.1 — Uncertainty over Model Parameters
+│   │   ├── 55.1.2 — Uncertainty over Predictive Functions
+│   │   ├── 55.1.3 — Prior and Posterior Function Distributions
+│   │   └── 55.1.4 — Bayesian Model Averaging
+│   │
+│   ├── Lesson 55.2 — Gaussian Process Foundations
+│   │   ├── 55.2.1 — Gaussian Processes as Distributions over Functions
+│   │   ├── 55.2.2 — Mean Functions
+│   │   ├── 55.2.3 — Covariance and Kernel Functions
+│   │   ├── 55.2.4 — Sampling from Gaussian Process Priors
+│   │   └── 55.2.5 — Kernel Smoothness and Length Scale
+│   │
+│   ├── Lesson 55.3 — Gaussian Process Regression
+│   │   ├── 55.3.1 — Joint Gaussian Distribution of Training and Test Values
+│   │   ├── 55.3.2 — Conditioning on Observed Targets
+│   │   ├── 55.3.3 — Deriving Posterior Predictive Mean
+│   │   ├── 55.3.4 — Deriving Posterior Predictive Covariance
+│   │   ├── 55.3.5 — Observation Noise and Predictive Uncertainty
+│   │   └── 55.3.6 — Implementing Gaussian Process Regression
+│   │
+│   ├── Lesson 55.4 — Gaussian Process Hyperparameter Learning
+│   │   ├── 55.4.1 — Kernel Parameter Selection
+│   │   ├── 55.4.2 — Log Marginal Likelihood
+│   │   ├── 55.4.3 — Data Fit and Complexity Terms
+│   │   ├── 55.4.4 — Cholesky-Based Stable Computation
+│   │   ├── 55.4.5 — Sparse Gaussian Process Approximation
+│   │   └── 55.4.6 — Gaussian Process Scalability and Practical Limitations
+│   │
+│   └── Lesson 55.5 — Approximate Bayesian Inference
+│       ├── 55.5.1 — Intractable Posterior Distributions
+│       ├── 55.5.2 — Laplace Approximation
+│       ├── 55.5.3 — Importance Sampling
+│       ├── 55.5.4 — Markov Chain Monte Carlo
+│       ├── 55.5.5 — Metropolis–Hastings and Gibbs Sampling
+│       ├── 55.5.6 — Variational Inference and Evidence Lower Bounds
+│       └── 55.5.7 — Approximate Gaussian Process Classification
+│
+├── 56. Probabilistic Graphical Models and Sequential Latent States
+│   │
+│   ├── Lesson 56.1 — Graph-Based Probability Representation
+│   │   ├── 56.1.1 — Variables, Nodes and Edges
+│   │   ├── 56.1.2 — Directed and Undirected Graphs
+│   │   ├── 56.1.3 — Conditional Independence Structures
+│   │   └── 56.1.4 — Factorization of Joint Distributions
+│   │
+│   ├── Lesson 56.2 — Bayesian Networks
+│   │   ├── 56.2.1 — Directed Acyclic Graphs
+│   │   ├── 56.2.2 — Conditional Probability Tables
+│   │   ├── 56.2.3 — Bayesian Network Factorization
+│   │   ├── 56.2.4 — D-Separation and Independence
+│   │   ├── 56.2.5 — Parameter Learning
+│   │   └── 56.2.6 — Structure Learning and Inference Limitations
+│   │
+│   ├── Lesson 56.3 — Markov Random Fields and Graphical Inference
+│   │   ├── 56.3.1 — Undirected Dependency Graphs
+│   │   ├── 56.3.2 — Cliques and Potential Functions
+│   │   ├── 56.3.3 — Partition Functions
+│   │   ├── 56.3.4 — Factor Graphs
+│   │   ├── 56.3.5 — Variable Elimination
+│   │   └── 56.3.6 — Belief Propagation and Approximate Inference
+│   │
+│   ├── Lesson 56.4 — Markov Chains
+│   │   ├── 56.4.1 — States and State Transitions
+│   │   ├── 56.4.2 — Markov Property
+│   │   ├── 56.4.3 — Transition Probability Matrices
+│   │   ├── 56.4.4 — Multi-Step State Distributions
+│   │   └── 56.4.5 — Stationary Distributions
+│   │
+│   ├── Lesson 56.5 — Hidden Markov Models
+│   │   ├── 56.5.1 — Hidden States and Observed Sequences
+│   │   ├── 56.5.2 — Initial State Probabilities
+│   │   ├── 56.5.3 — Transition and Emission Distributions
+│   │   ├── 56.5.4 — Sequence Joint Probability
+│   │   ├── 56.5.5 — Forward and Backward Algorithm Derivation
+│   │   ├── 56.5.6 — Viterbi Decoding
+│   │   └── 56.5.7 — Baum–Welch Parameter Estimation
+│   │
+│   └── Lesson 56.6 — State-Space Models and Kalman Filtering
+│       ├── 56.6.1 — Latent State Evolution
+│       ├── 56.6.2 — Observation and Transition Equations
+│       ├── 56.6.3 — Prediction and Measurement Updates
+│       ├── 56.6.4 — Kalman Gain and Covariance Updates
+│       ├── 56.6.5 — Filtering versus Smoothing
+│       └── 56.6.6 — Sequential State Estimation Applications
+│
+├── 57. Neural Networks and Other Learning Paradigms
+│   │
+│   ├── Lesson 57.1 — Artificial Neural Network Foundations
+│   │   ├── 57.1.1 — Artificial Neurons
+│   │   ├── 57.1.2 — Weighted Inputs and Bias
+│   │   ├── 57.1.3 — Nonlinear Activation Functions
+│   │   ├── 57.1.4 — Hidden Layers and Multilayer Perceptrons
+│   │   └── 57.1.5 — Neural Networks as Function Approximators
+│   │
+│   ├── Lesson 57.2 — Neural Network Forward and Backward Computation
+│   │   ├── 57.2.1 — Layer-by-Layer Forward Propagation
+│   │   ├── 57.2.2 — Matrix-Based Network Computation
+│   │   ├── 57.2.3 — Output Loss Calculation
+│   │   ├── 57.2.4 — Chain Rule through Network Layers
+│   │   ├── 57.2.5 — Deriving Backpropagation for a Small Network
+│   │   └── 57.2.6 — Gradient-Based Network Training
+│   │
+│   ├── Lesson 57.3 — Practical Multilayer Perceptron Models
+│   │   ├── 57.3.1 — MLPClassifier and MLPRegressor
+│   │   ├── 57.3.2 — Hidden Layer and Activation Selection
+│   │   ├── 57.3.3 — Weight Initialization
+│   │   ├── 57.3.4 — Regularization and Early Stopping
+│   │   └── 57.3.5 — Comparing Neural and Classical Tabular Models
+│   │
+│   ├── Lesson 57.4 — Representation Learning and Pretrained Models
+│   │   ├── 57.4.1 — Learned versus Handcrafted Features
+│   │   ├── 57.4.2 — Embedding Vectors
+│   │   ├── 57.4.3 — Convolutional and Sequential Representation Concepts
+│   │   ├── 57.4.4 — Autoencoder Latent Representations
+│   │   ├── 57.4.5 — Pretrained Model Feature Extraction
+│   │   └── 57.4.6 — Classical Machine Learning over Learned Embeddings
+│   │
+│   └── Lesson 57.5 — Reinforcement Learning and Bandit Foundations
+│       ├── 57.5.1 — Agent, Environment, Action and Reward
+│       ├── 57.5.2 — Sequential Decision Problems
+│       ├── 57.5.3 — Multi-Armed Bandits
+│       ├── 57.5.4 — Exploration and Exploitation
+│       ├── 57.5.5 — Policies and Value Functions
+│       └── 57.5.6 — Distinguishing Prediction from Sequential Decision Learning
+│
+├── 58. Time-Series Machine Learning and Forecasting
+│   │
+│   ├── Lesson 58.1 — Time-Series Data Foundations
+│   │   ├── 58.1.1 — Temporal Observations and Time Indexes
+│   │   ├── 58.1.2 — Regular and Irregular Sampling
+│   │   ├── 58.1.3 — Trend, Seasonality and Cyclic Behavior
+│   │   ├── 58.1.4 — Stationarity
+│   │   ├── 58.1.5 — Autocorrelation and Partial Autocorrelation
+│   │   └── 58.1.6 — Time-Series Decomposition
+│   │
+│   ├── Lesson 58.2 — Framing Forecasting as Supervised Learning
+│   │   ├── 58.2.1 — Forecast Origins and Prediction Horizons
+│   │   ├── 58.2.2 — Sliding Window Dataset Construction
+│   │   ├── 58.2.3 — Lagged Target Features
+│   │   ├── 58.2.4 — Shifted Rolling and Expanding Statistics
+│   │   ├── 58.2.5 — Known and Unknown Future Covariates
+│   │   └── 58.2.6 — Preventing Look-Ahead Bias
+│   │
+│   ├── Lesson 58.3 — Classical Forecasting Models
+│   │   ├── 58.3.1 — Naive and Seasonal Naive Forecasts
+│   │   ├── 58.3.2 — Moving Average Forecasting
+│   │   ├── 58.3.3 — Exponential Smoothing
+│   │   ├── 58.3.4 — Holt and Holt–Winters Methods
+│   │   ├── 58.3.5 — Autoregressive and Moving Average Models
+│   │   ├── 58.3.6 — ARIMA and Seasonal ARIMA
+│   │   └── 58.3.7 — Forecast Residual Diagnostics
+│   │
+│   ├── Lesson 58.4 — Machine Learning-Based Forecasting
+│   │   ├── 58.4.1 — Linear Regression with Temporal Features
+│   │   ├── 58.4.2 — Random Forest and Gradient Boosting Forecasts
+│   │   ├── 58.4.3 — Recursive Multi-Step Prediction
+│   │   ├── 58.4.4 — Direct Multi-Horizon Prediction
+│   │   ├── 58.4.5 — Multioutput Forecasting
+│   │   └── 58.4.6 — Global Models across Multiple Time Series
+│   │
+│   ├── Lesson 58.5 — Forecast Validation and Uncertainty
+│   │   ├── 58.5.1 — Expanding Window Backtesting
+│   │   ├── 58.5.2 — Rolling Window Backtesting
+│   │   ├── 58.5.3 — Forecast Horizon-Specific Metrics
+│   │   ├── 58.5.4 — Prediction Intervals and Quantile Forecasts
+│   │   ├── 58.5.5 — Temporal Dependence and Coverage Limitations
+│   │   └── 58.5.6 — Comparing Forecasts against Seasonal Baselines
+│   │
+│   └── Lesson 58.6 — Advanced Temporal Prediction Problems
+│       ├── 58.6.1 — Intermittent Demand Forecasting
+│       ├── 58.6.2 — Hierarchical Forecasting and Reconciliation
+│       ├── 58.6.3 — Time-Series Classification
+│       ├── 58.6.4 — Dynamic Time Warping
+│       ├── 58.6.5 — Temporal Anomaly Detection
+│       └── 58.6.6 — Change Point Detection
+│
+├── 59. Recommender Systems and Learning to Rank
+│   │
+│   ├── Lesson 59.1 — Recommendation Problem Foundations
+│   │   ├── 59.1.1 — Users, Items and Interactions
+│   │   ├── 59.1.2 — Explicit and Implicit Feedback
+│   │   ├── 59.1.3 — User-Item Interaction Matrices
+│   │   ├── 59.1.4 — Interaction Sparsity
+│   │   └── 59.1.5 — Popularity Baselines and Cold-Start Problems
+│   │
+│   ├── Lesson 59.2 — Content-Based Recommendation
+│   │   ├── 59.2.1 — Item Feature Representations
+│   │   ├── 59.2.2 — User Preference Profiles
+│   │   ├── 59.2.3 — Similarity-Based Item Ranking
+│   │   ├── 59.2.4 — Content and Metadata Features
+│   │   └── 59.2.5 — Content-Based Recommendation Limitations
+│   │
+│   ├── Lesson 59.3 — Collaborative Filtering
+│   │   ├── 59.3.1 — User-Based Similarity
+│   │   ├── 59.3.2 — Item-Based Similarity
+│   │   ├── 59.3.3 — Neighborhood-Based Rating Prediction
+│   │   ├── 59.3.4 — Rating Centering and Similarity Weighting
+│   │   └── 59.3.5 — Scalability and Sparse Interaction Challenges
+│   │
+│   ├── Lesson 59.4 — Matrix Factorization for Recommendation
+│   │   ├── 59.4.1 — User and Item Latent Factors
+│   │   ├── 59.4.2 — Dot-Product Preference Prediction
+│   │   ├── 59.4.3 — Observed-Entry Reconstruction Loss
+│   │   ├── 59.4.4 — Regularized Factorization Objectives
+│   │   ├── 59.4.5 — Stochastic Gradient-Based Factorization
+│   │   ├── 59.4.6 — Alternating Least Squares
+│   │   └── 59.4.7 — Implicit Feedback and Confidence-Weighted Factorization
+│   │
+│   ├── Lesson 59.5 — Learning to Rank
+│   │   ├── 59.5.1 — Queries, Candidates and Relevance Labels
+│   │   ├── 59.5.2 — Pointwise Ranking Objectives
+│   │   ├── 59.5.3 — Pairwise Ranking Objectives
+│   │   ├── 59.5.4 — Listwise Ranking Objectives
+│   │   ├── 59.5.5 — RankNet and LambdaRank Concepts
+│   │   └── 59.5.6 — LambdaMART and Tree-Based Ranking
+│   │
+│   ├── Lesson 59.6 — Recommendation and Ranking Evaluation
+│   │   ├── 59.6.1 — Precision@K and Recall@K
+│   │   ├── 59.6.2 — Hit Rate and Mean Reciprocal Rank
+│   │   ├── 59.6.3 — Mean Average Precision
+│   │   ├── 59.6.4 — Discounted and Normalized Discounted Cumulative Gain
+│   │   ├── 59.6.5 — Coverage, Diversity and Novelty
+│   │   └── 59.6.6 — Temporal Splits, Exposure Bias and Negative Sampling
+│   │
+│   └── Lesson 59.7 — Hybrid and Two-Stage Recommendation Systems
+│       ├── 59.7.1 — Combining Content and Collaborative Signals
+│       ├── 59.7.2 — Candidate Generation
+│       ├── 59.7.3 — Feature-Based Candidate Ranking
+│       ├── 59.7.4 — Reranking and Business Constraints
+│       ├── 59.7.5 — Feedback Loops and Popularity Bias
+│       └── 59.7.6 — Offline versus Online Recommendation Evaluation
+│
+├── 60. Causal Machine Learning and Treatment Effect Estimation
+│   │
+│   ├── Lesson 60.1 — Prediction versus Causal Inference
+│   │   ├── 60.1.1 — Predictive Association
+│   │   ├── 60.1.2 — Interventions and Counterfactual Outcomes
+│   │   ├── 60.1.3 — Potential Outcomes Framework
+│   │   ├── 60.1.4 — Average and Conditional Treatment Effects
+│   │   └── 60.1.5 — Fundamental Problem of Causal Inference
+│   │
+│   ├── Lesson 60.2 — Causal Assumptions and Identification
+│   │   ├── 60.2.1 — Confounders, Mediators and Colliders
+│   │   ├── 60.2.2 — Causal Directed Acyclic Graphs
+│   │   ├── 60.2.3 — Backdoor Adjustment
+│   │   ├── 60.2.4 — Exchangeability and Unconfoundedness
+│   │   ├── 60.2.5 — Positivity and Consistency
+│   │   └── 60.2.6 — Identifiability and Unmeasured Confounding
+│   │
+│   ├── Lesson 60.3 — Experimental and Observational Effect Estimation
+│   │   ├── 60.3.1 — Randomized Controlled Experiments
+│   │   ├── 60.3.2 — Difference-in-Means Estimation
+│   │   ├── 60.3.3 — Propensity Score Estimation
+│   │   ├── 60.3.4 — Matching and Covariate Balance
+│   │   ├── 60.3.5 — Inverse Probability Weighting
+│   │   └── 60.3.6 — Outcome Regression and Doubly Robust Estimation
+│   │
+│   ├── Lesson 60.4 — Machine Learning for Heterogeneous Treatment Effects
+│   │   ├── 60.4.1 — S-Learner and T-Learner
+│   │   ├── 60.4.2 — X-Learner
+│   │   ├── 60.4.3 — R-Learner and Residualization
+│   │   ├── 60.4.4 — Double Machine Learning and Cross-Fitting
+│   │   └── 60.4.5 — Causal Forests
+│   │
+│   └── Lesson 60.5 — Uplift Modeling and Causal Evaluation
+│       ├── 60.5.1 — Incremental Response Modeling
+│       ├── 60.5.2 — Treatment and Control Outcome Predictions
+│       ├── 60.5.3 — Uplift Curves and Qini Curves
+│       ├── 60.5.4 — Policy Value and Treatment Cost
+│       ├── 60.5.5 — Sensitivity Analysis
+│       └── 60.5.6 — Limitations of Individual Treatment Effect Evaluation
+│
+├── 61. Survival Analysis and Time-to-Event Learning
+│   │
+│   ├── Lesson 61.1 — Survival Data Representation
+│   │   ├── 61.1.1 — Event Times and Observation Windows
+│   │   ├── 61.1.2 — Right, Left and Interval Censoring
+│   │   ├── 61.1.3 — Truncation and Delayed Entry
+│   │   ├── 61.1.4 — Survival and Hazard Functions
+│   │   └── 61.1.5 — Censoring Assumptions
+│   │
+│   ├── Lesson 61.2 — Nonparametric Survival Estimation
+│   │   ├── 61.2.1 — Risk Sets
+│   │   ├── 61.2.2 — Kaplan–Meier Estimator
+│   │   ├── 61.2.3 — Nelson–Aalen Cumulative Hazard
+│   │   ├── 61.2.4 — Comparing Survival Curves
+│   │   └── 61.2.5 — Log-Rank Test
+│   │
+│   ├── Lesson 61.3 — Regression Models for Survival Data
+│   │   ├── 61.3.1 — Cox Proportional Hazards Model
+│   │   ├── 61.3.2 — Partial Likelihood Derivation
+│   │   ├── 61.3.3 — Hazard Ratio Interpretation
+│   │   ├── 61.3.4 — Proportional Hazards Assumption
+│   │   └── 61.3.5 — Accelerated Failure Time Models
+│   │
+│   └── Lesson 61.4 — Machine Learning Survival Models
+│       ├── 61.4.1 — Random Survival Forests
+│       ├── 61.4.2 — Gradient-Boosted Survival Models
+│       ├── 61.4.3 — Time-Dependent Risk Prediction
+│       ├── 61.4.4 — Concordance Index
+│       ├── 61.4.5 — Time-Dependent AUC and Integrated Brier Score
+│       └── 61.4.6 — Competing Risks and Calibration Concepts
+│
+├── 62. Classical Machine Learning for Text, Images and Structured Signals
+│   │
+│   ├── Lesson 62.1 — Text Classification and Topic Discovery
+│   │   ├── 62.1.1 — Sparse Document Feature Matrices
+│   │   ├── 62.1.2 — Naive Bayes for Text Classification
+│   │   ├── 62.1.3 — Linear SVM and Logistic Regression for Text
+│   │   ├── 62.1.4 — Latent Semantic Analysis
+│   │   ├── 62.1.5 — Latent Dirichlet Allocation
+│   │   └── 62.1.6 — Evaluating Text Models and Topic Quality
+│   │
+│   ├── Lesson 62.2 — Classical Image Classification
+│   │   ├── 62.2.1 — Images as Numerical Arrays
+│   │   ├── 62.2.2 — Color and Intensity Histograms
+│   │   ├── 62.2.3 — Gradient and Edge Features
+│   │   ├── 62.2.4 — Histogram of Oriented Gradients
+│   │   ├── 62.2.5 — Local Binary Pattern Features
+│   │   └── 62.2.6 — Image Classification with Classical Estimators
+│   │
+│   ├── Lesson 62.3 — Signal and Sensor Feature Learning
+│   │   ├── 62.3.1 — Discrete Signals and Sampling Frequency
+│   │   ├── 62.3.2 — Time-Domain Statistical Features
+│   │   ├── 62.3.3 — Frequency-Domain Representation
+│   │   ├── 62.3.4 — Fourier Transform and Power Spectral Features
+│   │   ├── 62.3.5 — Windowed Sensor Feature Extraction
+│   │   └── 62.3.6 — Activity and Equipment Condition Classification
+│   │
+│   └── Lesson 62.4 — Graph and Network-Based Machine Learning
+│       ├── 62.4.1 — Node, Edge and Graph Prediction Tasks
+│       ├── 62.4.2 — Degree, Centrality and Neighborhood Features
+│       ├── 62.4.3 — Random Walk-Based Node Representations
+│       ├── 62.4.4 — Graph Embeddings and Classical Classifiers
+│       ├── 62.4.5 — Link Prediction Similarity Measures
+│       └── 62.4.6 — Graph Splitting and Connectivity Leakage
+│
+├── 63. Distribution Shift and Advanced Generalization
+│   │
+│   ├── Lesson 63.1 — Distribution Shift Taxonomy
+│   │   ├── 63.1.1 — Training and Deployment Distributions
+│   │   ├── 63.1.2 — Covariate Shift
+│   │   ├── 63.1.3 — Label Shift
+│   │   ├── 63.1.4 — Concept Shift
+│   │   └── 63.1.5 — Support Mismatch and Extrapolation
+│   │
+│   ├── Lesson 63.2 — Learning under Distribution Shift
+│   │   ├── 63.2.1 — Importance Weighting and Density Ratios
+│   │   ├── 63.2.2 — Class Prior Correction
+│   │   ├── 63.2.3 — Domain Generalization
+│   │   ├── 63.2.4 — Distributionally Robust Optimization
+│   │   └── 63.2.5 — Target-Domain Adaptation and Validation
+│   │
+│   └── Lesson 63.3 — Selective Prediction and Safe Model Failure
+│       ├── 63.3.1 — Prediction Rejection and Abstention
+│       ├── 63.3.2 — Confidence-Based Selective Prediction
+│       ├── 63.3.3 — Risk-Coverage Trade-Offs
+│       ├── 63.3.4 — Out-of-Distribution Detection
+│       └── 63.3.5 — Human Review, Fallback Models and Escalation Policies
+│
+├── 64. Scalable and Efficient Machine Learning
+│   │
+│   ├── Lesson 64.1 — Computational Complexity of Learning Algorithms
+│   │   ├── 64.1.1 — Training and Inference Complexity
+│   │   ├── 64.1.2 — Sample Count and Feature Dimension Scaling
+│   │   ├── 64.1.3 — Time and Space Complexity
+│   │   ├── 64.1.4 — Parameter Count and Model Storage
+│   │   └── 64.1.5 — Comparing Algorithm Resource Requirements
+│   │
+│   ├── Lesson 64.2 — Memory-Efficient and Out-of-Core Learning
+│   │   ├── 64.2.1 — Dense versus Sparse Feature Matrices
+│   │   ├── 64.2.2 — CSR and CSC Sparse Matrix Formats
+│   │   ├── 64.2.3 — Chunked Dataset Loading
+│   │   ├── 64.2.4 — Memory-Mapped Numerical Data
+│   │   ├── 64.2.5 — Incremental Preprocessing and Training
+│   │   └── 64.2.6 — Memory Profiling and Batch Size Selection
+│   │
+│   ├── Lesson 64.3 — Parallel and Distributed Model Training
+│   │   ├── 64.3.1 — Independent Parallel Model Training
+│   │   ├── 64.3.2 — Data Parallelism and Partitioning
+│   │   ├── 64.3.3 — CPU Threading and Process-Based Parallelism
+│   │   ├── 64.3.4 — GPU-Accelerated Numerical Computation
+│   │   ├── 64.3.5 — Distributed Gradient and Tree Learning Concepts
+│   │   └── 64.3.6 — Communication, Synchronization and Scaling Costs
+│   │
+│   └── Lesson 64.4 — Model Performance Optimization
+│       ├── 64.4.1 — Profiling Training and Prediction Bottlenecks
+│       ├── 64.4.2 — Vectorized and Batched Inference
+│       ├── 64.4.3 — Feature and Model Simplification
+│       ├── 64.4.4 — Model Compression and Reduced Precision
+│       ├── 64.4.5 — Accuracy, Latency and Memory Trade-Offs
+│       └── 64.4.6 — Benchmarking under Realistic Workloads
+│
+├── 65. Reproducible Training and Model Deployment
+│   │
+│   ├── Lesson 65.1 — Organizing Machine Learning Projects
+│   │   ├── 65.1.1 — Separating Data, Features, Models and Reports
+│   │   ├── 65.1.2 — Configurable Training Workflows
+│   │   ├── 65.1.3 — Dataset and Code Versioning
+│   │   ├── 65.1.4 — Random Seed and Dependency Management
+│   │   ├── 65.1.5 — Experiment Metadata and Data Lineage
+│   │   └── 65.1.6 — Reproducing a Complete Training Run
+│   │
+│   ├── Lesson 65.2 — Experiment Tracking and Model Artifacts
+│   │   ├── 65.2.1 — Tracking Parameters, Metrics and Artifacts
+│   │   ├── 65.2.2 — Experiment Comparisons
+│   │   ├── 65.2.3 — Model Serialization
+│   │   ├── 65.2.4 — Persisting Complete Preprocessing Pipelines
+│   │   ├── 65.2.5 — Unsafe Pickle Deserialization and Artifact Trust
+│   │   └── 65.2.6 — Model Registry and Version Management
+│   │
+│   ├── Lesson 65.3 — Batch, Online and Streaming Inference
+│   │   ├── 65.3.1 — Offline Batch Prediction
+│   │   ├── 65.3.2 — Real-Time Request-Response Prediction
+│   │   ├── 65.3.3 — Streaming Prediction
+│   │   ├── 65.3.4 — Prediction Latency and Throughput
+│   │   ├── 65.3.5 — Feature Availability and Freshness
+│   │   └── 65.3.6 — Choosing an Inference Architecture
+│   │
+│   ├── Lesson 65.4 — Serving Machine Learning Models through APIs
+│   │   ├── 65.4.1 — HTTP and JSON Fundamentals
+│   │   ├── 65.4.2 — Model Loading and Application Initialization
+│   │   ├── 65.4.3 — Prediction Request Schemas
+│   │   ├── 65.4.4 — Feature Validation and Preprocessing
+│   │   ├── 65.4.5 — Prediction and Probability Responses
+│   │   ├── 65.4.6 — Error Handling and Request Logging
+│   │   └── 65.4.7 — Building a Minimal Python Model Inference Service
+│   │
+│   └── Lesson 65.5 — Reliable Model Release Strategies
+│       ├── 65.5.1 — Staging and Production Environments
+│       ├── 65.5.2 — Training-Serving Skew
+│       ├── 65.5.3 — Model Compatibility and Prediction Tests
+│       ├── 65.5.4 — Shadow Deployment
+│       ├── 65.5.5 — Canary Release and A/B Evaluation
+│       └── 65.5.6 — Version Rollback and Safe Model Replacement
+│
+├── 66. Model Monitoring, Maintenance and Security
+│   │
+│   ├── Lesson 66.1 — Production Model Monitoring
+│   │   ├── 66.1.1 — Data Quality and Schema Monitoring
+│   │   ├── 66.1.2 — Missing Features and Unknown Categories
+│   │   ├── 66.1.3 — Prediction Distribution Monitoring
+│   │   ├── 66.1.4 — Latency, Throughput and Error Rates
+│   │   ├── 66.1.5 — Ground Truth Collection and Delayed Labels
+│   │   └── 66.1.6 — Performance Monitoring by Time and Data Segment
+│   │
+│   ├── Lesson 66.2 — Data Drift and Concept Drift Detection
+│   │   ├── 66.2.1 — Reference and Current Data Distributions
+│   │   ├── 66.2.2 — Population Stability Index
+│   │   ├── 66.2.3 — Kolmogorov–Smirnov Distribution Comparison
+│   │   ├── 66.2.4 — Wasserstein Distance and Distribution Divergence
+│   │   ├── 66.2.5 — Multivariate Drift Detection
+│   │   └── 66.2.6 — Distinguishing Statistical Drift from Business Impact
+│   │
+│   ├── Lesson 66.3 — Model Retraining and Continuous Evaluation
+│   │   ├── 66.3.1 — Scheduled and Trigger-Based Retraining
+│   │   ├── 66.3.2 — New Training Dataset Construction
+│   │   ├── 66.3.3 — Feature and Label Quality Revalidation
+│   │   ├── 66.3.4 — Champion–Challenger Evaluation
+│   │   ├── 66.3.5 — Retraining Acceptance Criteria
+│   │   └── 66.3.6 — Monitoring Feedback Loops and Model Degradation
+│   │
+│   ├── Lesson 66.4 — Machine Learning Privacy and Security
+│   │   ├── 66.4.1 — Sensitive Training Data and Data Minimization
+│   │   ├── 66.4.2 — Training Data Memorization and Privacy Risks
+│   │   ├── 66.4.3 — Data Poisoning and Model Integrity Risks
+│   │   ├── 66.4.4 — Membership Inference and Model Extraction Concepts
+│   │   ├── 66.4.5 — Differential Privacy Fundamentals
+│   │   ├── 66.4.6 — Federated Learning and Secure Aggregation Concepts
+│   │   └── 66.4.7 — Securing Model Artifacts and Inference Access
+│   │
+│   └── Lesson 66.5 — Model Governance and Documentation
+│       ├── 66.5.1 — Model Cards and Intended Use
+│       ├── 66.5.2 — Training Dataset Documentation
+│       ├── 66.5.3 — Performance, Fairness and Risk Records
+│       ├── 66.5.4 — Human Oversight and Accountability
+│       ├── 66.5.5 — Model Change Approval and Audit Trails
+│       └── 66.5.6 — Model Retirement and Lifecycle Management
+│
+└── 67. End-to-End Machine Learning Engineering Projects
+    │
+    ├── Lesson 67.1 — Regression System from Scratch
+    │   ├── 67.1.1 — Defining a Continuous Prediction Problem
+    │   ├── 67.1.2 — Constructing a Numerical Feature Dataset
+    │   ├── 67.1.3 — Implementing Least Squares and Gradient Descent
+    │   ├── 67.1.4 — Implementing Regularized Regression
+    │   ├── 67.1.5 — Comparing against Library Implementations
+    │   └── 67.1.6 — Evaluating Generalization and Prediction Uncertainty
+    │
+    ├── Lesson 67.2 — Imbalanced Classification System
+    │   ├── 67.2.1 — Constructing a Rare Event Prediction Dataset
+    │   ├── 67.2.2 — Designing Leakage-Safe Data Splits
+    │   ├── 67.2.3 — Comparing Logistic, Tree and Ensemble Models
+    │   ├── 67.2.4 — Class Weighting and Resampling Experiments
+    │   ├── 67.2.5 — Probability Calibration and Decision Thresholds
+    │   └── 67.2.6 — Cost-Based Evaluation and Error Analysis
+    │
+    ├── Lesson 67.3 — Customer Segmentation and Anomaly Detection System
+    │   ├── 67.3.1 — Constructing Customer-Level Features
+    │   ├── 67.3.2 — Numerical Scaling and Dimensionality Reduction
+    │   ├── 67.3.3 — Comparing Centroid, Density and Mixture Clustering
+    │   ├── 67.3.4 — Segment Interpretation and Stability Analysis
+    │   ├── 67.3.5 — Detecting Unusual Behavioral Patterns
+    │   └── 67.3.6 — Documenting Actionable Segments and Limitations
+    │
+    ├── Lesson 67.4 — Demand Forecasting System
+    │   ├── 67.4.1 — Constructing a Multi-Period Forecasting Dataset
+    │   ├── 67.4.2 — Leakage-Safe Temporal Feature Engineering
+    │   ├── 67.4.3 — Classical Forecasting Baselines
+    │   ├── 67.4.4 — Training Gradient-Boosted Forecast Models
+    │   ├── 67.4.5 — Rolling Backtesting and Forecast Intervals
+    │   └── 67.4.6 — Forecast Monitoring and Model Adaptation
+    │
+    ├── Lesson 67.5 — Recommendation and Ranking System
+    │   ├── 67.5.1 — Preparing User-Item Interaction Data
+    │   ├── 67.5.2 — Implementing Similarity-Based Recommendation
+    │   ├── 67.5.3 — Training Matrix Factorization Models
+    │   ├── 67.5.4 — Constructing a Candidate Ranking Dataset
+    │   ├── 67.5.5 — Evaluating Ranking Quality and Cold-Start Behavior
+    │   └── 67.5.6 — Building a Two-Stage Recommendation Workflow
+    │
+    ├── Lesson 67.6 — Advanced Learning and Limited-Label Project
+    │   ├── 67.6.1 — Establishing a Small Labeled Training Dataset
+    │   ├── 67.6.2 — Training a Supervised Baseline
+    │   ├── 67.6.3 — Semi-Supervised Pseudo-Labeling
+    │   ├── 67.6.4 — Active Learning Sample Acquisition
+    │   ├── 67.6.5 — Comparing Performance per Acquired Label
+    │   └── 67.6.6 — Evaluating Reliability on Independent Test Data
+    │
+    └── Lesson 67.7 — Complete Production Machine Learning Capstone
+        ├── 67.7.1 — Problem Definition and Acceptance Criteria
+        ├── 67.7.2 — Data Acquisition and Dataset Versioning
+        ├── 67.7.3 — Mathematical and Statistical Data Investigation
+        ├── 67.7.4 — Reproducible Feature Engineering Pipeline
+        ├── 67.7.5 — Baseline and Candidate Model Training
+        ├── 67.7.6 — Nested Validation and Hyperparameter Optimization
+        ├── 67.7.7 — Model Selection and Final Holdout Evaluation
+        ├── 67.7.8 — Explainability, Fairness and Uncertainty Assessment
+        ├── 67.7.9 — Model Serialization and Inference Deployment
+        ├── 67.7.10 — Automated Prediction and Regression Testing
+        ├── 67.7.11 — Production Monitoring and Retraining Design
+        └── 67.7.12 — Complete Technical Documentation and Model Governance
 ```
