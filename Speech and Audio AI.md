@@ -381,3 +381,380 @@ Speech and Audio AI
         ├── 8.5.6 — Streaming Large Audio Datasets
         └── 8.5.7 — Reproducible Dataset Manifests and Preprocessing Configurations
 ```
+
+## Part III — Machine Learning, Neural Audio and Speech Recognition
+
+```text
+Speech and Audio AI
+│
+├── 09. Machine Learning and Neural Network Foundations
+│   │
+│   ├── Lesson 9.1 — Learning from Acoustic Data
+│   │   ├── 9.1.1 — Audio Samples, Features and Target Labels
+│   │   ├── 9.1.2 — Supervised and Unsupervised Learning
+│   │   ├── 9.1.3 — Self-Supervised Acoustic Learning
+│   │   ├── 9.1.4 — Classification, Regression and Clustering
+│   │   ├── 9.1.5 — Parameters, Hyperparameters and Learning Objectives
+│   │   └── 9.1.6 — Underfitting, Overfitting and Acoustic Generalization
+│   │
+│   ├── Lesson 9.2 — Classical Machine Learning for Audio
+│   │   ├── 9.2.1 — Constructing Fixed-Length Acoustic Feature Vectors
+│   │   ├── 9.2.2 — K-Nearest-Neighbor Classification
+│   │   ├── 9.2.3 — Logistic Regression and Support Vector Machines
+│   │   ├── 9.2.4 — Decision Trees and Random Forests
+│   │   ├── 9.2.5 — Gaussian Mixture Models and Expectation-Maximization
+│   │   └── 9.2.6 — Comparing Classical Acoustic Classification Baselines
+│   │
+│   ├── Lesson 9.3 — Artificial Neural Networks for Audio
+│   │   ├── 9.3.1 — Artificial Neurons, Weights and Biases
+│   │   ├── 9.3.2 — Activation Functions and Nonlinear Computation
+│   │   ├── 9.3.3 — Multilayer Neural Network Architecture
+│   │   ├── 9.3.4 — Forward Propagation and Hidden Representations
+│   │   ├── 9.3.5 — Output Logits and Softmax Probabilities
+│   │   └── 9.3.6 — Neural Acoustic Feature Learning
+│   │
+│   ├── Lesson 9.4 — Neural Audio Training and Optimization
+│   │   ├── 9.4.1 — Mean Squared Error and Cross-Entropy Loss
+│   │   ├── 9.4.2 — Computational Graphs and Backpropagation
+│   │   ├── 9.4.3 — Batch and Stochastic Gradient Descent
+│   │   ├── 9.4.4 — Adam and AdamW Optimizers
+│   │   ├── 9.4.5 — Initialization, Normalization and Regularization
+│   │   ├── 9.4.6 — Gradient Clipping and Learning Rate Scheduling
+│   │   └── 9.4.7 — Diagnosing Training Instability and Generalization Failures
+│   │
+│   └── Lesson 9.5 — Neural Audio Implementation with PyTorch
+│       ├── 9.5.1 — Audio Tensors and Device Placement
+│       ├── 9.5.2 — Neural Modules and Trainable Parameters
+│       ├── 9.5.3 — Audio Datasets and DataLoaders
+│       ├── 9.5.4 — Differentiable Acoustic Transforms
+│       ├── 9.5.5 — Forward, Backward and Optimizer Update Steps
+│       ├── 9.5.6 — Training and Evaluation Execution Modes
+│       └── 9.5.7 — Checkpointing and Reproducible Audio Model Training
+│
+├── 10. Neural Acoustic Modeling and Sequential Audio Learning
+│   │
+│   ├── Lesson 10.1 — Convolutional Neural Networks for Audio
+│   │   ├── 10.1.1 — Local Acoustic Patterns and Learnable Filters
+│   │   ├── 10.1.2 — One-Dimensional Waveform Convolution
+│   │   ├── 10.1.3 — Two-Dimensional Spectrogram Convolution
+│   │   ├── 10.1.4 — Kernel Size, Padding, Stride and Dilation
+│   │   ├── 10.1.5 — Feature Maps, Receptive Fields and Pooling
+│   │   └── 10.1.6 — Building a Convolutional Audio Classifier
+│   │
+│   ├── Lesson 10.2 — Recurrent Neural Networks for Acoustic Sequences
+│   │   ├── 10.2.1 — Temporal Dependencies in Audio
+│   │   ├── 10.2.2 — Recurrent Hidden State Computation
+│   │   ├── 10.2.3 — Backpropagation through Time
+│   │   ├── 10.2.4 — Vanishing and Exploding Temporal Gradients
+│   │   ├── 10.2.5 — LSTM Gates and Cell State Updates
+│   │   ├── 10.2.6 — GRU and Bidirectional Recurrent Architectures
+│   │   └── 10.2.7 — Frame-Level and Utterance-Level Sequential Predictions
+│   │
+│   ├── Lesson 10.3 — Attention and Transformer Audio Models
+│   │   ├── 10.3.1 — Relevance-Based Context Selection
+│   │   ├── 10.3.2 — Query, Key and Value Projections
+│   │   ├── 10.3.3 — Scaled Dot-Product and Multi-Head Attention
+│   │   ├── 10.3.4 — Positional Representations and Attention Masks
+│   │   ├── 10.3.5 — Residual Connections and Layer Normalization
+│   │   ├── 10.3.6 — Transformer Encoder and Decoder Blocks
+│   │   └── 10.3.7 — Applying Transformer Computation to Acoustic Sequences
+│   │
+│   ├── Lesson 10.4 — Conformer and Efficient Acoustic Architectures
+│   │   ├── 10.4.1 — Local Acoustic Patterns versus Global Context
+│   │   ├── 10.4.2 — Convolutional Acoustic Subsampling
+│   │   ├── 10.4.3 — Conformer Feedforward and Attention Modules
+│   │   ├── 10.4.4 — Depthwise Convolution and Gated Linear Units
+│   │   ├── 10.4.5 — Relative Position Information
+│   │   ├── 10.4.6 — Chunked and Streaming Acoustic Encoders
+│   │   └── 10.4.7 — Comparing CNN, RNN, Transformer and Conformer Models
+│   │
+│   └── Lesson 10.5 — Self-Supervised Speech Representation Learning
+│       ├── 10.5.1 — Learning Acoustic Representations from Untranscribed Speech
+│       ├── 10.5.2 — Masked Acoustic Prediction
+│       ├── 10.5.3 — Contrastive Learning and Quantized Latent Targets
+│       ├── 10.5.4 — wav2vec 2.0 Architecture
+│       ├── 10.5.5 — HuBERT and Hidden Unit Prediction
+│       ├── 10.5.6 — WavLM and Speech Representation Learning
+│       └── 10.5.7 — Fine-Tuning and Evaluating Pretrained Speech Encoders
+│
+├── 11. Classical Automatic Speech Recognition
+│   │
+│   ├── Lesson 11.1 — Automatic Speech Recognition Foundations
+│   │   ├── 11.1.1 — Mapping Speech Waveforms to Written Text
+│   │   ├── 11.1.2 — Acoustic Observations and Linguistic Sequences
+│   │   ├── 11.1.3 — Isolated-Word and Continuous Speech Recognition
+│   │   ├── 11.1.4 — Acoustic Models, Pronunciation Lexicons and Language Models
+│   │   ├── 11.1.5 — Bayesian Speech Recognition Formulation
+│   │   └── 11.1.6 — Training and Decoding in Classical ASR Systems
+│   │
+│   ├── Lesson 11.2 — Dynamic Time Warping and Template Recognition
+│   │   ├── 11.2.1 — Variable Speaking Rate and Temporal Misalignment
+│   │   ├── 11.2.2 — Acoustic Frame Distance Matrices
+│   │   ├── 11.2.3 — Dynamic Programming and Cumulative Path Costs
+│   │   ├── 11.2.4 — Warping Path Constraints
+│   │   ├── 11.2.5 — Optimal Alignment and Backtracking
+│   │   └── 11.2.6 — Implementing Template-Based Speech Recognition
+│   │
+│   ├── Lesson 11.3 — Hidden Markov Acoustic Models
+│   │   ├── 11.3.1 — Hidden Phonetic States and Acoustic Observations
+│   │   ├── 11.3.2 — Initial State and Transition Probabilities
+│   │   ├── 11.3.3 — Gaussian Mixture Emission Models
+│   │   ├── 11.3.4 — Forward and Backward Probability Computation
+│   │   ├── 11.3.5 — Viterbi Sequence Decoding
+│   │   ├── 11.3.6 — Baum-Welch Parameter Estimation
+│   │   └── 11.3.7 — Context-Dependent Phone Models and DNN-HMM Hybrids
+│   │
+│   ├── Lesson 11.4 — Pronunciation Modeling and Statistical Language Models
+│   │   ├── 11.4.1 — Pronunciation Dictionaries and Phonetic Transcriptions
+│   │   ├── 11.4.2 — Grapheme-to-Phoneme Conversion
+│   │   ├── 11.4.3 — Word and Sequence Probability
+│   │   ├── 11.4.4 — N-Gram Language Modeling
+│   │   ├── 11.4.5 — Smoothing and Backoff for Unseen Word Sequences
+│   │   └── 11.4.6 — Combining Acoustic and Linguistic Scores
+│   │
+│   └── Lesson 11.5 — Speech Decoding and Forced Alignment
+│       ├── 11.5.1 — Search Graphs and Candidate Transcriptions
+│       ├── 11.5.2 — Weighted Finite-State Transducers
+│       ├── 11.5.3 — Acoustic-Lexical-Language Model Graph Composition
+│       ├── 11.5.4 — Beam Search and Hypothesis Pruning
+│       ├── 11.5.5 — Forced Alignment of Speech and Known Transcripts
+│       ├── 11.5.6 — Phone and Word Timestamp Estimation
+│       └── 11.5.7 — Evaluating Classical Speech Recognition Pipelines
+│
+└── 12. End-to-End Automatic Speech Recognition
+    │
+    ├── Lesson 12.1 — Connectionist Temporal Classification
+    │   ├── 12.1.1 — Unaligned Acoustic Frames and Target Token Sequences
+    │   ├── 12.1.2 — CTC Blank Token and Alignment Paths
+    │   ├── 12.1.3 — Repeated Token Collapse and Blank Removal
+    │   ├── 12.1.4 — Summing Probabilities over Valid Alignments
+    │   ├── 12.1.5 — CTC Forward-Backward Dynamic Programming
+    │   ├── 12.1.6 — Greedy and Prefix Beam Search Decoding
+    │   └── 12.1.7 — Implementing and Training a CTC Speech Recognizer
+    │
+    ├── Lesson 12.2 — Recurrent Neural Network Transducer
+    │   ├── 12.2.1 — Limitations of Conditional Independence in CTC
+    │   ├── 12.2.2 — Acoustic Encoder Network
+    │   ├── 12.2.3 — Prediction Network and Previous Output Tokens
+    │   ├── 12.2.4 — Joint Network and Token Probability Computation
+    │   ├── 12.2.5 — Transducer Alignment Lattice and Loss
+    │   ├── 12.2.6 — Blank Transitions and Nonblank Token Emissions
+    │   └── 12.2.7 — Streaming Transducer Decoding
+    │
+    ├── Lesson 12.3 — Attention-Based Encoder-Decoder Speech Recognition
+    │   ├── 12.3.1 — Acoustic Encoder and Autoregressive Text Decoder
+    │   ├── 12.3.2 — Acoustic-to-Text Cross-Attention
+    │   ├── 12.3.3 — Tokenization and Subword Output Vocabularies
+    │   ├── 12.3.4 — Teacher Forcing and Sequence Cross-Entropy
+    │   ├── 12.3.5 — Autoregressive Greedy and Beam Search Decoding
+    │   ├── 12.3.6 — Joint CTC-Attention Training
+    │   └── 12.3.7 — Alignment, Coverage and Repetition Failure Modes
+    │
+    ├── Lesson 12.4 — Pretrained and Multilingual Speech Recognition Models
+    │   ├── 12.4.1 — Large-Scale Supervised and Weakly Supervised Speech Training
+    │   ├── 12.4.2 — Whisper Encoder-Decoder Architecture
+    │   ├── 12.4.3 — Language and Task Conditioning Tokens
+    │   ├── 12.4.4 — Timestamp Token Prediction
+    │   ├── 12.4.5 — Fine-Tuning Pretrained ASR Models
+    │   ├── 12.4.6 — Low-Resource Languages, Accents and Code-Switching
+    │   └── 12.4.7 — Evaluating Transcription Hallucinations and Domain Transfer
+    │
+    └── Lesson 12.5 — Advanced ASR Adaptation and Recognition Evaluation
+        ├── 12.5.1 — Text Normalization and Inverse Text Normalization
+        ├── 12.5.2 — Punctuation Restoration and Truecasing
+        ├── 12.5.3 — Contextual Biasing and Custom Vocabulary Recognition
+        ├── 12.5.4 — External Language Model Fusion and Hypothesis Rescoring
+        ├── 12.5.5 — Word Error Rate and Character Error Rate
+        ├── 12.5.6 — Substitutions, Insertions and Deletions
+        ├── 12.5.7 — Speech Recognition Confidence and Timestamp Accuracy
+        └── 12.5.8 — Building and Evaluating a Complete ASR Pipeline
+```
+
+## Part IV — Speech Synthesis, Speaker Intelligence and Audio Enhancement
+
+```text
+Speech and Audio AI
+│
+├── 13. Text-to-Speech and Neural Speech Synthesis
+│   │
+│   ├── Lesson 13.1 — Text-to-Speech System Foundations
+│   │   ├── 13.1.1 — Transforming Written Language into Spoken Audio
+│   │   ├── 13.1.2 — Text Normalization and Spoken-Form Conversion
+│   │   ├── 13.1.3 — Grapheme-to-Phoneme Processing
+│   │   ├── 13.1.4 — Linguistic and Prosodic Feature Representation
+│   │   ├── 13.1.5 — Acoustic Model and Vocoder Responsibilities
+│   │   ├── 13.1.6 — Concatenative and Statistical Parametric Synthesis
+│   │   └── 13.1.7 — End-to-End Neural Speech Synthesis Architecture
+│   │
+│   ├── Lesson 13.2 — Autoregressive Acoustic Models for Speech Synthesis
+│   │   ├── 13.2.1 — Text Tokens and Phoneme Embeddings
+│   │   ├── 13.2.2 — Text Encoder and Acoustic Decoder
+│   │   ├── 13.2.3 — Text-to-Acoustic Attention Alignment
+│   │   ├── 13.2.4 — Tacotron and Tacotron 2 Architectures
+│   │   ├── 13.2.5 — Mel Spectrogram Prediction
+│   │   ├── 13.2.6 — Stop Token Prediction and Post-Net Refinement
+│   │   └── 13.2.7 — Diagnosing Skipped Words and Repeated Speech
+│   │
+│   ├── Lesson 13.3 — Non-Autoregressive Speech Synthesis
+│   │   ├── 13.3.1 — Sequential versus Parallel Acoustic Generation
+│   │   ├── 13.3.2 — Phoneme Duration Prediction
+│   │   ├── 13.3.3 — Length Regulators and Frame Alignment
+│   │   ├── 13.3.4 — Pitch and Energy Prediction
+│   │   ├── 13.3.5 — FastSpeech and FastSpeech 2 Architectures
+│   │   ├── 13.3.6 — Variational and Flow-Based Acoustic Modeling
+│   │   └── 13.3.7 — Controllable Speech Duration, Pitch and Speaking Rate
+│   │
+│   ├── Lesson 13.4 — Classical and Neural Vocoders
+│   │   ├── 13.4.1 — Reconstructing Waveforms from Acoustic Features
+│   │   ├── 13.4.2 — Phase Reconstruction and Griffin-Lim
+│   │   ├── 13.4.3 — WORLD and Source-Filter Vocoding
+│   │   ├── 13.4.4 — WaveNet Dilated Causal Convolution
+│   │   ├── 13.4.5 — WaveRNN Autoregressive Waveform Generation
+│   │   ├── 13.4.6 — HiFi-GAN and Parallel Adversarial Vocoding
+│   │   └── 13.4.7 — Comparing Vocoder Quality and Computational Efficiency
+│   │
+│   └── Lesson 13.5 — Modern End-to-End Speech Synthesis
+│       ├── 13.5.1 — Joint Acoustic Modeling and Waveform Generation
+│       ├── 13.5.2 — VITS Variational Speech Synthesis
+│       ├── 13.5.3 — Monotonic Alignment Search
+│       ├── 13.5.4 — Diffusion-Based and Flow-Matching Speech Synthesis
+│       ├── 13.5.5 — Multi-Speaker and Multilingual Speech Generation
+│       ├── 13.5.6 — Training with Paired Text and Speech Recordings
+│       └── 13.5.7 — Evaluating Naturalness, Intelligibility and Synthesis Stability
+│
+├── 14. Speaker Recognition and Speaker Diarization
+│   │
+│   ├── Lesson 14.1 — Speaker Identity Representation
+│   │   ├── 14.1.1 — Speaker-Specific Acoustic Characteristics
+│   │   ├── 14.1.2 — Speaker Identification versus Speaker Verification
+│   │   ├── 14.1.3 — Text-Dependent and Text-Independent Recognition
+│   │   ├── 14.1.4 — Enrollment and Test Utterances
+│   │   ├── 14.1.5 — Within-Speaker and Between-Speaker Variability
+│   │   └── 14.1.6 — Consent and Privacy Requirements for Voice Biometrics
+│   │
+│   ├── Lesson 14.2 — Classical Speaker Recognition Models
+│   │   ├── 14.2.1 — Speaker-Specific Acoustic Feature Distributions
+│   │   ├── 14.2.2 — Gaussian Mixture Universal Background Models
+│   │   ├── 14.2.3 — Maximum A Posteriori Speaker Adaptation
+│   │   ├── 14.2.4 — Total Variability Modeling and I-Vectors
+│   │   ├── 14.2.5 — Probabilistic Linear Discriminant Analysis
+│   │   └── 14.2.6 — Likelihood-Ratio Speaker Verification
+│   │
+│   ├── Lesson 14.3 — Neural Speaker Embeddings
+│   │   ├── 14.3.1 — Learning Fixed-Dimensional Speaker Representations
+│   │   ├── 14.3.2 — Time-Delay Neural Networks
+│   │   ├── 14.3.3 — Statistics Pooling and X-Vectors
+│   │   ├── 14.3.4 — ECAPA-TDNN and Channel Attention
+│   │   ├── 14.3.5 — Attentive Statistics Pooling
+│   │   ├── 14.3.6 — Angular Margin and Metric Learning Objectives
+│   │   └── 14.3.7 — Extracting and Comparing Speaker Embeddings
+│   │
+│   ├── Lesson 14.4 — Speaker Verification and Reliability Evaluation
+│   │   ├── 14.4.1 — Cosine Similarity and Verification Scores
+│   │   ├── 14.4.2 — Genuine and Impostor Trial Construction
+│   │   ├── 14.4.3 — False Acceptance and False Rejection Rates
+│   │   ├── 14.4.4 — Detection Error Trade-Off Curves
+│   │   ├── 14.4.5 — Equal Error Rate and Minimum Detection Cost
+│   │   ├── 14.4.6 — Score Calibration and Threshold Selection
+│   │   └── 14.4.7 — Evaluating Channel Mismatch, Spoofing Risk and Subgroup Performance
+│   │
+│   └── Lesson 14.5 — Speaker Diarization and Multi-Speaker Transcription
+│       ├── 14.5.1 — Determining Who Spoke and When
+│       ├── 14.5.2 — Speech Activity and Speaker Change Detection
+│       ├── 14.5.3 — Sliding-Window Speaker Embedding Extraction
+│       ├── 14.5.4 — Agglomerative and Spectral Speaker Clustering
+│       ├── 14.5.5 — Overlapping Speech Detection
+│       ├── 14.5.6 — End-to-End Neural Diarization
+│       ├── 14.5.7 — Aligning Speaker Segments with ASR Transcripts
+│       └── 14.5.8 — Diarization Error Rate and Speaker-Attributed Transcription Evaluation
+│
+├── 15. Speech Enhancement and Acoustic Source Separation
+│   │
+│   ├── Lesson 15.1 — Speech Enhancement Problem Formulation
+│   │   ├── 15.1.1 — Clean Speech, Noise and Observed Mixtures
+│   │   ├── 15.1.2 — Additive and Convolutive Acoustic Degradation
+│   │   ├── 15.1.3 — Stationary and Nonstationary Noise
+│   │   ├── 15.1.4 — Speech Distortion and Information Preservation
+│   │   ├── 15.1.5 — Speech Intelligibility versus Perceptual Quality
+│   │   └── 15.1.6 — Defining Enhancement Objectives for Different Applications
+│   │
+│   ├── Lesson 15.2 — Classical Speech Enhancement Algorithms
+│   │   ├── 15.2.1 — Noise Spectrum Estimation
+│   │   ├── 15.2.2 — Spectral Subtraction
+│   │   ├── 15.2.3 — Wiener Filtering
+│   │   ├── 15.2.4 — Minimum Mean-Squared Error Spectral Estimation
+│   │   ├── 15.2.5 — Adaptive Filtering with LMS and NLMS
+│   │   └── 15.2.6 — Musical Noise and Classical Enhancement Limitations
+│   │
+│   ├── Lesson 15.3 — Neural Speech Denoising and Dereverberation
+│   │   ├── 15.3.1 — Paired Noisy and Clean Speech Training Examples
+│   │   ├── 15.3.2 — Time-Frequency Mask Prediction
+│   │   ├── 15.3.3 — Ideal Binary and Ideal Ratio Masks
+│   │   ├── 15.3.4 — Complex Spectral Mapping and Phase Estimation
+│   │   ├── 15.3.5 — Waveform-Based Speech Enhancement
+│   │   ├── 15.3.6 — Neural Dereverberation and Weighted Prediction Error
+│   │   └── 15.3.7 — Training Enhancement Models with Spectral and Waveform Losses
+│   │
+│   ├── Lesson 15.4 — Single-Channel Audio Source Separation
+│   │   ├── 15.4.1 — Mixtures and Individual Acoustic Sources
+│   │   ├── 15.4.2 — Spectrogram Factorization and Nonnegative Matrix Factorization
+│   │   ├── 15.4.3 — Supervised Source Mask Estimation
+│   │   ├── 15.4.4 — Permutation Invariant Training
+│   │   ├── 15.4.5 — Conv-TasNet Time-Domain Separation
+│   │   ├── 15.4.6 — Dual-Path and Transformer-Based Separation
+│   │   └── 15.4.7 — Separating Overlapping Speakers and Musical Sources
+│   │
+│   └── Lesson 15.5 — Multichannel Enhancement and Spatial Audio Processing
+│       ├── 15.5.1 — Acoustic Source Direction and Microphone Array Geometry
+│       ├── 15.5.2 — Time Difference of Arrival and GCC-PHAT
+│       ├── 15.5.3 — Delay-and-Sum Beamforming
+│       ├── 15.5.4 — Spatial Covariance Matrices
+│       ├── 15.5.5 — Minimum Variance Distortionless Response Beamforming
+│       ├── 15.5.6 — Independent Component and Independent Vector Analysis
+│       ├── 15.5.7 — Neural Beamforming and Spatial Source Separation
+│       └── 15.5.8 — Evaluating Separation, Enhancement and Spatial Localization
+│
+└── 16. Speech Characteristics, Expressivity and Voice Transformation
+    │
+    ├── Lesson 16.1 — Speech Emotion and Paralinguistic Recognition
+    │   ├── 16.1.1 — Linguistic versus Paralinguistic Information
+    │   ├── 16.1.2 — Acoustic Correlates of Expressive Speech
+    │   ├── 16.1.3 — Categorical and Dimensional Emotion Labels
+    │   ├── 16.1.4 — Prosodic and Spectral Feature Classification
+    │   ├── 16.1.5 — Pretrained Speech Embeddings for Paralinguistic Tasks
+    │   └── 16.1.6 — Annotation Subjectivity and Limits of Emotion Inference
+    │
+    ├── Lesson 16.2 — Spoken Language and Pronunciation Analysis
+    │   ├── 16.2.1 — Acoustic Language Identification
+    │   ├── 16.2.2 — Multilingual Phonetic Representation
+    │   ├── 16.2.3 — Pronunciation Variation and Accent Robustness
+    │   ├── 16.2.4 — Phone-Level Acoustic Alignment
+    │   ├── 16.2.5 — Pronunciation Scoring and Goodness-of-Pronunciation
+    │   └── 16.2.6 — Evaluating Language and Pronunciation Models Fairly
+    │
+    ├── Lesson 16.3 — Expressive and Controllable Speech Synthesis
+    │   ├── 16.3.1 — Separating Linguistic Content from Speaking Style
+    │   ├── 16.3.2 — Speaker, Style and Prosody Embeddings
+    │   ├── 16.3.3 — Reference Encoders and Global Style Tokens
+    │   ├── 16.3.4 — Controlling Pitch, Energy, Duration and Pauses
+    │   ├── 16.3.5 — Multilingual and Cross-Lingual Expressive Synthesis
+    │   └── 16.3.6 — Evaluating Style Control and Prosodic Consistency
+    │
+    ├── Lesson 16.4 — Voice Conversion and Consented Voice Personalization
+    │   ├── 16.4.1 — Voice Conversion versus Text-to-Speech
+    │   ├── 16.4.2 — Content and Speaker Representation Disentanglement
+    │   ├── 16.4.3 — Parallel and Nonparallel Voice Conversion
+    │   ├── 16.4.4 — Autoencoder-Based Voice Transformation
+    │   ├── 16.4.5 — Speaker-Conditioned Speech Generation
+    │   ├── 16.4.6 — Consent-Based Enrollment and Voice Usage Restrictions
+    │   └── 16.4.7 — Evaluating Content Preservation and Authorized Speaker Similarity
+    │
+    └── Lesson 16.5 — Synthetic Speech Detection and Audio Authenticity
+        ├── 16.5.1 — Synthetic Speech, Replay and Voice Impersonation Risks
+        ├── 16.5.2 — Acoustic Artifacts and Spectral Inconsistencies
+        ├── 16.5.3 — Supervised Synthetic Audio Classification
+        ├── 16.5.4 — Generalization to Unseen Speech Generators
+        ├── 16.5.5 — Audio Watermarking and Provenance Metadata
+        ├── 16.5.6 — Countermeasure Evaluation and False Detection Risks
+        └── 16.5.7 — Responsible Voice Generation and Verification Safeguards
+```
