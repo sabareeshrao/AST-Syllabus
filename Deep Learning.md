@@ -850,3 +850,633 @@ Deep Learning
         ├── 17.5.7 — Isolating Model, Data and Optimization Failures
         └── 17.5.8 — Establishing Reliable Training Baselines
 ```
+
+## Part IV — Deep Learning Architectures
+
+```text
+Deep Learning
+│
+├── 18. Convolutional Neural Network Foundations
+│   │
+│   ├── Lesson 18.1 — Spatial Data and Convolution
+│   │   ├── 18.1.1 — Image Height, Width and Channels
+│   │   ├── 18.1.2 — Spatial Neighborhoods
+│   │   ├── 18.1.3 — Filters and Kernels
+│   │   ├── 18.1.4 — Mathematical Convolution and Cross-Correlation
+│   │   ├── 18.1.5 — Sliding Window Computation
+│   │   ├── 18.1.6 — Feature Map Generation
+│   │   └── 18.1.7 — Numerical Two-Dimensional Convolution
+│   │
+│   ├── Lesson 18.2 — Convolution Layer Parameters and Dimensions
+│   │   ├── 18.2.1 — Kernel Size
+│   │   ├── 18.2.2 — Stride and Spatial Downsampling
+│   │   ├── 18.2.3 — Valid and Same Padding
+│   │   ├── 18.2.4 — Dilation and Effective Kernel Size
+│   │   ├── 18.2.5 — Input and Output Channels
+│   │   ├── 18.2.6 — Output Shape Calculation
+│   │   ├── 18.2.7 — Convolution Parameter Count
+│   │   └── 18.2.8 — Computational Complexity of Convolution Layers
+│   │
+│   ├── Lesson 18.3 — Local Connectivity and Receptive Fields
+│   │   ├── 18.3.1 — Local versus Fully Connected Computation
+│   │   ├── 18.3.2 — Parameter Sharing
+│   │   ├── 18.3.3 — Translation Equivariance
+│   │   ├── 18.3.4 — Receptive Field Definition
+│   │   ├── 18.3.5 — Receptive Field Growth across Layers
+│   │   ├── 18.3.6 — Theoretical and Effective Receptive Fields
+│   │   └── 18.3.7 — Hierarchical Spatial Feature Extraction
+│   │
+│   ├── Lesson 18.4 — Pooling and Spatial Resampling
+│   │   ├── 18.4.1 — Max Pooling
+│   │   ├── 18.4.2 — Average Pooling
+│   │   ├── 18.4.3 — Global Average and Max Pooling
+│   │   ├── 18.4.4 — Pooling Output Dimensions
+│   │   ├── 18.4.5 — Spatial Invariance and Information Loss
+│   │   ├── 18.4.6 — Nearest-Neighbor and Bilinear Upsampling
+│   │   └── 18.4.7 — Transposed Convolution and Learned Upsampling
+│   │
+│   └── Lesson 18.5 — Training Convolutional Neural Networks
+│       ├── 18.5.1 — Convolution, Activation and Pooling Blocks
+│       ├── 18.5.2 — Gradients with Respect to Convolution Kernels
+│       ├── 18.5.3 — Input Gradients through Convolution
+│       ├── 18.5.4 — Pooling Backpropagation
+│       ├── 18.5.5 — Flattening and Classification Heads
+│       ├── 18.5.6 — Implementing Convolution Operations from Scratch
+│       └── 18.5.7 — Training a Complete CNN Classifier
+│
+├── 19. Advanced Convolutional Architectures
+│   │
+│   ├── Lesson 19.1 — Classical Deep CNN Architectures
+│   │   ├── 19.1.1 — LeNet Architecture
+│   │   ├── 19.1.2 — AlexNet Architecture
+│   │   ├── 19.1.3 — VGG and Repeated Convolution Blocks
+│   │   ├── 19.1.4 — GoogLeNet and Inception Modules
+│   │   ├── 19.1.5 — Multi-Scale Feature Extraction
+│   │   └── 19.1.6 — Architectural Evolution and Computational Trade-Offs
+│   │
+│   ├── Lesson 19.2 — Residual Networks
+│   │   ├── 19.2.1 — Degradation Problem in Deep Networks
+│   │   ├── 19.2.2 — Residual Function Learning
+│   │   ├── 19.2.3 — Identity Skip Connections
+│   │   ├── 19.2.4 — Projection Shortcuts and Shape Matching
+│   │   ├── 19.2.5 — Basic and Bottleneck Residual Blocks
+│   │   ├── 19.2.6 — Gradient Flow through Residual Pathways
+│   │   └── 19.2.7 — Implementing a ResNet Architecture
+│   │
+│   ├── Lesson 19.3 — Dense, Grouped and Attention-Augmented CNNs
+│   │   ├── 19.3.1 — DenseNet Feature Concatenation
+│   │   ├── 19.3.2 — Dense Feature Reuse
+│   │   ├── 19.3.3 — Grouped Convolution
+│   │   ├── 19.3.4 — ResNeXt and Cardinality
+│   │   ├── 19.3.5 — Squeeze-and-Excitation Blocks
+│   │   └── 19.3.6 — Channel and Spatial Attention in CNNs
+│   │
+│   ├── Lesson 19.4 — Lightweight and Efficient CNN Architectures
+│   │   ├── 19.4.1 — Depthwise Convolution
+│   │   ├── 19.4.2 — Pointwise Convolution
+│   │   ├── 19.4.3 — Depthwise Separable Convolution
+│   │   ├── 19.4.4 — MobileNet and Inverted Residual Blocks
+│   │   ├── 19.4.5 — ShuffleNet and Channel Shuffling
+│   │   ├── 19.4.6 — EfficientNet and Compound Scaling
+│   │   └── 19.4.7 — ConvNeXt and Modernized Convolutional Design
+│   │
+│   └── Lesson 19.5 — Encoder-Decoder and Dense Prediction Architectures
+│       ├── 19.5.1 — Spatial Feature Encoders
+│       ├── 19.5.2 — Spatial Resolution Recovery
+│       ├── 19.5.3 — Fully Convolutional Networks
+│       ├── 19.5.4 — U-Net and Multiscale Skip Connections
+│       ├── 19.5.5 — Feature Pyramid Networks
+│       ├── 19.5.6 — Atrous Spatial Pyramid Pooling
+│       └── 19.5.7 — Comparing Classification and Dense Prediction Networks
+│
+├── 20. Recurrent Neural Networks and Gated Architectures
+│   │
+│   ├── Lesson 20.1 — Sequential Data and Temporal Dependencies
+│   │   ├── 20.1.1 — Ordered Observations
+│   │   ├── 20.1.2 — Sequence Length and Feature Dimensions
+│   │   ├── 20.1.3 — Temporal Relationships
+│   │   ├── 20.1.4 — Short-Term and Long-Term Dependencies
+│   │   ├── 20.1.5 — Variable-Length Sequence Inputs
+│   │   └── 20.1.6 — Limitations of Fixed-Size Feedforward Models
+│   │
+│   ├── Lesson 20.2 — Vanilla Recurrent Neural Networks
+│   │   ├── 20.2.1 — Recurrent Connections
+│   │   ├── 20.2.2 — Hidden States and Sequence Memory
+│   │   ├── 20.2.3 — Recurrent State Update Equation
+│   │   ├── 20.2.4 — Parameter Sharing across Time Steps
+│   │   ├── 20.2.5 — Unrolling Recurrent Networks
+│   │   ├── 20.2.6 — Sequence Output Configurations
+│   │   └── 20.2.7 — Numerical Recurrent Forward Propagation
+│   │
+│   ├── Lesson 20.3 — Backpropagation through Time
+│   │   ├── 20.3.1 — Unrolled Temporal Computational Graphs
+│   │   ├── 20.3.2 — Loss Contributions across Time Steps
+│   │   ├── 20.3.3 — Recurrent Weight Gradient Derivation
+│   │   ├── 20.3.4 — Gradient Accumulation across Time
+│   │   ├── 20.3.5 — Temporal Vanishing and Exploding Gradients
+│   │   ├── 20.3.6 — Truncated Backpropagation through Time
+│   │   └── 20.3.7 — Hidden-State Detachment and Training Boundaries
+│   │
+│   ├── Lesson 20.4 — Long Short-Term Memory Networks
+│   │   ├── 20.4.1 — Limitations of Vanilla RNN Memory
+│   │   ├── 20.4.2 — Cell State and Hidden State
+│   │   ├── 20.4.3 — Forget Gate
+│   │   ├── 20.4.4 — Input Gate and Candidate Cell State
+│   │   ├── 20.4.5 — Cell State Update
+│   │   ├── 20.4.6 — Output Gate and Hidden State Computation
+│   │   ├── 20.4.7 — LSTM Gradient Flow
+│   │   └── 20.4.8 — Numerical LSTM Cell Implementation
+│   │
+│   └── Lesson 20.5 — GRU and Advanced Recurrent Architectures
+│       ├── 20.5.1 — Gated Recurrent Unit Architecture
+│       ├── 20.5.2 — Reset and Update Gates
+│       ├── 20.5.3 — Candidate Hidden State Computation
+│       ├── 20.5.4 — GRU State Update Equation
+│       ├── 20.5.5 — Bidirectional Recurrent Networks
+│       ├── 20.5.6 — Stacked Recurrent Networks
+│       ├── 20.5.7 — Stateful and Stateless Sequence Processing
+│       └── 20.5.8 — Comparing RNN, LSTM and GRU Architectures
+│
+├── 21. Sequence Modeling and Temporal Architectures
+│   │
+│   ├── Lesson 21.1 — Sequence Representation and Training
+│   │   ├── 21.1.1 — One-to-One and One-to-Many Architectures
+│   │   ├── 21.1.2 — Many-to-One and Many-to-Many Architectures
+│   │   ├── 21.1.3 — Padding and Sequence Masks
+│   │   ├── 21.1.4 — Packed Sequence Computation
+│   │   ├── 21.1.5 — Token-Level and Sequence-Level Losses
+│   │   └── 21.1.6 — Training and Evaluating Variable-Length Sequences
+│   │
+│   ├── Lesson 21.2 — Sequence-to-Sequence Encoder-Decoder Models
+│   │   ├── 21.2.1 — Input and Output Sequence Mapping
+│   │   ├── 21.2.2 — Recurrent Encoder Architecture
+│   │   ├── 21.2.3 — Fixed-Length Context Vectors
+│   │   ├── 21.2.4 — Recurrent Decoder Architecture
+│   │   ├── 21.2.5 — Teacher Forcing
+│   │   ├── 21.2.6 — Autoregressive Decoding
+│   │   └── 21.2.7 — Exposure Bias and Context Bottlenecks
+│   │
+│   ├── Lesson 21.3 — Autoregressive Sequence Generation
+│   │   ├── 21.3.1 — Conditional Probability Factorization
+│   │   ├── 21.3.2 — Next-Step Prediction
+│   │   ├── 21.3.3 — Greedy Decoding
+│   │   ├── 21.3.4 — Beam Search
+│   │   ├── 21.3.5 — Temperature-Based Sampling
+│   │   ├── 21.3.6 — Top-K and Nucleus Sampling
+│   │   └── 21.3.7 — Generation Termination and Error Accumulation
+│   │
+│   ├── Lesson 21.4 — Temporal Convolutional Networks
+│   │   ├── 21.4.1 — One-Dimensional Temporal Convolution
+│   │   ├── 21.4.2 — Causal Convolution
+│   │   ├── 21.4.3 — Dilated Temporal Convolution
+│   │   ├── 21.4.4 — Temporal Receptive Fields
+│   │   ├── 21.4.5 — Residual Temporal Blocks
+│   │   └── 21.4.6 — Parallel Sequence Computation with TCNs
+│   │
+│   └── Lesson 21.5 — State-Space Models for Long Sequences
+│       ├── 21.5.1 — Latent States and State Evolution
+│       ├── 21.5.2 — Continuous and Discrete State-Space Equations
+│       ├── 21.5.3 — State Transition and Observation Matrices
+│       ├── 21.5.4 — Recurrent and Convolutional State-Space Representations
+│       ├── 21.5.5 — Structured State-Space Models
+│       ├── 21.5.6 — Input-Dependent Selective State Updates
+│       ├── 21.5.7 — Mamba and Parallel Scan Computation
+│       └── 21.5.8 — Comparing State-Space, Recurrent and Attention Models
+│
+├── 22. Attention Mechanisms
+│   │
+│   ├── Lesson 22.1 — Attention from First Principles
+│   │   ├── 22.1.1 — Limitations of Fixed Context Representations
+│   │   ├── 22.1.2 — Relevance-Based Information Selection
+│   │   ├── 22.1.3 — Attention Scores
+│   │   ├── 22.1.4 — Attention Weight Normalization
+│   │   ├── 22.1.5 — Weighted Context Vector Computation
+│   │   └── 22.1.6 — Numerical Attention Calculation
+│   │
+│   ├── Lesson 22.2 — Query, Key and Value Representations
+│   │   ├── 22.2.1 — Queries as Information Requests
+│   │   ├── 22.2.2 — Keys as Matching Representations
+│   │   ├── 22.2.3 — Values as Retrieved Information
+│   │   ├── 22.2.4 — Additive Attention
+│   │   ├── 22.2.5 — Multiplicative and Dot-Product Attention
+│   │   ├── 22.2.6 — Scaled Dot-Product Attention Derivation
+│   │   └── 22.2.7 — Query-Key-Value Matrix Computation
+│   │
+│   ├── Lesson 22.3 — Self-Attention
+│   │   ├── 22.3.1 — Relationships within an Input Sequence
+│   │   ├── 22.3.2 — Learnable Query, Key and Value Projections
+│   │   ├── 22.3.3 — Pairwise Attention Score Matrices
+│   │   ├── 22.3.4 — Row-Wise Softmax Computation
+│   │   ├── 22.3.5 — Contextualized Representation Construction
+│   │   ├── 22.3.6 — Self-Attention Tensor Shapes
+│   │   └── 22.3.7 — Implementing Self-Attention from Scratch
+│   │
+│   ├── Lesson 22.4 — Multi-Head Attention and Masking
+│   │   ├── 22.4.1 — Multiple Learned Attention Projections
+│   │   ├── 22.4.2 — Head Dimensions and Tensor Reshaping
+│   │   ├── 22.4.3 — Parallel Attention Head Computation
+│   │   ├── 22.4.4 — Head Concatenation and Output Projection
+│   │   ├── 22.4.5 — Padding Masks
+│   │   ├── 22.4.6 — Causal Attention Masks
+│   │   └── 22.4.7 — Multi-Head Attention Implementation
+│   │
+│   └── Lesson 22.5 — Cross-Attention and Efficient Attention
+│       ├── 22.5.1 — Attention between Different Sequences
+│       ├── 22.5.2 — Encoder-Decoder Cross-Attention
+│       ├── 22.5.3 — Attention Time and Memory Complexity
+│       ├── 22.5.4 — Local and Sliding-Window Attention
+│       ├── 22.5.5 — Sparse and Linear Attention
+│       ├── 22.5.6 — Multi-Query and Grouped-Query Attention
+│       ├── 22.5.7 — Exact IO-Aware FlashAttention
+│       └── 22.5.8 — Attention Patterns and Their Computational Trade-Offs
+│
+├── 23. Transformer Architectures
+│   │
+│   ├── Lesson 23.1 — Transformer Input Representation
+│   │   ├── 23.1.1 — Tokens and Vocabulary Indices
+│   │   ├── 23.1.2 — Learnable Token Embeddings
+│   │   ├── 23.1.3 — Attention and Sequence Order
+│   │   ├── 23.1.4 — Sinusoidal Positional Encoding
+│   │   ├── 23.1.5 — Learned Position Embeddings
+│   │   ├── 23.1.6 — Relative Position Representations
+│   │   ├── 23.1.7 — Rotary Position Embeddings
+│   │   └── 23.1.8 — Positional Bias with ALiBi
+│   │
+│   ├── Lesson 23.2 — Anatomy of a Transformer Block
+│   │   ├── 23.2.1 — Input Hidden Representations
+│   │   ├── 23.2.2 — Multi-Head Self-Attention Sublayer
+│   │   ├── 23.2.3 — Residual Connections
+│   │   ├── 23.2.4 — Layer Normalization and RMSNorm
+│   │   ├── 23.2.5 — Position-Wise Feedforward Networks
+│   │   ├── 23.2.6 — Gated Feedforward Architectures
+│   │   └── 23.2.7 — Complete Transformer Block Forward Computation
+│   │
+│   ├── Lesson 23.3 — Encoder and Decoder Transformer Architectures
+│   │   ├── 23.3.1 — Bidirectional Transformer Encoders
+│   │   ├── 23.3.2 — Stacked Encoder Representations
+│   │   ├── 23.3.3 — Causal Transformer Decoders
+│   │   ├── 23.3.4 — Decoder Self-Attention and Cross-Attention
+│   │   ├── 23.3.5 — Encoder-Only Architecture
+│   │   ├── 23.3.6 — Decoder-Only Architecture
+│   │   └── 23.3.7 — Encoder-Decoder Architecture
+│   │
+│   ├── Lesson 23.4 — Transformer Training and Inference
+│   │   ├── 23.4.1 — Parallel Sequence Training
+│   │   ├── 23.4.2 — Masked Token Prediction
+│   │   ├── 23.4.3 — Causal Next-Token Prediction
+│   │   ├── 23.4.4 — Shifted Targets and Loss Masking
+│   │   ├── 23.4.5 — Autoregressive Inference
+│   │   ├── 23.4.6 — Key-Value Caching
+│   │   ├── 23.4.7 — Training versus Inference Complexity
+│   │   └── 23.4.8 — Implementing a Small Transformer from Scratch
+│   │
+│   └── Lesson 23.5 — Transformer Variants and Sparse Architectures
+│       ├── 23.5.1 — Vision Transformers and Image Patch Embeddings
+│       ├── 23.5.2 — Hierarchical and Window-Based Vision Transformers
+│       ├── 23.5.3 — Shared-Parameter and Lightweight Transformers
+│       ├── 23.5.4 — Mixture-of-Experts Feedforward Layers
+│       ├── 23.5.5 — Expert Routing and Top-K Expert Selection
+│       ├── 23.5.6 — Expert Capacity and Load Balancing
+│       ├── 23.5.7 — Active versus Total Parameters
+│       └── 23.5.8 — Dense, Sparse and Hybrid Architecture Trade-Offs
+│
+└── 24. Graph Neural Networks and Structured Deep Learning
+    │
+    ├── Lesson 24.1 — Graph Representation Foundations
+    │   ├── 24.1.1 — Nodes, Edges and Graph Attributes
+    │   ├── 24.1.2 — Directed, Undirected and Weighted Graphs
+    │   ├── 24.1.3 — Adjacency Matrices and Edge Lists
+    │   ├── 24.1.4 — Node and Edge Feature Tensors
+    │   ├── 24.1.5 — Graph Neighborhoods and Degree
+    │   └── 24.1.6 — Permutation Invariance and Equivariance
+    │
+    ├── Lesson 24.2 — Graph Message Passing
+    │   ├── 24.2.1 — Neighbor Feature Collection
+    │   ├── 24.2.2 — Message Construction
+    │   ├── 24.2.3 — Sum, Mean and Max Aggregation
+    │   ├── 24.2.4 — Node Representation Updates
+    │   ├── 24.2.5 — Multi-Hop Information Propagation
+    │   └── 24.2.6 — Numerical Message-Passing Computation
+    │
+    ├── Lesson 24.3 — Graph Convolutional and Attention Networks
+    │   ├── 24.3.1 — Normalized Adjacency and Self-Loops
+    │   ├── 24.3.2 — Graph Convolutional Networks
+    │   ├── 24.3.3 — GraphSAGE and Neighbor Sampling
+    │   ├── 24.3.4 — Graph Attention Networks
+    │   ├── 24.3.5 — Graph Isomorphism Networks
+    │   └── 24.3.6 — Expressiveness of Message-Passing Architectures
+    │
+    ├── Lesson 24.4 — Graph Learning Objectives and Implementation
+    │   ├── 24.4.1 — Node Classification
+    │   ├── 24.4.2 — Link Prediction
+    │   ├── 24.4.3 — Graph Classification and Regression
+    │   ├── 24.4.4 — Graph Pooling and Readout
+    │   ├── 24.4.5 — Transductive and Inductive Learning
+    │   ├── 24.4.6 — Graph Batching and Sparse Tensor Operations
+    │   └── 24.4.7 — Preventing Graph Train-Test Leakage
+    │
+    └── Lesson 24.5 — Advanced Graph and Geometric Neural Architectures
+        ├── 24.5.1 — Oversmoothing and Oversquashing
+        ├── 24.5.2 — Heterogeneous and Relational Graph Networks
+        ├── 24.5.3 — Temporal Graph Neural Networks
+        ├── 24.5.4 — Graph Transformers and Structural Encodings
+        ├── 24.5.5 — Geometric Symmetries and Equivariant Networks
+        ├── 24.5.6 — Point Cloud and Molecular Representations
+        └── 24.5.7 — Scaling and Evaluating Structured Neural Models
+```
+
+## Part V — Advanced Deep Learning and Representation Learning
+
+```text
+Deep Learning
+│
+├── 25. Representation Learning and Autoencoders
+│   │
+│   ├── Lesson 25.1 — Learned Feature Representations
+│   │   ├── 25.1.1 — Raw Data versus Learned Features
+│   │   ├── 25.1.2 — Feature Spaces and Latent Spaces
+│   │   ├── 25.1.3 — Dense Numerical Embeddings
+│   │   ├── 25.1.4 — Embedding Lookup and Gradient Updates
+│   │   ├── 25.1.5 — Distance and Similarity in Embedding Spaces
+│   │   ├── 25.1.6 — Distributed Representations
+│   │   └── 25.1.7 — Evaluating Learned Representation Quality
+│   │
+│   ├── Lesson 25.2 — Autoencoder Architecture
+│   │   ├── 25.2.1 — Learning to Reconstruct Inputs
+│   │   ├── 25.2.2 — Encoder Network
+│   │   ├── 25.2.3 — Latent Bottleneck
+│   │   ├── 25.2.4 — Decoder Network
+│   │   ├── 25.2.5 — Reconstruction Loss
+│   │   ├── 25.2.6 — End-to-End Autoencoder Training
+│   │   └── 25.2.7 — Implementing a Basic Autoencoder
+│   │
+│   ├── Lesson 25.3 — Regularized and Denoising Autoencoders
+│   │   ├── 25.3.1 — Undercomplete and Overcomplete Autoencoders
+│   │   ├── 25.3.2 — Sparse Activation Constraints
+│   │   ├── 25.3.3 — Sparse Autoencoder Architecture
+│   │   ├── 25.3.4 — Input Corruption and Reconstruction
+│   │   ├── 25.3.5 — Denoising Autoencoders
+│   │   ├── 25.3.6 — Contractive Autoencoders
+│   │   └── 25.3.7 — Comparing Representation Regularization Methods
+│   │
+│   ├── Lesson 25.4 — Specialized Autoencoder Architectures
+│   │   ├── 25.4.1 — Convolutional Autoencoders
+│   │   ├── 25.4.2 — Recurrent Autoencoders
+│   │   ├── 25.4.3 — Sequence Reconstruction
+│   │   ├── 25.4.4 — Transformer-Based Autoencoders
+│   │   ├── 25.4.5 — Graph Autoencoders
+│   │   └── 25.4.6 — Matching Autoencoder Design to Data Structure
+│   │
+│   └── Lesson 25.5 — Representation Analysis and Autoencoder Applications
+│       ├── 25.5.1 — Linear Dimensionality Reduction and PCA
+│       ├── 25.5.2 — Nonlinear Dimensionality Reduction
+│       ├── 25.5.3 — Latent Space Visualization
+│       ├── 25.5.4 — Latent Interpolation
+│       ├── 25.5.5 — Reconstruction-Based Anomaly Detection
+│       ├── 25.5.6 — Reconstruction Threshold Calibration
+│       └── 25.5.7 — Limitations of Reconstruction-Based Representations
+│
+├── 26. Probabilistic Deep Learning and Variational Models
+│   │
+│   ├── Lesson 26.1 — Probabilistic Neural Network Foundations
+│   │   ├── 26.1.1 — Deterministic versus Probabilistic Predictions
+│   │   ├── 26.1.2 — Predictive Probability Distributions
+│   │   ├── 26.1.3 — Neural Distribution Parameter Estimation
+│   │   ├── 26.1.4 — Gaussian Mean and Variance Prediction
+│   │   ├── 26.1.5 — Probabilistic Negative Log-Likelihood
+│   │   ├── 26.1.6 — Mixture Density Networks
+│   │   └── 26.1.7 — Aleatoric and Epistemic Uncertainty
+│   │
+│   ├── Lesson 26.2 — Latent Variable Models and Variational Inference
+│   │   ├── 26.2.1 — Observed and Latent Variables
+│   │   ├── 26.2.2 — Prior Distributions
+│   │   ├── 26.2.3 — Conditional Data Likelihood
+│   │   ├── 26.2.4 — Posterior Distribution
+│   │   ├── 26.2.5 — Intractable Marginal Likelihood
+│   │   ├── 26.2.6 — Approximate Posterior Distributions
+│   │   ├── 26.2.7 — Evidence Lower Bound Derivation
+│   │   └── 26.2.8 — Amortized Variational Inference
+│   │
+│   ├── Lesson 26.3 — Variational Autoencoders
+│   │   ├── 26.3.1 — Probabilistic Encoder and Decoder
+│   │   ├── 26.3.2 — Latent Mean and Log-Variance
+│   │   ├── 26.3.3 — Sampling from Latent Distributions
+│   │   ├── 26.3.4 — Reparameterization Trick
+│   │   ├── 26.3.5 — Reconstruction Likelihood
+│   │   ├── 26.3.6 — Gaussian KL Divergence Derivation
+│   │   ├── 26.3.7 — Complete VAE Learning Objective
+│   │   └── 26.3.8 — Implementing a Variational Autoencoder
+│   │
+│   ├── Lesson 26.4 — Advanced Variational and Discrete Latent Models
+│   │   ├── 26.4.1 — Conditional Variational Autoencoders
+│   │   ├── 26.4.2 — Beta-VAE and Representation Disentanglement
+│   │   ├── 26.4.3 — Posterior Collapse
+│   │   ├── 26.4.4 — KL Annealing and Free Bits
+│   │   ├── 26.4.5 — Vector Quantization and Learned Codebooks
+│   │   ├── 26.4.6 — VQ-VAE and Commitment Loss
+│   │   └── 26.4.7 — Continuous versus Discrete Latent Representations
+│   │
+│   └── Lesson 26.5 — Bayesian Neural Networks and Uncertainty Estimation
+│       ├── 26.5.1 — Probability Distributions over Network Weights
+│       ├── 26.5.2 — Bayesian Predictive Distributions
+│       ├── 26.5.3 — Variational Bayesian Neural Networks
+│       ├── 26.5.4 — Monte Carlo Dropout
+│       ├── 26.5.5 — Deep Ensembles
+│       ├── 26.5.6 — Predictive Uncertainty Decomposition
+│       ├── 26.5.7 — Predictive Interval Calibration
+│       └── 26.5.8 — Uncertainty-Aware Prediction and Abstention
+│
+├── 27. Generative Adversarial Networks
+│   │
+│   ├── Lesson 27.1 — Adversarial Generative Learning
+│   │   ├── 27.1.1 — Modeling Data Distributions
+│   │   ├── 27.1.2 — Implicit Generative Models
+│   │   ├── 27.1.3 — Random Latent Noise
+│   │   ├── 27.1.4 — Generator Network
+│   │   ├── 27.1.5 — Discriminator Network
+│   │   └── 27.1.6 — Adversarial Competition between Neural Networks
+│   │
+│   ├── Lesson 27.2 — GAN Mathematics and Learning Objectives
+│   │   ├── 27.2.1 — Real and Generated Data Distributions
+│   │   ├── 27.2.2 — Minimax Optimization Objective
+│   │   ├── 27.2.3 — Discriminator Classification Loss
+│   │   ├── 27.2.4 — Generator Adversarial Loss
+│   │   ├── 27.2.5 — Optimal Discriminator Derivation
+│   │   ├── 27.2.6 — Jensen-Shannon Divergence Relationship
+│   │   └── 27.2.7 — Saturating and Non-Saturating Generator Objectives
+│   │
+│   ├── Lesson 27.3 — GAN Training and Stability
+│   │   ├── 27.3.1 — Alternating Generator and Discriminator Updates
+│   │   ├── 27.3.2 — Detaching Generated Samples during Discriminator Training
+│   │   ├── 27.3.3 — Gradient Flow through the Discriminator
+│   │   ├── 27.3.4 — Discriminator Saturation
+│   │   ├── 27.3.5 — Mode Collapse
+│   │   ├── 27.3.6 — Adversarial Training Imbalance
+│   │   └── 27.3.7 — Diagnosing and Stabilizing GAN Training
+│   │
+│   ├── Lesson 27.4 — Wasserstein GANs and Improved Objectives
+│   │   ├── 27.4.1 — Distribution Distance and Support Mismatch
+│   │   ├── 27.4.2 — Wasserstein Distance Intuition
+│   │   ├── 27.4.3 — Kantorovich-Rubinstein Dual Form
+│   │   ├── 27.4.4 — Critic Networks and Lipschitz Constraints
+│   │   ├── 27.4.5 — Wasserstein GAN with Weight Clipping
+│   │   ├── 27.4.6 — Wasserstein GAN with Gradient Penalty
+│   │   └── 27.4.7 — Least-Squares and Hinge Adversarial Losses
+│   │
+│   └── Lesson 27.5 — GAN Architectures and Evaluation
+│       ├── 27.5.1 — Deep Convolutional GANs
+│       ├── 27.5.2 — Conditional GANs
+│       ├── 27.5.3 — Paired Translation with Pix2Pix
+│       ├── 27.5.4 — Unpaired Translation with CycleGAN
+│       ├── 27.5.5 — Style-Based Generator Architectures
+│       ├── 27.5.6 — Frechet Inception Distance
+│       ├── 27.5.7 — Generative Precision, Recall and Diversity
+│       └── 27.5.8 — Implementing and Evaluating a Complete GAN
+│
+├── 28. Diffusion, Flow and Continuous-Time Neural Models
+│   │
+│   ├── Lesson 28.1 — Denoising Diffusion Foundations
+│   │   ├── 28.1.1 — Data Distributions and Gaussian Noise
+│   │   ├── 28.1.2 — Forward Diffusion Process
+│   │   ├── 28.1.3 — Noise Variance Schedules
+│   │   ├── 28.1.4 — Markov Forward Transitions
+│   │   ├── 28.1.5 — Closed-Form Noisy Sample Distribution
+│   │   ├── 28.1.6 — Reverse Denoising Process
+│   │   └── 28.1.7 — Progressive Data-to-Noise and Noise-to-Data Transformations
+│   │
+│   ├── Lesson 28.2 — Denoising Diffusion Probabilistic Models
+│   │   ├── 28.2.1 — Learned Reverse Transition Distributions
+│   │   ├── 28.2.2 — Reverse Process Variational Objective
+│   │   ├── 28.2.3 — Noise Prediction Parameterization
+│   │   ├── 28.2.4 — Clean Sample and Velocity Prediction
+│   │   ├── 28.2.5 — Timestep Embeddings
+│   │   ├── 28.2.6 — Denoising Training Loss
+│   │   ├── 28.2.7 — Iterative DDPM Sampling
+│   │   └── 28.2.8 — Implementing a Small Diffusion Model
+│   │
+│   ├── Lesson 28.3 — Score-Based Models and Diffusion Sampling
+│   │   ├── 28.3.1 — Score Function as a Log-Density Gradient
+│   │   ├── 28.3.2 — Score Matching
+│   │   ├── 28.3.3 — Denoising Score Matching
+│   │   ├── 28.3.4 — Stochastic Differential Equations
+│   │   ├── 28.3.5 — Reverse-Time Stochastic Dynamics
+│   │   ├── 28.3.6 — Probability Flow Ordinary Differential Equations
+│   │   ├── 28.3.7 — DDIM and Accelerated Sampling
+│   │   └── 28.3.8 — Numerical Solvers and Sampling Trade-Offs
+│   │
+│   ├── Lesson 28.4 — Conditional and Latent Diffusion
+│   │   ├── 28.4.1 — Conditional Generative Distributions
+│   │   ├── 28.4.2 — Conditioning with Class and Feature Embeddings
+│   │   ├── 28.4.3 — Cross-Attention Conditioning
+│   │   ├── 28.4.4 — Classifier Guidance
+│   │   ├── 28.4.5 — Classifier-Free Guidance
+│   │   ├── 28.4.6 — Latent-Space Denoising
+│   │   ├── 28.4.7 — U-Net and Diffusion Transformer Backbones
+│   │   └── 28.4.8 — Conditional Generation Quality and Diversity Trade-Offs
+│   │
+│   └── Lesson 28.5 — Normalizing Flows, Neural ODEs and Flow Matching
+│       ├── 28.5.1 — Invertible Transformations
+│       ├── 28.5.2 — Change-of-Variables Formula and Jacobian Determinants
+│       ├── 28.5.3 — Coupling Layers and Normalizing Flows
+│       ├── 28.5.4 — Neural Ordinary Differential Equations
+│       ├── 28.5.5 — Continuous Normalizing Flows
+│       ├── 28.5.6 — Probability Paths and Velocity Fields
+│       ├── 28.5.7 — Flow Matching and Rectified Flow Objectives
+│       └── 28.5.8 — Comparing Flow-Based and Diffusion-Based Generation
+│
+├── 29. Self-Supervised and Contrastive Representation Learning
+│   │
+│   ├── Lesson 29.1 — Self-Supervised Learning Foundations
+│   │   ├── 29.1.1 — Learning without Manually Assigned Labels
+│   │   ├── 29.1.2 — Constructing Supervision from Raw Data
+│   │   ├── 29.1.3 — Pretext Tasks
+│   │   ├── 29.1.4 — Pretraining and Downstream Tasks
+│   │   ├── 29.1.5 — Semantic Representation Learning
+│   │   └── 29.1.6 — Evaluating Self-Supervised Representations
+│   │
+│   ├── Lesson 29.2 — Metric Learning and Contrastive Objectives
+│   │   ├── 29.2.1 — Similar and Dissimilar Sample Relationships
+│   │   ├── 29.2.2 — Positive and Negative Sample Pairs
+│   │   ├── 29.2.3 — Siamese Neural Networks
+│   │   ├── 29.2.4 — Contrastive Loss
+│   │   ├── 29.2.5 — Triplet Loss and Margin Constraints
+│   │   ├── 29.2.6 — Hard Negative Mining
+│   │   └── 29.2.7 — Learning Structured Embedding Spaces
+│   │
+│   ├── Lesson 29.3 — Modern Contrastive Learning Architectures
+│   │   ├── 29.3.1 — Multiple Augmented Views
+│   │   ├── 29.3.2 — Encoder and Projection Head
+│   │   ├── 29.3.3 — InfoNCE and NT-Xent Loss
+│   │   ├── 29.3.4 — Temperature-Scaled Similarity Scores
+│   │   ├── 29.3.5 — SimCLR Architecture
+│   │   ├── 29.3.6 — Momentum Contrast and Negative Queues
+│   │   └── 29.3.7 — False Negatives and Batch Size Effects
+│   │
+│   ├── Lesson 29.4 — Non-Contrastive and Self-Distillation Methods
+│   │   ├── 29.4.1 — Representation Collapse
+│   │   ├── 29.4.2 — Online and Target Encoders
+│   │   ├── 29.4.3 — Stop-Gradient Operations
+│   │   ├── 29.4.4 — Bootstrap Your Own Latent
+│   │   ├── 29.4.5 — SimSiam Architecture
+│   │   ├── 29.4.6 — Barlow Twins and Redundancy Reduction
+│   │   ├── 29.4.7 — VICReg and Variance-Covariance Constraints
+│   │   └── 29.4.8 — DINO and Teacher-Student Self-Distillation
+│   │
+│   └── Lesson 29.5 — Masked and Predictive Representation Learning
+│       ├── 29.5.1 — Masking Input Information
+│       ├── 29.5.2 — Masked Language Modeling
+│       ├── 29.5.3 — Masked Image Modeling
+│       ├── 29.5.4 — Masked Autoencoder Architecture
+│       ├── 29.5.5 — Predicting Latent Representations
+│       ├── 29.5.6 — Joint Embedding Predictive Architectures
+│       └── 29.5.7 — Comparing Generative, Contrastive and Predictive Objectives
+│
+└── 30. Transfer Learning, Adaptation and Multimodal Networks
+    │
+    ├── Lesson 30.1 — Transfer Learning and Fine-Tuning
+    │   ├── 30.1.1 — Source and Target Tasks
+    │   ├── 30.1.2 — Reusable Pretrained Representations
+    │   ├── 30.1.3 — Frozen Feature Extraction
+    │   ├── 30.1.4 — Linear Probing
+    │   ├── 30.1.5 — Partial and Full Fine-Tuning
+    │   ├── 30.1.6 — Layer-Wise Learning Rates
+    │   └── 30.1.7 — Negative Transfer and Fine-Tuning Validation
+    │
+    ├── Lesson 30.2 — Parameter-Efficient Model Adaptation
+    │   ├── 30.2.1 — Computational Costs of Full Fine-Tuning
+    │   ├── 30.2.2 — Adapter Modules
+    │   ├── 30.2.3 — Low-Rank Adaptation
+    │   ├── 30.2.4 — LoRA Rank, Scaling and Trainable Parameters
+    │   ├── 30.2.5 — Prompt and Prefix Tuning
+    │   ├── 30.2.6 — Quantized Low-Rank Adaptation
+    │   └── 30.2.7 — Adapter Merging and Adaptation Evaluation
+    │
+    ├── Lesson 30.3 — Semi-Supervised, Weakly Supervised and Active Learning
+    │   ├── 30.3.1 — Combining Labeled and Unlabeled Data
+    │   ├── 30.3.2 — Pseudo-Label Generation
+    │   ├── 30.3.3 — Confidence-Based Pseudo-Label Filtering
+    │   ├── 30.3.4 — Consistency Regularization
+    │   ├── 30.3.5 — Mean Teacher and FixMatch
+    │   ├── 30.3.6 — Weak Supervision and Noisy Labels
+    │   └── 30.3.7 — Active Learning and Label Acquisition Strategies
+    │
+    ├── Lesson 30.4 — Multitask, Meta and Continual Learning
+    │   ├── 30.4.1 — Shared Representations across Tasks
+    │   ├── 30.4.2 — Task-Specific Prediction Heads
+    │   ├── 30.4.3 — Conflicting Task Gradients and Loss Balancing
+    │   ├── 30.4.4 — Few-Shot Learning and Prototypical Networks
+    │   ├── 30.4.5 — Model-Agnostic Meta-Learning
+    │   ├── 30.4.6 — Continual Learning and Catastrophic Forgetting
+    │   ├── 30.4.7 — Experience Replay and Parameter Protection
+    │   └── 30.4.8 — Evaluating Adaptation and Knowledge Retention
+    │
+    └── Lesson 30.5 — Multimodal Neural Network Architecture
+        ├── 30.5.1 — Representing Different Data Modalities
+        ├── 30.5.2 — Modality-Specific Encoders
+        ├── 30.5.3 — Shared Multimodal Embedding Spaces
+        ├── 30.5.4 — Early, Intermediate and Late Fusion
+        ├── 30.5.5 — Cross-Modal Contrastive Learning
+        ├── 30.5.6 — CLIP-Style Dual Encoder Architectures
+        ├── 30.5.7 — Cross-Attention and Unified Multimodal Transformers
+        └── 30.5.8 — Modality Alignment and Missing-Modality Robustness
+```
