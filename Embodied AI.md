@@ -2,6 +2,22 @@
 
 **AST-style hierarchical knowledge tree | Independent curriculum | Beginner to advanced**
 
+**Status:** Complete — all six parts.
+
+- Sections: 24
+- Lessons: 116
+- Sublessons: 808
+
+| Part | Sections | Lessons |
+|---|---|---:|
+| I — Embodied Intelligence, Mathematics, Physics and Computational Foundations | 01–04 | 18 |
+| II — Sensors, Perception, Spatial Intelligence and Environment Mapping | 05–08 | 20 |
+| III — Kinematics, Dynamics, Control, Navigation and Manipulation | 09–12 | 19 |
+| IV — Embodied Learning, Reinforcement Learning, World Models and Simulation | 13–16 | 20 |
+| V — Multimodal Grounding, Vision-Language-Action Models and Generalist Agents | 17–20 | 19 |
+| VI — Evaluation, Safety, Deployment and Engineering Projects | 21–24 | 20 |
+| Total | 24 | 116 |
+
 ## Lesson generation rules
 
 - Generate one lesson group for each node beginning with `Lesson <section.lesson ID> —`.
@@ -727,4 +743,408 @@ Embodied AI
         ├── 16.5.6 — Progressive Deployment under Restricted Operating Conditions
         ├── 16.5.7 — Detecting Transfer Failures and Reverting to Validated Controllers
         └── 16.5.8 — Evaluating Transfer Reliability across Independent Physical Trials
+```
+
+## Part V — Multimodal Grounding, Vision-Language-Action Models and Generalist Agents
+
+```text
+Embodied AI
+│
+├── 17. Multimodal Intelligence and Language Grounding
+│   │
+│   ├── Lesson 17.1 — Multimodal Representation Learning
+│   │   ├── 17.1.1 — Text, Images, Video, Audio and Robot State Modalities
+│   │   ├── 17.1.2 — Modality-Specific Neural Encoders
+│   │   ├── 17.1.3 — Text Tokenization and Visual Patch Embeddings
+│   │   ├── 17.1.4 — Shared Embedding Spaces and Cross-Modal Similarity
+│   │   ├── 17.1.5 — Contrastive Image-Text Learning
+│   │   ├── 17.1.6 — Cross-Attention and Multimodal Feature Fusion
+│   │   └── 17.1.7 — Representing Language Instructions together with Physical Observations
+│   │
+│   ├── Lesson 17.2 — Vision-Language Models for Embodied Perception
+│   │   ├── 17.2.1 — Visual Encoders and Language Model Backbones
+│   │   ├── 17.2.2 — Visual Feature Projection and Multimodal Token Sequences
+│   │   ├── 17.2.3 — Image Captioning and Visual Question Answering
+│   │   ├── 17.2.4 — Open-Vocabulary Recognition and Referring Expressions
+│   │   ├── 17.2.5 — Spatial Relationship and Object Attribute Reasoning
+│   │   ├── 17.2.6 — Egocentric Visual Understanding
+│   │   └── 17.2.7 — Evaluating Vision-Language Models on Physical Scene Understanding
+│   │
+│   ├── Lesson 17.3 — Language Grounding and Physical Reference Resolution
+│   │   ├── 17.3.1 — Connecting Linguistic Symbols to Physical Entities
+│   │   ├── 17.3.2 — Grounding Object Names, Attributes and Locations
+│   │   ├── 17.3.3 — Grounding Spatial Relationships and Directional Instructions
+│   │   ├── 17.3.4 — Mapping Action Verbs to Available Robot Skills
+│   │   ├── 17.3.5 — Resolving Ambiguous and Context-Dependent References
+│   │   ├── 17.3.6 — Grounding Instructions in Three-Dimensional Coordinates
+│   │   └── 17.3.7 — Verifying Language Grounding before Selecting Physical Actions
+│   │
+│   ├── Lesson 17.4 — Vision-and-Language Navigation
+│   │   ├── 17.4.1 — Natural Language Navigation Instructions
+│   │   ├── 17.4.2 — Landmark Recognition and Instruction Segmentation
+│   │   ├── 17.4.3 — Aligning Instruction Progress with Visual Observations
+│   │   ├── 17.4.4 — Language-Conditioned Navigation Policies
+│   │   ├── 17.4.5 — Topological Memory and Instruction-Aware Spatial Maps
+│   │   ├── 17.4.6 — Instruction Following under Novel Environment Layouts
+│   │   └── 17.4.7 — Evaluating Navigation Success and Instruction Fidelity
+│   │
+│   └── Lesson 17.5 — Embodied Question Answering and Interactive Grounding
+│       ├── 17.5.1 — Questions Requiring Physical Environment Observation
+│       ├── 17.5.2 — Selecting Informative Viewpoints and Navigation Goals
+│       ├── 17.5.3 — Accumulating Evidence across Multiple Observations
+│       ├── 17.5.4 — Interactive Object Search and Scene Investigation
+│       ├── 17.5.5 — Clarifying Ambiguous Human Instructions
+│       ├── 17.5.6 — Recognizing Missing or Contradictory Physical Evidence
+│       └── 17.5.7 — Generating Evidence-Grounded Answers from Embodied Exploration
+│
+├── 18. Vision-Language-Action Models and Robot Foundation Models
+│   │
+│   ├── Lesson 18.1 — Vision-Language-Action Architecture from First Principles
+│   │   ├── 18.1.1 — Limitations of Perception-Only Foundation Models
+│   │   ├── 18.1.2 — Combining Visual Observations, Language Goals and Robot State
+│   │   ├── 18.1.3 — Action Prediction as a Learned Modeling Objective
+│   │   ├── 18.1.4 — Vision-Language Backbones and Action Prediction Heads
+│   │   ├── 18.1.5 — End-to-End versus Modular Robot Policy Architectures
+│   │   ├── 18.1.6 — Closed-Loop Observation and Action Execution
+│   │   └── 18.1.7 — Tracing Computation through a Complete Vision-Language-Action Model
+│   │
+│   ├── Lesson 18.2 — Robot Action Representation and Action Tokenization
+│   │   ├── 18.2.1 — Joint Positions, Velocities and Torque Actions
+│   │   ├── 18.2.2 — Cartesian End-Effector Position and Pose Actions
+│   │   ├── 18.2.3 — Absolute and Relative Action Representations
+│   │   ├── 18.2.4 — Continuous Action Normalization and Denormalization
+│   │   ├── 18.2.5 — Discrete Action Bins and Action Tokens
+│   │   ├── 18.2.6 — Action Chunking and Temporal Abstraction
+│   │   └── 18.2.7 — Evaluating Action Representation Precision and Embodiment Compatibility
+│   │
+│   ├── Lesson 18.3 — Autoregressive and Transformer-Based Robot Foundation Models
+│   │   ├── 18.3.1 — Transformer Policies for Multitask Robot Learning
+│   │   ├── 18.3.2 — RT-1 and Robotics Transformer Architecture
+│   │   ├── 18.3.3 — RT-2 and Vision-Language Knowledge Transfer to Robot Actions
+│   │   ├── 18.3.4 — OpenVLA Architecture and Action Token Prediction
+│   │   ├── 18.3.5 — Language-Conditioned Action Sequence Generation
+│   │   ├── 18.3.6 — Autoregressive Action Decoding and Execution Constraints
+│   │   └── 18.3.7 — Evaluating Tokenized Robot Policies on Unseen Instructions and Objects
+│   │
+│   ├── Lesson 18.4 — Generative Action Heads and Generalist Robot Policies
+│   │   ├── 18.4.1 — Multimodal Continuous Action Distributions
+│   │   ├── 18.4.2 — Diffusion-Based Action Generation and Denoising
+│   │   ├── 18.4.3 — Octo Generalist Robot Policy Architecture
+│   │   ├── 18.4.4 — Flow Matching and Continuous Action Generation
+│   │   ├── 18.4.5 — Pi-Zero Vision-Language-Action Architecture
+│   │   ├── 18.4.6 — Lightweight Vision-Language-Action Models and SmolVLA
+│   │   ├── 18.4.7 — Action Expert Networks and Embodiment-Specific Adaptation
+│   │   └── 18.4.8 — Comparing Generative Action Heads by Task Success, Precision and Inference Latency
+│   │
+│   └── Lesson 18.5 — Robot Foundation Model Training and Adaptation
+│       ├── 18.5.1 — Vision-Language Pretraining and Robot Demonstration Data
+│       ├── 18.5.2 — Multitask and Cross-Embodiment Policy Training
+│       ├── 18.5.3 — Observation and Action Space Standardization
+│       ├── 18.5.4 — Full-Parameter and Parameter-Efficient Fine-Tuning
+│       ├── 18.5.5 — Low-Rank Adaptation and Action Head Adaptation
+│       ├── 18.5.6 — Limited-Demonstration Adaptation to New Robot Hardware
+│       ├── 18.5.7 — Measuring Positive Transfer, Negative Transfer and Embodiment Generalization
+│       └── 18.5.8 — Independently Validating Fine-Tuned Robot Policies before Deployment
+│
+├── 19. Language-Guided Task Planning and Generalist Embodied Agents
+│   │
+│   ├── Lesson 19.1 — Language Model Foundations for Embodied Reasoning
+│   │   ├── 19.1.1 — Text Tokens, Embeddings and Contextual Representations
+│   │   ├── 19.1.2 — Self-Attention and Autoregressive Language Generation
+│   │   ├── 19.1.3 — Instruction Following and In-Context Learning
+│   │   ├── 19.1.4 — Structured Outputs and Tool Calling
+│   │   ├── 19.1.5 — Language Models as High-Level Task Decision Components
+│   │   └── 19.1.6 — Distinguishing Language Model Predictions from Verified Physical Facts
+│   │
+│   ├── Lesson 19.2 — Language-Guided Task and Skill Planning
+│   │   ├── 19.2.1 — Natural Language Goals and Structured Task Specifications
+│   │   ├── 19.2.2 — Subgoal Decomposition and Skill Libraries
+│   │   ├── 19.2.3 — Symbolic Preconditions and Action Effects
+│   │   ├── 19.2.4 — Affordance-Aware Skill Selection and SayCan Principles
+│   │   ├── 19.2.5 — Language-Generated Plans and Validated Task-Motion Interfaces
+│   │   ├── 19.2.6 — Grounding High-Level Plans in Current Physical Environment State
+│   │   └── 19.2.7 — Rejecting Infeasible and Unauthorized Physical Actions
+│   │
+│   ├── Lesson 19.3 — Embodied Memory, Reasoning and Execution Feedback
+│   │   ├── 19.3.1 — Working Memory and Current Robot Task State
+│   │   ├── 19.3.2 — Episodic Memory of Previous Physical Interactions
+│   │   ├── 19.3.3 — Semantic and Procedural Skill Memory
+│   │   ├── 19.3.4 — Spatial Memory Retrieval and Object Location Recall
+│   │   ├── 19.3.5 — Comparing Expected and Observed Action Effects
+│   │   ├── 19.3.6 — Error Detection, Dynamic Replanning and Recovery
+│   │   └── 19.3.7 — Maintaining Task Continuity during Long-Horizon Embodied Execution
+│   │
+│   └── Lesson 19.4 — Generalist Embodied Agent Architecture
+│       ├── 19.4.1 — Perception, Memory, Planning and Control Interfaces
+│       ├── 19.4.2 — Hierarchical High-Level and Low-Level Decision Policies
+│       ├── 19.4.3 — Combining Classical Controllers with Learned Skills
+│       ├── 19.4.4 — Selecting Specialized Models according to Task Requirements
+│       ├── 19.4.5 — Cross-Task Skill Reuse and Compositional Execution
+│       ├── 19.4.6 — Bounded Autonomy and Human Intervention
+│       └── 19.4.7 — Evaluating Generalist Agents on Previously Unseen Task Combinations
+│
+└── 20. Specialized Embodiments and Real-World Embodied Intelligence
+    │
+    ├── Lesson 20.1 — Legged Locomotion and Humanoid Intelligence
+    │   ├── 20.1.1 — Bipedal and Quadrupedal Robot Morphology
+    │   ├── 20.1.2 — Gait Cycles and Foot Contact Sequences
+    │   ├── 20.1.3 — Center of Mass, Support Polygon and Balance
+    │   ├── 20.1.4 — Terrain Perception and Adaptive Foot Placement
+    │   ├── 20.1.5 — Reinforcement Learning for Legged Locomotion
+    │   ├── 20.1.6 — Humanoid Whole-Body Control and Task Coordination
+    │   └── 20.1.7 — Evaluating Locomotion and Balance in Controlled Simulation Environments
+    │
+    ├── Lesson 20.2 — Autonomous Mobile and Aerial Embodied Agents
+    │   ├── 20.2.1 — Wheeled and Tracked Robot Mobility
+    │   ├── 20.2.2 — Aerial Robot Dynamics and Flight Control Foundations
+    │   ├── 20.2.3 — Environment Perception and Traversability Estimation
+    │   ├── 20.2.4 — Goal-Conditioned Mobility and Obstacle Avoidance
+    │   ├── 20.2.5 — Environmental Monitoring and Inspection Applications
+    │   ├── 20.2.6 — Localization Loss and Safe Recovery Behavior
+    │   └── 20.2.7 — Evaluating Autonomous Mobility within Authorized Operating Boundaries
+    │
+    ├── Lesson 20.3 — Multi-Robot and Collaborative Embodied Intelligence
+    │   ├── 20.3.1 — Multiple Physical Agents in Shared Environments
+    │   ├── 20.3.2 — Local Observations and Shared Spatial Knowledge
+    │   ├── 20.3.3 — Distributed Task Assignment and Communication
+    │   ├── 20.3.4 — Cooperative Localization and Environment Mapping
+    │   ├── 20.3.5 — Multi-Robot Path Planning and Collision Avoidance
+    │   ├── 20.3.6 — Cooperative Manipulation and Shared Object Constraints
+    │   └── 20.3.7 — Evaluating Collective Task Performance and Coordination Reliability
+    │
+    ├── Lesson 20.4 — Human-Robot Interaction and Social Embodiment
+    │   ├── 20.4.1 — Human Instructions, Gestures and Physical Interaction
+    │   ├── 20.4.2 — Human Pose and Activity Recognition
+    │   ├── 20.4.3 — Human-Aware Navigation and Personal Space
+    │   ├── 20.4.4 — Shared Autonomy and Assistive Robot Control
+    │   ├── 20.4.5 — Learning through Human Demonstration and Correction
+    │   ├── 20.4.6 — Communicating Robot Intent and Uncertainty
+    │   └── 20.4.7 — Designing Human-Robot Collaboration with Explicit Consent and Safety Boundaries
+    │
+    └── Lesson 20.5 — Industrial, Domestic and Assistive Embodied Applications
+        ├── 20.5.1 — Warehouse Navigation and Object Handling
+        ├── 20.5.2 — Industrial Inspection and Flexible Assembly
+        ├── 20.5.3 — Domestic Object Search and Household Assistance
+        ├── 20.5.4 — Agricultural Monitoring and Object Manipulation
+        ├── 20.5.5 — Assistive Robotics and Human-Centered Task Support
+        ├── 20.5.6 — Environment-Specific Operational Constraints
+        └── 20.5.7 — Comparing Learned Embodied Systems against Conventional Automation Baselines
+```
+
+## Part VI — Evaluation, Safety, Deployment and Engineering Projects
+
+```text
+Embodied AI
+│
+├── 21. Embodied AI Datasets, Benchmarking and Experimental Evaluation
+│   │
+│   ├── Lesson 21.1 — Robot Learning Dataset Engineering
+│   │   ├── 21.1.1 — Episodes, Observations, Actions and Robot State Records
+│   │   ├── 21.1.2 — Synchronizing Camera, Sensor and Control Data
+│   │   ├── 21.1.3 — Language Instructions and Task Annotation
+│   │   ├── 21.1.4 — Action Normalization and Coordinate Frame Consistency
+│   │   ├── 21.1.5 — Open X-Embodiment and Cross-Robot Demonstration Datasets
+│   │   ├── 21.1.6 — RLDS and LeRobot Dataset Representations
+│   │   ├── 21.1.7 — Episode-Level Splitting and Data Leakage Prevention
+│   │   └── 21.1.8 — Validating Dataset Quality, Provenance and Behavioral Coverage
+│   │
+│   ├── Lesson 21.2 — Embodied Navigation and Interactive Environment Benchmarks
+│   │   ├── 21.2.1 — PointNav, ObjectNav and ImageNav Evaluation
+│   │   ├── 21.2.2 — Success Rate and Success Weighted by Path Length
+│   │   ├── 21.2.3 — Navigation Error, Collision Rate and Exploration Coverage
+│   │   ├── 21.2.4 — Room-to-Room and Vision-and-Language Navigation Benchmarks
+│   │   ├── 21.2.5 — Habitat Navigation and Rearrangement Tasks
+│   │   ├── 21.2.6 — ALFRED and BEHAVIOR Interactive Task Evaluation
+│   │   ├── 21.2.7 — Environment Diversity and Previously Unseen Scene Evaluation
+│   │   └── 21.2.8 — Comparing Classical, Learned and Language-Guided Navigation Systems
+│   │
+│   ├── Lesson 21.3 — Manipulation, Locomotion and Generalist Policy Benchmarks
+│   │   ├── 21.3.1 — Grasp Success, Placement Accuracy and Task Completion
+│   │   ├── 21.3.2 — Control Error, Motion Smoothness and Energy Consumption
+│   │   ├── 21.3.3 — RLBench and Meta-World Manipulation Environments
+│   │   ├── 21.3.4 — RoboMimic Imitation Learning Benchmarks
+│   │   ├── 21.3.5 — LIBERO Lifelong Robot Learning Evaluation
+│   │   ├── 21.3.6 — Locomotion Stability and Terrain Generalization Metrics
+│   │   ├── 21.3.7 — Novel Objects, Instructions, Tasks and Robot Embodiments
+│   │   └── 21.3.8 — Evaluating Generalist Robot Policies through Independent Closed-Loop Trials
+│   │
+│   └── Lesson 21.4 — Rigorous Embodied AI Experimentation and Failure Analysis
+│       ├── 21.4.1 — Defining Verifiable Task Acceptance Criteria
+│       ├── 21.4.2 — Independent Training and Evaluation Environments
+│       ├── 21.4.3 — Repeated Trials, Random Seeds and Confidence Intervals
+│       ├── 21.4.4 — Component Ablation and Controlled Architecture Comparisons
+│       ├── 21.4.5 — Separating Perception, Planning and Control Failures
+│       ├── 21.4.6 — Long-Horizon Error Accumulation and Recovery Analysis
+│       ├── 21.4.7 — Compute, Experience and Resource-Normalized Evaluation
+│       └── 21.4.8 — Constructing Reproducible Embodied AI Evaluation Suites
+│
+├── 22. Physical AI Safety, Reliability and Responsible Deployment
+│   │
+│   ├── Lesson 22.1 — Physical Risk Assessment and Operating Boundaries
+│   │   ├── 22.1.1 — Differences between Digital and Physical AI Failures
+│   │   ├── 22.1.2 — Physical Hazards and Unintended Robot Behavior
+│   │   ├── 22.1.3 — Operational Design Domains
+│   │   ├── 22.1.4 — Workspace Restrictions and Restricted Operating Regions
+│   │   ├── 22.1.5 — Human Presence and Shared Environment Risks
+│   │   ├── 22.1.6 — Identifying Irreversible and Consequential Physical Actions
+│   │   └── 22.1.7 — Establishing Risk-Based Robot Acceptance Criteria
+│   │
+│   ├── Lesson 22.2 — Safety-Constrained Control and Action Validation
+│   │   ├── 22.2.1 — Joint, Velocity, Torque and Force Limits
+│   │   ├── 22.2.2 — Collision Checking and Workspace Validation
+│   │   ├── 22.2.3 — Safety Filters and Constrained Action Projection
+│   │   ├── 22.2.4 — Control Barrier Functions
+│   │   ├── 22.2.5 — Reachability Analysis and Safe State Sets
+│   │   ├── 22.2.6 — Independent Safety Controllers and Runtime Assurance
+│   │   ├── 22.2.7 — Safe Stopping and Emergency Shutdown Mechanisms
+│   │   └── 22.2.8 — Validating Safety Constraints independently of Learned Policy Predictions
+│   │
+│   ├── Lesson 22.3 — Perception Uncertainty and Physical Fault Tolerance
+│   │   ├── 22.3.1 — Sensor Degradation, Noise and Missing Observations
+│   │   ├── 22.3.2 — Out-of-Distribution Object and Environment Detection
+│   │   ├── 22.3.3 — Localization Failure and State Estimation Uncertainty
+│   │   ├── 22.3.4 — Actuator Faults and Unexpected Physical Resistance
+│   │   ├── 22.3.5 — Confidence Calibration and Conservative Action Selection
+│   │   ├── 22.3.6 — Redundant Observations and Validated Fallback Controllers
+│   │   └── 22.3.7 — Testing Fault Detection and Recovery in Controlled Environments
+│   │
+│   ├── Lesson 22.4 — Robot Security, Privacy and Human Oversight
+│   │   ├── 22.4.1 — Robot Identity and Authenticated Control Interfaces
+│   │   ├── 22.4.2 — Authorization and Least-Privilege Control Access
+│   │   ├── 22.4.3 — Untrusted Language Instructions and Visual Prompt Injection Risks
+│   │   ├── 22.4.4 — Camera, Audio and Physical Environment Privacy
+│   │   ├── 22.4.5 — Human Approval for Consequential Physical Tasks
+│   │   ├── 22.4.6 — Intervention, Cancellation and Manual Control Transfer
+│   │   └── 22.4.7 — Maintaining Auditable and Human-Controlled Robot Operations
+│   │
+│   └── Lesson 22.5 — Safety Assurance and Responsible Physical AI Research
+│       ├── 22.5.1 — Robot Hazard Analysis and Failure Mode Assessment
+│       ├── 22.5.2 — Simulation-Based Safety Testing and Fault Injection
+│       ├── 22.5.3 — Hardware-in-the-Loop Safety Validation
+│       ├── 22.5.4 — Applicable Industrial and Collaborative Robot Safety Standards
+│       ├── 22.5.5 — Progressive Physical Testing and Restricted Deployment
+│       ├── 22.5.6 — Incident Reporting and Safety Regression Evaluation
+│       ├── 22.5.7 — Independent Review and Safety Assurance Documentation
+│       └── 22.5.8 — Establishing Release Gates before Expanding Physical Autonomy
+│
+├── 23. Embodied AI Infrastructure, Robot Middleware and Production Engineering
+│   │
+│   ├── Lesson 23.1 — Robot Operating System and Middleware Foundations
+│   │   ├── 23.1.1 — Distributed Robot Software Components
+│   │   ├── 23.1.2 — ROS 2 Nodes, Topics and Messages
+│   │   ├── 23.1.3 — Publishers, Subscribers, Services and Actions
+│   │   ├── 23.1.4 — Data Distribution Service and Quality-of-Service Policies
+│   │   ├── 23.1.5 — TF2 Coordinate Frame Transformations
+│   │   ├── 23.1.6 — Launch Files, Parameters and Robot Lifecycle Management
+│   │   ├── 23.1.7 — Robot Description Formats and URDF Models
+│   │   └── 23.1.8 — Building a Modular ROS 2 Embodied Agent in Simulation
+│   │
+│   ├── Lesson 23.2 — Navigation, Manipulation and Robot Hardware Integration
+│   │   ├── 23.2.1 — ROS 2 Navigation Stack and Nav2 Architecture
+│   │   ├── 23.2.2 — MoveIt 2 Motion Planning Architecture
+│   │   ├── 23.2.3 — ROS 2 Control and Hardware Interface Abstractions
+│   │   ├── 23.2.4 — Behavior Trees and Robot Task Execution
+│   │   ├── 23.2.5 — Camera, LiDAR and Inertial Sensor Interfaces
+│   │   ├── 23.2.6 — Integrating Learned Policies with Conventional Robot Controllers
+│   │   └── 23.2.7 — Testing Complete Perception-to-Control Data Flow
+│   │
+│   ├── Lesson 23.3 — Robot Model Serving and Real-Time Inference
+│   │   ├── 23.3.1 — Separating Policy Inference from Low-Level Control
+│   │   ├── 23.3.2 — Control Frequency, Policy Frequency and Sensor Sampling Frequency
+│   │   ├── 23.3.3 — End-to-End Perception and Action Latency
+│   │   ├── 23.3.4 — Edge Computing and Onboard CPU-GPU Resources
+│   │   ├── 23.3.5 — Model Quantization and Optimized Inference Runtimes
+│   │   ├── 23.3.6 — Asynchronous Inference and Action Chunk Scheduling
+│   │   ├── 23.3.7 — Deadline Misses, Stale Observations and Watchdog Mechanisms
+│   │   └── 23.3.8 — Profiling Physical Control Reliability under Computational Constraints
+│   │
+│   ├── Lesson 23.4 — Robot Learning Pipelines and Model Lifecycle Management
+│   │   ├── 23.4.1 — Demonstration Collection and Dataset Registries
+│   │   ├── 23.4.2 — Robot Learning Workflows with LeRobot
+│   │   ├── 23.4.3 — Training Configuration and Policy Checkpoint Management
+│   │   ├── 23.4.4 — Robot Calibration and Embodiment Configuration Versioning
+│   │   ├── 23.4.5 — Automated Simulation-Based Regression Testing
+│   │   ├── 23.4.6 — Controlled Policy Rollouts and Model Rollback
+│   │   └── 23.4.7 — Maintaining Compatibility between Datasets, Policies and Robot Hardware
+│   │
+│   └── Lesson 23.5 — Embodied System Observability and Operational Reliability
+│       ├── 23.5.1 — Recording Sensor Streams, Actions and Physical Outcomes
+│       ├── 23.5.2 — ROS Bag Recording and Reproducible Data Replay
+│       ├── 23.5.3 — Monitoring Control Errors and Robot Health
+│       ├── 23.5.4 — Tracking Task Success, Intervention and Recovery Rates
+│       ├── 23.5.5 — Detecting Environmental Drift and Policy Degradation
+│       ├── 23.5.6 — Privacy-Preserving Robot Telemetry and Incident Records
+│       ├── 23.5.7 — Reviewing Failed Trajectories for Controlled Policy Improvement
+│       └── 23.5.8 — Maintaining Reliable Embodied AI Systems throughout Their Operational Lifecycle
+│
+└── 24. End-to-End Embodied AI Engineering Projects
+    │
+    ├── Lesson 24.1 — Building Embodied Perception and Spatial Intelligence Systems
+    │   ├── 24.1.1 — Build a Simulated Embodied Agent with Configurable Sensors
+    │   ├── 24.1.2 — Implement Camera Projection and Coordinate Transformations
+    │   ├── 24.1.3 — Construct Three-Dimensional Point Clouds from Depth Observations
+    │   ├── 24.1.4 — Integrate Object Detection and Semantic Segmentation
+    │   ├── 24.1.5 — Implement a Kalman Filter-Based State Estimator
+    │   ├── 24.1.6 — Construct a Probabilistic Occupancy Map
+    │   ├── 24.1.7 — Integrate Localization, Mapping and Semantic Spatial Memory
+    │   └── 24.1.8 — Evaluate Perception and Mapping under Controlled Sensor Noise
+    │
+    ├── Lesson 24.2 — Building Autonomous Navigation and Manipulation Systems
+    │   ├── 24.2.1 — Implement a Differential-Drive Robot Motion Model
+    │   ├── 24.2.2 — Build an A-Star Global Path Planner
+    │   ├── 24.2.3 — Implement Feedback-Based Trajectory Tracking
+    │   ├── 24.2.4 — Integrate Local Obstacle Avoidance and Replanning
+    │   ├── 24.2.5 — Implement Forward and Inverse Kinematics for a Robot Arm
+    │   ├── 24.2.6 — Construct Collision-Aware Manipulation Trajectories
+    │   ├── 24.2.7 — Build a Simulated Pick-and-Place System
+    │   ├── 24.2.8 — Integrate Navigation and Object Manipulation
+    │   └── 24.2.9 — Evaluate Motion Accuracy, Task Completion and Physical Safety Constraints
+    │
+    ├── Lesson 24.3 — Building Learning-Based Embodied Agents
+    │   ├── 24.3.1 — Construct a Reinforcement Learning Environment
+    │   ├── 24.3.2 — Train a Value-Based Navigation Policy
+    │   ├── 24.3.3 — Train a Continuous-Control Policy with Actor-Critic Learning
+    │   ├── 24.3.4 — Collect and Validate Expert Demonstration Trajectories
+    │   ├── 24.3.5 — Implement a Behavior Cloning Baseline
+    │   ├── 24.3.6 — Train an Action Chunking or Diffusion-Based Manipulation Policy
+    │   ├── 24.3.7 — Implement Goal Conditioning and Skill Reuse
+    │   ├── 24.3.8 — Integrate Domain Randomization and Sim-to-Sim Validation
+    │   └── 24.3.9 — Compare Learning Methods by Sample Efficiency and Closed-Loop Task Success
+    │
+    ├── Lesson 24.4 — Building Predictive World Models and Adaptive Embodied Agents
+    │   ├── 24.4.1 — Collect Action-Conditioned Environment Transition Data
+    │   ├── 24.4.2 — Train a Neural Forward Dynamics Model
+    │   ├── 24.4.3 — Construct a Latent Predictive Representation
+    │   ├── 24.4.4 — Implement Multi-Step Dynamics Prediction
+    │   ├── 24.4.5 — Integrate Learned Dynamics with Model Predictive Control
+    │   ├── 24.4.6 — Implement Uncertainty-Aware Action Selection
+    │   ├── 24.4.7 — Integrate Environment Feedback and Dynamic Replanning
+    │   └── 24.4.8 — Evaluate Predictive Planning against Model-Free and Classical Baselines
+    │
+    ├── Lesson 24.5 — Building Vision-Language-Action and Generalist Embodied Systems
+    │   ├── 24.5.1 — Build a Vision-Language Scene Understanding Pipeline
+    │   ├── 24.5.2 — Implement Spatial Grounding of Natural Language Instructions
+    │   ├── 24.5.3 — Construct a Language-Conditioned Robot Demonstration Dataset
+    │   ├── 24.5.4 — Train or Adapt a Vision-Language-Action Policy
+    │   ├── 24.5.5 — Integrate Action Denormalization and Validated Robot Controllers
+    │   ├── 24.5.6 — Build a High-Level Task and Skill Planning Agent
+    │   ├── 24.5.7 — Integrate Persistent Spatial Memory and Execution Feedback
+    │   ├── 24.5.8 — Implement Human Approval and Physical Action Constraints
+    │   └── 24.5.9 — Evaluate Generalization across Unseen Objects, Instructions and Environment Layouts
+    │
+    └── Lesson 24.6 — Comprehensive Embodied AI Engineering Capstone
+        ├── 24.6.1 — Define a Complex Real-World Embodied Intelligence Problem
+        ├── 24.6.2 — Establish Functional Requirements and Physical Operating Boundaries
+        ├── 24.6.3 — Select Robot Morphology, Sensors and Available Action Capabilities
+        ├── 24.6.4 — Construct a Representative Simulated Physical Environment
+        ├── 24.6.5 — Design Perception, State Estimation and Spatial Memory Architecture
+        ├── 24.6.6 — Implement Motion Planning and Validated Feedback Controllers
+        ├── 24.6.7 — Collect Training Data and Develop Learned Robot Skills
+        ├── 24.6.8 — Integrate Multimodal Grounding and Language-Conditioned Task Execution
+        ├── 24.6.9 — Conduct Generalization, Reliability and Component Ablation Experiments
+        ├── 24.6.10 — Implement Independent Safety Monitoring and Human Intervention
+        ├── 24.6.11 — Optimize Policy Inference, Control Latency and Computational Resources
+        ├── 24.6.12 — Perform Simulation-to-Real Validation where Safely Feasible
+        ├── 24.6.13 — Establish Operational Monitoring and Controlled Policy Update Procedures
+        └── 24.6.14 — Document Architecture, Experimental Results and Physical Deployment Limitations
 ```
