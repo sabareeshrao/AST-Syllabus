@@ -1317,3 +1317,678 @@ Lesson 12.4 — Fuzzy Expert System Design and Evaluation
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Expert Systems
+
+create lesson 13.1 section:
+```
+13. Building Expert Systems from Scratch
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Designing a Knowledge Base and Fact Storage Engine
+│   │   ├── 13.1.1 — Defining Fact and Rule Data Models
+│   │   ├── 13.1.2 — Representing Rules as Structured Objects
+│   │   ├── 13.1.3 — Creating a Fact Registry and Fact Indexes
+│   │   ├── 13.1.4 — Parsing Knowledge from JSON and YAML
+│   │   ├── 13.1.5 — Validating Fact Types and Rule References
+│   │   └── 13.1.6 — Separating Persistent Knowledge from Consultation State
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 13.2 section:
+```
+13. Building Expert Systems from Scratch
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Implementing a Production Rule Engine
+│   │   ├── 13.2.1 — Building a Rule Condition Evaluator
+│   │   ├── 13.2.2 — Matching Rules against Working Memory
+│   │   ├── 13.2.3 — Generating and Prioritizing Rule Activations
+│   │   ├── 13.2.4 — Executing Rule Consequences
+│   │   ├── 13.2.5 — Propagating Fact Insertions and Updates
+│   │   ├── 13.2.6 — Implementing Conflict Resolution and Termination
+│   │   └── 13.2.7 — Testing a Complete Forward-Chaining Production Engine
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 13.3 section:
+```
+13. Building Expert Systems from Scratch
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Implementing Goal-Driven Expert Consultation
+│   │   ├── 13.3.1 — Representing User Queries and Target Hypotheses
+│   │   ├── 13.3.2 — Finding Rules that Support Target Goals
+│   │   ├── 13.3.3 — Recursive Subgoal Resolution and Backtracking
+│   │   ├── 13.3.4 — Identifying Missing Facts and Unresolved Conditions
+│   │   ├── 13.3.5 — Generating Relevant Consultation Questions
+│   │   ├── 13.3.6 — Caching Intermediate Inference Results
+│   │   └── 13.3.7 — Building an Interactive Goal-Driven Consultation Engine
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 13.4 section:
+```
+13. Building Expert Systems from Scratch
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Implementing Explanation and Knowledge Maintenance Components
+│   │   ├── 13.4.1 — Recording Rule Firings and Supporting Facts
+│   │   ├── 13.4.2 — Constructing Inference Proof Trees
+│   │   ├── 13.4.3 — Generating Why and How Explanations
+│   │   ├── 13.4.4 — Tracking Derived Fact Dependencies
+│   │   ├── 13.4.5 — Retracting Unsupported Conclusions
+│   │   ├── 13.4.6 — Recording Knowledge Versions and Evidence Provenance
+│   │   └── 13.4.7 — Integrating Explanation and Truth Maintenance into an Inference Engine
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Expert Systems
+
+create lesson 13.5 section:
+```
+13. Building Expert Systems from Scratch
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Implementing a Complete Uncertainty-Aware Expert System
+│       ├── 13.5.1 — Extending Fact and Rule Models with Uncertainty Metadata
+│       ├── 13.5.2 — Implementing Certainty Factor Propagation
+│       ├── 13.5.3 — Combining Supporting and Contradictory Evidence
+│       ├── 13.5.4 — Ranking Hypotheses and Alternative Conclusions
+│       ├── 13.5.5 — Handling Insufficient Evidence and Unresolved Consultations
+│       ├── 13.5.6 — Generating Traceable Decision Reports
+│       └── 13.5.7 — Evaluating the Complete Expert System using Independent Test Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 14.1 section:
+```
+14. Expert System Shells and Modern Rule Engine Frameworks
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Expert System Shell Architecture
+│   │   ├── 14.1.1 — Knowledge-Independent Inference Engines
+│   │   ├── 14.1.2 — Domain Knowledge Configuration
+│   │   ├── 14.1.3 — EMYCIN and Reusable Expert System Architecture
+│   │   ├── 14.1.4 — Shell-Based versus Custom Engine Development
+│   │   ├── 14.1.5 — Knowledge Authoring and Consultation Interfaces
+│   │   └── 14.1.6 — Selecting Expert System Shells according to Domain Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 14.2 section:
+```
+14. Expert System Shells and Modern Rule Engine Frameworks
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — CLIPS Expert System Development
+│   │   ├── 14.2.1 — CLIPS Execution Environment and Syntax
+│   │   ├── 14.2.2 — Ordered Facts, Fact Templates and Slots
+│   │   ├── 14.2.3 — Initial Fact Collections and Rule Definitions
+│   │   ├── 14.2.4 — Pattern Matching and Variable Binding
+│   │   ├── 14.2.5 — Fact Assertion, Modification and Retraction
+│   │   ├── 14.2.6 — Agenda, Salience and Conflict Resolution
+│   │   ├── 14.2.7 — Modules, Functions and Object-Oriented Knowledge
+│   │   └── 14.2.8 — Building and Debugging a Complete CLIPS Expert System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 14.3 section:
+```
+14. Expert System Shells and Modern Rule Engine Frameworks
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Prolog and Datalog for Knowledge-Based Systems
+│   │   ├── 14.3.1 — Logic Programming Environments
+│   │   ├── 14.3.2 — Facts, Rules and Queries
+│   │   ├── 14.3.3 — Unification and Variable Substitution
+│   │   ├── 14.3.4 — SLD Resolution and Prolog Backtracking
+│   │   ├── 14.3.5 — Negation as Failure and Execution Order
+│   │   ├── 14.3.6 — Recursive Rules and Tabling
+│   │   ├── 14.3.7 — Datalog Fixed-Point Evaluation and Stratified Negation
+│   │   └── 14.3.8 — Comparing Logic Programming with Production Rule Engines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 14.4 section:
+```
+14. Expert System Shells and Modern Rule Engine Frameworks
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Drools and Enterprise Production Rule Engines
+│   │   ├── 14.4.1 — Java Runtime, Classes and Object Representation Foundations
+│   │   ├── 14.4.2 — Drools Knowledge Bases and Sessions
+│   │   ├── 14.4.3 — Drools Rule Language Syntax
+│   │   ├── 14.4.4 — Fact Insertion, Update and Deletion
+│   │   ├── 14.4.5 — Agenda Groups and Rule Execution Priorities
+│   │   ├── 14.4.6 — Logical Insertions and Truth Maintenance
+│   │   ├── 14.4.7 — Stateful and Stateless Rule Execution
+│   │   └── 14.4.8 — Building and Testing an Enterprise Rule-Based Decision Service
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 14.5 section:
+```
+14. Expert System Shells and Modern Rule Engine Frameworks
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — Decision Model and Notation and Decision Management
+│       ├── 14.5.1 — Decision Requirements and Decision Dependencies
+│       ├── 14.5.2 — Decision Requirements Diagrams
+│       ├── 14.5.3 — DMN Decision Tables and Boxed Expressions
+│       ├── 14.5.4 — FEEL Expression Language
+│       ├── 14.5.5 — Decision Table Hit Policies
+│       ├── 14.5.6 — Business Knowledge Models and Reusable Decisions
+│       ├── 14.5.7 — Comparing Decision Models with Stateful Inference
+│       └── 14.5.8 — Deploying a Versioned and Testable DMN Decision Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 15.1 section:
+```
+15. Applied Expert Systems and Hybrid Knowledge-Based Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Diagnostic and Troubleshooting Expert Systems
+    │   ├── 15.1.1 — Symptoms, Observations and Candidate Faults
+    │   ├── 15.1.2 — Fault Trees and Causal Dependencies
+    │   ├── 15.1.3 — Generating and Narrowing Diagnostic Hypotheses
+    │   ├── 15.1.4 — Selecting Informative Diagnostic Tests
+    │   ├── 15.1.5 — Explaining Alternative Diagnoses and Uncertainty
+    │   ├── 15.1.6 — Equipment and Software Troubleshooting Applications
+    │   └── 15.1.7 — Evaluating Diagnostic Systems using Verified Fault Scenarios
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 15.2 section:
+```
+15. Applied Expert Systems and Hybrid Knowledge-Based Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Configuration, Planning and Business Decision Systems
+    │   ├── 15.2.1 — Product Components and Compatibility Constraints
+    │   ├── 15.2.2 — Rule-Based Product Configuration
+    │   ├── 15.2.3 — Resource Selection and Constraint-Based Scheduling
+    │   ├── 15.2.4 — Business Eligibility and Policy Evaluation
+    │   ├── 15.2.5 — Regulatory and Organizational Decision Support
+    │   ├── 15.2.6 — Exception Handling and Human Approval
+    │   └── 15.2.7 — Building Traceable Configuration and Decision Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 15.3 section:
+```
+15. Applied Expert Systems and Hybrid Knowledge-Based Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Monitoring, Event Processing and Real-Time Expert Systems
+    │   ├── 15.3.1 — Events, Measurements and Temporal Facts
+    │   ├── 15.3.2 — Threshold-Based and Pattern-Based Monitoring Rules
+    │   ├── 15.3.3 — Event Correlation and Temporal Constraints
+    │   ├── 15.3.4 — Complex Event Processing
+    │   ├── 15.3.5 — Sliding Windows and Time-Bounded Inference
+    │   ├── 15.3.6 — Alert Prioritization and Duplicate Alert Suppression
+    │   └── 15.3.7 — Evaluating Monitoring Accuracy and Response Latency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 15.4 section:
+```
+15. Applied Expert Systems and Hybrid Knowledge-Based Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Hybrid Expert Systems and Neuro-Symbolic Intelligence
+        ├── 15.4.1 — Machine Learning as a Source of Observations
+        ├── 15.4.2 — Translating Neural Predictions into Structured Facts
+        ├── 15.4.3 — Applying Symbolic Rules to Learned Representations
+        ├── 15.4.4 — Language Model-Assisted Knowledge Retrieval
+        ├── 15.4.5 — Generating Candidate Rules with Independent Expert Validation
+        ├── 15.4.6 — Combining Probabilistic Predictions with Deterministic Constraints
+        ├── 15.4.7 — Preventing Unverified Model Outputs from Becoming Authoritative Facts
+        └── 15.4.8 — Evaluating Hybrid Systems against Rule-Only and Model-Only Baselines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Expert Systems
+
+create lesson 16.1 section:
+```
+16. Expert System Verification, Validation and Explainability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Knowledge Base Verification
+│   │   ├── 16.1.1 — Rule Syntax and Semantic Correctness
+│   │   ├── 16.1.2 — Detecting Redundant and Duplicate Rules
+│   │   ├── 16.1.3 — Detecting Contradictory Rule Consequences
+│   │   ├── 16.1.4 — Subsumed Rules and Unreachable Conditions
+│   │   ├── 16.1.5 — Circular Dependencies and Nonterminating Rule Chains
+│   │   ├── 16.1.6 — Missing Knowledge and Incomplete Rule Coverage
+│   │   ├── 16.1.7 — SAT and SMT-Based Rule Consistency Checking
+│   │   └── 16.1.8 — Building Automated Knowledge Base Verification Checks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 16.2 section:
+```
+16. Expert System Verification, Validation and Explainability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Expert System Validation and Experimental Evaluation
+│   │   ├── 16.2.1 — Verification versus Validation
+│   │   ├── 16.2.2 — Domain Expert Review and Reference Decisions
+│   │   ├── 16.2.3 — Representative, Boundary and Exceptional Test Cases
+│   │   ├── 16.2.4 — Confusion Matrices, Precision, Recall and Error Rates
+│   │   ├── 16.2.5 — Confidence Calibration and Uncertainty Evaluation
+│   │   ├── 16.2.6 — Decision Costs and Consequences of Incorrect Conclusions
+│   │   ├── 16.2.7 — Independent Test Sets and Reproducible Evaluation
+│   │   └── 16.2.8 — Measuring Agreement with Experts without Assuming Expert Infallibility
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 16.3 section:
+```
+16. Expert System Verification, Validation and Explainability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Explanation Facilities and Transparent Reasoning
+│   │   ├── 16.3.1 — Explaining How a Conclusion Was Derived
+│   │   ├── 16.3.2 — Explaining Why a Consultation Question Was Asked
+│   │   ├── 16.3.3 — Explaining Why an Alternative Conclusion Was Not Selected
+│   │   ├── 16.3.4 — Proof Trees and Rule Dependency Explanations
+│   │   ├── 16.3.5 — Counterfactual Explanations and Required Evidence Changes
+│   │   ├── 16.3.6 — Communicating Uncertainty and Conflicting Evidence
+│   │   ├── 16.3.7 — Adapting Explanations to Experts and Nonexperts
+│   │   └── 16.3.8 — Evaluating Explanation Faithfulness against Actual Inference Records
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 16.4 section:
+```
+16. Expert System Verification, Validation and Explainability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Knowledge Maintenance and Responsible Expert Decisions
+│       ├── 16.4.1 — Detecting Outdated Knowledge and Changing Domain Conditions
+│       ├── 16.4.2 — Reviewing New and Modified Rules
+│       ├── 16.4.3 — Knowledge Impact Analysis and Regression Testing
+│       ├── 16.4.4 — Bias, Fairness and Conflicting Domain Assumptions
+│       ├── 16.4.5 — Privacy and Sensitive Case Information
+│       ├── 16.4.6 — Recognizing Cases outside the Expert System's Competence
+│       ├── 16.4.7 — Human Review for High-Stakes and Uncertain Decisions
+│       └── 16.4.8 — Establishing Knowledge Governance and Expert Accountability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 17.1 section:
+```
+17. Expert System Infrastructure and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Production Expert System Architecture
+│   │   ├── 17.1.1 — Functional Requirements and Decision Service Boundaries
+│   │   ├── 17.1.2 — Knowledge Repository and Rule Authoring Services
+│   │   ├── 17.1.3 — Inference Runtime and Consultation Services
+│   │   ├── 17.1.4 — Persistent Fact and Case Storage
+│   │   ├── 17.1.5 — Explanation and Audit Services
+│   │   ├── 17.1.6 — Stateless Decisions versus Stateful Consultations
+│   │   └── 17.1.7 — Designing Modular and Independently Maintainable Expert System Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 17.2 section:
+```
+17. Expert System Infrastructure and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Expert System APIs and Application Integration
+│   │   ├── 17.2.1 — HTTP, REST APIs and Structured Request Formats
+│   │   ├── 17.2.2 — Decision Inputs and Output Schemas
+│   │   ├── 17.2.3 — Schema Validation and Fact Normalization
+│   │   ├── 17.2.4 — Database and Enterprise Application Integration
+│   │   ├── 17.2.5 — Consultation Sessions and Interactive Question Handling
+│   │   ├── 17.2.6 — Authorization and Separation of Knowledge Editing from Execution
+│   │   └── 17.2.7 — Building a Secure Expert Decision API
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 17.3 section:
+```
+17. Expert System Infrastructure and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Inference Performance and Operational Reliability
+│   │   ├── 17.3.1 — Rule Matching and Fact Join Complexity
+│   │   ├── 17.3.2 — Knowledge Base Size and Working Memory Consumption
+│   │   ├── 17.3.3 — Fact Indexing and Incremental Inference Optimization
+│   │   ├── 17.3.4 — Concurrent Consultations and Session Isolation
+│   │   ├── 17.3.5 — Safe Caching and Knowledge Version Compatibility
+│   │   ├── 17.3.6 — Execution Limits, Timeouts and Failure Recovery
+│   │   ├── 17.3.7 — Idempotent Rule-Triggered External Actions
+│   │   └── 17.3.8 — Benchmarking Inference Latency, Throughput and Memory Usage
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 17.4 section:
+```
+17. Expert System Infrastructure and Production Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Deployment, Monitoring and Knowledge Lifecycle Management
+│       ├── 17.4.1 — Packaging Expert System Applications
+│       ├── 17.4.2 — Versioned Knowledge Bases and Rule Release Artifacts
+│       ├── 17.4.3 — Automated Rule Testing and Continuous Integration
+│       ├── 17.4.4 — Shadow Evaluation and Controlled Knowledge Releases
+│       ├── 17.4.5 — Decision Logs, Rule Execution Traces and Audit Records
+│       ├── 17.4.6 — Monitoring Rule Coverage, Conflicts and Decision Outcomes
+│       ├── 17.4.7 — Rollback, Knowledge Migration and Historical Decision Reproduction
+│       └── 17.4.8 — Maintaining Reliable Expert Systems throughout Their Operational Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 18.1 section:
+```
+18. End-to-End Expert System Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Building a Complete Rule-Based Expert System
+    │   ├── 18.1.1 — Select a Bounded Expert Knowledge Domain
+    │   ├── 18.1.2 — Define Facts, Attributes and Domain Constraints
+    │   ├── 18.1.3 — Construct a Structured Production Rule Base
+    │   ├── 18.1.4 — Implement Forward-Chaining Inference
+    │   ├── 18.1.5 — Implement Backward-Chaining Goal Resolution
+    │   ├── 18.1.6 — Implement Conflict Resolution and Working Memory Updates
+    │   ├── 18.1.7 — Construct an Interactive Consultation Interface
+    │   └── 18.1.8 — Validate Conclusions against Independently Defined Expert Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 18.2 section:
+```
+18. End-to-End Expert System Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Building an Uncertainty-Aware Diagnostic Expert System
+    │   ├── 18.2.1 — Define Observable Symptoms and Candidate Faults
+    │   ├── 18.2.2 — Construct Diagnostic Rules and Evidence Dependencies
+    │   ├── 18.2.3 — Implement Certainty Factor Reasoning
+    │   ├── 18.2.4 — Construct a Bayesian Diagnostic Network
+    │   ├── 18.2.5 — Implement Posterior Probability-Based Hypothesis Ranking
+    │   ├── 18.2.6 — Select Informative Consultation Questions
+    │   ├── 18.2.7 — Generate Evidence-Grounded Diagnostic Explanations
+    │   └── 18.2.8 — Compare Diagnostic Accuracy, Uncertainty and Reasoning Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Expert Systems
+
+create lesson 18.3 section:
+```
+18. End-to-End Expert System Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Building Fuzzy and Case-Based Expert Systems
+    │   ├── 18.3.1 — Define Linguistic Variables and Membership Functions
+    │   ├── 18.3.2 — Construct a Fuzzy Production Rule Base
+    │   ├── 18.3.3 — Implement Mamdani Fuzzy Inference
+    │   ├── 18.3.4 — Implement Sugeno Output Computation
+    │   ├── 18.3.5 — Construct a Historical Case Knowledge Base
+    │   ├── 18.3.6 — Implement Similarity-Based Case Retrieval
+    │   ├── 18.3.7 — Integrate Case Adaptation and Expert Rule Validation
+    │   └── 18.3.8 — Evaluate Decision Quality across Novel and Ambiguous Inputs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 18.4 section:
+```
+18. End-to-End Expert System Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Building an Enterprise and Hybrid Expert Decision Platform
+    │   ├── 18.4.1 — Model Business Decisions and Knowledge Dependencies
+    │   ├── 18.4.2 — Implement Production Rules with an Established Rule Engine
+    │   ├── 18.4.3 — Construct DMN Decision Tables and Hit Policies
+    │   ├── 18.4.4 — Integrate Structured Knowledge and External Data Sources
+    │   ├── 18.4.5 — Convert Machine Learning Predictions into Validated Facts
+    │   ├── 18.4.6 — Implement Symbolic Constraints and Independent Rule Validation
+    │   ├── 18.4.7 — Expose Versioned Decision APIs
+    │   ├── 18.4.8 — Implement Knowledge Verification and Decision Regression Tests
+    │   └── 18.4.9 — Evaluate Hybrid Decision Quality and Operational Reliability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Expert Systems
+
+create lesson 18.5 section:
+```
+18. End-to-End Expert System Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.5 — Comprehensive Expert Systems Engineering Capstone
+        ├── 18.5.1 — Define a Complex Real-World Expert System Problem
+        ├── 18.5.2 — Establish Domain Scope and Verifiable Competency Requirements
+        ├── 18.5.3 — Acquire and Document Knowledge from Authorized Expert Sources
+        ├── 18.5.4 — Construct Domain Concepts, Facts and Knowledge Structures
+        ├── 18.5.5 — Formalize Production Rules, Constraints and Knowledge Dependencies
+        ├── 18.5.6 — Select and Implement Appropriate Inference Mechanisms
+        ├── 18.5.7 — Integrate Uncertainty Reasoning and Alternative Hypothesis Evaluation
+        ├── 18.5.8 — Implement Explanation Facilities and Truth Maintenance
+        ├── 18.5.9 — Construct Consultation and Application Integration Interfaces
+        ├── 18.5.10 — Conduct Knowledge Verification and Independent Domain Validation
+        ├── 18.5.11 — Evaluate Performance, Reliability and Decision Explainability
+        ├── 18.5.12 — Deploy a Secure and Observable Expert System
+        ├── 18.5.13 — Establish Knowledge Versioning, Human Oversight and Controlled Updates
+        └── 18.5.14 — Document Architecture, Validation Results and Domain Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
