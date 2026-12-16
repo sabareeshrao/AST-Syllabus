@@ -4,6 +4,22 @@
 
 Established AI mechanisms, experimental approaches and hypothetical AGI capabilities are treated separately. The syllabus does not assume that an accepted solution to AGI already exists.
 
+**Status:** Complete — all six parts.
+
+- Sections: 20
+- Lessons: 100
+- Sublessons: 711
+
+| Part | Sections | Lessons |
+|---|---|---:|
+| I — General Intelligence, Mathematics and Computational Foundations | 01–04 | 20 |
+| II — Cognitive Architectures, Knowledge Representation and Reasoning | 05–07 | 15 |
+| III — Generalization, Representation Learning and Foundation Models | 08–10 | 15 |
+| IV — World Models, Planning, Continual Learning and Autonomous Intelligence | 11–14 | 20 |
+| V — Integrated Intelligence, Embodiment and AGI Research Architectures | 15–17 | 15 |
+| VI — Intelligence Evaluation, Alignment, Safety and Research Projects | 18–20 | 15 |
+| Total | 20 | 100 |
+
 ## Lesson generation rules
 
 - Generate one lesson group for each node beginning with `Lesson <section.lesson ID> —`.
@@ -670,4 +686,330 @@ Artificial General Intelligence (AGI)
         ├── 14.5.5 — Adaptation Candidate Testing in Isolated Environments
         ├── 14.5.6 — Preventing Capability Regression and Uncontrolled Modification
         └── 14.5.7 — Designing Reversible and Human-Supervised Learning Updates
+```
+
+## Part V — Integrated Intelligence, Embodiment and AGI Research Architectures
+
+```text
+Artificial General Intelligence (AGI)
+│
+├── 15. Embodied Intelligence and Situated Cognition
+│   │
+│   ├── Lesson 15.1 — Foundations of Embodied and Situated Intelligence
+│   │   ├── 15.1.1 — Intelligence within Physical and Virtual Environments
+│   │   ├── 15.1.2 — Sensors, Actuators and Sensorimotor Interaction
+│   │   ├── 15.1.3 — Perception-Action Coupling
+│   │   ├── 15.1.4 — Affordances and Action Possibilities
+│   │   ├── 15.1.5 — Situated Knowledge and Environmental Context
+│   │   └── 15.1.6 — Evaluating the Hypothesis that Embodiment Supports General Intelligence
+│   │
+│   ├── Lesson 15.2 — Spatial Perception and Physical World Understanding
+│   │   ├── 15.2.1 — Coordinate Systems and Spatial Transformations
+│   │   ├── 15.2.2 — Object Detection and Scene Representation
+│   │   ├── 15.2.3 — Depth, Geometry and Three-Dimensional Understanding
+│   │   ├── 15.2.4 — Object Permanence and Occlusion
+│   │   ├── 15.2.5 — Physical Relationships and Intuitive Physics
+│   │   ├── 15.2.6 — Spatial Memory and Environment Mapping
+│   │   └── 15.2.7 — Evaluating Physical Reasoning across Unseen Scenes
+│   │
+│   ├── Lesson 15.3 — Sensorimotor Learning and Generalizable Control
+│   │   ├── 15.3.1 — Mapping Observations to Control Actions
+│   │   ├── 15.3.2 — Feedback Control and State Estimation
+│   │   ├── 15.3.3 — Imitation Learning and Behavioral Cloning
+│   │   ├── 15.3.4 — Goal-Conditioned Robotic Policies
+│   │   ├── 15.3.5 — Language-Conditioned Skill Execution
+│   │   ├── 15.3.6 — Vision-Language-Action Model Architectures
+│   │   └── 15.3.7 — Separating High-Level Task Decisions from Validated Low-Level Control
+│   │
+│   ├── Lesson 15.4 — Simulation, Interactive Learning and Embodied Generalization
+│   │   ├── 15.4.1 — Virtual Worlds and Physics Simulation
+│   │   ├── 15.4.2 — Interactive Environment and Task Interfaces
+│   │   ├── 15.4.3 — Procedural Environment Generation
+│   │   ├── 15.4.4 — Domain Randomization and Environmental Variation
+│   │   ├── 15.4.5 — Learning across Multiple Embodiments
+│   │   ├── 15.4.6 — Simulation-to-Reality Transfer Limitations
+│   │   └── 15.4.7 — Testing Behavioral Generalization under Controlled Physical Constraints
+│   │
+│   └── Lesson 15.5 — Social Intelligence and Collaborative Cognitive Systems
+│       ├── 15.5.1 — Social Observations and Interactive Context
+│       ├── 15.5.2 — Modeling Goals, Beliefs and Intentions of Other Agents
+│       ├── 15.5.3 — Computational Theory-of-Mind Tasks
+│       ├── 15.5.4 — Cooperative and Competitive Multi-Agent Environments
+│       ├── 15.5.5 — Communication, Coordination and Shared Objectives
+│       ├── 15.5.6 — Human Demonstration and Social Learning
+│       ├── 15.5.7 — Distinguishing Successful Social Predictions from Genuine Mental Understanding
+│       └── 15.5.8 — Evaluating Collaborative Intelligence with Human Oversight
+│
+├── 16. Integrated General Intelligence System Architecture
+│   │
+│   ├── Lesson 16.1 — Architectural Integration of Cognitive Capabilities
+│   │   ├── 16.1.1 — Perception, Memory, Reasoning and Planning Components
+│   │   ├── 16.1.2 — Shared Representations and Component Interfaces
+│   │   ├── 16.1.3 — Monolithic versus Modular Intelligence Architectures
+│   │   ├── 16.1.4 — Centralized Executive Control and Distributed Processing
+│   │   ├── 16.1.5 — Information Routing and Dynamic Component Selection
+│   │   ├── 16.1.6 — Feedback between Learning and Decision Components
+│   │   └── 16.1.7 — Measuring Integrated Capability beyond Component-Level Performance
+│   │
+│   ├── Lesson 16.2 — Knowledge-Grounded Intelligence and External Cognitive Resources
+│   │   ├── 16.2.1 — Parametric Knowledge and External Knowledge Stores
+│   │   ├── 16.2.2 — Document Representation and Semantic Embeddings
+│   │   ├── 16.2.3 — Sparse, Dense and Hybrid Knowledge Retrieval
+│   │   ├── 16.2.4 — Retrieval-Augmented Generation
+│   │   ├── 16.2.5 — Structured Databases and Knowledge Graph Access
+│   │   ├── 16.2.6 — External Mathematical, Logical and Computational Solvers
+│   │   └── 16.2.7 — Preserving Source Provenance and Verifying Derived Knowledge
+│   │
+│   ├── Lesson 16.3 — Persistent Cognitive State and Context Engineering
+│   │   ├── 16.3.1 — Current Observations and Persistent Task State
+│   │   ├── 16.3.2 — Working Memory Construction and Information Selection
+│   │   ├── 16.3.3 — Episodic Recall and Semantic Knowledge Retrieval
+│   │   ├── 16.3.4 — Context Windows and Computational Memory Constraints
+│   │   ├── 16.3.5 — Summarization and Selective Information Compression
+│   │   ├── 16.3.6 — Contradictory Knowledge and State Revision
+│   │   └── 16.3.7 — Evaluating Cognitive Continuity across Long-Horizon Tasks
+│   │
+│   ├── Lesson 16.4 — Modular Skills, Tool Use and Generalist Agent Systems
+│   │   ├── 16.4.1 — Explicit Skill Definitions and Capability Registries
+│   │   ├── 16.4.2 — Structured Action Schemas and Tool Contracts
+│   │   ├── 16.4.3 — Skill Selection according to Task Requirements
+│   │   ├── 16.4.4 — Recombining Skills into Novel Task Workflows
+│   │   ├── 16.4.5 — Specialized Model and Agent Delegation
+│   │   ├── 16.4.6 — Structured Communication and Result Aggregation
+│   │   ├── 16.4.7 — Permission-Aware Action Validation and Outcome Verification
+│   │   └── 16.4.8 — Evaluating Generalist Systems on Previously Unseen Tool Combinations
+│   │
+│   └── Lesson 16.5 — Reflective Intelligence and Integrated Self-Evaluation
+│       ├── 16.5.1 — Internal Capability Models and Task Difficulty Estimation
+│       ├── 16.5.2 — Comparing Predicted and Actual Task Outcomes
+│       ├── 16.5.3 — Critic, Verifier and Evaluator Components
+│       ├── 16.5.4 — Detecting Reasoning, Knowledge and Planning Failures
+│       ├── 16.5.5 — Selecting Alternative Problem-Solving Strategies
+│       ├── 16.5.6 — Updating Reusable Knowledge from Verified Experience
+│       ├── 16.5.7 — Independent Evaluation of Self-Reported Improvement
+│       └── 16.5.8 — Bounded Reflection and Controlled Cognitive Adaptation
+│
+└── 17. Theoretical AGI Models and Competing Research Paradigms
+    │
+    ├── Lesson 17.1 — Universal Intelligence and Idealized Learning Systems
+    │   ├── 17.1.1 — Intelligence across Classes of Environments
+    │   ├── 17.1.2 — Algorithmic Probability and Solomonoff Induction
+    │   ├── 17.1.3 — Universal Bayesian Prediction
+    │   ├── 17.1.4 — Legg-Hutter Universal Intelligence Measure
+    │   ├── 17.1.5 — AIXI and Idealized Sequential Decision-Making
+    │   ├── 17.1.6 — Computability and Resource Limitations of Universal Models
+    │   └── 17.1.7 — Distinguishing Mathematical Intelligence Ideals from Implementable AGI Systems
+    │
+    ├── Lesson 17.2 — Neuroscience-Inspired and Predictive Intelligence Architectures
+    │   ├── 17.2.1 — Biological Neurons and Distributed Neural Processing
+    │   ├── 17.2.2 — Neural Plasticity and Hebbian Learning
+    │   ├── 17.2.3 — Hierarchical Predictive Processing
+    │   ├── 17.2.4 — Prediction Error and Internal Generative Models
+    │   ├── 17.2.5 — Variational Free-Energy Principles
+    │   ├── 17.2.6 — Active Inference and Expected Free Energy
+    │   └── 17.2.7 — Evaluating Neuroscience-Inspired Models without Assuming Biological Equivalence
+    │
+    ├── Lesson 17.3 — Evolutionary, Developmental and Open-Ended Intelligence
+    │   ├── 17.3.1 — Evolutionary Search and Population-Based Adaptation
+    │   ├── 17.3.2 — Genetic Algorithms and Neuroevolution
+    │   ├── 17.3.3 — Novelty Search and Quality-Diversity Algorithms
+    │   ├── 17.3.4 — Coevolution and Adaptive Environment Complexity
+    │   ├── 17.3.5 — Open-Ended Learning and Task Generation
+    │   ├── 17.3.6 — Learning New Skills through Structured Developmental Experiences
+    │   └── 17.3.7 — Measuring Open-Ended Progress without Equating Novelty with Intelligence
+    │
+    ├── Lesson 17.4 — Neural Scaling, Hybrid Intelligence and Architectural Synthesis
+    │   ├── 17.4.1 — Scaling-Based Hypotheses for General Intelligence
+    │   ├── 17.4.2 — Neural-Symbolic Integration as an AGI Research Direction
+    │   ├── 17.4.3 — Predictive World Models and Planning-Based Intelligence
+    │   ├── 17.4.4 — Memory-Augmented and Continual Learning Architectures
+    │   ├── 17.4.5 — Embodied and Developmental Intelligence Hypotheses
+    │   ├── 17.4.6 — Collective Intelligence and Society-of-Mind Concepts
+    │   └── 17.4.7 — Comparing Competing Architectures through Falsifiable Capability Tests
+    │
+    └── Lesson 17.5 — Consciousness, Self-Models and Philosophical Foundations
+        ├── 17.5.1 — Intelligence, Agency, Awareness and Consciousness
+        ├── 17.5.2 — Functionalism and Computational Theories of Mind
+        ├── 17.5.3 — The Chinese Room and Symbol Grounding Arguments
+        ├── 17.5.4 — Global Workspace and Higher-Order Theories
+        ├── 17.5.5 — Integrated Information Theory and Its Contested Assumptions
+        ├── 17.5.6 — Computational Self-Models and Behavioral Self-Reporting
+        ├── 17.5.7 — Scientific Difficulties in Measuring Subjective Experience
+        └── 17.5.8 — Distinguishing Philosophical Hypotheses from Empirically Demonstrated Machine Capabilities
+```
+
+## Part VI — Intelligence Evaluation, Alignment, Safety and Research Projects
+
+```text
+Artificial General Intelligence (AGI)
+│
+├── 18. Measuring General Intelligence and Experimental Evaluation
+│   │
+│   ├── Lesson 18.1 — Operational Definitions and Dimensions of General Intelligence
+│   │   ├── 18.1.1 — Task Competence versus General Learning Ability
+│   │   ├── 18.1.2 — Breadth, Depth and Reliability of Capabilities
+│   │   ├── 18.1.3 — Skill Acquisition Efficiency and Prior Knowledge
+│   │   ├── 18.1.4 — Adaptation Speed and Experience Requirements
+│   │   ├── 18.1.5 — Human Performance as a Comparative Reference
+│   │   ├── 18.1.6 — Capability, Generality and Autonomy as Separate Dimensions
+│   │   ├── 18.1.7 — Levels-of-AGI Classification Frameworks
+│   │   └── 18.1.8 — Limitations of Reducing General Intelligence to a Single Score
+│   │
+│   ├── Lesson 18.2 — Abstract Reasoning and Generalization Benchmarks
+│   │   ├── 18.2.1 — Abstraction and Reasoning Corpus Evaluation Principles
+│   │   ├── 18.2.2 — Learning Novel Grid Transformation Rules
+│   │   ├── 18.2.3 — ARC-AGI Benchmark Families and Their Limitations
+│   │   ├── 18.2.4 — Compositional Generalization Benchmarks
+│   │   ├── 18.2.5 — Systematic Language and Relational Reasoning Evaluation
+│   │   ├── 18.2.6 — Procedurally Generated Novel Problem Families
+│   │   ├── 18.2.7 — Measuring Adaptation under Fixed Experience Budgets
+│   │   └── 18.2.8 — Separating Generalization Ability from Familiarity with Benchmark Structures
+│   │
+│   ├── Lesson 18.3 — Broad Cognitive Capability and Interactive Intelligence Evaluation
+│   │   ├── 18.3.1 — MMLU and Multidisciplinary Knowledge Evaluation
+│   │   ├── 18.3.2 — BIG-Bench and Diverse Cognitive Task Evaluation
+│   │   ├── 18.3.3 — Mathematical, Scientific and Formal Reasoning Benchmarks
+│   │   ├── 18.3.4 — Multimodal and Spatial Reasoning Evaluation
+│   │   ├── 18.3.5 — Interactive Planning and Tool-Use Benchmarks
+│   │   ├── 18.3.6 — Embodied Navigation and Manipulation Evaluation
+│   │   ├── 18.3.7 — Continual Learning and Cross-Environment Adaptation Tests
+│   │   └── 18.3.8 — Evaluating Integrated Intelligence across Independent Task Families
+│   │
+│   ├── Lesson 18.4 — Robustness, Reliability and Long-Horizon Intelligence
+│   │   ├── 18.4.1 — Out-of-Distribution and Counterfactual Testing
+│   │   ├── 18.4.2 — Perturbation and Distractor Robustness
+│   │   ├── 18.4.3 — Confidence Calibration and Selective Prediction
+│   │   ├── 18.4.4 — Long-Horizon Error Accumulation
+│   │   ├── 18.4.5 — Recovery from Incorrect Beliefs and Failed Actions
+│   │   ├── 18.4.6 — Memory Retention and Adaptation Consistency
+│   │   ├── 18.4.7 — Measuring Reliability across Repeated Stochastic Trials
+│   │   └── 18.4.8 — Distinguishing Peak Capability from Consistent Operational Competence
+│   │
+│   └── Lesson 18.5 — Rigorous AGI Research Experimentation
+│       ├── 18.5.1 — Defining Testable Research Hypotheses
+│       ├── 18.5.2 — Constructing Independent Training and Evaluation Task Distributions
+│       ├── 18.5.3 — Detecting Data Leakage and Benchmark Contamination
+│       ├── 18.5.4 — Classical, Neural and Integrated System Baselines
+│       ├── 18.5.5 — Component Ablation and Controlled Architecture Comparisons
+│       ├── 18.5.6 — Statistical Significance, Effect Sizes and Confidence Intervals
+│       ├── 18.5.7 — Compute, Data and Experience-Normalized Evaluation
+│       ├── 18.5.8 — Reproducibility and Independent Replication
+│       └── 18.5.9 — Reporting Negative Results and Limitations of Intelligence Claims
+│
+├── 19. AGI Alignment, Safety, Interpretability and Governance
+│   │
+│   ├── Lesson 19.1 — Alignment Foundations and Objective Specification
+│   │   ├── 19.1.1 — Human Intent and Machine Optimization Objectives
+│   │   ├── 19.1.2 — Objective Specification and Proxy Measures
+│   │   ├── 19.1.3 — Specification Gaming and Reward Hacking
+│   │   ├── 19.1.4 — Outer and Inner Alignment Research Concepts
+│   │   ├── 19.1.5 — Goal Misgeneralization under Distribution Shift
+│   │   ├── 19.1.6 — Uncertainty about Human Preferences and Values
+│   │   ├── 19.1.7 — Instrumental Convergence as a Conditional Theoretical Concern
+│   │   └── 19.1.8 — Distinguishing Observed Alignment Failures from Hypothetical Future Risks
+│   │
+│   ├── Lesson 19.2 — Preference Learning and Alignment Training Methods
+│   │   ├── 19.2.1 — Human Demonstrations and Supervised Behavioral Alignment
+│   │   ├── 19.2.2 — Pairwise Preferences and Reward Modeling
+│   │   ├── 19.2.3 — Reinforcement Learning from Human Feedback
+│   │   ├── 19.2.4 — Reinforcement Learning from AI Feedback
+│   │   ├── 19.2.5 — Constitutional AI and Principle-Based Feedback
+│   │   ├── 19.2.6 — Direct Preference Optimization
+│   │   ├── 19.2.7 — Inverse Reinforcement Learning and Cooperative Preference Learning
+│   │   ├── 19.2.8 — Scalable Oversight and Assisted Evaluation Research
+│   │   └── 19.2.9 — Evaluating Alignment without Assuming Preference Optimization Guarantees Safety
+│   │
+│   ├── Lesson 19.3 — Mechanistic Interpretability and Cognitive Transparency
+│   │   ├── 19.3.1 — Behavioral Evaluation versus Internal Mechanism Analysis
+│   │   ├── 19.3.2 — Neural Activations and Internal Feature Representations
+│   │   ├── 19.3.3 — Probing Classifiers and Their Interpretive Limitations
+│   │   ├── 19.3.4 — Activation Patching and Causal Interventions
+│   │   ├── 19.3.5 — Neural Circuits and Computational Pathways
+│   │   ├── 19.3.6 — Superposition and Sparse Autoencoder Feature Analysis
+│   │   ├── 19.3.7 — Interpreting Knowledge, Reasoning and Decision Representations
+│   │   └── 19.3.8 — Distinguishing Causal Mechanistic Evidence from Plausible Interpretations
+│   │
+│   ├── Lesson 19.4 — Advanced Intelligence System Safety and Control
+│   │   ├── 19.4.1 — Capability Assessment and Threat Modeling
+│   │   ├── 19.4.2 — Corrigibility and Acceptance of Human Intervention
+│   │   ├── 19.4.3 — Bounded Autonomy and Constrained Action Spaces
+│   │   ├── 19.4.4 — Sandboxed Execution and Least-Privilege Tool Access
+│   │   ├── 19.4.5 — Monitoring Goal Pursuit and Unexpected Behavior
+│   │   ├── 19.4.6 — Untrusted Information and Prompt Injection Defenses
+│   │   ├── 19.4.7 — Human Approval, Cancellation and Emergency Shutdown Controls
+│   │   ├── 19.4.8 — Controlled Capability Evaluations and Responsible Red-Teaming
+│   │   └── 19.4.9 — Independent Safety Validation before Increasing System Autonomy
+│   │
+│   └── Lesson 19.5 — AGI Governance, Societal Implications and Responsible Research
+│       ├── 19.5.1 — Potential Benefits and Risks of Increasingly General AI Systems
+│       ├── 19.5.2 — Labor, Productivity and Economic Transformation Scenarios
+│       ├── 19.5.3 — Fairness, Access and Concentration of AI Capabilities
+│       ├── 19.5.4 — Privacy, Intellectual Property and Data Governance
+│       ├── 19.5.5 — Responsible Research Disclosure and Capability Release Decisions
+│       ├── 19.5.6 — Safety Cases, Risk Assessments and Independent Audits
+│       ├── 19.5.7 — Institutional Accountability and International Governance
+│       ├── 19.5.8 — Evaluating Competing AGI Forecasts and Uncertainty
+│       └── 19.5.9 — Maintaining Human Agency and Oversight in Advanced AI Deployment
+│
+└── 20. End-to-End AGI Research Engineering Projects
+    │
+    ├── Lesson 20.1 — Building Computational Cognition and Reasoning Systems
+    │   ├── 20.1.1 — Build a Symbolic Knowledge Representation System
+    │   ├── 20.1.2 — Implement Forward and Backward Chaining
+    │   ├── 20.1.3 — Construct a Bayesian Reasoning Engine
+    │   ├── 20.1.4 — Build a Small Structural Causal Model
+    │   ├── 20.1.5 — Implement Counterfactual Queries in a Simulated Environment
+    │   ├── 20.1.6 — Build Working, Episodic and Semantic Memory Components
+    │   ├── 20.1.7 — Integrate Neural Perception with Symbolic Reasoning
+    │   └── 20.1.8 — Evaluate Integrated Reasoning on Independently Generated Problems
+    │
+    ├── Lesson 20.2 — Building Generalizable and Continually Learning Systems
+    │   ├── 20.2.1 — Build a Procedural Task Generation Environment
+    │   ├── 20.2.2 — Train a Self-Supervised Representation Learning Model
+    │   ├── 20.2.3 — Implement Transfer Learning across Distinct Task Domains
+    │   ├── 20.2.4 — Build a Few-Shot Meta-Learning Experiment
+    │   ├── 20.2.5 — Construct a Compositional Generalization Evaluation Suite
+    │   ├── 20.2.6 — Implement Sequential Continual Learning
+    │   ├── 20.2.7 — Compare Replay and Regularization-Based Knowledge Retention
+    │   ├── 20.2.8 — Build a Reusable Skill Library for Controlled Tasks
+    │   └── 20.2.9 — Measure Generalization, Adaptation Efficiency and Catastrophic Forgetting
+    │
+    ├── Lesson 20.3 — Building World Model-Based and Embodied Intelligence
+    │   ├── 20.3.1 — Construct a Simulated Interactive Environment
+    │   ├── 20.3.2 — Implement a Model-Free Reinforcement Learning Baseline
+    │   ├── 20.3.3 — Train an Action-Conditioned Environment Dynamics Model
+    │   ├── 20.3.4 — Build a Latent Predictive World Model
+    │   ├── 20.3.5 — Implement Model-Based Planning
+    │   ├── 20.3.6 — Build a Hierarchical Goal-Conditioned Policy
+    │   ├── 20.3.7 — Integrate Multimodal Observations into Agent Decisions
+    │   ├── 20.3.8 — Evaluate Transfer across Unseen Environment Configurations
+    │   └── 20.3.9 — Measure Prediction Reliability, Planning Quality and Safe Task Completion
+    │
+    ├── Lesson 20.4 — Building an Integrated General Intelligence Research Prototype
+    │   ├── 20.4.1 — Define a Bounded Collection of Diverse Cognitive Tasks
+    │   ├── 20.4.2 — Integrate Language and Multimodal Foundation Models
+    │   ├── 20.4.3 — Construct Persistent Knowledge and Memory Components
+    │   ├── 20.4.4 — Integrate Symbolic Solvers and Verified External Tools
+    │   ├── 20.4.5 — Implement Adaptive Task Decomposition and Planning
+    │   ├── 20.4.6 — Construct Modular Skill Selection and Reuse
+    │   ├── 20.4.7 — Integrate Reflection and Independent Outcome Verification
+    │   ├── 20.4.8 — Implement Explicit Permissions, Budgets and Human Oversight
+    │   ├── 20.4.9 — Compare the Integrated Architecture against Specialized Baselines
+    │   └── 20.4.10 — Document Which General Intelligence Capabilities Were Actually Demonstrated
+    │
+    └── Lesson 20.5 — Comprehensive AGI Research and Evaluation Capstone
+        ├── 20.5.1 — Select a Testable Hypothesis about General Intelligence
+        ├── 20.5.2 — Define Generalization Scope and Capability Acceptance Criteria
+        ├── 20.5.3 — Construct Independent and Previously Unseen Task Families
+        ├── 20.5.4 — Establish Classical and Neural Comparison Baselines
+        ├── 20.5.5 — Design and Implement an Integrated Cognitive Architecture
+        ├── 20.5.6 — Conduct Representation, Reasoning and Planning Experiments
+        ├── 20.5.7 — Evaluate Continual Learning and Cross-Domain Skill Transfer
+        ├── 20.5.8 — Perform Component Ablation and Resource-Normalized Comparisons
+        ├── 20.5.9 — Conduct Robustness, Alignment and Controlled Safety Evaluation
+        ├── 20.5.10 — Enforce Operational Boundaries and Independent Verification
+        ├── 20.5.11 — Analyze Experimental Failures and Alternative Explanations
+        ├── 20.5.12 — Publish Reproducible Research Methods and Experimental Results
+        ├── 20.5.13 — Document Unresolved Problems and Architectural Limitations
+        └── 20.5.14 — Assess Progress toward General Intelligence without Unsupported Claims of Achieving AGI
 ```
