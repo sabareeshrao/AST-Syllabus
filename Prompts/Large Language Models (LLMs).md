@@ -1513,3 +1513,1633 @@ Lesson 13.5 — Generating Text and Validating the Model
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Large Language Models (LLMs)
+
+create lesson 14.1 section:
+```
+14. Large-Scale Language Corpus Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Pretraining Data Sources and Corpus Design
+│   │   ├── 14.1.1 — Web Documents and Public Text Corpora
+│   │   ├── 14.1.2 — Books, Academic Text and Technical Documentation
+│   │   ├── 14.1.3 — Source Code and Structured Text
+│   │   ├── 14.1.4 — Multilingual and Domain-Specific Corpora
+│   │   ├── 14.1.5 — Dataset Licensing and Data Collection Permissions
+│   │   └── 14.1.6 — Designing Corpus Coverage for Target Model Capabilities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 14.2 section:
+```
+14. Large-Scale Language Corpus Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Text Extraction and Data Cleaning
+│   │   ├── 14.2.1 — Extracting Main Text from HTML Documents
+│   │   ├── 14.2.2 — Removing Boilerplate and Repetitive Navigation Content
+│   │   ├── 14.2.3 — Language Identification and Encoding Validation
+│   │   ├── 14.2.4 — Handling Corrupted Text and Formatting Artifacts
+│   │   ├── 14.2.5 — Detecting Personally Identifiable Information
+│   │   └── 14.2.6 — Maintaining Document Metadata and Transformation Provenance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 14.3 section:
+```
+14. Large-Scale Language Corpus Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Corpus Quality Filtering and Deduplication
+│   │   ├── 14.3.1 — Heuristic Text Quality Filters
+│   │   ├── 14.3.2 — Perplexity-Based and Classifier-Based Quality Filtering
+│   │   ├── 14.3.3 — Exact Deduplication with Content Hashing
+│   │   ├── 14.3.4 — MinHash and Locality-Sensitive Hashing
+│   │   ├── 14.3.5 — Semantic and Substring Duplicate Detection
+│   │   └── 14.3.6 — Balancing Data Quality, Diversity and Filtering Bias
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 14.4 section:
+```
+14. Large-Scale Language Corpus Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Data Mixtures and Training Curriculum
+│   │   ├── 14.4.1 — Language, Domain and Source-Level Data Mixtures
+│   │   ├── 14.4.2 — Sampling Weights and Corpus Rebalancing
+│   │   ├── 14.4.3 — High-Resource and Low-Resource Language Sampling
+│   │   ├── 14.4.4 — Repeated Data Exposure and Effective Epochs
+│   │   ├── 14.4.5 — Static versus Dynamic Training Data Mixtures
+│   │   └── 14.4.6 — Evaluating Data Mixture Effects through Controlled Ablations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 14.5 section:
+```
+14. Large-Scale Language Corpus Construction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — Pretraining Dataset Validation and Governance
+│       ├── 14.5.1 — Training Corpus Statistics and Token Distribution Analysis
+│       ├── 14.5.2 — Benchmark Overlap and Contamination Detection
+│       ├── 14.5.3 — Independent Held-Out Corpus Construction
+│       ├── 14.5.4 — Dataset Versioning and Reproducible Manifests
+│       ├── 14.5.5 — Data Documentation, Licenses and Retention Requirements
+│       └── 14.5.6 — Auditing Data Quality before Large-Scale Training
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Large Language Models (LLMs)
+
+create lesson 15.1 section:
+```
+15. Language Model Pretraining Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Causal Language Modeling
+│   │   ├── 15.1.1 — Factorizing Sequence Probability Autoregressively
+│   │   ├── 15.1.2 — Next-Token Prediction Targets
+│   │   ├── 15.1.3 — Teacher Forcing and Parallel Training
+│   │   ├── 15.1.4 — Token-Level Negative Log-Likelihood
+│   │   ├── 15.1.5 — Averaging Loss across Valid Tokens
+│   │   └── 15.1.6 — Deriving and Implementing the Causal Language Modeling Objective
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 15.2 section:
+```
+15. Language Model Pretraining Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Masked and Denoising Language Modeling
+│   │   ├── 15.2.1 — Random Token Masking
+│   │   ├── 15.2.2 — Bidirectional Prediction of Missing Tokens
+│   │   ├── 15.2.3 — Span Corruption and Sentinel Tokens
+│   │   ├── 15.2.4 — Denoising Sequence Reconstruction
+│   │   ├── 15.2.5 — Replaced Token Detection
+│   │   └── 15.2.6 — Comparing Masked, Denoising and Causal Training Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 15.3 section:
+```
+15. Language Model Pretraining Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Specialized Generative Pretraining Objectives
+│   │   ├── 15.3.1 — Prefix Language Modeling
+│   │   ├── 15.3.2 — Fill-in-the-Middle Training for Code and Text
+│   │   ├── 15.3.3 — Multi-Token Prediction
+│   │   ├── 15.3.4 — Auxiliary Prediction Heads and Loss Weighting
+│   │   ├── 15.3.5 — Combining Multiple Self-Supervised Objectives
+│   │   └── 15.3.6 — Evaluating Objective-Specific Capability Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 15.4 section:
+```
+15. Language Model Pretraining Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Sequence Packing and Document Boundary Management
+│   │   ├── 15.4.1 — Fixed-Length and Variable-Length Training Sequences
+│   │   ├── 15.4.2 — Concatenating and Packing Multiple Documents
+│   │   ├── 15.4.3 — Document Separator Tokens
+│   │   ├── 15.4.4 — Block-Diagonal Attention and Boundary Isolation
+│   │   ├── 15.4.5 — Position ID Reset and Padding-Free Training
+│   │   └── 15.4.6 — Preventing Cross-Document Leakage and Incorrect Loss Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 15.5 section:
+```
+15. Language Model Pretraining Objectives
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.5 — Training Objective Diagnostics
+│       ├── 15.5.1 — Token-Level and Sequence-Level Loss Aggregation
+│       ├── 15.5.2 — Loss Masking and Ignored Target Positions
+│       ├── 15.5.3 — Perplexity by Language, Domain and Token Category
+│       ├── 15.5.4 — Training Objective and Downstream Capability Mismatch
+│       ├── 15.5.5 — Detecting Memorization and Shortcut Learning
+│       └── 15.5.6 — Designing Controlled Comparisons between Pretraining Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 16.1 section:
+```
+16. LLM Training Optimization and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Large-Scale Gradient-Based Optimization
+│   │   ├── 16.1.1 — Mini-Batch Gradient Estimation
+│   │   ├── 16.1.2 — Gradient Noise and Batch Size
+│   │   ├── 16.1.3 — Momentum and Adaptive Gradient Updates
+│   │   ├── 16.1.4 — Adam First and Second Moment Estimates
+│   │   ├── 16.1.5 — Bias Correction and Decoupled Weight Decay
+│   │   └── 16.1.6 — Numerical AdamW Update and Optimizer State Analysis
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 16.2 section:
+```
+16. LLM Training Optimization and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Learning Rate and Batch Size Scheduling
+│   │   ├── 16.2.1 — Learning Rate Warmup
+│   │   ├── 16.2.2 — Linear and Cosine Learning Rate Decay
+│   │   ├── 16.2.3 — Constant and Warmup-Stable-Decay Schedules
+│   │   ├── 16.2.4 — Gradient Accumulation and Effective Batch Size
+│   │   ├── 16.2.5 — Token-Based Batch Size and Training Progress
+│   │   └── 16.2.6 — Selecting Schedules through Small-Scale Training Experiments
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 16.3 section:
+```
+16. LLM Training Optimization and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Initialization and Deep Transformer Stability
+│   │   ├── 16.3.1 — Parameter Initialization and Activation Variance
+│   │   ├── 16.3.2 — Residual Stream Magnitude across Layers
+│   │   ├── 16.3.3 — Attention Logit Magnitude and Softmax Saturation
+│   │   ├── 16.3.4 — Query-Key Normalization
+│   │   ├── 16.3.5 — Gradient Norm Monitoring and Clipping
+│   │   └── 16.3.6 — Diagnosing Numerical Instability in Deep Transformers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 16.4 section:
+```
+16. LLM Training Optimization and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Regularization and Overfitting in LLMs
+│   │   ├── 16.4.1 — Weight Decay and Parameter Magnitude
+│   │   ├── 16.4.2 — Attention and Residual Dropout
+│   │   ├── 16.4.3 — Data Diversity and Repeated Example Exposure
+│   │   ├── 16.4.4 — Memorization and Rare Sequence Learning
+│   │   ├── 16.4.5 — Validation-Based Checkpoint Selection
+│   │   └── 16.4.6 — Evaluating Generalization across Data Domains
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 16.5 section:
+```
+16. LLM Training Optimization and Stability
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.5 — Diagnosing and Recovering Failed Training Runs
+│       ├── 16.5.1 — Sudden Loss Spikes and Non-Finite Values
+│       ├── 16.5.2 — Detecting Corrupted Batches and Outlier Gradients
+│       ├── 16.5.3 — Optimizer State and Learning Rate Inspection
+│       ├── 16.5.4 — Checkpoint-Based Failure Reproduction
+│       ├── 16.5.5 — Controlled Recovery and Training Resumption
+│       └── 16.5.6 — Documenting Failure Causes and Preventive Tests
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Large Language Models (LLMs)
+
+create lesson 17.1 section:
+```
+17. LLM Scaling Laws and Architecture Planning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Language Model Scaling Variables
+│   │   ├── 17.1.1 — Model Parameter Count
+│   │   ├── 17.1.2 — Training Token Count
+│   │   ├── 17.1.3 — Computational Budget and FLOPs
+│   │   ├── 17.1.4 — Model Width, Depth and Context Length
+│   │   ├── 17.1.5 — Total and Active Parameters in Sparse Models
+│   │   └── 17.1.6 — Relating Architecture Size to Training and Inference Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 17.2 section:
+```
+17. LLM Scaling Laws and Architecture Planning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Empirical Scaling Laws
+│   │   ├── 17.2.1 — Power-Law Relationships between Loss and Scale
+│   │   ├── 17.2.2 — Irreducible Loss and Model Capacity
+│   │   ├── 17.2.3 — Parameter-Limited and Data-Limited Regimes
+│   │   ├── 17.2.4 — Fitting Scaling Curves from Small Experiments
+│   │   ├── 17.2.5 — Extrapolation Uncertainty and Scaling Assumptions
+│   │   └── 17.2.6 — Distinguishing Loss Scaling from Downstream Capability Scaling
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 17.3 section:
+```
+17. LLM Scaling Laws and Architecture Planning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Compute-Optimal Training
+│   │   ├── 17.3.1 — Training Compute Estimation for Dense Transformers
+│   │   ├── 17.3.2 — Allocating Compute between Parameters and Training Tokens
+│   │   ├── 17.3.3 — Chinchilla-Style Compute-Optimal Scaling
+│   │   ├── 17.3.4 — Iso-FLOP Experimental Comparisons
+│   │   ├── 17.3.5 — Inference-Aware Training Compute Allocation
+│   │   └── 17.3.6 — Selecting Model Size under Fixed Resource Constraints
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 17.4 section:
+```
+17. LLM Scaling Laws and Architecture Planning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Transformer Architecture Configuration
+│   │   ├── 17.4.1 — Hidden Size and Number of Transformer Layers
+│   │   ├── 17.4.2 — Attention Heads and Key-Value Head Dimensions
+│   │   ├── 17.4.3 — Feedforward Expansion Ratios
+│   │   ├── 17.4.4 — Vocabulary Size and Embedding Parameter Allocation
+│   │   ├── 17.4.5 — Dense and Mixture-of-Experts Configuration
+│   │   └── 17.4.6 — Comparing Architecture Candidates under Equal Compute Budgets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 17.5 section:
+```
+17. LLM Scaling Laws and Architecture Planning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.5 — Planning a Pretraining Experiment
+│       ├── 17.5.1 — Capability Targets and Model Requirements
+│       ├── 17.5.2 — Dataset Size and Token Budget Estimation
+│       ├── 17.5.3 — Hardware Capacity and Training Throughput Estimation
+│       ├── 17.5.4 — Small-Scale Pilot Training
+│       ├── 17.5.5 — Experimental Milestones and Stop Criteria
+│       └── 17.5.6 — Evaluating Feasibility, Cost and Scaling Risk
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 18.1 section:
+```
+18. Computational Infrastructure and Memory-Efficient Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Hardware Foundations for LLM Training
+│   │   ├── 18.1.1 — CPU versus GPU Computation
+│   │   ├── 18.1.2 — Parallel Matrix Multiplication
+│   │   ├── 18.1.3 — Tensor Cores and Specialized Neural Accelerators
+│   │   ├── 18.1.4 — Registers, Caches and High-Bandwidth Memory
+│   │   ├── 18.1.5 — Compute Throughput and Memory Bandwidth
+│   │   └── 18.1.6 — Compute-Bound versus Memory-Bound Neural Operations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 18.2 section:
+```
+18. Computational Infrastructure and Memory-Efficient Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — Numerical Precision and Mixed-Precision Training
+│   │   ├── 18.2.1 — Floating-Point Sign, Exponent and Mantissa
+│   │   ├── 18.2.2 — FP32, FP16 and BF16 Representations
+│   │   ├── 18.2.3 — FP8 Formats and Scaling Factors
+│   │   ├── 18.2.4 — Low-Precision Matrix Operations and Higher-Precision Accumulation
+│   │   ├── 18.2.5 — Automatic Mixed Precision and Loss Scaling
+│   │   └── 18.2.6 — Detecting Precision-Related Overflow and Training Instability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 18.3 section:
+```
+18. Computational Infrastructure and Memory-Efficient Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — LLM Training Memory Calculation
+│   │   ├── 18.3.1 — Model Weight Memory
+│   │   ├── 18.3.2 — Gradient Tensor Memory
+│   │   ├── 18.3.3 — Optimizer State and Master Weight Memory
+│   │   ├── 18.3.4 — Intermediate Activation and Attention Memory
+│   │   ├── 18.3.5 — Temporary Buffers and Memory Fragmentation
+│   │   └── 18.3.6 — Calculating Peak Training Memory for a Transformer
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 18.4 section:
+```
+18. Computational Infrastructure and Memory-Efficient Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — Activation Checkpointing and Memory Optimization
+│   │   ├── 18.4.1 — Saving Forward Activations for Backpropagation
+│   │   ├── 18.4.2 — Recomputation instead of Activation Storage
+│   │   ├── 18.4.3 — Selective Activation Checkpointing
+│   │   ├── 18.4.4 — Optimizer State Compression
+│   │   ├── 18.4.5 — CPU and Storage Offloading
+│   │   └── 18.4.6 — Measuring Memory Savings against Training Slowdown
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 18.5 section:
+```
+18. Computational Infrastructure and Memory-Efficient Training
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.5 — Efficient GPU Operations and Attention Kernels
+│       ├── 18.5.1 — GPU Kernel Launches and Tensor Data Movement
+│       ├── 18.5.2 — Kernel Fusion and Fused Normalization
+│       ├── 18.5.3 — Tiled Matrix Multiplication
+│       ├── 18.5.4 — Online Softmax and IO-Aware Attention
+│       ├── 18.5.5 — FlashAttention Computation and Memory Efficiency
+│       └── 18.5.6 — Profiling Kernel Time, Memory Traffic and Hardware Utilization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Large Language Models (LLMs)
+
+create lesson 19.1 section:
+```
+19. Distributed LLM Training and Model Parallelism
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Distributed Computing and Collective Communication
+│   │   ├── 19.1.1 — Processes, Workers and Distributed Ranks
+│   │   ├── 19.1.2 — GPU Interconnects and Network Topologies
+│   │   ├── 19.1.3 — Broadcast, Reduce and All-Reduce
+│   │   ├── 19.1.4 — All-Gather, Reduce-Scatter and All-to-All
+│   │   ├── 19.1.5 — Communication Bandwidth and Latency
+│   │   └── 19.1.6 — Synchronization, Collective Ordering and Distributed Failure Modes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 19.2 section:
+```
+19. Distributed LLM Training and Model Parallelism
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Data Parallelism and Parameter Sharding
+│   │   ├── 19.2.1 — Replicated Models and Partitioned Training Batches
+│   │   ├── 19.2.2 — Distributed Data Parallel Gradient Synchronization
+│   │   ├── 19.2.3 — ZeRO Optimizer State Sharding
+│   │   ├── 19.2.4 — Gradient and Parameter Sharding
+│   │   ├── 19.2.5 — Fully Sharded Data Parallel Training
+│   │   └── 19.2.6 — Comparing Memory and Communication Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 19.3 section:
+```
+19. Distributed LLM Training and Model Parallelism
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Tensor and Pipeline Parallelism
+│   │   ├── 19.3.1 — Partitioning Linear Transformation Weight Matrices
+│   │   ├── 19.3.2 — Column-Parallel and Row-Parallel Linear Layers
+│   │   ├── 19.3.3 — Partitioning Attention and Feedforward Computation
+│   │   ├── 19.3.4 — Assigning Transformer Layers to Pipeline Stages
+│   │   ├── 19.3.5 — Microbatches, Pipeline Bubbles and Scheduling
+│   │   └── 19.3.6 — Combining Tensor, Pipeline and Data Parallelism
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 19.4 section:
+```
+19. Distributed LLM Training and Model Parallelism
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Sequence and Context Parallelism
+│   │   ├── 19.4.1 — Sequence-Dimension Activation Partitioning
+│   │   ├── 19.4.2 — Distributing Long-Context Attention Computation
+│   │   ├── 19.4.3 — Context Parallel Key-Value Communication
+│   │   ├── 19.4.4 — Ring Attention and Distributed Attention Blocks
+│   │   ├── 19.4.5 — Communication-Computation Overlap
+│   │   └── 19.4.6 — Choosing Parallel Strategies for Long-Context Training
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 19.5 section:
+```
+19. Distributed LLM Training and Model Parallelism
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.5 — Expert Parallelism and Distributed MoE Training
+│       ├── 19.5.1 — Distributing Expert Networks across Devices
+│       ├── 19.5.2 — Routing Tokens to Remote Experts
+│       ├── 19.5.3 — All-to-All Token Dispatch and Output Combination
+│       ├── 19.5.4 — Expert Load Imbalance and Capacity Constraints
+│       ├── 19.5.5 — Combining Expert and Other Parallelism Dimensions
+│       └── 19.5.6 — Evaluating Sparse Training Scalability and Communication Overhead
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 20.1 section:
+```
+20. Large-Scale Pretraining Execution and Experiment Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — High-Throughput Training Data Pipelines
+    │   ├── 20.1.1 — Dataset Sharding and Distributed Storage
+    │   ├── 20.1.2 — Offline Tokenization and Binary Token Datasets
+    │   ├── 20.1.3 — Streaming Data and Memory-Mapped Files
+    │   ├── 20.1.4 — Deterministic Distributed Sampling
+    │   ├── 20.1.5 — Prefetching and Asynchronous Device Transfers
+    │   └── 20.1.6 — Measuring and Resolving Training Data Bottlenecks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 20.2 section:
+```
+20. Large-Scale Pretraining Execution and Experiment Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Distributed Training Software Frameworks
+    │   ├── 20.2.1 — PyTorch Distributed Training Interfaces
+    │   ├── 20.2.2 — Hugging Face Transformers and Accelerate
+    │   ├── 20.2.3 — DeepSpeed Training and Memory Optimization
+    │   ├── 20.2.4 — Megatron-Style Transformer Parallelism
+    │   ├── 20.2.5 — Distributed Configuration and Worker Initialization
+    │   └── 20.2.6 — Selecting a Training Stack for Model and Cluster Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 20.3 section:
+```
+20. Large-Scale Pretraining Execution and Experiment Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Distributed Checkpointing and Fault Tolerance
+    │   ├── 20.3.1 — Model, Optimizer and Scheduler State
+    │   ├── 20.3.2 — Random Number Generator and Data Iterator State
+    │   ├── 20.3.3 — Sharded and Distributed Checkpoints
+    │   ├── 20.3.4 — Checkpoint Conversion and Parallelism Resharding
+    │   ├── 20.3.5 — Worker Failure and Training Restart
+    │   └── 20.3.6 — Verifying Correctness after Resuming Training
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 20.4 section:
+```
+20. Large-Scale Pretraining Execution and Experiment Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — LLM Training Profiling and Resource Efficiency
+    │   ├── 20.4.1 — Tokens per Second and Step Duration
+    │   ├── 20.4.2 — Model FLOP Utilization and Hardware FLOP Utilization
+    │   ├── 20.4.3 — GPU Memory and Interconnect Monitoring
+    │   ├── 20.4.4 — Strong and Weak Scaling Experiments
+    │   ├── 20.4.5 — Stragglers, Synchronization and Pipeline Bottlenecks
+    │   └── 20.4.6 — Optimizing Training Cost per Processed Token
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 20.5 section:
+```
+20. Large-Scale Pretraining Execution and Experiment Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.5 — Reproducible Pretraining and Base Model Release
+        ├── 20.5.1 — Versioning Data, Tokenizer, Code and Architecture Configuration
+        ├── 20.5.2 — Recording Hyperparameters and Training Metrics
+        ├── 20.5.3 — Periodic Held-Out Evaluation and Sample Generation
+        ├── 20.5.4 — Selecting and Consolidating Model Checkpoints
+        ├── 20.5.5 — Exporting Model Weights and Tokenizer Artifacts
+        ├── 20.5.6 — Documenting Training Resources and Known Limitations
+        └── 20.5.7 — Validating Base Model Artifacts before Post-Training
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Large Language Models (LLMs)
+
+create lesson 21.1 section:
+```
+21. Supervised Fine-Tuning and Instruction Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Transitioning from Base Models to Assistant Models
+│   │   ├── 21.1.1 — Base Model Completion Behavior
+│   │   ├── 21.1.2 — Instruction Following as Conditional Generation
+│   │   ├── 21.1.3 — Pretraining versus Supervised Fine-Tuning
+│   │   ├── 21.1.4 — Instruction, Context and Target Response Examples
+│   │   ├── 21.1.5 — Single-Turn and Multi-Turn Assistant Training
+│   │   └── 21.1.6 — Measuring Behavioral Adaptation after Fine-Tuning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 21.2 section:
+```
+21. Supervised Fine-Tuning and Instruction Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Instruction Dataset Construction
+│   │   ├── 21.2.1 — Human-Written Instructions and Demonstrations
+│   │   ├── 21.2.2 — Task Diversity and Instruction Complexity
+│   │   ├── 21.2.3 — Synthetic Instruction and Response Generation
+│   │   ├── 21.2.4 — Response Quality Filtering and Verification
+│   │   ├── 21.2.5 — Conversation Roles and Turn Boundaries
+│   │   └── 21.2.6 — Preventing Instruction Dataset Leakage and Template Overfitting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 21.3 section:
+```
+21. Supervised Fine-Tuning and Instruction Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Chat Templates and Supervised Training Sequences
+│   │   ├── 21.3.1 — System, User and Assistant Message Roles
+│   │   ├── 21.3.2 — Conversation Serialization into Token Sequences
+│   │   ├── 21.3.3 — Role Delimiters and End-of-Turn Tokens
+│   │   ├── 21.3.4 — Assistant-Only and Completion-Only Loss Masking
+│   │   ├── 21.3.5 — Multi-Turn Response Supervision
+│   │   └── 21.3.6 — Validating Chat Templates against Model Tokenizers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 21.4 section:
+```
+21. Supervised Fine-Tuning and Instruction Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Full-Parameter Supervised Fine-Tuning
+│   │   ├── 21.4.1 — Loading a Pretrained Model Checkpoint
+│   │   ├── 21.4.2 — Selecting Trainable Model Parameters
+│   │   ├── 21.4.3 — Supervised Fine-Tuning Loss Computation
+│   │   ├── 21.4.4 — Learning Rate, Batch Size and Epoch Selection
+│   │   ├── 21.4.5 — Training with Mixed Instruction Data
+│   │   └── 21.4.6 — Evaluating Instruction Following and Capability Regression
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 21.5 section:
+```
+21. Supervised Fine-Tuning and Instruction Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.5 — Continued Pretraining and Domain Adaptation
+│       ├── 21.5.1 — Domain-Adaptive and Task-Adaptive Pretraining
+│       ├── 21.5.2 — Specialized Vocabulary and Domain Terminology
+│       ├── 21.5.3 — Continued Training on Unlabeled Domain Corpora
+│       ├── 21.5.4 — Combining Domain Adaptation with Instruction Fine-Tuning
+│       ├── 21.5.5 — Catastrophic Forgetting and Replay Data
+│       └── 21.5.6 — Evaluating Domain Gains without Losing General Capabilities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 22.1 section:
+```
+22. Parameter-Efficient and Quantized Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Parameter-Efficient Fine-Tuning Foundations
+│   │   ├── 22.1.1 — Computational Cost of Full-Parameter Fine-Tuning
+│   │   ├── 22.1.2 — Frozen Base Model Weights
+│   │   ├── 22.1.3 — Trainable Parameter Subsets
+│   │   ├── 22.1.4 — Adapter-Based Neural Transformations
+│   │   ├── 22.1.5 — Parameter Efficiency versus Activation Memory
+│   │   └── 22.1.6 — Choosing an Adaptation Method for Task and Hardware Constraints
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 22.2 section:
+```
+22. Parameter-Efficient and Quantized Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — Low-Rank Adaptation
+│   │   ├── 22.2.1 — Weight Updates as Matrix Transformations
+│   │   ├── 22.2.2 — Low-Rank Matrix Factorization
+│   │   ├── 22.2.3 — LoRA A and B Matrices
+│   │   ├── 22.2.4 — Rank, Alpha Scaling and Initialization
+│   │   ├── 22.2.5 — Selecting Attention and Feedforward Target Modules
+│   │   ├── 22.2.6 — Calculating LoRA Trainable Parameter Counts
+│   │   └── 22.2.7 — Implementing and Merging Low-Rank Weight Updates
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 22.3 section:
+```
+22. Parameter-Efficient and Quantized Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Quantization Foundations for Model Adaptation
+│   │   ├── 22.3.1 — Representing Floating-Point Weights with Fewer Bits
+│   │   ├── 22.3.2 — Quantization Scale and Zero-Point
+│   │   ├── 22.3.3 — Symmetric and Asymmetric Quantization
+│   │   ├── 22.3.4 — Per-Tensor, Per-Channel and Group-Wise Quantization
+│   │   ├── 22.3.5 — Quantization Error and Dequantization
+│   │   └── 22.3.6 — Numerical Low-Bit Weight Representation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 22.4 section:
+```
+22. Parameter-Efficient and Quantized Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.4 — QLoRA and Memory-Efficient Fine-Tuning
+│   │   ├── 22.4.1 — Frozen Quantized Base Model Weights
+│   │   ├── 22.4.2 — Four-Bit NormalFloat Representation
+│   │   ├── 22.4.3 — Double Quantization of Scaling Constants
+│   │   ├── 22.4.4 — Higher-Precision Adapter Computation
+│   │   ├── 22.4.5 — Gradient Propagation through Quantized Linear Operations
+│   │   ├── 22.4.6 — Paged Optimizers and Memory Management
+│   │   └── 22.4.7 — Training and Evaluating a QLoRA Language Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 22.5 section:
+```
+22. Parameter-Efficient and Quantized Fine-Tuning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.5 — Alternative Adaptation and Adapter Management
+│       ├── 22.5.1 — Soft Prompt Tuning and Learnable Input Embeddings
+│       ├── 22.5.2 — Prefix Tuning and Attention Conditioning
+│       ├── 22.5.3 — Bottleneck Adapters and Feature Scaling
+│       ├── 22.5.4 — Weight-Decomposed and Rank-Adaptive LoRA Variants
+│       ├── 22.5.5 — Adapter Loading, Switching and Composition
+│       └── 22.5.6 — Evaluating Adaptation Quality, Compatibility and Serving Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Large Language Models (LLMs)
+
+create lesson 23.1 section:
+```
+23. Preference Learning and Reward Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.1 — Language Model Alignment Foundations
+│   │   ├── 23.1.1 — Next-Token Prediction versus Desired Assistant Behavior
+│   │   ├── 23.1.2 — Helpfulness, Factual Reliability and Safety
+│   │   ├── 23.1.3 — Human Preferences and Behavioral Constraints
+│   │   ├── 23.1.4 — Demonstrations, Comparisons and Scalar Feedback
+│   │   ├── 23.1.5 — Conflicting Preferences and Subjective Evaluation
+│   │   └── 23.1.6 — Limitations of Learning Desired Behavior from Proxy Objectives
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 23.2 section:
+```
+23. Preference Learning and Reward Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.2 — Preference Dataset Engineering
+│   │   ├── 23.2.1 — Prompts and Candidate Response Generation
+│   │   ├── 23.2.2 — Preferred and Rejected Response Pairs
+│   │   ├── 23.2.3 — Pairwise, Listwise and Rating-Based Feedback
+│   │   ├── 23.2.4 — Annotation Rubrics and Inter-Annotator Agreement
+│   │   ├── 23.2.5 — Length Bias, Position Bias and Style Preferences
+│   │   └── 23.2.6 — Constructing Independent Preference Evaluation Sets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 23.3 section:
+```
+23. Preference Learning and Reward Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.3 — Probabilistic Preference Models
+│   │   ├── 23.3.1 — Latent Utility and Pairwise Comparisons
+│   │   ├── 23.3.2 — Bradley-Terry Preference Probability
+│   │   ├── 23.3.3 — Reward Differences and Logistic Probabilities
+│   │   ├── 23.3.4 — Pairwise Negative Log-Likelihood
+│   │   ├── 23.3.5 — Identifiability and Reward Scale
+│   │   └── 23.3.6 — Numerical Preference Probability and Loss Calculation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 23.4 section:
+```
+23. Preference Learning and Reward Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.4 — Training Neural Reward Models
+│   │   ├── 23.4.1 — Language Model Backbones with Scalar Reward Heads
+│   │   ├── 23.4.2 — Response Representation and Reward Extraction
+│   │   ├── 23.4.3 — Pairwise Reward Model Loss
+│   │   ├── 23.4.4 — Reward Normalization and Calibration
+│   │   ├── 23.4.5 — Outcome Reward Models and Process Reward Models
+│   │   └── 23.4.6 — Training and Validating a Neural Reward Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 23.5 section:
+```
+23. Preference Learning and Reward Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.5 — Reward Model Reliability and Failure Modes
+│       ├── 23.5.1 — Held-Out Preference Prediction Accuracy
+│       ├── 23.5.2 — Reward Generalization to New Response Distributions
+│       ├── 23.5.3 — Superficial Style and Verbosity Bias
+│       ├── 23.5.4 — Reward Hacking and Proxy Exploitation
+│       ├── 23.5.5 — Reward Ensembles and Uncertainty Estimation
+│       └── 23.5.6 — Independent Human and Task-Based Reward Model Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 24.1 section:
+```
+24. Reinforcement Learning for Language Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.1 — Reinforcement Learning Foundations
+│   │   ├── 24.1.1 — Agents, Environments, States and Actions
+│   │   ├── 24.1.2 — Rewards and Sequential Decision-Making
+│   │   ├── 24.1.3 — Policies and Action Probabilities
+│   │   ├── 24.1.4 — Episodes, Returns and Discount Factors
+│   │   ├── 24.1.5 — Markov Decision Process Formulation
+│   │   └── 24.1.6 — Modeling Token Generation as a Sequential Decision Process
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 24.2 section:
+```
+24. Reinforcement Learning for Language Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.2 — Policy Gradients and Advantage Estimation
+│   │   ├── 24.2.1 — Expected Reward Maximization
+│   │   ├── 24.2.2 — Log-Derivative Trick
+│   │   ├── 24.2.3 — REINFORCE Policy Gradient Estimator
+│   │   ├── 24.2.4 — Baselines and Variance Reduction
+│   │   ├── 24.2.5 — Value Functions and Advantage Functions
+│   │   └── 24.2.6 — Generalized Advantage Estimation and Credit Assignment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 24.3 section:
+```
+24. Reinforcement Learning for Language Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.3 — Reinforcement Learning from Human Feedback
+│   │   ├── 24.3.1 — Supervised Fine-Tuned Starting Policy
+│   │   ├── 24.3.2 — Sampling Responses from the Current Policy
+│   │   ├── 24.3.3 — Evaluating Generated Responses with a Reward Model
+│   │   ├── 24.3.4 — Reference Policy and KL-Divergence Regularization
+│   │   ├── 24.3.5 — Policy, Reference, Reward and Value Model Responsibilities
+│   │   └── 24.3.6 — Complete RLHF Training and Feedback Loop
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 24.4 section:
+```
+24. Reinforcement Learning for Language Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.4 — Proximal Policy Optimization for LLMs
+│   │   ├── 24.4.1 — Old and Updated Policy Probabilities
+│   │   ├── 24.4.2 — Importance Sampling Probability Ratios
+│   │   ├── 24.4.3 — Clipped Surrogate Policy Objective
+│   │   ├── 24.4.4 — Critic Training and Value Function Loss
+│   │   ├── 24.4.5 — Entropy, KL Penalties and Policy Stability
+│   │   ├── 24.4.6 — Token-Level Masks and Response-Level Rewards
+│   │   └── 24.4.7 — Implementing and Diagnosing a PPO Language Model Training Loop
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 24.5 section:
+```
+24. Reinforcement Learning for Language Models
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.5 — Group-Based and Verifiable-Reward Reinforcement Learning
+│       ├── 24.5.1 — Sampling Multiple Responses to the Same Prompt
+│       ├── 24.5.2 — Group-Relative Reward Baselines and Advantage Estimation
+│       ├── 24.5.3 — Group Relative Policy Optimization
+│       ├── 24.5.4 — Reinforcement Learning from Verifiable Rewards
+│       ├── 24.5.5 — Exact Answer Checks and Sandboxed Code Evaluation
+│       ├── 24.5.6 — Rollout Diversity, Reward Sparsity and Length Bias
+│       └── 24.5.7 — Comparing Critic-Based and Critic-Free Policy Optimization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Large Language Models (LLMs)
+
+create lesson 25.1 section:
+```
+25. Direct Preference Optimization and Post-Training Strategies
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.1 — Direct Preference Optimization
+│   │   ├── 25.1.1 — KL-Regularized Reward Maximization
+│   │   ├── 25.1.2 — Deriving the Optimal Reward-Conditioned Policy
+│   │   ├── 25.1.3 — Implicit Rewards from Policy and Reference Log-Probabilities
+│   │   ├── 25.1.4 — Deriving the DPO Pairwise Objective
+│   │   ├── 25.1.5 — Preference Scaling and Reference Model Responsibilities
+│   │   └── 25.1.6 — Numerical Direct Preference Optimization Loss Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 25.2 section:
+```
+25. Direct Preference Optimization and Post-Training Strategies
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.2 — Implementing Preference Fine-Tuning
+│   │   ├── 25.2.1 — Formatting Prompt-Chosen-Rejected Training Examples
+│   │   ├── 25.2.2 — Computing Response Token Log-Probabilities
+│   │   ├── 25.2.3 — Reference Model Log-Probability Precomputation
+│   │   ├── 25.2.4 — Training with the DPO Objective
+│   │   ├── 25.2.5 — Preference Margin and KL Monitoring
+│   │   └── 25.2.6 — Evaluating Preferred Behavior and General Capability Retention
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 25.3 section:
+```
+25. Direct Preference Optimization and Post-Training Strategies
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.3 — Alternative Preference Optimization Objectives
+│   │   ├── 25.3.1 — Identity Preference Optimization
+│   │   ├── 25.3.2 — Kahneman-Tversky Optimization
+│   │   ├── 25.3.3 — Odds Ratio Preference Optimization
+│   │   ├── 25.3.4 — Simple Preference Optimization
+│   │   ├── 25.3.5 — Reference-Free versus Reference-Regularized Objectives
+│   │   └── 25.3.6 — Comparing Objective Assumptions and Empirical Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 25.4 section:
+```
+25. Direct Preference Optimization and Post-Training Strategies
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.4 — AI Feedback and Iterative Post-Training
+│   │   ├── 25.4.1 — Reinforcement Learning from AI Feedback
+│   │   ├── 25.4.2 — Rubric-Based Model Feedback
+│   │   ├── 25.4.3 — Rejection Sampling and Selected-Response Fine-Tuning
+│   │   ├── 25.4.4 — Constitutional and Principle-Guided Training
+│   │   ├── 25.4.5 — Offline versus Online Preference Optimization
+│   │   └── 25.4.6 — Avoiding Feedback Bias and Self-Reinforcing Model Errors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 25.5 section:
+```
+25. Direct Preference Optimization and Post-Training Strategies
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.5 — Designing a Complete Post-Training Pipeline
+│       ├── 25.5.1 — Base Model Capability Assessment
+│       ├── 25.5.2 — Selecting Supervised and Preference Training Stages
+│       ├── 25.5.3 — Balancing Instruction, Reasoning and Safety Data
+│       ├── 25.5.4 — Checkpoint Selection between Training Stages
+│       ├── 25.5.5 — Behavioral Regression and Reward Overoptimization Testing
+│       └── 25.5.6 — Validating Final Model Behavior against Independent Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 26.1 section:
+```
+26. Reasoning-Oriented Language Models and Test-Time Computation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.1 — Understanding Language Model Reasoning
+│   │   ├── 26.1.1 — Direct Answer Generation versus Intermediate Computation
+│   │   ├── 26.1.2 — Mathematical, Logical and Compositional Reasoning
+│   │   ├── 26.1.3 — Multi-Step Problem Decomposition
+│   │   ├── 26.1.4 — Reasoning Demonstrations and Intermediate Supervision
+│   │   ├── 26.1.5 — Fluent Explanations versus Correct Reasoning
+│   │   └── 26.1.6 — Limitations of Interpreting Generated Rationales as Internal Reasoning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 26.2 section:
+```
+26. Reasoning-Oriented Language Models and Test-Time Computation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.2 — Training Language Models for Reasoning
+│   │   ├── 26.2.1 — Constructing Mathematical and Logical Problem Datasets
+│   │   ├── 26.2.2 — Supervised Learning from Verified Solutions
+│   │   ├── 26.2.3 — Outcome-Based and Step-Level Supervision
+│   │   ├── 26.2.4 — Process Reward Models and Solution Verification
+│   │   ├── 26.2.5 — Reinforcement Learning with Verifiable Outcomes
+│   │   └── 26.2.6 — Evaluating Reasoning Generalization on Unseen Problems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 26.3 section:
+```
+26. Reasoning-Oriented Language Models and Test-Time Computation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.3 — Test-Time Scaling and Candidate Search
+│   │   ├── 26.3.1 — Allocating Additional Inference Computation
+│   │   ├── 26.3.2 — Best-of-N Response Sampling
+│   │   ├── 26.3.3 — Self-Consistency and Answer Aggregation
+│   │   ├── 26.3.4 — Beam-Based and Tree-Based Candidate Search
+│   │   ├── 26.3.5 — Verifier-Guided Candidate Selection
+│   │   └── 26.3.6 — Measuring Reasoning Accuracy against Inference Budget
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 26.4 section:
+```
+26. Reasoning-Oriented Language Models and Test-Time Computation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.4 — Iterative Reasoning and External Verification
+│   │   ├── 26.4.1 — Drafting, Checking and Revising Candidate Solutions
+│   │   ├── 26.4.2 — Decomposing Problems into Verifiable Subproblems
+│   │   ├── 26.4.3 — Calculator-Assisted Mathematical Reasoning
+│   │   ├── 26.4.4 — Sandboxed Program Execution and Result Verification
+│   │   ├── 26.4.5 — Search-Augmented Reasoning with External Evidence
+│   │   └── 26.4.6 — Distinguishing Verified Progress from Unsupported Self-Correction
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 26.5 section:
+```
+26. Reasoning-Oriented Language Models and Test-Time Computation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.5 — Reasoning Efficiency and Failure Analysis
+│       ├── 26.5.1 — Reasoning Token Budgets and Adaptive Computation
+│       ├── 26.5.2 — Overthinking and Unnecessary Generation
+│       ├── 26.5.3 — Error Propagation in Multi-Step Solutions
+│       ├── 26.5.4 — Verifier Exploitation and Reward Gaming
+│       ├── 26.5.5 — Pass@K, Accuracy and Compute-Normalized Evaluation
+│       └── 26.5.6 — Selecting Reasoning Strategies according to Task Difficulty
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Large Language Models (LLMs)
+
+create lesson 27.1 section:
+```
+27. Model Distillation, Merging and Specialized Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.1 — Language Model Knowledge Distillation
+    │   ├── 27.1.1 — Teacher and Student Language Models
+    │   ├── 27.1.2 — Hard Target versus Soft Distribution Supervision
+    │   ├── 27.1.3 — Temperature-Scaled Token Probabilities
+    │   ├── 27.1.4 — Forward and Reverse KL Distillation Objectives
+    │   ├── 27.1.5 — Hidden Representation and Attention Distillation
+    │   └── 27.1.6 — Evaluating Student Quality and Computational Savings
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 27.2 section:
+```
+27. Model Distillation, Merging and Specialized Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.2 — Sequence-Level and Reasoning Distillation
+    │   ├── 27.2.1 — Teacher-Generated Training Responses
+    │   ├── 27.2.2 — Verified Reasoning Demonstrations
+    │   ├── 27.2.3 — Rejection Sampling and Quality-Filtered Synthetic Data
+    │   ├── 27.2.4 — On-Policy and Off-Policy Distillation
+    │   ├── 27.2.5 — Transferring Capabilities across Different Tokenizers
+    │   └── 27.2.6 — Detecting Inherited Teacher Errors and Evaluation Contamination
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 27.3 section:
+```
+27. Model Distillation, Merging and Specialized Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.3 — Model Merging and Weight-Space Adaptation
+    │   ├── 27.3.1 — Weight Averaging and Checkpoint Interpolation
+    │   ├── 27.3.2 — Task Vectors and Task Arithmetic
+    │   ├── 27.3.3 — Spherical Linear Interpolation
+    │   ├── 27.3.4 — Resolving Conflicting Parameter Updates
+    │   ├── 27.3.5 — Architecture and Tokenizer Compatibility Constraints
+    │   └── 27.3.6 — Evaluating Merged Models across Source Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 27.4 section:
+```
+27. Model Distillation, Merging and Specialized Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.4 — Multilingual and Domain-Specific LLM Adaptation
+    │   ├── 27.4.1 — Cross-Lingual Transfer and Language Imbalance
+    │   ├── 27.4.2 — Multilingual Tokenizer Adaptation
+    │   ├── 27.4.3 — Continued Training for Underrepresented Languages
+    │   ├── 27.4.4 — Domain-Specific Terminology and Instruction Data
+    │   ├── 27.4.5 — Preserving General Capabilities during Specialization
+    │   └── 27.4.6 — Evaluating Language, Dialect and Domain Generalization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Large Language Models (LLMs)
+
+create lesson 27.5 section:
+```
+27. Model Distillation, Merging and Specialized Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.5 — Multimodal Language Model Adaptation
+        ├── 27.5.1 — Modality-Specific Encoders for Images and Audio
+        ├── 27.5.2 — Visual and Acoustic Tokens
+        ├── 27.5.3 — Projection Layers and Modality Alignment
+        ├── 27.5.4 — Interleaved Multimodal Context and Cross-Attention
+        ├── 27.5.5 — Multimodal Instruction Dataset Construction
+        ├── 27.5.6 — Frozen-Backbone and Joint Multimodal Fine-Tuning
+        └── 27.5.7 — Evaluating Multimodal Grounding and Modality-Specific Failures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
