@@ -2112,3 +2112,1223 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 ===
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 19.1 section:
+```
+19. Advanced Retrieval-Augmented Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Original Neural Retrieval-Augmented Generation Architecture
+│   │   ├── 19.1.1 — Parametric Sequence Models and Nonparametric Memory
+│   │   ├── 19.1.2 — Dense Passage Retrieval as a Learned Retriever
+│   │   ├── 19.1.3 — Retrieved Documents as Latent Variables
+│   │   ├── 19.1.4 — Marginalizing Generation Probabilities over Retrieved Documents
+│   │   ├── 19.1.5 — RAG-Sequence and RAG-Token Formulations
+│   │   └── 19.1.6 — Comparing Original Neural RAG with Modern Prompt-Augmentation Pipelines
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 19.2 section:
+```
+19. Advanced Retrieval-Augmented Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Retrieval-Augmented Pretraining and Decoder Architectures
+│   │   ├── 19.2.1 — Learning with External Knowledge during Pretraining
+│   │   ├── 19.2.2 — REALM Retrieval-Augmented Language Modeling
+│   │   ├── 19.2.3 — RETRO Chunk Retrieval and Cross-Attention
+│   │   ├── 19.2.4 — Fusion-in-Decoder Passage Aggregation
+│   │   ├── 19.2.5 — ATLAS Retrieval-Augmented Few-Shot Learning
+│   │   └── 19.2.6 — Comparing Retrieval Integration during Training and Inference
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 19.3 section:
+```
+19. Advanced Retrieval-Augmented Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Joint Retriever and Generator Optimization
+│   │   ├── 19.3.1 — Retriever Relevance Objectives versus Generation Objectives
+│   │   ├── 19.3.2 — Learning Retrieval from Answer Supervision
+│   │   ├── 19.3.3 — Distilling Generator Preferences into Retrieval Models
+│   │   ├── 19.3.4 — Differentiable Retrieval Surrogates and Latent Retrieval
+│   │   ├── 19.3.5 — Training Generators to Use Relevant and Ignore Irrelevant Context
+│   │   └── 19.3.6 — Evaluating Jointly Optimized Retrieval-Augmented Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 19.4 section:
+```
+19. Advanced Retrieval-Augmented Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Hierarchical Retrieval and RAPTOR
+│   │   ├── 19.4.1 — Local Passage Retrieval versus Global Document Understanding
+│   │   ├── 19.4.2 — Clustering Semantically Related Chunks
+│   │   ├── 19.4.3 — Generating Cluster-Level Summaries
+│   │   ├── 19.4.4 — Recursive Abstraction and Tree Construction
+│   │   ├── 19.4.5 — Tree Traversal and Collapsed-Tree Retrieval
+│   │   ├── 19.4.6 — Linking Summary Nodes to Original Evidence
+│   │   └── 19.4.7 — Evaluating Hierarchical Retrieval for Broad and Specific Questions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 19.5 section:
+```
+19. Advanced Retrieval-Augmented Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.5 — Multi-Representation and Modular Retrieval Architectures
+│       ├── 19.5.1 — Multiple Search Representations of the Same Document
+│       ├── 19.5.2 — Summary, Keyword and Hypothetical Question Indexing
+│       ├── 19.5.3 — Multi-Vector Parent Document Retrieval
+│       ├── 19.5.4 — Combining Local Passage and Global Summary Search
+│       ├── 19.5.5 — Independent Retrieval Modules and Dynamic Composition
+│       └── 19.5.6 — Selecting Advanced Retrieval Representations through Controlled Evaluation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 20.1 section:
+```
+20. Knowledge Graphs, GraphRAG and Relational Retrieval
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Knowledge Graph Foundations
+│   │   ├── 20.1.1 — Entities, Relationships and Graph Nodes
+│   │   ├── 20.1.2 — Directed Edges and Semantic Relationship Types
+│   │   ├── 20.1.3 — Knowledge Triples and Graph Properties
+│   │   ├── 20.1.4 — RDF and Property Graph Representations
+│   │   ├── 20.1.5 — Graph Paths, Neighborhoods and Connectivity
+│   │   └── 20.1.6 — Representing Multi-Document Knowledge as a Graph
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 20.2 section:
+```
+20. Knowledge Graphs, GraphRAG and Relational Retrieval
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Knowledge Graph Construction from Documents
+│   │   ├── 20.2.1 — Named Entity Recognition and Entity Extraction
+│   │   ├── 20.2.2 — Relationship Extraction from Text
+│   │   ├── 20.2.3 — LLM-Assisted Entity and Relationship Extraction
+│   │   ├── 20.2.4 — Entity Resolution and Canonical Identifiers
+│   │   ├── 20.2.5 — Ontology and Relationship Schema Design
+│   │   ├── 20.2.6 — Linking Graph Edges to Supporting Textual Evidence
+│   │   └── 20.2.7 — Validating Extracted Graph Facts and Preventing Unsupported Relationships
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 20.3 section:
+```
+20. Knowledge Graphs, GraphRAG and Relational Retrieval
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Graph Databases and Knowledge Retrieval
+│   │   ├── 20.3.1 — Graph Database Storage and Indexes
+│   │   ├── 20.3.2 — Cypher Query Language Foundations
+│   │   ├── 20.3.3 — SPARQL and RDF Triple Pattern Matching
+│   │   ├── 20.3.4 — Node and Edge Property Filtering
+│   │   ├── 20.3.5 — Path Traversal and Multi-Hop Graph Search
+│   │   ├── 20.3.6 — Graph Embeddings and Entity Similarity
+│   │   └── 20.3.7 — Integrating Graph Retrieval with Vector Search
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 20.4 section:
+```
+20. Knowledge Graphs, GraphRAG and Relational Retrieval
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — GraphRAG Indexing and Community-Based Retrieval
+│   │   ├── 20.4.1 — GraphRAG versus Conventional Passage-Based RAG
+│   │   ├── 20.4.2 — Entity and Relationship Graph Construction
+│   │   ├── 20.4.3 — Graph Community Detection
+│   │   ├── 20.4.4 — Hierarchical Community Summarization
+│   │   ├── 20.4.5 — Entity-Centered Local Search
+│   │   ├── 20.4.6 — Community-Level Global Search
+│   │   └── 20.4.7 — Combining Graph Structure, Summaries and Original Textual Evidence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 20.5 section:
+```
+20. Knowledge Graphs, GraphRAG and Relational Retrieval
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.5 — Advanced Graph-Based RAG and Knowledge Maintenance
+│       ├── 20.5.1 — Query-to-Entity Linking and Graph Entry Points
+│       ├── 20.5.2 — Subgraph Retrieval and Relationship-Aware Ranking
+│       ├── 20.5.3 — Multi-Hop Reasoning over Retrieved Knowledge Graphs
+│       ├── 20.5.4 — Personalized PageRank and Associative Graph Retrieval
+│       ├── 20.5.5 — Incremental Graph Updates and Entity Consolidation
+│       ├── 20.5.6 — Graph Extraction Errors and Summary Propagation Risks
+│       └── 20.5.7 — Comparing GraphRAG, Hierarchical RAG and Standard Hybrid Retrieval
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 21.1 section:
+```
+21. Adaptive, Corrective, Multi-Hop and Agentic RAG
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.1 — Adaptive Retrieval and Query Routing
+│   │   ├── 21.1.1 — Determining Whether a Question Requires External Retrieval
+│   │   ├── 21.1.2 — Query Complexity and Information Need Classification
+│   │   ├── 21.1.3 — Routing Queries to Different Knowledge Collections
+│   │   ├── 21.1.4 — Selecting Sparse, Dense, Graph or Structured Retrieval
+│   │   ├── 21.1.5 — Adaptive-RAG and Complexity-Based Retrieval Strategies
+│   │   └── 21.1.6 — Evaluating Routing Accuracy and Retrieval Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 21.2 section:
+```
+21. Adaptive, Corrective, Multi-Hop and Agentic RAG
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.2 — Corrective RAG and Retrieval Quality Assessment
+│   │   ├── 21.2.1 — Detecting Irrelevant and Incomplete Retrieved Evidence
+│   │   ├── 21.2.2 — Retrieval Evaluators and Confidence Thresholds
+│   │   ├── 21.2.3 — Corrective RAG Architecture
+│   │   ├── 21.2.4 — Refining and Filtering Retrieved Knowledge
+│   │   ├── 21.2.5 — Query Reformulation and Authorized Secondary Retrieval
+│   │   ├── 21.2.6 — Recovery Paths for Failed Retrieval
+│   │   └── 21.2.7 — Evaluating Whether Corrective Retrieval Improves Final Answers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 21.3 section:
+```
+21. Adaptive, Corrective, Multi-Hop and Agentic RAG
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.3 — Self-Reflective and Iterative Retrieval
+│   │   ├── 21.3.1 — Limitations of Single-Pass Retrieval
+│   │   ├── 21.3.2 — Retrieval Need and Evidence Quality Reflection
+│   │   ├── 21.3.3 — Self-RAG and Learned Reflection Tokens
+│   │   ├── 21.3.4 — Interleaved Retrieval and Text Generation
+│   │   ├── 21.3.5 — Generating Additional Queries from Partial Answers
+│   │   ├── 21.3.6 — Stopping Criteria and Retrieval Iteration Budgets
+│   │   └── 21.3.7 — Distinguishing Genuine Evidence Improvement from Repeated Self-Confirmation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 21.4 section:
+```
+21. Adaptive, Corrective, Multi-Hop and Agentic RAG
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.4 — Multi-Hop Retrieval and Evidence Composition
+│   │   ├── 21.4.1 — Single-Hop versus Multi-Hop Questions
+│   │   ├── 21.4.2 — Identifying Dependent Information Requirements
+│   │   ├── 21.4.3 — Sequential Subquery Generation
+│   │   ├── 21.4.4 — Bridge Entities and Intermediate Evidence
+│   │   ├── 21.4.5 — Interleaving Retrieval with Intermediate Reasoning
+│   │   ├── 21.4.6 — Constructing Complete Evidence Chains
+│   │   └── 21.4.7 — Evaluating Multi-Hop Retrieval Coverage and Error Propagation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 21.5 section:
+```
+21. Adaptive, Corrective, Multi-Hop and Agentic RAG
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 21.5 — Agentic RAG and Tool-Augmented Retrieval Workflows
+│       ├── 21.5.1 — Deterministic RAG Pipelines versus Model-Directed Workflows
+│       ├── 21.5.2 — Tool Descriptions and Structured Tool Arguments
+│       ├── 21.5.3 — Retrieval Planning and Knowledge Source Selection
+│       ├── 21.5.4 — Search, Observation and Verification Cycles
+│       ├── 21.5.5 — Workflow State and External Knowledge Memory
+│       ├── 21.5.6 — Graph-Based Workflow Orchestration
+│       ├── 21.5.7 — Permission Boundaries, Iteration Limits and Human Escalation
+│       └── 21.5.8 — Evaluating Agentic RAG Task Success, Reliability and Resource Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 22.1 section:
+```
+22. Multimodal RAG and Document Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.1 — Multimodal Representations for Retrieval
+│   │   ├── 22.1.1 — Text, Images, Audio and Video as Knowledge Modalities
+│   │   ├── 22.1.2 — Visual and Acoustic Feature Encoders
+│   │   ├── 22.1.3 — Shared Cross-Modal Embedding Spaces
+│   │   ├── 22.1.4 — Image-Text Contrastive Learning and CLIP
+│   │   ├── 22.1.5 — Audio-Text Contrastive Learning and CLAP
+│   │   └── 22.1.6 — Cross-Modal Similarity and Retrieval
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 22.2 section:
+```
+22. Multimodal RAG and Document Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.2 — Visual Document Retrieval and Page-Level Indexing
+│   │   ├── 22.2.1 — Limitations of Text-Only Document Extraction
+│   │   ├── 22.2.2 — Rendering Documents as Page Images
+│   │   ├── 22.2.3 — Visual Patch Embeddings and Page Representations
+│   │   ├── 22.2.4 — ColPali-Style Visual Late-Interaction Retrieval
+│   │   ├── 22.2.5 — Page-Level and Region-Level Candidate Ranking
+│   │   ├── 22.2.6 — Linking Retrieved Images to Original Document Pages
+│   │   └── 22.2.7 — Comparing Visual Retrieval with OCR-Based Text Retrieval
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 22.3 section:
+```
+22. Multimodal RAG and Document Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.3 — Table, Chart and Diagram Retrieval
+│   │   ├── 22.3.1 — Preserving Table Structure and Header Relationships
+│   │   ├── 22.3.2 — Indexing Table Summaries and Individual Records
+│   │   ├── 22.3.3 — Retrieving Charts through Visual and Textual Representations
+│   │   ├── 22.3.4 — Figure Captions and Cross-References
+│   │   ├── 22.3.5 — Recovering Original Tables and Figures after Retrieval
+│   │   └── 22.3.6 — Verifying Numerical Answers against Original Visual Evidence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 22.4 section:
+```
+22. Multimodal RAG and Document Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.4 — Audio and Video Retrieval-Augmented Generation
+│   │   ├── 22.4.1 — Audio Transcription and Timestamped Segments
+│   │   ├── 22.4.2 — Acoustic Embeddings and Environmental Sound Retrieval
+│   │   ├── 22.4.3 — Video Frame Sampling and Scene Segmentation
+│   │   ├── 22.4.4 — Video-Text and Audio-Visual Representation Alignment
+│   │   ├── 22.4.5 — Temporal Retrieval and Evidence Localization
+│   │   └── 22.4.6 — Generating Answers with Timestamp-Based Evidence Attribution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 22.5 section:
+```
+22. Multimodal RAG and Document Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 22.5 — End-to-End Multimodal RAG Architecture
+│       ├── 22.5.1 — Multimodal Document Ingestion and Media Storage
+│       ├── 22.5.2 — Separate and Shared Modality Indexes
+│       ├── 22.5.3 — Cross-Modal Query Routing and Hybrid Retrieval
+│       ├── 22.5.4 — Multimodal Candidate Reranking
+│       ├── 22.5.5 — Constructing Text-and-Media Context for Multimodal Models
+│       ├── 22.5.6 — Source, Page, Region and Timestamp Citations
+│       └── 22.5.7 — Evaluating Retrieval, Perception and Generation Errors Independently
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 23.1 section:
+```
+23. Specialized and Domain-Specific RAG Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.1 — Structured Data RAG and Database Question Answering
+    │   ├── 23.1.1 — Semantic Document Retrieval versus Structured Database Queries
+    │   ├── 23.1.2 — Database Schema and Table Relationship Retrieval
+    │   ├── 23.1.3 — Text-to-SQL Generation
+    │   ├── 23.1.4 — SQL Validation and Read-Only Query Execution
+    │   ├── 23.1.5 — Numerical Aggregation and Deterministic Computation
+    │   ├── 23.1.6 — Combining Database Results with Retrieved Documents
+    │   └── 23.1.7 — Verifying Answers against Executed Queries and Original Records
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 23.2 section:
+```
+23. Specialized and Domain-Specific RAG Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.2 — Code RAG and Repository Intelligence
+    │   ├── 23.2.1 — Source Files, Functions, Classes and Modules
+    │   ├── 23.2.2 — Abstract Syntax Trees and Code-Aware Chunking
+    │   ├── 23.2.3 — Symbol Indexes and Exact Identifier Retrieval
+    │   ├── 23.2.4 — Code Embeddings and Semantic Repository Search
+    │   ├── 23.2.5 — Import, Dependency and Call Graph Retrieval
+    │   ├── 23.2.6 — Repository Revision and Branch-Aware Context
+    │   └── 23.2.7 — Grounding Code Answers in File Paths, Symbols and Verified Tests
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 23.3 section:
+```
+23. Specialized and Domain-Specific RAG Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.3 — Enterprise, Research and Domain-Specific Knowledge Systems
+    │   ├── 23.3.1 — Enterprise Policies and Internal Knowledge Assistants
+    │   ├── 23.3.2 — Technical Support and Troubleshooting Knowledge Bases
+    │   ├── 23.3.3 — Scientific Literature and Research Evidence Retrieval
+    │   ├── 23.3.4 — Legal, Financial and Healthcare Document Retrieval
+    │   ├── 23.3.5 — Domain-Specific Terminology and Specialized Rerankers
+    │   ├── 23.3.6 — Source Authority, Effective Dates and Human Review
+    │   └── 23.3.7 — Independent Domain Validation and High-Stakes Application Boundaries
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 23.4 section:
+```
+23. Specialized and Domain-Specific RAG Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 23.4 — Multilingual, Federated and Personalized Retrieval
+        ├── 23.4.1 — Cross-Lingual Query and Document Embeddings
+        ├── 23.4.2 — Query Translation and Multilingual Retrieval
+        ├── 23.4.3 — Federated Search across Independent Knowledge Collections
+        ├── 23.4.4 — Combining Candidate Rankings from Multiple Retrieval Services
+        ├── 23.4.5 — User Preferences and Context-Aware Relevance
+        ├── 23.4.6 — Permission-Aware Personal and Organizational Knowledge
+        └── 23.4.7 — Evaluating Cross-Language Accuracy, Collection Coverage and Personalization Bias
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 24.1 section:
+```
+24. RAG Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.1 — Retrieval Evaluation Metrics
+│   │   ├── 24.1.1 — Relevance Judgments and Ground-Truth Documents
+│   │   ├── 24.1.2 — Precision@K and Recall@K
+│   │   ├── 24.1.3 — Hit Rate and Success@K
+│   │   ├── 24.1.4 — Mean Reciprocal Rank
+│   │   ├── 24.1.5 — Average Precision and Mean Average Precision
+│   │   ├── 24.1.6 — Discounted Cumulative Gain and Normalized DCG
+│   │   └── 24.1.7 — Numerical Retrieval Metric Calculation and Interpretation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 24.2 section:
+```
+24. RAG Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.2 — Context Quality and Evidence Coverage Evaluation
+│   │   ├── 24.2.1 — Retrieved Context Relevance
+│   │   ├── 24.2.2 — Context Precision and Context Recall
+│   │   ├── 24.2.3 — Evidence Sufficiency and Required Fact Coverage
+│   │   ├── 24.2.4 — Context Redundancy and Distractor Information
+│   │   ├── 24.2.5 — Multi-Hop Evidence Chain Completeness
+│   │   ├── 24.2.6 — Context Compression and Information Preservation Metrics
+│   │   └── 24.2.7 — Distinguishing Relevant Retrieval from Answer-Sufficient Retrieval
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 24.3 section:
+```
+24. RAG Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.3 — Answer Quality, Faithfulness and Citation Evaluation
+│   │   ├── 24.3.1 — Exact Match and Token-Level F1
+│   │   ├── 24.3.2 — Semantic Answer Similarity
+│   │   ├── 24.3.3 — Answer Relevance and Task Completion
+│   │   ├── 24.3.4 — Claim-Level Faithfulness and Factual Correctness
+│   │   ├── 24.3.5 — Citation Precision and Citation Completeness
+│   │   ├── 24.3.6 — Hallucination and Unsupported Claim Rates
+│   │   └── 24.3.7 — Evaluating Abstention and Unanswerable Questions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 24.4 section:
+```
+24. RAG Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.4 — RAG Evaluation Dataset Construction and Benchmarks
+│   │   ├── 24.4.1 — Representative Query and Answer Dataset Design
+│   │   ├── 24.4.2 — Gold Evidence Annotation and Relevance Grading
+│   │   ├── 24.4.3 — Single-Hop, Multi-Hop and Unanswerable Test Questions
+│   │   ├── 24.4.4 — Synthetic Question Generation and Human Verification
+│   │   ├── 24.4.5 — BEIR and MS MARCO Retrieval Evaluation
+│   │   ├── 24.4.6 — MTEB Embedding Evaluation
+│   │   ├── 24.4.7 — Natural Questions and HotpotQA Question Answering
+│   │   └── 24.4.8 — Preventing Benchmark Leakage and Evaluation Dataset Overfitting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 24.5 section:
+```
+24. RAG Evaluation, Benchmarking and Experimental Methodology
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 24.5 — Automated RAG Evaluation and Failure Diagnosis
+│       ├── 24.5.1 — Metric-Based Evaluation with Ragas and DeepEval
+│       ├── 24.5.2 — LLM-as-a-Judge and Evidence-Based Evaluation Rubrics
+│       ├── 24.5.3 — Evaluator Bias and Human Calibration
+│       ├── 24.5.4 — Oracle Retrieval and Oracle Context Experiments
+│       ├── 24.5.5 — Component-Level Ablation and End-to-End Comparisons
+│       ├── 24.5.6 — Separating Ingestion, Retrieval, Reranking and Generation Failures
+│       ├── 24.5.7 — Confidence Intervals and Paired Experimental Comparisons
+│       └── 24.5.8 — Building Reproducible RAG Evaluation and Regression Suites
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 25.1 section:
+```
+25. RAG Security, Privacy and Responsible Knowledge Access
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.1 — Authentication and Permission-Aware Retrieval
+│   │   ├── 25.1.1 — User Identity and Authentication Foundations
+│   │   ├── 25.1.2 — Document Ownership and Access Control Lists
+│   │   ├── 25.1.3 — Role-Based and Attribute-Based Access Control
+│   │   ├── 25.1.4 — Propagating Source Permissions into Knowledge Indexes
+│   │   ├── 25.1.5 — Authorization Filtering before Evidence Exposure
+│   │   ├── 25.1.6 — Permission Changes and Revoked Access Synchronization
+│   │   └── 25.1.7 — Testing Unauthorized Document Retrieval and Access Isolation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 25.2 section:
+```
+25. RAG Security, Privacy and Responsible Knowledge Access
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.2 — Prompt Injection and Untrusted Retrieved Knowledge
+│   │   ├── 25.2.1 — Trusted Application Instructions versus Retrieved Content
+│   │   ├── 25.2.2 — Direct and Indirect Prompt Injection Risks
+│   │   ├── 25.2.3 — Untrusted Web Pages and Document Instructions
+│   │   ├── 25.2.4 — Instruction Hierarchy and Data-Instruction Separation
+│   │   ├── 25.2.5 — Tool Permission Isolation and Validated Execution
+│   │   ├── 25.2.6 — Limitations of Prompt-Based Security Controls
+│   │   └── 25.2.7 — Building Defensive RAG Security Tests
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 25.3 section:
+```
+25. RAG Security, Privacy and Responsible Knowledge Access
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.3 — Knowledge Poisoning and Retrieval Integrity
+│   │   ├── 25.3.1 — Untrusted Knowledge Sources and Poisoned Documents
+│   │   ├── 25.3.2 — Manipulated Metadata and Source Authority
+│   │   ├── 25.3.3 — Retrieval Manipulation and Adversarial Content Risks
+│   │   ├── 25.3.4 — Controlled Ingestion and Source Verification
+│   │   ├── 25.3.5 — Document Integrity Checks and Version Provenance
+│   │   ├── 25.3.6 — Quarantining Suspicious Knowledge Records
+│   │   └── 25.3.7 — Monitoring Knowledge Integrity and Responding to Contamination
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 25.4 section:
+```
+25. RAG Security, Privacy and Responsible Knowledge Access
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.4 — Data Privacy and Multitenant RAG Security
+│   │   ├── 25.4.1 — Personally Identifiable and Confidential Information
+│   │   ├── 25.4.2 — Data Minimization and Sensitive Content Redaction
+│   │   ├── 25.4.3 — Embedding Privacy and Information Leakage Risks
+│   │   ├── 25.4.4 — Tenant-Level Index and Storage Isolation
+│   │   ├── 25.4.5 — Encryption in Transit and at Rest
+│   │   ├── 25.4.6 — Permission-Aware Retrieval and Response Cache Isolation
+│   │   └── 25.4.7 — Data Retention, Deletion and Removal from Derived Indexes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 25.5 section:
+```
+25. RAG Security, Privacy and Responsible Knowledge Access
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 25.5 — RAG Governance and Responsible Deployment
+│       ├── 25.5.1 — Intended Use and Knowledge Access Boundaries
+│       ├── 25.5.2 — Source Licensing and Content Usage Permissions
+│       ├── 25.5.3 — Knowledge Freshness and Information Reliability Policies
+│       ├── 25.5.4 — Privacy-Preserving Audit Trails
+│       ├── 25.5.5 — Human Oversight for Consequential Decisions
+│       ├── 25.5.6 — Threat Modeling and Responsible Red-Teaming
+│       └── 25.5.7 — Regulatory Assessment and Controlled Knowledge System Deployment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 26.1 section:
+```
+26. RAG Performance Optimization and Scalable Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.1 — End-to-End RAG Latency and Resource Analysis
+│   │   ├── 26.1.1 — Query Processing and Embedding Latency
+│   │   ├── 26.1.2 — Candidate Retrieval and Database Network Latency
+│   │   ├── 26.1.3 — Reranking and Context Assembly Latency
+│   │   ├── 26.1.4 — Language Model Prefill and Autoregressive Decode
+│   │   ├── 26.1.5 — Time-to-First-Token and Total Response Time
+│   │   ├── 26.1.6 — Latency Percentiles and Critical Path Analysis
+│   │   └── 26.1.7 — Profiling and Identifying End-to-End RAG Bottlenecks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 26.2 section:
+```
+26. RAG Performance Optimization and Scalable Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.2 — Retrieval and Reranking Performance Optimization
+│   │   ├── 26.2.1 — Tuning ANN Index Search Parameters
+│   │   ├── 26.2.2 — Embedding Dimension and Vector Compression Trade-Offs
+│   │   ├── 26.2.3 — Batched Query Embedding and Candidate Scoring
+│   │   ├── 26.2.4 — Parallel Sparse and Dense Retrieval
+│   │   ├── 26.2.5 — Candidate Pool Reduction and Efficient Reranking
+│   │   ├── 26.2.6 — Early Termination and Adaptive Retrieval Depth
+│   │   └── 26.2.7 — Optimizing Retrieval Latency without Losing Required Evidence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 26.3 section:
+```
+26. RAG Performance Optimization and Scalable Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.3 — RAG Caching and Reusable Computation
+│   │   ├── 26.3.1 — Document Embedding Caches
+│   │   ├── 26.3.2 — Query Embedding and Retrieval Result Caches
+│   │   ├── 26.3.3 — Exact Response Caching
+│   │   ├── 26.3.4 — Semantic Response Caching
+│   │   ├── 26.3.5 — Language Model Prefix Caching
+│   │   ├── 26.3.6 — Cache Invalidation after Knowledge and Permission Changes
+│   │   └── 26.3.7 — Evaluating Cache Hit Rates, Staleness and Answer Correctness
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 26.4 section:
+```
+26. RAG Performance Optimization and Scalable Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.4 — Scalable Knowledge Ingestion and Indexing Infrastructure
+│   │   ├── 26.4.1 — Distributed Document Processing Workers
+│   │   ├── 26.4.2 — Message Queues and Event-Driven Ingestion
+│   │   ├── 26.4.3 — Parallel Parsing, Chunking and Embedding Generation
+│   │   ├── 26.4.4 — Bulk Index Writes and Rate-Limit Management
+│   │   ├── 26.4.5 — Backpressure and Failed Processing Queues
+│   │   ├── 26.4.6 — Checkpointing and Resumable Indexing Jobs
+│   │   └── 26.4.7 — Measuring Indexing Throughput, Freshness and Resource Consumption
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 26.5 section:
+```
+26. RAG Performance Optimization and Scalable Infrastructure
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 26.5 — RAG Cost Engineering and Resource Planning
+│       ├── 26.5.1 — Document Parsing and Embedding Generation Costs
+│       ├── 26.5.2 — Vector Storage and Search Infrastructure Costs
+│       ├── 26.5.3 — Reranking and Language Model Token Costs
+│       ├── 26.5.4 — CPU, GPU and Hosted API Resource Trade-Offs
+│       ├── 26.5.5 — Complexity-Aware Model and Retrieval Routing
+│       ├── 26.5.6 — Tenant-Level Budgets and Workload Capacity Estimation
+│       └── 26.5.7 — Optimizing Total Cost per Correct and Grounded Answer
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 27.1 section:
+```
+27. Production RAG Application Architecture and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.1 — Production RAG Service Architecture
+│   │   ├── 27.1.1 — Functional Requirements and Service-Level Objectives
+│   │   ├── 27.1.2 — Offline Knowledge Processing and Online Query Services
+│   │   ├── 27.1.3 — Document Storage, Metadata Storage and Vector Index Services
+│   │   ├── 27.1.4 — Retriever, Reranker and Generator Service Interfaces
+│   │   ├── 27.1.5 — API Gateway and User Authentication
+│   │   ├── 27.1.6 — Citation Resolution and Source Document Interfaces
+│   │   └── 27.1.7 — Designing Modular and Independently Scalable RAG Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 27.2 section:
+```
+27. Production RAG Application Architecture and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.2 — Reliable RAG APIs and Application Integration
+│   │   ├── 27.2.1 — Document Upload and Ingestion APIs
+│   │   ├── 27.2.2 — Search and Question Answering APIs
+│   │   ├── 27.2.3 — Request Schemas and Input Validation
+│   │   ├── 27.2.4 — Streaming Responses and Source Citation Delivery
+│   │   ├── 27.2.5 — Synchronous and Asynchronous Processing
+│   │   ├── 27.2.6 — Timeouts, Retries, Circuit Breakers and Fallbacks
+│   │   └── 27.2.7 — Integration Testing and End-to-End Failure Recovery
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 27.3 section:
+```
+27. Production RAG Application Architecture and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.3 — RAG Deployment and Infrastructure Management
+│   │   ├── 27.3.1 — Containerized RAG Application Services
+│   │   ├── 27.3.2 — Environment Configuration and Secret Management
+│   │   ├── 27.3.3 — Persistent Knowledge and Vector Storage
+│   │   ├── 27.3.4 — Local Embedding and Language Model Serving
+│   │   ├── 27.3.5 — Service Replication and Autoscaling
+│   │   ├── 27.3.6 — Load Testing and Resource Capacity Management
+│   │   └── 27.3.7 — Backup, Disaster Recovery and Knowledge Service Availability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 27.4 section:
+```
+27. Production RAG Application Architecture and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.4 — RAG Observability and Operational Monitoring
+│   │   ├── 27.4.1 — Distributed Tracing across Retrieval and Generation Stages
+│   │   ├── 27.4.2 — Retrieval Scores, Candidate Counts and Reranking Traces
+│   │   ├── 27.4.3 — Context Token Counts and Model Resource Usage
+│   │   ├── 27.4.4 — Knowledge Index Freshness and Ingestion Lag
+│   │   ├── 27.4.5 — Grounded Answer Quality and Citation Monitoring
+│   │   ├── 27.4.6 — Structured Logging and Sensitive Information Protection
+│   │   └── 27.4.7 — Operational Dashboards, Alerts and Incident Diagnosis
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 27.5 section:
+```
+27. Production RAG Application Architecture and Lifecycle Management
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 27.5 — Continuous RAG Improvement and Release Engineering
+│       ├── 27.5.1 — Versioning Parsers, Chunkers, Embeddings and Retrieval Configurations
+│       ├── 27.5.2 — Prompt, Generator and Evaluation Dataset Versioning
+│       ├── 27.5.3 — Collecting and Reviewing Authorized User Feedback
+│       ├── 27.5.4 — Converting Production Failures into Regression Tests
+│       ├── 27.5.5 — Shadow Indexes and Controlled Retrieval Experiments
+│       ├── 27.5.6 — Canary Releases, A/B Testing and Quality Gates
+│       ├── 27.5.7 — Index Migration, Model Rollback and Configuration Recovery
+│       └── 27.5.8 — Maintaining Knowledge Accuracy and System Reliability over Time
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 28.1 section:
+```
+28. End-to-End Retrieval-Augmented Generation Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.1 — Building Retrieval Systems from First Principles
+    │   ├── 28.1.1 — Build a Multi-Format Document Ingestion Pipeline
+    │   ├── 28.1.2 — Implement Fixed-Size and Structure-Aware Chunking
+    │   ├── 28.1.3 — Implement an Inverted Index
+    │   ├── 28.1.4 — Implement TF-IDF and BM25 Document Ranking
+    │   ├── 28.1.5 — Generate Dense Document and Query Embeddings
+    │   ├── 28.1.6 — Implement Exact Vector Similarity Search
+    │   ├── 28.1.7 — Build an Approximate Nearest-Neighbor Retrieval Index
+    │   └── 28.1.8 — Compare Lexical, Semantic and Approximate Retrieval
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 28.2 section:
+```
+28. End-to-End Retrieval-Augmented Generation Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.2 — Building a Complete Grounded RAG Application
+    │   ├── 28.2.1 — Define Knowledge Sources and Question Answering Requirements
+    │   ├── 28.2.2 — Construct Document Chunks and Source Metadata
+    │   ├── 28.2.3 — Store and Retrieve Knowledge using a Vector Database
+    │   ├── 28.2.4 — Integrate BM25 and Dense Hybrid Retrieval
+    │   ├── 28.2.5 — Implement Reciprocal Rank Fusion and Cross-Encoder Reranking
+    │   ├── 28.2.6 — Construct Evidence-Augmented Language Model Prompts
+    │   ├── 28.2.7 — Generate Answers with Verifiable Inline Citations
+    │   ├── 28.2.8 — Implement Unsupported Claim Detection and Abstention
+    │   └── 28.2.9 — Evaluate Retrieval and Grounded Answer Quality
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 28.3 section:
+```
+28. End-to-End Retrieval-Augmented Generation Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.3 — Building Advanced and Adaptive RAG Systems
+    │   ├── 28.3.1 — Build a Conversational Query Rewriting System
+    │   ├── 28.3.2 — Implement Multi-Query and HyDE Retrieval
+    │   ├── 28.3.3 — Build Parent-Child and Hierarchical Retrieval
+    │   ├── 28.3.4 — Implement Query-Conditioned Context Compression
+    │   ├── 28.3.5 — Build an Adaptive Query Routing System
+    │   ├── 28.3.6 — Implement Corrective Retrieval and Evidence Verification
+    │   ├── 28.3.7 — Build a Multi-Hop Question Answering Pipeline
+    │   ├── 28.3.8 — Implement a Bounded Agentic RAG Workflow
+    │   └── 28.3.9 — Compare Advanced RAG Strategies against a Standard RAG Baseline
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 28.4 section:
+```
+28. End-to-End Retrieval-Augmented Generation Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.4 — Building Graph-Based and Multimodal Knowledge Systems
+    │   ├── 28.4.1 — Extract Entities and Relationships from Source Documents
+    │   ├── 28.4.2 — Construct a Source-Grounded Knowledge Graph
+    │   ├── 28.4.3 — Build Graph Community Summaries
+    │   ├── 28.4.4 — Implement Local and Global GraphRAG Queries
+    │   ├── 28.4.5 — Combine Graph and Vector Retrieval
+    │   ├── 28.4.6 — Build a Visual Document Retrieval Index
+    │   ├── 28.4.7 — Integrate Table, Chart and Image Retrieval
+    │   ├── 28.4.8 — Generate Multimodal Answers with Page and Region Citations
+    │   └── 28.4.9 — Evaluate Graph Reasoning, Visual Grounding and Source Faithfulness
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 28.5 section:
+```
+28. End-to-End Retrieval-Augmented Generation Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.5 — Building a Secure Enterprise RAG Platform
+    │   ├── 28.5.1 — Integrate Multiple Enterprise Knowledge Connectors
+    │   ├── 28.5.2 — Implement Incremental Document and Index Synchronization
+    │   ├── 28.5.3 — Enforce User-Level and Tenant-Level Retrieval Permissions
+    │   ├── 28.5.4 — Implement Knowledge Integrity and Privacy Controls
+    │   ├── 28.5.5 — Deploy Scalable Retrieval and Generation APIs
+    │   ├── 28.5.6 — Implement Permission-Aware Caching and Rate Limiting
+    │   ├── 28.5.7 — Integrate Distributed Tracing and Operational Monitoring
+    │   ├── 28.5.8 — Build Automated Quality and Security Regression Tests
+    │   └── 28.5.9 — Validate Tenant Isolation, Knowledge Freshness and Failure Recovery
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Retrieval-Augmented Generation (RAG)
+
+create lesson 28.6 section:
+```
+28. End-to-End Retrieval-Augmented Generation Engineering Projects
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 28.6 — Production-Ready RAG Engineering Capstone
+        ├── 28.6.1 — Define a Complex Real-World Knowledge Retrieval Problem
+        ├── 28.6.2 — Establish Functional Requirements and Grounded Answer Acceptance Criteria
+        ├── 28.6.3 — Collect, Validate and Organize Authoritative Knowledge Sources
+        ├── 28.6.4 — Design Document Parsing, Chunking and Knowledge Indexing Strategies
+        ├── 28.6.5 — Select Embedding Models, Retrieval Algorithms and Rerankers
+        ├── 28.6.6 — Implement Context Engineering and Verifiable Answer Generation
+        ├── 28.6.7 — Establish Baselines and Conduct Controlled Retrieval Experiments
+        ├── 28.6.8 — Evaluate Evidence Coverage, Faithfulness and Citation Accuracy
+        ├── 28.6.9 — Implement Security, Privacy and Knowledge Access Controls
+        ├── 28.6.10 — Optimize Latency, Infrastructure Resources and Cost
+        ├── 28.6.11 — Deploy a Reliable and Scalable RAG Application
+        ├── 28.6.12 — Implement Monitoring, Continuous Evaluation and Controlled Updates
+        └── 28.6.13 — Document Architecture, Experimental Results and Operational Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
