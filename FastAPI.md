@@ -3,16 +3,26 @@
 **AST-style hierarchical knowledge tree | Beginner → Advanced → Production Engineering**
 
 - **Sections:** 32
-- **Knowledge nodes:** 1898 (excluding root)
+- **Original knowledge nodes:** 1,898 (excluding root)
+- **Lesson groups:** 271
+- **Additional grouping nodes:** 18 (organizational only; no original topics removed)
 - **Structure:** Subject → Section → Concept → Subconcept → Implementation
 - **Prerequisites:** Included independently
+
+## Lesson generation rules
+
+- Every node beginning with `Lesson <hierarchical ID> —` is one complete lesson. Use the text after the dash as its title.
+- Include every descendant of that lesson node in the same lesson, in tree order. Stop at the end of its subtree (the next node at the same or a shallower indentation). Do not generate separate lessons for unmarked descendants.
+- Unmarked parent nodes are organizational headings and context, not standalone lessons. An explicitly marked node without children is a standalone lesson.
+- IDs follow the numbered positions in the displayed hierarchy, e.g. `Lesson 1.1` and `Lesson 1.2.1`. Do not renumber or merge lessons. In the projects section, each project is its own lesson.
+- When a branch mixes direct concepts and nested groups, related consecutive direct concepts are grouped under a descriptive lesson title to keep coverage complete and lesson boundaries unambiguous.
 
 ## Complete syllabus tree
 
 ```text
 FastAPI
 ├── 01. Web and API Foundations
-│   ├── Internet Fundamentals
+│   ├── Lesson 1.1 — Internet Fundamentals
 │   │   ├── Client and Server
 │   │   ├── IP Addresses
 │   │   ├── Ports and Sockets
@@ -21,16 +31,16 @@ FastAPI
 │   │   ├── TCP Connections
 │   │   └── TLS and Secure Communication
 │   ├── HTTP Protocol
-│   │   ├── Request
+│   │   ├── Lesson 1.2.1 — Request
 │   │   │   ├── Request Method
 │   │   │   ├── Request URL
 │   │   │   ├── Request Headers
 │   │   │   └── Request Body
-│   │   ├── Response
+│   │   ├── Lesson 1.2.2 — Response
 │   │   │   ├── Status Code
 │   │   │   ├── Response Headers
 │   │   │   └── Response Body
-│   │   ├── HTTP Methods
+│   │   ├── Lesson 1.2.3 — HTTP Methods
 │   │   │   ├── GET
 │   │   │   ├── POST
 │   │   │   ├── PUT
@@ -38,17 +48,18 @@ FastAPI
 │   │   │   ├── DELETE
 │   │   │   ├── HEAD
 │   │   │   └── OPTIONS
-│   │   ├── HTTP Status Code Families
+│   │   ├── Lesson 1.2.4 — HTTP Status Code Families
 │   │   │   ├── 1xx Informational
 │   │   │   ├── 2xx Success
 │   │   │   ├── 3xx Redirection
 │   │   │   ├── 4xx Client Errors
 │   │   │   └── 5xx Server Errors
-│   │   ├── Content Types and Media Types
-│   │   ├── Stateless Communication
-│   │   ├── Safe Methods
-│   │   └── Idempotent Methods
-│   ├── URL Anatomy
+│   │   └── Lesson 1.2.5 — HTTP Media Types and Method Semantics
+│   │       ├── Content Types and Media Types
+│   │       ├── Stateless Communication
+│   │       ├── Safe Methods
+│   │       └── Idempotent Methods
+│   ├── Lesson 1.3 — URL Anatomy
 │   │   ├── Scheme
 │   │   ├── Host
 │   │   ├── Port
@@ -56,7 +67,7 @@ FastAPI
 │   │   ├── Query String
 │   │   ├── Fragment
 │   │   └── URL Encoding
-│   ├── API Fundamentals
+│   ├── Lesson 1.4 — API Fundamentals
 │   │   ├── Application Programming Interface
 │   │   ├── API Endpoint
 │   │   ├── API Consumer
@@ -64,7 +75,7 @@ FastAPI
 │   │   ├── API Contract
 │   │   ├── Request–Response Cycle
 │   │   └── Public vs Private APIs
-│   ├── REST Architecture
+│   ├── Lesson 1.5 — REST Architecture
 │   │   ├── Resources
 │   │   ├── Resource Identifiers
 │   │   ├── Resource Representations
@@ -74,17 +85,18 @@ FastAPI
 │   │   ├── Layered Systems
 │   │   └── CRUD Operations
 │   └── Data Exchange
-│       ├── JSON
+│       ├── Lesson 1.6.1 — JSON
 │       │   ├── Objects
 │       │   ├── Arrays
 │       │   ├── Primitive Values
 │       │   └── Nested Structures
-│       ├── Serialization
-│       ├── Deserialization
-│       ├── URL-Encoded Forms
-│       └── Multipart Form Data
+│       └── Lesson 1.6.2 — Serialization and Form Encodings
+│           ├── Serialization
+│           ├── Deserialization
+│           ├── URL-Encoded Forms
+│           └── Multipart Form Data
 ├── 02. Essential Python for FastAPI
-│   ├── Python Language Foundations
+│   ├── Lesson 2.1 — Python Language Foundations
 │   │   ├── Variables and Objects
 │   │   ├── Primitive Data Types
 │   │   ├── Lists and Tuples
@@ -93,7 +105,7 @@ FastAPI
 │   │   ├── Conditional Statements
 │   │   ├── Iteration
 │   │   └── Comprehensions
-│   ├── Functions
+│   ├── Lesson 2.2 — Functions
 │   │   ├── Parameters and Arguments
 │   │   ├── Positional Arguments
 │   │   ├── Keyword Arguments
@@ -103,7 +115,7 @@ FastAPI
 │   │   ├── Variable Scope
 │   │   ├── Callable Objects
 │   │   └── Higher-Order Functions
-│   ├── Object-Oriented Programming
+│   ├── Lesson 2.3 — Object-Oriented Programming
 │   │   ├── Classes and Instances
 │   │   ├── Constructors
 │   │   ├── Instance Attributes
@@ -113,37 +125,39 @@ FastAPI
 │   │   ├── Composition
 │   │   └── Abstract Interfaces
 │   ├── Python Type System
-│   │   ├── Variable Annotations
-│   │   ├── Function Annotations
-│   │   ├── Return Type Annotations
-│   │   ├── Collection Types
+│   │   ├── Lesson 2.4.1 — Basic Type Annotations
+│   │   │   ├── Variable Annotations
+│   │   │   ├── Function Annotations
+│   │   │   └── Return Type Annotations
+│   │   ├── Lesson 2.4.2 — Collection Types
 │   │   │   ├── list[T]
 │   │   │   ├── dict[K, V]
 │   │   │   ├── tuple[T, ...]
 │   │   │   └── set[T]
-│   │   ├── Union Types
-│   │   ├── Optional Types
-│   │   ├── Literal Types
-│   │   ├── Annotated
-│   │   ├── Type Aliases
-│   │   ├── Generic Types
-│   │   ├── TypeVar
-│   │   └── Static vs Runtime Type Checking
-│   ├── Decorators
+│   │   └── Lesson 2.4.3 — Advanced Type Annotations and Type Checking
+│   │       ├── Union Types
+│   │       ├── Optional Types
+│   │       ├── Literal Types
+│   │       ├── Annotated
+│   │       ├── Type Aliases
+│   │       ├── Generic Types
+│   │       ├── TypeVar
+│   │       └── Static vs Runtime Type Checking
+│   ├── Lesson 2.5 — Decorators
 │   │   ├── Functions as Objects
 │   │   ├── Closures
 │   │   ├── Function Wrapping
 │   │   ├── Decorator Syntax
 │   │   ├── Parameterized Decorators
 │   │   └── Preserving Function Signatures
-│   ├── Exception Handling
+│   ├── Lesson 2.6 — Exception Handling
 │   │   ├── try
 │   │   ├── except
 │   │   ├── else
 │   │   ├── finally
 │   │   ├── raise
 │   │   └── Custom Exceptions
-│   ├── Resource Management
+│   ├── Lesson 2.7 — Resource Management
 │   │   ├── Iterators
 │   │   ├── Generators
 │   │   ├── yield
@@ -151,7 +165,7 @@ FastAPI
 │   │   ├── with Statement
 │   │   ├── contextmanager
 │   │   └── Resource Cleanup
-│   └── Python Project Organization
+│   └── Lesson 2.8 — Python Project Organization
 │       ├── Modules
 │       ├── Packages
 │       ├── Imports
@@ -162,46 +176,46 @@ FastAPI
 │       ├── Dependency Locking
 │       └── Environment Isolation
 ├── 03. FastAPI Introduction and Architecture
-│   ├── Introduction
+│   ├── Lesson 3.1 — Introduction
 │   │   ├── What FastAPI Is
 │   │   ├── Problems FastAPI Solves
 │   │   ├── Framework vs Web Server
 │   │   ├── Type-Driven API Development
 │   │   └── Automatic API Contracts
 │   ├── FastAPI Technology Stack
-│   │   ├── Python
-│   │   ├── FastAPI
+│   │   ├── Lesson 3.2.1 — Python
+│   │   ├── Lesson 3.2.2 — FastAPI
 │   │   │   ├── Routing Abstractions
 │   │   │   ├── Parameter Extraction
 │   │   │   ├── Dependency Resolution
 │   │   │   └── OpenAPI Generation
-│   │   ├── Starlette
+│   │   ├── Lesson 3.2.3 — Starlette
 │   │   │   ├── ASGI Application
 │   │   │   ├── HTTP Handling
 │   │   │   ├── Middleware
 │   │   │   └── WebSocket Handling
-│   │   ├── Pydantic
+│   │   ├── Lesson 3.2.4 — Pydantic
 │   │   │   ├── Data Validation
 │   │   │   ├── Data Conversion
 │   │   │   ├── Serialization
 │   │   │   └── Schema Generation
-│   │   └── Uvicorn
+│   │   └── Lesson 3.2.5 — Uvicorn
 │   │       ├── Network Listener
 │   │       ├── HTTP Protocol Handling
 │   │       └── ASGI Application Execution
-│   ├── Python Web Interfaces
+│   ├── Lesson 3.3 — Python Web Interfaces
 │   │   ├── WSGI
 │   │   ├── ASGI
 │   │   ├── Synchronous Interfaces
 │   │   ├── Asynchronous Interfaces
 │   │   └── WSGI vs ASGI
-│   ├── Development Environment
+│   ├── Lesson 3.4 — Development Environment
 │   │   ├── Installing FastAPI
 │   │   ├── Standard Dependencies
 │   │   ├── Installing Uvicorn
 │   │   ├── pip and uv Workflows
 │   │   └── Version Compatibility
-│   ├── First Application
+│   ├── Lesson 3.5 — First Application
 │   │   ├── Importing FastAPI
 │   │   ├── Creating the Application Instance
 │   │   ├── Defining a Route
@@ -209,7 +223,7 @@ FastAPI
 │   │   ├── Returning Python Objects
 │   │   ├── Automatic JSON Responses
 │   │   └── Running the Application
-│   ├── Development Server
+│   ├── Lesson 3.6 — Development Server
 │   │   ├── fastapi dev
 │   │   ├── fastapi run
 │   │   ├── Uvicorn CLI
@@ -217,7 +231,7 @@ FastAPI
 │   │   ├── Host Configuration
 │   │   ├── Port Configuration
 │   │   └── Automatic Reloading
-│   └── Request Lifecycle
+│   └── Lesson 3.7 — Request Lifecycle
 │       ├── Incoming HTTP Request
 │       ├── ASGI Server
 │       ├── Middleware Pipeline
@@ -229,7 +243,7 @@ FastAPI
 │       ├── Response Serialization
 │       └── Outgoing HTTP Response
 ├── 04. Routing and Path Operations
-│   ├── Routing Fundamentals
+│   ├── Lesson 4.1 — Routing Fundamentals
 │   │   ├── Route Registration
 │   │   ├── Static Routes
 │   │   ├── Dynamic Routes
@@ -237,7 +251,7 @@ FastAPI
 │   │   ├── Route Ordering
 │   │   ├── Route Conflicts
 │   │   └── Trailing Slash Behavior
-│   ├── Path Operation Methods
+│   ├── Lesson 4.2 — Path Operation Methods
 │   │   ├── @app.get()
 │   │   ├── @app.post()
 │   │   ├── @app.put()
@@ -246,7 +260,7 @@ FastAPI
 │   │   ├── @app.head()
 │   │   ├── @app.options()
 │   │   └── Multiple Methods with api_route()
-│   ├── Path Parameters
+│   ├── Lesson 4.3 — Path Parameters
 │   │   ├── Dynamic Path Segments
 │   │   ├── Multiple Path Parameters
 │   │   ├── Type Conversion
@@ -257,29 +271,30 @@ FastAPI
 │   │   ├── Path Converters
 │   │   └── Capturing Nested Paths
 │   ├── Path Parameter Validation
-│   │   ├── Path()
-│   │   ├── Numeric Constraints
+│   │   ├── Lesson 4.4.1 — Path()
+│   │   ├── Lesson 4.4.2 — Numeric Constraints
 │   │   │   ├── gt
 │   │   │   ├── ge
 │   │   │   ├── lt
 │   │   │   └── le
-│   │   ├── String Length Constraints
-│   │   ├── Pattern Constraints
-│   │   └── Annotated Metadata
-│   ├── Route Metadata
+│   │   └── Lesson 4.4.3 — String Constraints and Parameter Metadata
+│   │       ├── String Length Constraints
+│   │       ├── Pattern Constraints
+│   │       └── Annotated Metadata
+│   ├── Lesson 4.5 — Route Metadata
 │   │   ├── Summary
 │   │   ├── Description
 │   │   ├── Tags
 │   │   ├── Operation ID
 │   │   ├── Deprecated Operations
 │   │   └── Schema Visibility
-│   └── Programmatic Routing
+│   └── Lesson 4.6 — Programmatic Routing
 │       ├── add_api_route()
 │       ├── Route Names
 │       ├── Reverse URL Lookup
 │       └── Route Introspection
 ├── 05. Request Parameters and Data Extraction
-│   ├── Query Parameters
+│   ├── Lesson 5.1 — Query Parameters
 │   │   ├── Automatic Parameter Detection
 │   │   ├── Required Parameters
 │   │   ├── Optional Parameters
@@ -288,7 +303,7 @@ FastAPI
 │   │   ├── Boolean Conversion
 │   │   ├── Multiple Query Values
 │   │   └── Query Parameter Lists
-│   ├── Query Validation
+│   ├── Lesson 5.2 — Query Validation
 │   │   ├── Query()
 │   │   ├── Length Constraints
 │   │   ├── Numeric Constraints
@@ -296,7 +311,7 @@ FastAPI
 │   │   ├── Parameter Aliases
 │   │   ├── Deprecation Metadata
 │   │   └── Hidden Parameters
-│   ├── Header Parameters
+│   ├── Lesson 5.3 — Header Parameters
 │   │   ├── Header()
 │   │   ├── Case-Insensitive Header Names
 │   │   ├── Underscore-to-Hyphen Conversion
@@ -304,18 +319,18 @@ FastAPI
 │   │   ├── Authorization Headers
 │   │   ├── Content-Type Headers
 │   │   └── Custom Application Headers
-│   ├── Cookie Parameters
+│   ├── Lesson 5.4 — Cookie Parameters
 │   │   ├── Cookie()
 │   │   ├── Cookie Extraction
 │   │   ├── Optional Cookies
 │   │   └── Cookie Validation
-│   ├── Parameter Models
+│   ├── Lesson 5.5 — Parameter Models
 │   │   ├── Query Parameter Models
 │   │   ├── Header Parameter Models
 │   │   ├── Cookie Parameter Models
 │   │   ├── Grouped Validation
 │   │   └── Rejecting Unexpected Parameters
-│   └── Direct Request Access
+│   └── Lesson 5.6 — Direct Request Access
 │       ├── Request Object
 │       ├── Request URL
 │       ├── Client Address
@@ -326,7 +341,7 @@ FastAPI
 │       ├── Request State
 │       └── Automatic Validation Bypass
 ├── 06. Pydantic Data Modeling
-│   ├── Pydantic Fundamentals
+│   ├── Lesson 6.1 — Pydantic Fundamentals
 │   │   ├── Runtime Validation
 │   │   ├── Schema-Driven Models
 │   │   ├── BaseModel
@@ -336,7 +351,7 @@ FastAPI
 │   │   ├── Optional Fields
 │   │   ├── Nullable Fields
 │   │   └── Default Values
-│   ├── Field Configuration
+│   ├── Lesson 6.2 — Field Configuration
 │   │   ├── Field()
 │   │   ├── default_factory
 │   │   ├── Titles and Descriptions
@@ -345,7 +360,7 @@ FastAPI
 │   │   ├── Collection Constraints
 │   │   ├── Frozen Fields
 │   │   └── Field Exclusion
-│   ├── Supported Data Types
+│   ├── Lesson 6.3 — Supported Data Types
 │   │   ├── Primitive Types
 │   │   ├── Collection Types
 │   │   ├── datetime and date
@@ -357,7 +372,7 @@ FastAPI
 │   │   ├── URL Types
 │   │   ├── IP Address Types
 │   │   └── SecretStr
-│   ├── Complex Models
+│   ├── Lesson 6.4 — Complex Models
 │   │   ├── Nested Models
 │   │   ├── Collections of Models
 │   │   ├── Recursive Models
@@ -368,37 +383,40 @@ FastAPI
 │   │   ├── Union Models
 │   │   └── Discriminated Unions
 │   ├── Validation
-│   │   ├── Type Coercion
-│   │   ├── Strict Validation
-│   │   ├── Field Validators
+│   │   ├── Lesson 6.5.1 — Type Coercion and Strictness
+│   │   │   ├── Type Coercion
+│   │   │   └── Strict Validation
+│   │   ├── Lesson 6.5.2 — Field Validators
 │   │   │   ├── Before Validators
 │   │   │   ├── After Validators
 │   │   │   ├── Plain Validators
 │   │   │   └── Wrap Validators
-│   │   ├── Model Validators
+│   │   ├── Lesson 6.5.3 — Model Validators
 │   │   │   ├── Before Validation
 │   │   │   ├── After Validation
 │   │   │   └── Wrap Validation
-│   │   ├── Cross-Field Validation
-│   │   ├── Default Value Validation
-│   │   ├── Validation Context
-│   │   └── ValidationError
+│   │   └── Lesson 6.5.4 — Cross-Field Validation and Error Handling
+│   │       ├── Cross-Field Validation
+│   │       ├── Default Value Validation
+│   │       ├── Validation Context
+│   │       └── ValidationError
 │   ├── Model Configuration
-│   │   ├── ConfigDict
-│   │   ├── Extra Field Policies
+│   │   ├── Lesson 6.6.1 — ConfigDict
+│   │   ├── Lesson 6.6.2 — Extra Field Policies
 │   │   │   ├── allow
 │   │   │   ├── ignore
 │   │   │   └── forbid
-│   │   ├── Assignment Validation
-│   │   ├── Frozen Models
-│   │   ├── Attribute-Based Validation
-│   │   └── Arbitrary Types
-│   ├── Field Aliases
+│   │   └── Lesson 6.6.3 — Model Behavior Configuration
+│   │       ├── Assignment Validation
+│   │       ├── Frozen Models
+│   │       ├── Attribute-Based Validation
+│   │       └── Arbitrary Types
+│   ├── Lesson 6.7 — Field Aliases
 │   │   ├── Input Aliases
 │   │   ├── Output Aliases
 │   │   ├── Alias Generators
 │   │   └── Nested Alias Paths
-│   ├── Model Operations
+│   ├── Lesson 6.8 — Model Operations
 │   │   ├── model_validate()
 │   │   ├── model_validate_json()
 │   │   ├── model_dump()
@@ -407,7 +425,7 @@ FastAPI
 │   │   ├── model_construct()
 │   │   ├── model_rebuild()
 │   │   └── model_fields_set
-│   ├── Serialization
+│   ├── Lesson 6.9 — Serialization
 │   │   ├── Python Serialization Mode
 │   │   ├── JSON Serialization Mode
 │   │   ├── Field Inclusion
@@ -418,7 +436,7 @@ FastAPI
 │   │   ├── Field Serializers
 │   │   ├── Model Serializers
 │   │   └── Computed Fields
-│   ├── Advanced Pydantic
+│   ├── Lesson 6.10 — Advanced Pydantic
 │   │   ├── TypeAdapter
 │   │   ├── Pydantic Dataclasses
 │   │   ├── Standard Dataclasses
@@ -426,41 +444,42 @@ FastAPI
 │   │   ├── Custom Data Types
 │   │   ├── JSON Schema Generation
 │   │   └── Pydantic Core Overview
-│   └── Pydantic Migration
+│   └── Lesson 6.11 — Pydantic Migration
 │       ├── Pydantic V1 vs V2
 │       ├── Configuration Changes
 │       ├── Validation API Changes
 │       ├── Serialization API Changes
 │       └── ORM Integration Changes
 ├── 07. Request Body Handling
-│   ├── JSON Request Bodies
+│   ├── Lesson 7.1 — JSON Request Bodies
 │   │   ├── Automatic JSON Parsing
 │   │   ├── Request Body Models
 │   │   ├── Required Body Fields
 │   │   ├── Optional Body Fields
 │   │   ├── Nested JSON Objects
 │   │   └── Arrays of Objects
-│   ├── Body Configuration
+│   ├── Lesson 7.2 — Body Configuration
 │   │   ├── Body()
 │   │   ├── Embedded Body Parameters
 │   │   ├── Multiple Body Parameters
 │   │   ├── Singular Body Values
 │   │   ├── Body Examples
 │   │   └── OpenAPI Request Examples
-│   ├── Combined Request Inputs
+│   ├── Lesson 7.3 — Combined Request Inputs
 │   │   ├── Path and Body
 │   │   ├── Query and Body
 │   │   ├── Headers and Body
 │   │   └── Parameter Source Inference
-│   ├── Form Data
+│   ├── Lesson 7.4 — Form Data
 │   │   ├── Form()
 │   │   ├── URL-Encoded Forms
 │   │   ├── Form Models
 │   │   └── Multipart Forms
 │   ├── File Uploads
-│   │   ├── File()
-│   │   ├── Byte-Based Uploads
-│   │   ├── UploadFile
+│   │   ├── Lesson 7.5.1 — File Inputs and Byte-Based Uploads
+│   │   │   ├── File()
+│   │   │   └── Byte-Based Uploads
+│   │   ├── Lesson 7.5.2 — UploadFile
 │   │   │   ├── Filename
 │   │   │   ├── Content Type
 │   │   │   ├── Spooled Temporary Files
@@ -468,10 +487,11 @@ FastAPI
 │   │   │   ├── write()
 │   │   │   ├── seek()
 │   │   │   └── close()
-│   │   ├── Multiple File Uploads
-│   │   ├── Optional File Uploads
-│   │   └── Combined Forms and Files
-│   └── Large Request Handling
+│   │   └── Lesson 7.5.3 — Multiple, Optional and Combined Uploads
+│   │       ├── Multiple File Uploads
+│   │       ├── Optional File Uploads
+│   │       └── Combined Forms and Files
+│   └── Lesson 7.6 — Large Request Handling
 │       ├── Incremental Body Reading
 │       ├── Streaming Uploads
 │       ├── Request Size Limits
@@ -479,13 +499,13 @@ FastAPI
 │       ├── Memory Consumption
 │       └── Client Disconnection Handling
 ├── 08. Response Handling and Serialization
-│   ├── Automatic Responses
+│   ├── Lesson 8.1 — Automatic Responses
 │   │   ├── Dictionary Responses
 │   │   ├── List Responses
 │   │   ├── Model Responses
 │   │   ├── Return Type Annotations
 │   │   └── JSON-Compatible Encoding
-│   ├── Response Models
+│   ├── Lesson 8.2 — Response Models
 │   │   ├── response_model
 │   │   ├── Output Validation
 │   │   ├── Output Conversion
@@ -495,21 +515,21 @@ FastAPI
 │   │   ├── Union Response Models
 │   │   ├── Generic Response Envelopes
 │   │   └── Sensitive Field Exclusion
-│   ├── Response Model Configuration
+│   ├── Lesson 8.3 — Response Model Configuration
 │   │   ├── response_model_include
 │   │   ├── response_model_exclude
 │   │   ├── response_model_exclude_unset
 │   │   ├── response_model_exclude_defaults
 │   │   ├── response_model_exclude_none
 │   │   └── response_model_by_alias
-│   ├── Response Status Codes
+│   ├── Lesson 8.4 — Response Status Codes
 │   │   ├── Default Status Codes
 │   │   ├── Explicit Status Codes
 │   │   ├── Dynamic Status Codes
 │   │   ├── Creation Responses
 │   │   ├── Accepted Responses
 │   │   └── No-Content Responses
-│   ├── Response Classes
+│   ├── Lesson 8.5 — Response Classes
 │   │   ├── Response
 │   │   ├── JSONResponse
 │   │   ├── HTMLResponse
@@ -518,14 +538,14 @@ FastAPI
 │   │   ├── StreamingResponse
 │   │   ├── FileResponse
 │   │   └── Custom Response Classes
-│   ├── Response Metadata
+│   ├── Lesson 8.6 — Response Metadata
 │   │   ├── Content-Type
 │   │   ├── Custom Headers
 │   │   ├── Content-Disposition
 │   │   ├── Setting Cookies
 │   │   ├── Deleting Cookies
 │   │   └── Cache-Control
-│   └── Advanced Response Processing
+│   └── Lesson 8.7 — Advanced Response Processing
 │       ├── jsonable_encoder()
 │       ├── Returning Response Directly
 │       ├── Bypassing Automatic Serialization
@@ -533,12 +553,12 @@ FastAPI
 │       ├── Additional OpenAPI Responses
 │       └── Default Response Classes
 ├── 09. Error Handling
-│   ├── HTTPException
+│   ├── Lesson 9.1 — HTTPException
 │   │   ├── Status Code
 │   │   ├── Error Detail
 │   │   ├── Error Headers
 │   │   └── Immediate Request Termination
-│   ├── Common API Errors
+│   ├── Lesson 9.2 — Common API Errors
 │   │   ├── 400 Bad Request
 │   │   ├── 401 Unauthorized
 │   │   ├── 403 Forbidden
@@ -551,20 +571,20 @@ FastAPI
 │   │   ├── 429 Too Many Requests
 │   │   ├── 500 Internal Server Error
 │   │   └── 503 Service Unavailable
-│   ├── Framework Validation Errors
+│   ├── Lesson 9.3 — Framework Validation Errors
 │   │   ├── RequestValidationError
 │   │   ├── ResponseValidationError
 │   │   ├── Error Locations
 │   │   ├── Validation Error Messages
 │   │   └── Custom Validation Responses
-│   ├── Custom Exception Handling
+│   ├── Lesson 9.4 — Custom Exception Handling
 │   │   ├── Domain Exceptions
 │   │   ├── Application Exceptions
 │   │   ├── Infrastructure Exceptions
 │   │   ├── Exception Handler Registration
 │   │   ├── Overriding Default Handlers
 │   │   └── Exception-to-HTTP Translation
-│   └── Error Contract Design
+│   └── Lesson 9.5 — Error Contract Design
 │       ├── Consistent Error Envelopes
 │       ├── Machine-Readable Error Codes
 │       ├── Problem Details (RFC 9457)
@@ -573,21 +593,21 @@ FastAPI
 │       ├── Error Logging
 │       └── Preventing Internal Data Exposure
 ├── 10. Dependency Injection
-│   ├── Dependency Fundamentals
+│   ├── Lesson 10.1 — Dependency Fundamentals
 │   │   ├── Dependency
 │   │   ├── Dependency Provider
 │   │   ├── Dependency Consumer
 │   │   ├── Inversion of Control
 │   │   ├── Loose Coupling
 │   │   └── Dependency Injection
-│   ├── FastAPI Dependency System
+│   ├── Lesson 10.2 — FastAPI Dependency System
 │   │   ├── Depends()
 │   │   ├── Function Dependencies
 │   │   ├── Class Dependencies
 │   │   ├── Callable Instance Dependencies
 │   │   ├── Async Dependencies
 │   │   └── Annotated Dependency Aliases
-│   ├── Dependency Graph
+│   ├── Lesson 10.3 — Dependency Graph
 │   │   ├── Sub-Dependencies
 │   │   ├── Nested Dependencies
 │   │   ├── Shared Dependencies
@@ -595,28 +615,29 @@ FastAPI
 │   │   ├── Input Validation
 │   │   ├── Execution Ordering
 │   │   └── Dependency Result Injection
-│   ├── Dependency Registration Levels
+│   ├── Lesson 10.4 — Dependency Registration Levels
 │   │   ├── Parameter-Level Dependencies
 │   │   ├── Operation-Level Dependencies
 │   │   ├── Router-Level Dependencies
 │   │   └── Application-Level Dependencies
-│   ├── Dependency Caching
+│   ├── Lesson 10.5 — Dependency Caching
 │   │   ├── Per-Request Caching
 │   │   ├── Reusing Resolved Values
 │   │   ├── use_cache=False
 │   │   └── Cache Boundaries
 │   ├── Resource Dependencies
-│   │   ├── Dependencies with yield
-│   │   ├── Resource Acquisition
-│   │   ├── Resource Injection
-│   │   ├── Exception Propagation
-│   │   ├── Resource Cleanup
-│   │   ├── Nested Cleanup Ordering
-│   │   └── Dependency Scopes
+│   │   ├── Lesson 10.6.1 — Yield-Based Resource Management
+│   │   │   ├── Dependencies with yield
+│   │   │   ├── Resource Acquisition
+│   │   │   ├── Resource Injection
+│   │   │   ├── Exception Propagation
+│   │   │   ├── Resource Cleanup
+│   │   │   └── Nested Cleanup Ordering
+│   │   └── Lesson 10.6.2 — Dependency Scopes
 │   │       ├── Function Scope
 │   │       ├── Request Scope
 │   │       └── Lifespan Scope
-│   └── Advanced Dependency Management
+│   └── Lesson 10.7 — Advanced Dependency Management
 │       ├── Parameterized Dependencies
 │       ├── Dependency Overrides
 │       ├── Conditional Dependency Behavior
@@ -624,7 +645,7 @@ FastAPI
 │       ├── Shared Resource Dependencies
 │       └── Avoiding Dependency Deadlocks
 ├── 11. Asynchronous Programming and Concurrency
-│   ├── Execution Fundamentals
+│   ├── Lesson 11.1 — Execution Fundamentals
 │   │   ├── Processes
 │   │   ├── Threads
 │   │   ├── Tasks
@@ -632,12 +653,12 @@ FastAPI
 │   │   ├── Asynchronous Execution
 │   │   ├── Concurrency
 │   │   └── Parallelism
-│   ├── Workload Classification
+│   ├── Lesson 11.2 — Workload Classification
 │   │   ├── CPU-Bound Work
 │   │   ├── I/O-Bound Work
 │   │   ├── Blocking I/O
 │   │   └── Nonblocking I/O
-│   ├── Python Async Model
+│   ├── Lesson 11.3 — Python Async Model
 │   │   ├── Coroutine Functions
 │   │   ├── Coroutine Objects
 │   │   ├── async def
@@ -647,7 +668,7 @@ FastAPI
 │   │   ├── Cooperative Scheduling
 │   │   ├── Futures
 │   │   └── Tasks
-│   ├── Async Task Management
+│   ├── Lesson 11.4 — Async Task Management
 │   │   ├── asyncio.create_task()
 │   │   ├── asyncio.gather()
 │   │   ├── asyncio.TaskGroup
@@ -655,20 +676,20 @@ FastAPI
 │   │   ├── Task Cancellation
 │   │   ├── Async Timeouts
 │   │   └── Exception Propagation
-│   ├── Async Synchronization
+│   ├── Lesson 11.5 — Async Synchronization
 │   │   ├── Locks
 │   │   ├── Semaphores
 │   │   ├── Events
 │   │   ├── Async Queues
 │   │   ├── Race Conditions
 │   │   └── Deadlocks
-│   ├── Async Resource Management
+│   ├── Lesson 11.6 — Async Resource Management
 │   │   ├── Async Iterators
 │   │   ├── Async Generators
 │   │   ├── async for
 │   │   ├── Async Context Managers
 │   │   └── async with
-│   ├── FastAPI Execution Model
+│   ├── Lesson 11.7 — FastAPI Execution Model
 │   │   ├── def Endpoints
 │   │   ├── async def Endpoints
 │   │   ├── Thread Pool Execution
@@ -676,7 +697,7 @@ FastAPI
 │   │   ├── Synchronous Dependencies
 │   │   ├── AnyIO
 │   │   └── Calling Blocking Libraries
-│   └── Concurrency Engineering
+│   └── Lesson 11.8 — Concurrency Engineering
 │       ├── Thread Pool Saturation
 │       ├── Event Loop Blocking
 │       ├── CPU Work Offloading
@@ -685,25 +706,25 @@ FastAPI
 │       ├── Backpressure
 │       └── Cancellation-Safe Cleanup
 ├── 12. Middleware and Request Context
-│   ├── Middleware Fundamentals
+│   ├── Lesson 12.1 — Middleware Fundamentals
 │   │   ├── Cross-Cutting Concerns
 │   │   ├── Incoming Request Processing
 │   │   ├── Outgoing Response Processing
 │   │   ├── Middleware Chaining
 │   │   └── Middleware Execution Order
-│   ├── Middleware Implementation
+│   ├── Lesson 12.2 — Middleware Implementation
 │   │   ├── @app.middleware("http")
 │   │   ├── call_next()
 │   │   ├── add_middleware()
 │   │   ├── BaseHTTPMiddleware
 │   │   └── Pure ASGI Middleware
-│   ├── Built-In Middleware
+│   ├── Lesson 12.3 — Built-In Middleware
 │   │   ├── CORSMiddleware
 │   │   ├── GZipMiddleware
 │   │   ├── TrustedHostMiddleware
 │   │   ├── HTTPSRedirectMiddleware
 │   │   └── SessionMiddleware
-│   ├── Custom Middleware
+│   ├── Lesson 12.4 — Custom Middleware
 │   │   ├── Request Logging
 │   │   ├── Response Timing
 │   │   ├── Correlation IDs
@@ -711,52 +732,52 @@ FastAPI
 │   │   ├── Request Size Enforcement
 │   │   ├── Audit Metadata
 │   │   └── Request Metrics
-│   ├── Request Context
+│   ├── Lesson 12.5 — Request Context
 │   │   ├── request.state
 │   │   ├── app.state
 │   │   ├── Context Variables
 │   │   ├── Context Propagation
 │   │   └── Request Isolation
-│   └── Advanced Middleware Behavior
+│   └── Lesson 12.6 — Advanced Middleware Behavior
 │       ├── ASGI Message Interception
 │       ├── Request Body Consumption
 │       ├── Response Streaming
 │       ├── Middleware Exception Boundaries
 │       └── BaseHTTPMiddleware Limitations
 ├── 13. Application Lifecycle and Resource Management
-│   ├── Application Lifecycle
+│   ├── Lesson 13.1 — Application Lifecycle
 │   │   ├── Application Initialization
 │   │   ├── Startup
 │   │   ├── Request Serving
 │   │   ├── Shutdown
 │   │   └── Resource Release
-│   ├── Lifespan Management
+│   ├── Lesson 13.2 — Lifespan Management
 │   │   ├── ASGI Lifespan Protocol
 │   │   ├── Lifespan Dependencies
 │   │   ├── Async Context Manager Lifespan
 │   │   ├── Startup Failure Handling
 │   │   ├── Shutdown Failure Handling
 │   │   └── Legacy Startup and Shutdown Events
-│   ├── Shared Application Resources
+│   ├── Lesson 13.3 — Shared Application Resources
 │   │   ├── Database Connection Pools
 │   │   ├── Redis Clients
 │   │   ├── HTTP Clients
 │   │   ├── Configuration Objects
 │   │   └── Machine Learning Models
-│   ├── Resource Ownership
+│   ├── Lesson 13.4 — Resource Ownership
 │   │   ├── Application-Scoped Resources
 │   │   ├── Request-Scoped Resources
 │   │   ├── Process-Local Resources
 │   │   ├── Resource Initialization Ordering
 │   │   └── Resource Disposal Ordering
-│   └── Graceful Shutdown
+│   └── Lesson 13.5 — Graceful Shutdown
 │       ├── Termination Signals
 │       ├── Stopping New Requests
 │       ├── Draining Active Requests
 │       ├── Completing Pending Work
 │       └── Shutdown Timeouts
 ├── 14. Modular FastAPI Applications
-│   ├── APIRouter
+│   ├── Lesson 14.1 — APIRouter
 │   │   ├── Router Creation
 │   │   ├── Router Path Operations
 │   │   ├── Router Prefixes
@@ -765,7 +786,7 @@ FastAPI
 │   │   ├── Router Responses
 │   │   ├── include_router()
 │   │   └── Nested Routers
-│   ├── Application Organization
+│   ├── Lesson 14.2 — Application Organization
 │   │   ├── Application Entry Point
 │   │   ├── API Package
 │   │   ├── Router Modules
@@ -775,30 +796,30 @@ FastAPI
 │   │   ├── Database Modules
 │   │   ├── Core Configuration
 │   │   └── Test Packages
-│   ├── Application Factories
+│   ├── Lesson 14.3 — Application Factories
 │   │   ├── create_app()
 │   │   ├── Configuration Injection
 │   │   ├── Conditional Registration
 │   │   └── Independent Application Instances
-│   ├── Sub-Applications
+│   ├── Lesson 14.4 — Sub-Applications
 │   │   ├── Application Mounting
 │   │   ├── Independent Routing
 │   │   ├── Independent OpenAPI Schemas
 │   │   ├── Sub-Application Lifespan Boundaries
 │   │   └── Mounting ASGI Applications
-│   └── Modular Design Concerns
+│   └── Lesson 14.5 — Modular Design Concerns
 │       ├── Circular Imports
 │       ├── Dependency Boundaries
 │       ├── Feature-Based Organization
 │       ├── Shared Utilities
 │       └── Modular Monolith Architecture
 ├── 15. Configuration and Settings Management
-│   ├── Configuration Fundamentals
+│   ├── Lesson 15.1 — Configuration Fundamentals
 │   │   ├── Application Configuration
 │   │   ├── Environment Variables
 │   │   ├── Runtime Configuration
 │   │   └── Configuration Separation
-│   ├── Pydantic Settings
+│   ├── Lesson 15.2 — Pydantic Settings
 │   │   ├── BaseSettings
 │   │   ├── SettingsConfigDict
 │   │   ├── Environment Variable Prefixes
@@ -806,25 +827,25 @@ FastAPI
 │   │   ├── Nested Settings
 │   │   ├── Configuration Validation
 │   │   └── Configuration Source Priority
-│   ├── Configuration Sources
+│   ├── Lesson 15.3 — Configuration Sources
 │   │   ├── .env Files
 │   │   ├── System Environment
 │   │   ├── Secrets Files
 │   │   ├── External Secret Managers
 │   │   └── Custom Configuration Sources
-│   ├── Environment Separation
+│   ├── Lesson 15.4 — Environment Separation
 │   │   ├── Local Development
 │   │   ├── Testing
 │   │   ├── Staging
 │   │   └── Production
-│   └── Settings Integration
+│   └── Lesson 15.5 — Settings Integration
 │       ├── Settings Dependencies
 │       ├── Cached Settings
 │       ├── Lifespan-Scoped Settings
 │       ├── Test Configuration Overrides
 │       └── Fail-Fast Configuration Validation
 ├── 16. Relational Database Integration
-│   ├── Database Foundations
+│   ├── Lesson 16.1 — Database Foundations
 │   │   ├── Persistent Storage
 │   │   ├── Relational Tables
 │   │   ├── Rows and Columns
@@ -833,7 +854,7 @@ FastAPI
 │   │   ├── Constraints
 │   │   ├── Indexes
 │   │   └── Database Relationships
-│   ├── Essential SQL
+│   ├── Lesson 16.2 — Essential SQL
 │   │   ├── SELECT
 │   │   ├── INSERT
 │   │   ├── UPDATE
@@ -844,14 +865,14 @@ FastAPI
 │   │   ├── ORDER BY
 │   │   ├── LIMIT
 │   │   └── Parameterized Queries
-│   ├── Database Connectivity
+│   ├── Lesson 16.3 — Database Connectivity
 │   │   ├── Database Drivers
 │   │   ├── Connection URLs
 │   │   ├── SQLite
 │   │   ├── PostgreSQL
 │   │   ├── MySQL
 │   │   └── Connection Management
-│   ├── SQLAlchemy 2.x
+│   ├── Lesson 16.4 — SQLAlchemy 2.x
 │   │   ├── SQLAlchemy Core
 │   │   ├── SQLAlchemy ORM
 │   │   ├── Engine
@@ -862,7 +883,7 @@ FastAPI
 │   │   ├── Session
 │   │   ├── Session Factories
 │   │   └── Identity Map
-│   ├── ORM Relationships
+│   ├── Lesson 16.5 — ORM Relationships
 │   │   ├── One-to-One
 │   │   ├── One-to-Many
 │   │   ├── Many-to-Many
@@ -871,7 +892,7 @@ FastAPI
 │   │   ├── Lazy Loading
 │   │   ├── Joined Eager Loading
 │   │   └── Select-IN Loading
-│   ├── Database Operations
+│   ├── Lesson 16.6 — Database Operations
 │   │   ├── Creating Records
 │   │   ├── Selecting Records
 │   │   ├── Updating Records
@@ -879,7 +900,7 @@ FastAPI
 │   │   ├── Bulk Operations
 │   │   ├── Filtering and Sorting
 │   │   └── Aggregate Queries
-│   ├── Transactions
+│   ├── Lesson 16.7 — Transactions
 │   │   ├── ACID Properties
 │   │   ├── Transaction Boundaries
 │   │   ├── Flush
@@ -890,14 +911,14 @@ FastAPI
 │   │   ├── Optimistic Locking
 │   │   ├── Pessimistic Locking
 │   │   └── Concurrent Update Conflicts
-│   ├── FastAPI Database Integration
+│   ├── Lesson 16.8 — FastAPI Database Integration
 │   │   ├── Session Dependencies
 │   │   ├── Session-Per-Request
 │   │   ├── Request Transaction Ownership
 │   │   ├── Rollback on Failure
 │   │   ├── ORM-to-Pydantic Conversion
 │   │   └── Database Error Translation
-│   ├── Asynchronous SQLAlchemy
+│   ├── Lesson 16.9 — Asynchronous SQLAlchemy
 │   │   ├── AsyncEngine
 │   │   ├── AsyncSession
 │   │   ├── Async Session Factories
@@ -906,13 +927,13 @@ FastAPI
 │   │   ├── Async Transactions
 │   │   ├── Avoiding Implicit I/O
 │   │   └── Session-Per-Concurrent-Task
-│   ├── SQLModel
+│   ├── Lesson 16.10 — SQLModel
 │   │   ├── SQLModel Architecture
 │   │   ├── Table Models
 │   │   ├── Data Models
 │   │   ├── Session Integration
 │   │   └── SQLModel vs SQLAlchemy
-│   ├── Alembic Migrations
+│   ├── Lesson 16.11 — Alembic Migrations
 │   │   ├── Schema Evolution
 │   │   ├── Migration Environment
 │   │   ├── Migration Revisions
@@ -921,7 +942,7 @@ FastAPI
 │   │   ├── Downgrade
 │   │   ├── Data Migrations
 │   │   └── Backward-Compatible Migrations
-│   └── Database Performance
+│   └── Lesson 16.12 — Database Performance
 │       ├── Connection Pooling
 │       ├── Pool Size
 │       ├── Connection Timeouts
@@ -930,27 +951,27 @@ FastAPI
 │       ├── Index Optimization
 │       └── Preventing Connection Leaks
 ├── 17. CRUD and REST API Engineering
-│   ├── Resource Design
+│   ├── Lesson 17.1 — Resource Design
 │   │   ├── Resource Naming
 │   │   ├── Collection Endpoints
 │   │   ├── Individual Resource Endpoints
 │   │   ├── Nested Resources
 │   │   └── Resource Relationships
-│   ├── Schema Separation
+│   ├── Lesson 17.2 — Schema Separation
 │   │   ├── Shared Base Schema
 │   │   ├── Creation Schema
 │   │   ├── Update Schema
 │   │   ├── Read Schema
 │   │   ├── Internal Schema
 │   │   └── Persistence Model
-│   ├── CRUD Implementation
+│   ├── Lesson 17.3 — CRUD Implementation
 │   │   ├── Create Resource
 │   │   ├── Retrieve Resource
 │   │   ├── List Resources
 │   │   ├── Replace Resource
 │   │   ├── Partially Update Resource
 │   │   └── Delete Resource
-│   ├── Update Semantics
+│   ├── Lesson 17.4 — Update Semantics
 │   │   ├── PUT Replacement
 │   │   ├── PATCH Modification
 │   │   ├── Omitted vs Explicit Null
@@ -958,24 +979,26 @@ FastAPI
 │   │   ├── JSON Patch
 │   │   └── JSON Merge Patch
 │   ├── Collection Operations
-│   │   ├── Filtering
-│   │   ├── Searching
-│   │   ├── Sorting
-│   │   ├── Pagination
+│   │   ├── Lesson 17.5.1 — Filtering, Searching and Sorting
+│   │   │   ├── Filtering
+│   │   │   ├── Searching
+│   │   │   └── Sorting
+│   │   ├── Lesson 17.5.2 — Pagination
 │   │   │   ├── Offset Pagination
 │   │   │   ├── Page-Based Pagination
 │   │   │   ├── Cursor Pagination
 │   │   │   └── Keyset Pagination
-│   │   ├── Stable Ordering
-│   │   └── Pagination Metadata
-│   ├── Advanced Resource Operations
+│   │   └── Lesson 17.5.3 — Stable Ordering and Pagination Metadata
+│   │       ├── Stable Ordering
+│   │       └── Pagination Metadata
+│   ├── Lesson 17.6 — Advanced Resource Operations
 │   │   ├── Bulk Creation
 │   │   ├── Bulk Updates
 │   │   ├── Bulk Deletion
 │   │   ├── Soft Deletion
 │   │   ├── Resource Restoration
 │   │   └── Upsert Operations
-│   └── Reliable API Semantics
+│   └── Lesson 17.7 — Reliable API Semantics
 │       ├── Idempotency Keys
 │       ├── Duplicate Request Detection
 │       ├── Conditional Requests
@@ -984,7 +1007,7 @@ FastAPI
 │       ├── If-None-Match
 │       └── Concurrent Modification Handling
 ├── 18. Authentication
-│   ├── Identity Foundations
+│   ├── Lesson 18.1 — Identity Foundations
 │   │   ├── Identity
 │   │   ├── Credentials
 │   │   ├── Principal
@@ -992,15 +1015,16 @@ FastAPI
 │   │   ├── Authorization
 │   │   └── Session
 │   ├── Authentication Mechanisms
-│   │   ├── HTTP Basic Authentication
-│   │   ├── API Key Authentication
+│   │   ├── Lesson 18.2.1 — HTTP Basic Authentication
+│   │   ├── Lesson 18.2.2 — API Key Authentication
 │   │   │   ├── Header-Based API Keys
 │   │   │   ├── Cookie-Based API Keys
 │   │   │   └── Query-Based API Keys and Risks
-│   │   ├── Bearer Token Authentication
-│   │   ├── Session-Based Authentication
-│   │   └── Certificate-Based Authentication
-│   ├── FastAPI Security Utilities
+│   │   └── Lesson 18.2.3 — Bearer, Session and Certificate Authentication
+│   │       ├── Bearer Token Authentication
+│   │       ├── Session-Based Authentication
+│   │       └── Certificate-Based Authentication
+│   ├── Lesson 18.3 — FastAPI Security Utilities
 │   │   ├── HTTPBasic
 │   │   ├── HTTPBearer
 │   │   ├── APIKeyHeader
@@ -1008,7 +1032,7 @@ FastAPI
 │   │   ├── APIKeyQuery
 │   │   ├── Security()
 │   │   └── Optional Authentication
-│   ├── Password Management
+│   ├── Lesson 18.4 — Password Management
 │   │   ├── Password Hashing
 │   │   ├── Salting
 │   │   ├── Argon2id
@@ -1017,11 +1041,11 @@ FastAPI
 │   │   ├── Constant-Time Comparisons
 │   │   └── Password Reset Tokens
 │   ├── JSON Web Tokens
-│   │   ├── JWT Structure
+│   │   ├── Lesson 18.5.1 — JWT Structure
 │   │   │   ├── Header
 │   │   │   ├── Payload
 │   │   │   └── Signature
-│   │   ├── Registered Claims
+│   │   ├── Lesson 18.5.2 — Registered Claims
 │   │   │   ├── sub
 │   │   │   ├── iss
 │   │   │   ├── aud
@@ -1029,15 +1053,16 @@ FastAPI
 │   │   │   ├── nbf
 │   │   │   ├── iat
 │   │   │   └── jti
-│   │   ├── Symmetric Signatures
-│   │   ├── Asymmetric Signatures
-│   │   ├── Token Generation
-│   │   ├── Signature Verification
-│   │   ├── Claim Validation
-│   │   ├── Algorithm Restrictions
-│   │   ├── Access Tokens
-│   │   └── Token Expiration
-│   ├── Token Lifecycle
+│   │   └── Lesson 18.5.3 — JWT Signing, Verification and Token Claims
+│   │       ├── Symmetric Signatures
+│   │       ├── Asymmetric Signatures
+│   │       ├── Token Generation
+│   │       ├── Signature Verification
+│   │       ├── Claim Validation
+│   │       ├── Algorithm Restrictions
+│   │       ├── Access Tokens
+│   │       └── Token Expiration
+│   ├── Lesson 18.6 — Token Lifecycle
 │   │   ├── Token Issuance
 │   │   ├── Refresh Tokens
 │   │   ├── Refresh Token Rotation
@@ -1045,20 +1070,21 @@ FastAPI
 │   │   ├── Replay Detection
 │   │   └── Signing Key Rotation
 │   ├── OAuth 2.0
-│   │   ├── Resource Owner
-│   │   ├── Client
-│   │   ├── Authorization Server
-│   │   ├── Resource Server
-│   │   ├── Authorization Code Flow
-│   │   ├── PKCE
-│   │   ├── Client Credentials Flow
-│   │   ├── Scopes
-│   │   ├── OAuth2AuthorizationCodeBearer
-│   │   └── Legacy Password Grant
+│   │   ├── Lesson 18.7.1 — OAuth 2.0 Roles, Modern Flows and Scopes
+│   │   │   ├── Resource Owner
+│   │   │   ├── Client
+│   │   │   ├── Authorization Server
+│   │   │   ├── Resource Server
+│   │   │   ├── Authorization Code Flow
+│   │   │   ├── PKCE
+│   │   │   ├── Client Credentials Flow
+│   │   │   ├── Scopes
+│   │   │   └── OAuth2AuthorizationCodeBearer
+│   │   └── Lesson 18.7.2 — Legacy Password Grant
 │   │       ├── OAuth2PasswordBearer
 │   │       ├── OAuth2PasswordRequestForm
 │   │       └── Security Limitations
-│   ├── OpenID Connect
+│   ├── Lesson 18.8 — OpenID Connect
 │   │   ├── Identity Tokens
 │   │   ├── Access Tokens vs ID Tokens
 │   │   ├── Discovery Documents
@@ -1066,7 +1092,7 @@ FastAPI
 │   │   ├── Issuer Validation
 │   │   ├── Audience Validation
 │   │   └── External Identity Providers
-│   └── FastAPI Authentication Flow
+│   └── Lesson 18.9 — FastAPI Authentication Flow
 │       ├── User Registration
 │       ├── User Login
 │       ├── Credential Verification
@@ -1076,13 +1102,13 @@ FastAPI
 │       ├── Protected Endpoints
 │       └── Logout and Session Invalidation
 ├── 19. Authorization and API Security
-│   ├── Authorization Models
+│   ├── Lesson 19.1 — Authorization Models
 │   │   ├── Role-Based Access Control
 │   │   ├── Attribute-Based Access Control
 │   │   ├── Permission-Based Access Control
 │   │   ├── Scope-Based Authorization
 │   │   └── Resource Ownership
-│   ├── Authorization Implementation
+│   ├── Lesson 19.2 — Authorization Implementation
 │   │   ├── Role Dependencies
 │   │   ├── Permission Dependencies
 │   │   ├── SecurityScopes
@@ -1090,7 +1116,7 @@ FastAPI
 │   │   ├── Field-Level Authorization
 │   │   ├── Tenant-Level Authorization
 │   │   └── Default-Deny Policies
-│   ├── OWASP API Security
+│   ├── Lesson 19.3 — OWASP API Security
 │   │   ├── Broken Object-Level Authorization
 │   │   ├── Broken Authentication
 │   │   ├── Broken Property-Level Authorization
@@ -1101,7 +1127,7 @@ FastAPI
 │   │   ├── Security Misconfiguration
 │   │   ├── Improper API Inventory Management
 │   │   └── Unsafe Consumption of APIs
-│   ├── Input Security
+│   ├── Lesson 19.4 — Input Security
 │   │   ├── SQL Injection Prevention
 │   │   ├── Command Injection Prevention
 │   │   ├── Path Traversal Prevention
@@ -1109,27 +1135,28 @@ FastAPI
 │   │   ├── Unsafe Deserialization
 │   │   └── Input Size Enforcement
 │   ├── Browser Security
-│   │   ├── Same-Origin Policy
-│   │   ├── CORS
+│   │   ├── Lesson 19.5.1 — Same-Origin Policy
+│   │   ├── Lesson 19.5.2 — CORS
 │   │   │   ├── Origins
 │   │   │   ├── Preflight Requests
 │   │   │   ├── Allowed Methods
 │   │   │   ├── Allowed Headers
 │   │   │   ├── Exposed Headers
 │   │   │   └── Credentialed Requests
-│   │   ├── CSRF Protection
-│   │   ├── Cross-Site Scripting Prevention
-│   │   └── Secure Cookie Attributes
+│   │   ├── Lesson 19.5.3 — CSRF and XSS Prevention
+│   │   │   ├── CSRF Protection
+│   │   │   └── Cross-Site Scripting Prevention
+│   │   └── Lesson 19.5.4 — Secure Cookie Attributes
 │   │       ├── HttpOnly
 │   │       ├── Secure
 │   │       └── SameSite
-│   ├── Transport Security
+│   ├── Lesson 19.6 — Transport Security
 │   │   ├── HTTPS Enforcement
 │   │   ├── TLS Termination
 │   │   ├── HSTS
 │   │   ├── Trusted Hosts
 │   │   └── Trusted Proxy Configuration
-│   ├── File Upload Security
+│   ├── Lesson 19.7 — File Upload Security
 │   │   ├── File Size Validation
 │   │   ├── Content-Type Verification
 │   │   ├── File Signature Inspection
@@ -1137,7 +1164,7 @@ FastAPI
 │   │   ├── Archive Extraction Risks
 │   │   ├── Malware Scanning
 │   │   └── Isolated File Storage
-│   └── Security Operations
+│   └── Lesson 19.8 — Security Operations
 │       ├── Secret Management
 │       ├── Least Privilege
 │       ├── Rate Limiting
@@ -1146,7 +1173,7 @@ FastAPI
 │       ├── Dependency Vulnerability Scanning
 │       └── Sensitive Data Redaction
 ├── 20. OpenAPI and API Documentation
-│   ├── OpenAPI Fundamentals
+│   ├── Lesson 20.1 — OpenAPI Fundamentals
 │   │   ├── API Description Documents
 │   │   ├── OpenAPI 3.1
 │   │   ├── Paths
@@ -1156,7 +1183,7 @@ FastAPI
 │   │   ├── Responses
 │   │   ├── Components
 │   │   └── Security Schemes
-│   ├── JSON Schema
+│   ├── Lesson 20.2 — JSON Schema
 │   │   ├── Primitive Schemas
 │   │   ├── Object Schemas
 │   │   ├── Array Schemas
@@ -1165,13 +1192,13 @@ FastAPI
 │   │   ├── allOf
 │   │   ├── anyOf
 │   │   └── oneOf
-│   ├── Automatic Documentation
+│   ├── Lesson 20.3 — Automatic Documentation
 │   │   ├── /openapi.json
 │   │   ├── Swagger UI
 │   │   ├── ReDoc
 │   │   ├── Interactive API Exploration
 │   │   └── Authentication Documentation
-│   ├── Documentation Customization
+│   ├── Lesson 20.4 — Documentation Customization
 │   │   ├── Application Title
 │   │   ├── Application Description
 │   │   ├── Application Version
@@ -1180,7 +1207,7 @@ FastAPI
 │   │   ├── Tag Metadata
 │   │   ├── Servers
 │   │   └── Documentation URLs
-│   ├── Advanced OpenAPI Generation
+│   ├── Lesson 20.5 — Advanced OpenAPI Generation
 │   │   ├── app.openapi()
 │   │   ├── Custom OpenAPI Functions
 │   │   ├── Custom Schema Extensions
@@ -1188,19 +1215,19 @@ FastAPI
 │   │   ├── Separate Input and Output Schemas
 │   │   ├── OpenAPI Callbacks
 │   │   └── OpenAPI Webhooks
-│   └── Contract Engineering
+│   └── Lesson 20.6 — Contract Engineering
 │       ├── Client SDK Generation
 │       ├── Stable Operation IDs
 │       ├── Schema Validation
 │       ├── Breaking Change Detection
 │       └── Contract-First vs Code-First APIs
 ├── 21. Background Processing and Task Queues
-│   ├── Background Execution
+│   ├── Lesson 21.1 — Background Execution
 │   │   ├── Request-Coupled Work
 │   │   ├── Post-Response Work
 │   │   ├── Independent Work
 │   │   └── Durable vs Nondurable Tasks
-│   ├── FastAPI BackgroundTasks
+│   ├── Lesson 21.2 — FastAPI BackgroundTasks
 │   │   ├── add_task()
 │   │   ├── Synchronous Tasks
 │   │   ├── Asynchronous Tasks
@@ -1209,20 +1236,20 @@ FastAPI
 │   │   ├── Task Execution Order
 │   │   ├── Task Failure Behavior
 │   │   └── Process Termination Limitations
-│   ├── External Task Queues
+│   ├── Lesson 21.3 — External Task Queues
 │   │   ├── Producer
 │   │   ├── Message Broker
 │   │   ├── Queue
 │   │   ├── Worker
 │   │   ├── Acknowledgment
 │   │   └── Result Backend
-│   ├── Queue Integrations
+│   ├── Lesson 21.4 — Queue Integrations
 │   │   ├── Celery
 │   │   ├── RQ
 │   │   ├── Dramatiq
 │   │   ├── Redis
 │   │   └── RabbitMQ
-│   ├── Reliable Job Processing
+│   ├── Lesson 21.5 — Reliable Job Processing
 │   │   ├── Task Serialization
 │   │   ├── Idempotent Tasks
 │   │   ├── Retry Policies
@@ -1230,7 +1257,7 @@ FastAPI
 │   │   ├── Dead-Letter Handling
 │   │   ├── Task Timeouts
 │   │   └── Transactional Outbox
-│   └── Long-Running Job APIs
+│   └── Lesson 21.6 — Long-Running Job APIs
 │       ├── 202 Accepted
 │       ├── Job Identifiers
 │       ├── Job Status Endpoints
@@ -1239,14 +1266,14 @@ FastAPI
 │       ├── Job Cancellation
 │       └── Scheduled Jobs
 ├── 22. Streaming and Real-Time Communication
-│   ├── Communication Models
+│   ├── Lesson 22.1 — Communication Models
 │   │   ├── Request–Response
 │   │   ├── Short Polling
 │   │   ├── Long Polling
 │   │   ├── HTTP Streaming
 │   │   ├── Server-Sent Events
 │   │   └── WebSockets
-│   ├── Streaming Responses
+│   ├── Lesson 22.2 — Streaming Responses
 │   │   ├── StreamingResponse
 │   │   ├── Generator-Based Streaming
 │   │   ├── Async Generator Streaming
@@ -1255,7 +1282,7 @@ FastAPI
 │   │   ├── Incremental Serialization
 │   │   ├── Backpressure
 │   │   └── Client Disconnect Handling
-│   ├── Server-Sent Events
+│   ├── Lesson 22.3 — Server-Sent Events
 │   │   ├── text/event-stream
 │   │   ├── EventSourceResponse
 │   │   ├── ServerSentEvent
@@ -1265,7 +1292,7 @@ FastAPI
 │   │   ├── Reconnection
 │   │   ├── Last-Event-ID
 │   │   └── Heartbeats
-│   ├── WebSocket Fundamentals
+│   ├── Lesson 22.4 — WebSocket Fundamentals
 │   │   ├── HTTP Upgrade
 │   │   ├── Persistent Connections
 │   │   ├── Full-Duplex Communication
@@ -1273,7 +1300,7 @@ FastAPI
 │   │   ├── Text Messages
 │   │   ├── Binary Messages
 │   │   └── Close Codes
-│   ├── FastAPI WebSocket APIs
+│   ├── Lesson 22.5 — FastAPI WebSocket APIs
 │   │   ├── @app.websocket()
 │   │   ├── WebSocket Object
 │   │   ├── accept()
@@ -1285,7 +1312,7 @@ FastAPI
 │   │   ├── send_json()
 │   │   ├── close()
 │   │   └── WebSocketDisconnect
-│   ├── WebSocket Application Design
+│   ├── Lesson 22.6 — WebSocket Application Design
 │   │   ├── Connection Manager
 │   │   ├── Connection Registration
 │   │   ├── Individual Messaging
@@ -1295,7 +1322,7 @@ FastAPI
 │   │   ├── Message Validation
 │   │   ├── Origin Verification
 │   │   └── Connection Cleanup
-│   └── Distributed Real-Time Systems
+│   └── Lesson 22.7 — Distributed Real-Time Systems
 │       ├── Redis Pub/Sub
 │       ├── Cross-Worker Messaging
 │       ├── Message Ordering
@@ -1303,13 +1330,13 @@ FastAPI
 │       ├── Connection Limits
 │       └── Reconnection Strategies
 ├── 23. Nonrelational Databases and Caching
-│   ├── Nonrelational Data Models
+│   ├── Lesson 23.1 — Nonrelational Data Models
 │   │   ├── Document Model
 │   │   ├── Key-Value Model
 │   │   ├── Schema Flexibility
 │   │   ├── Embedded Documents
 │   │   └── Referenced Documents
-│   ├── MongoDB Integration
+│   ├── Lesson 23.2 — MongoDB Integration
 │   │   ├── MongoDB Drivers
 │   │   ├── Async PyMongo
 │   │   ├── Connection Lifecycle
@@ -1320,7 +1347,7 @@ FastAPI
 │   │   ├── Indexes
 │   │   ├── Aggregation
 │   │   └── Transactions
-│   ├── Redis Integration
+│   ├── Lesson 23.3 — Redis Integration
 │   │   ├── Redis Client
 │   │   ├── Async Redis Client
 │   │   ├── Strings
@@ -1329,7 +1356,7 @@ FastAPI
 │   │   ├── Sorted Sets
 │   │   ├── Expiration
 │   │   └── Atomic Operations
-│   ├── Caching Architecture
+│   ├── Lesson 23.4 — Caching Architecture
 │   │   ├── Cache Keys
 │   │   ├── Cache Hits and Misses
 │   │   ├── TTL
@@ -1338,14 +1365,14 @@ FastAPI
 │   │   ├── Write-Through Caching
 │   │   ├── Cache Invalidation
 │   │   └── Cache Eviction
-│   ├── API Caching
+│   ├── Lesson 23.5 — API Caching
 │   │   ├── Response Caching
 │   │   ├── Query Result Caching
 │   │   ├── User-Specific Cache Keys
 │   │   ├── HTTP Cache Headers
 │   │   ├── Shared vs Private Caches
 │   │   └── Conditional Cache Revalidation
-│   └── Distributed Cache Challenges
+│   └── Lesson 23.6 — Distributed Cache Challenges
 │       ├── Cache Stampede
 │       ├── Cache Penetration
 │       ├── Hot Keys
@@ -1353,7 +1380,7 @@ FastAPI
 │       ├── Invalidation Races
 │       └── Cache Failure Fallback
 ├── 24. External Service Integration
-│   ├── Outbound HTTP Requests
+│   ├── Lesson 24.1 — Outbound HTTP Requests
 │   │   ├── HTTP Clients
 │   │   ├── HTTPX Client
 │   │   ├── HTTPX AsyncClient
@@ -1361,13 +1388,13 @@ FastAPI
 │   │   ├── Request Headers
 │   │   ├── JSON Payloads
 │   │   └── Response Parsing
-│   ├── HTTP Client Lifecycle
+│   ├── Lesson 24.2 — HTTP Client Lifecycle
 │   │   ├── Connection Reuse
 │   │   ├── Connection Pooling
 │   │   ├── Keep-Alive
 │   │   ├── Connection Limits
 │   │   └── Lifespan-Managed Clients
-│   ├── External API Reliability
+│   ├── Lesson 24.3 — External API Reliability
 │   │   ├── Connect Timeout
 │   │   ├── Read Timeout
 │   │   ├── Write Timeout
@@ -1377,13 +1404,13 @@ FastAPI
 │   │   ├── Circuit Breakers
 │   │   ├── Bulkheads
 │   │   └── Fallback Responses
-│   ├── Third-Party Integrations
+│   ├── Lesson 24.4 — Third-Party Integrations
 │   │   ├── Email Services
 │   │   ├── Payment Providers
 │   │   ├── Object Storage
 │   │   ├── Identity Providers
 │   │   └── Search Services
-│   ├── Webhooks
+│   ├── Lesson 24.5 — Webhooks
 │   │   ├── Webhook Receiver Endpoints
 │   │   ├── Webhook Event Models
 │   │   ├── Raw Payload Signature Verification
@@ -1392,7 +1419,7 @@ FastAPI
 │   │   ├── Duplicate Event Handling
 │   │   ├── Outbound Webhook Delivery
 │   │   └── Delivery Retries
-│   └── Integration Architecture
+│   └── Lesson 24.6 — Integration Architecture
 │       ├── External Service Adapters
 │       ├── Provider Abstractions
 │       ├── Response Normalization
@@ -1400,21 +1427,21 @@ FastAPI
 │       ├── Contract Testing
 │       └── Avoiding Vendor-Specific Coupling
 ├── 25. Frontend, Templates and Static Content
-│   ├── Frontend Integration
+│   ├── Lesson 25.1 — Frontend Integration
 │   │   ├── Browser API Consumption
 │   │   ├── Fetch API
 │   │   ├── JSON Requests
 │   │   ├── Authentication Headers
 │   │   ├── Form Submission
 │   │   └── Credential Handling
-│   ├── Static Files
+│   ├── Lesson 25.2 — Static Files
 │   │   ├── StaticFiles
 │   │   ├── Mounting Static Directories
 │   │   ├── CSS Delivery
 │   │   ├── JavaScript Delivery
 │   │   ├── Image Delivery
 │   │   └── Static Resource Caching
-│   ├── Server-Side Templates
+│   ├── Lesson 25.3 — Server-Side Templates
 │   │   ├── Jinja2
 │   │   ├── Jinja2Templates
 │   │   ├── TemplateResponse
@@ -1424,51 +1451,51 @@ FastAPI
 │   │   ├── Template Inheritance
 │   │   ├── Template URL Generation
 │   │   └── HTML Autoescaping
-│   ├── File Delivery
+│   ├── Lesson 25.4 — File Delivery
 │   │   ├── Download Endpoints
 │   │   ├── FileResponse
 │   │   ├── MIME Types
 │   │   ├── Attachment Headers
 │   │   ├── Range Requests
 │   │   └── Authorized Downloads
-│   └── Frontend Deployment Models
+│   └── Lesson 25.5 — Frontend Deployment Models
 │       ├── Same-Origin Deployment
 │       ├── Separate Frontend Deployment
 │       ├── Single-Page Applications
 │       ├── Backend-for-Frontend
 │       └── CDN-Based Static Delivery
 ├── 26. Software Architecture and Design Patterns
-│   ├── Architectural Foundations
+│   ├── Lesson 26.1 — Architectural Foundations
 │   │   ├── Separation of Concerns
 │   │   ├── Cohesion
 │   │   ├── Coupling
 │   │   ├── Dependency Inversion
 │   │   └── Composition
-│   ├── Layered Architecture
+│   ├── Lesson 26.2 — Layered Architecture
 │   │   ├── Presentation Layer
 │   │   ├── Application Layer
 │   │   ├── Domain Layer
 │   │   └── Infrastructure Layer
-│   ├── Clean Architecture
+│   ├── Lesson 26.3 — Clean Architecture
 │   │   ├── Dependency Rule
 │   │   ├── Entities
 │   │   ├── Use Cases
 │   │   ├── Interface Adapters
 │   │   ├── Infrastructure Implementations
 │   │   └── Composition Root
-│   ├── Hexagonal Architecture
+│   ├── Lesson 26.4 — Hexagonal Architecture
 │   │   ├── Ports
 │   │   ├── Adapters
 │   │   ├── Inbound Interfaces
 │   │   └── Outbound Interfaces
-│   ├── Domain Modeling
+│   ├── Lesson 26.5 — Domain Modeling
 │   │   ├── Entities
 │   │   ├── Value Objects
 │   │   ├── Aggregates
 │   │   ├── Domain Services
 │   │   ├── Business Invariants
 │   │   └── Domain Events
-│   ├── Design Patterns
+│   ├── Lesson 26.6 — Design Patterns
 │   │   ├── Repository Pattern
 │   │   ├── Service Layer Pattern
 │   │   ├── Unit of Work Pattern
@@ -1476,14 +1503,14 @@ FastAPI
 │   │   ├── Factory Pattern
 │   │   ├── Strategy Pattern
 │   │   └── Dependency Injection Pattern
-│   ├── API Evolution
+│   ├── Lesson 26.7 — API Evolution
 │   │   ├── URL-Based Versioning
 │   │   ├── Header-Based Versioning
 │   │   ├── Backward Compatibility
 │   │   ├── Deprecation Policies
 │   │   ├── Consumer Migration
 │   │   └── Contract Stability
-│   └── Distributed Application Architecture
+│   └── Lesson 26.8 — Distributed Application Architecture
 │       ├── Modular Monolith
 │       ├── Microservices
 │       ├── API Gateway
@@ -1494,20 +1521,20 @@ FastAPI
 │       ├── Transactional Outbox
 │       └── Distributed Failure Boundaries
 ├── 27. Testing and Quality Engineering
-│   ├── Testing Foundations
+│   ├── Lesson 27.1 — Testing Foundations
 │   │   ├── Assertions
 │   │   ├── Test Cases
 │   │   ├── Test Isolation
 │   │   ├── Arrange–Act–Assert
 │   │   ├── Test Doubles
 │   │   └── Deterministic Tests
-│   ├── Testing Levels
+│   ├── Lesson 27.2 — Testing Levels
 │   │   ├── Unit Testing
 │   │   ├── Integration Testing
 │   │   ├── API Testing
 │   │   ├── Contract Testing
 │   │   └── End-to-End Testing
-│   ├── Pytest
+│   ├── Lesson 27.3 — Pytest
 │   │   ├── Test Discovery
 │   │   ├── Assertions
 │   │   ├── Fixtures
@@ -1516,7 +1543,7 @@ FastAPI
 │   │   ├── Parameterization
 │   │   ├── Monkeypatching
 │   │   └── Test Configuration
-│   ├── FastAPI TestClient
+│   ├── Lesson 27.4 — FastAPI TestClient
 │   │   ├── Client Initialization
 │   │   ├── Request Execution
 │   │   ├── Status Code Assertions
@@ -1524,28 +1551,28 @@ FastAPI
 │   │   ├── Header Assertions
 │   │   ├── Cookie Assertions
 │   │   └── File Upload Testing
-│   ├── Asynchronous Testing
+│   ├── Lesson 27.5 — Asynchronous Testing
 │   │   ├── Async Test Functions
 │   │   ├── pytest AnyIO Integration
 │   │   ├── HTTPX AsyncClient
 │   │   ├── ASGITransport
 │   │   ├── Explicit Lifespan Management
 │   │   └── Concurrent Request Testing
-│   ├── Dependency Testing
+│   ├── Lesson 27.6 — Dependency Testing
 │   │   ├── app.dependency_overrides
 │   │   ├── Mock Dependencies
 │   │   ├── Fake Services
 │   │   ├── Test Database Dependencies
 │   │   ├── Authentication Overrides
 │   │   └── Lifespan Dependency Overrides
-│   ├── Database Testing
+│   ├── Lesson 27.7 — Database Testing
 │   │   ├── Dedicated Test Databases
 │   │   ├── Transaction Isolation
 │   │   ├── Rollback Strategies
 │   │   ├── Database Fixtures
 │   │   ├── Testcontainers
 │   │   └── Migration Testing
-│   ├── Advanced API Testing
+│   ├── Lesson 27.8 — Advanced API Testing
 │   │   ├── Authentication Tests
 │   │   ├── Authorization Tests
 │   │   ├── Validation Tests
@@ -1556,13 +1583,13 @@ FastAPI
 │   │   ├── Streaming Tests
 │   │   ├── Background Task Tests
 │   │   └── Lifespan Tests
-│   ├── External Service Testing
+│   ├── Lesson 27.9 — External Service Testing
 │   │   ├── MockTransport
 │   │   ├── Mock HTTP Responses
 │   │   ├── Timeout Simulation
 │   │   ├── Failure Simulation
 │   │   └── Provider Contract Verification
-│   └── Code Quality
+│   └── Lesson 27.10 — Code Quality
 │       ├── Ruff
 │       ├── Static Type Checking
 │       ├── Test Coverage
@@ -1570,12 +1597,12 @@ FastAPI
 │       ├── Schema-Based API Testing
 │       └── Continuous Integration Checks
 ├── 28. Observability and Debugging
-│   ├── Observability Foundations
+│   ├── Lesson 28.1 — Observability Foundations
 │   │   ├── Logs
 │   │   ├── Metrics
 │   │   ├── Traces
 │   │   └── Correlation
-│   ├── Logging
+│   ├── Lesson 28.2 — Logging
 │   │   ├── Python Logging
 │   │   ├── Log Levels
 │   │   ├── Log Formatters
@@ -1585,7 +1612,7 @@ FastAPI
 │   │   ├── Application Logs
 │   │   ├── Exception Logs
 │   │   └── Correlation IDs
-│   ├── Application Metrics
+│   ├── Lesson 28.3 — Application Metrics
 │   │   ├── Request Rate
 │   │   ├── Error Rate
 │   │   ├── Request Duration
@@ -1594,14 +1621,14 @@ FastAPI
 │   │   ├── CPU Usage
 │   │   ├── Database Pool Utilization
 │   │   └── Event Loop Lag
-│   ├── Prometheus Integration
+│   ├── Lesson 28.4 — Prometheus Integration
 │   │   ├── Counters
 │   │   ├── Gauges
 │   │   ├── Histograms
 │   │   ├── Metric Labels
 │   │   ├── Cardinality Control
 │   │   └── Multiprocess Metrics
-│   ├── Distributed Tracing
+│   ├── Lesson 28.5 — Distributed Tracing
 │   │   ├── Trace IDs
 │   │   ├── Span IDs
 │   │   ├── Parent–Child Spans
@@ -1610,13 +1637,13 @@ FastAPI
 │   │   ├── FastAPI Instrumentation
 │   │   ├── Database Instrumentation
 │   │   └── HTTP Client Instrumentation
-│   ├── Health Monitoring
+│   ├── Lesson 28.6 — Health Monitoring
 │   │   ├── Liveness Endpoints
 │   │   ├── Readiness Endpoints
 │   │   ├── Startup Probes
 │   │   ├── Dependency Health
 │   │   └── Health Check Isolation
-│   └── Debugging
+│   └── Lesson 28.7 — Debugging
 │       ├── Development Debug Mode
 │       ├── Python Debugger
 │       ├── Request Inspection
@@ -1626,7 +1653,7 @@ FastAPI
 │       ├── Async Deadlock Diagnosis
 │       └── Production Incident Investigation
 ├── 29. Performance and Scalability
-│   ├── Performance Fundamentals
+│   ├── Lesson 29.1 — Performance Fundamentals
 │   │   ├── Latency
 │   │   ├── Throughput
 │   │   ├── Concurrency
@@ -1634,7 +1661,7 @@ FastAPI
 │   │   ├── p50 Latency
 │   │   ├── p95 Latency
 │   │   └── p99 Latency
-│   ├── Load Testing
+│   ├── Lesson 29.2 — Load Testing
 │   │   ├── Baseline Testing
 │   │   ├── Load Testing
 │   │   ├── Stress Testing
@@ -1642,14 +1669,14 @@ FastAPI
 │   │   ├── Soak Testing
 │   │   ├── Locust
 │   │   └── k6
-│   ├── Application Profiling
+│   ├── Lesson 29.3 — Application Profiling
 │   │   ├── CPU Profiling
 │   │   ├── Memory Profiling
 │   │   ├── Request Profiling
 │   │   ├── Serialization Profiling
 │   │   ├── Async Task Profiling
 │   │   └── Flame Graphs
-│   ├── FastAPI Optimization
+│   ├── Lesson 29.4 — FastAPI Optimization
 │   │   ├── Avoiding Blocking Operations
 │   │   ├── Efficient Validation
 │   │   ├── Efficient Serialization
@@ -1657,7 +1684,7 @@ FastAPI
 │   │   ├── Dependency Caching
 │   │   ├── Streaming Large Payloads
 │   │   └── Response Compression
-│   ├── Worker Architecture
+│   ├── Lesson 29.5 — Worker Architecture
 │   │   ├── Single Worker
 │   │   ├── Multiple Workers
 │   │   ├── Process Isolation
@@ -1665,17 +1692,18 @@ FastAPI
 │   │   ├── Thread Pool Capacity
 │   │   └── Database Connections Per Worker
 │   ├── Traffic Management
-│   │   ├── Rate Limiting Algorithms
+│   │   ├── Lesson 29.6.1 — Rate Limiting Algorithms
 │   │   │   ├── Fixed Window
 │   │   │   ├── Sliding Window
 │   │   │   ├── Token Bucket
 │   │   │   └── Leaky Bucket
-│   │   ├── Concurrency Limits
-│   │   ├── Request Queuing
-│   │   ├── Load Shedding
-│   │   ├── Backpressure
-│   │   └── Retry-After
-│   └── Horizontal Scalability
+│   │   └── Lesson 29.6.2 — Concurrency Control and Overload Protection
+│   │       ├── Concurrency Limits
+│   │       ├── Request Queuing
+│   │       ├── Load Shedding
+│   │       ├── Backpressure
+│   │       └── Retry-After
+│   └── Lesson 29.7 — Horizontal Scalability
 │       ├── Stateless Application Design
 │       ├── Load Balancing
 │       ├── Shared External State
@@ -1684,13 +1712,13 @@ FastAPI
 │       ├── Autoscaling
 │       └── Capacity Planning
 ├── 30. Deployment and Production Operations
-│   ├── Deployment Fundamentals
+│   ├── Lesson 30.1 — Deployment Fundamentals
 │   │   ├── Development vs Production
 │   │   ├── Server Processes
 │   │   ├── Process Supervision
 │   │   ├── Restart Policies
 │   │   └── Environment Configuration
-│   ├── ASGI Servers
+│   ├── Lesson 30.2 — ASGI Servers
 │   │   ├── Uvicorn
 │   │   ├── Hypercorn
 │   │   ├── Production CLI Configuration
@@ -1698,7 +1726,7 @@ FastAPI
 │   │   ├── Keep-Alive Timeouts
 │   │   ├── Concurrency Limits
 │   │   └── Graceful Shutdown Configuration
-│   ├── Reverse Proxies
+│   ├── Lesson 30.3 — Reverse Proxies
 │   │   ├── Nginx
 │   │   ├── Traefik
 │   │   ├── TLS Termination
@@ -1708,7 +1736,7 @@ FastAPI
 │   │   ├── URL Prefix Rewriting
 │   │   ├── WebSocket Proxying
 │   │   └── Streaming Response Buffering
-│   ├── Docker
+│   ├── Lesson 30.4 — Docker
 │   │   ├── Container Fundamentals
 │   │   ├── Dockerfile
 │   │   ├── Base Images
@@ -1720,7 +1748,7 @@ FastAPI
 │   │   ├── Entrypoint
 │   │   ├── Container Signals
 │   │   └── Container Health Checks
-│   ├── Docker Compose
+│   ├── Lesson 30.5 — Docker Compose
 │   │   ├── FastAPI Service
 │   │   ├── Database Service
 │   │   ├── Redis Service
@@ -1728,7 +1756,7 @@ FastAPI
 │   │   ├── Service Networking
 │   │   ├── Persistent Volumes
 │   │   └── Service Health Dependencies
-│   ├── Kubernetes
+│   ├── Lesson 30.6 — Kubernetes
 │   │   ├── Pods
 │   │   ├── Deployments
 │   │   ├── Services
@@ -1740,7 +1768,7 @@ FastAPI
 │   │   ├── Health Probes
 │   │   ├── Horizontal Pod Autoscaler
 │   │   └── Rolling Updates
-│   ├── Cloud Deployment
+│   ├── Lesson 30.7 — Cloud Deployment
 │   │   ├── Virtual Machine Deployment
 │   │   ├── Managed Container Deployment
 │   │   ├── Platform-as-a-Service Deployment
@@ -1748,7 +1776,7 @@ FastAPI
 │   │   ├── ASGI Serverless Adapters
 │   │   ├── Managed Databases
 │   │   └── Managed Secret Storage
-│   ├── CI/CD
+│   ├── Lesson 30.8 — CI/CD
 │   │   ├── Source Control Workflow
 │   │   ├── Automated Linting
 │   │   ├── Automated Testing
@@ -1758,7 +1786,7 @@ FastAPI
 │   │   ├── Migration Execution
 │   │   ├── Automated Deployment
 │   │   └── Deployment Verification
-│   └── Production Reliability
+│   └── Lesson 30.9 — Production Reliability
 │       ├── Rolling Deployments
 │       ├── Blue-Green Deployments
 │       ├── Canary Deployments
@@ -1768,7 +1796,7 @@ FastAPI
 │       ├── Alerting
 │       └── Incident Response
 ├── 31. Advanced FastAPI and ASGI Internals
-│   ├── ASGI Specification
+│   ├── Lesson 31.1 — ASGI Specification
 │   │   ├── Application Callable
 │   │   ├── scope
 │   │   ├── receive
@@ -1776,20 +1804,20 @@ FastAPI
 │   │   ├── HTTP Scope
 │   │   ├── WebSocket Scope
 │   │   └── Lifespan Scope
-│   ├── ASGI HTTP Messages
+│   ├── Lesson 31.2 — ASGI HTTP Messages
 │   │   ├── http.request
 │   │   ├── http.response.start
 │   │   ├── http.response.body
 │   │   ├── more_body
 │   │   └── http.disconnect
-│   ├── ASGI WebSocket Messages
+│   ├── Lesson 31.3 — ASGI WebSocket Messages
 │   │   ├── websocket.connect
 │   │   ├── websocket.accept
 │   │   ├── websocket.receive
 │   │   ├── websocket.send
 │   │   ├── websocket.close
 │   │   └── websocket.disconnect
-│   ├── FastAPI Route Internals
+│   ├── Lesson 31.4 — FastAPI Route Internals
 │   │   ├── APIRoute
 │   │   ├── Route Handler Construction
 │   │   ├── Function Signature Inspection
@@ -1797,27 +1825,27 @@ FastAPI
 │   │   ├── Parameter Source Inference
 │   │   ├── Request Parsing
 │   │   └── Endpoint Invocation
-│   ├── Dependency Internals
+│   ├── Lesson 31.5 — Dependency Internals
 │   │   ├── Dependency Graph Construction
 │   │   ├── Dependant Structures
 │   │   ├── Recursive Resolution
 │   │   ├── Dependency Cache
 │   │   ├── Resource Exit Stacks
 │   │   └── Security Scope Propagation
-│   ├── Validation Internals
+│   ├── Lesson 31.6 — Validation Internals
 │   │   ├── Model Field Analysis
 │   │   ├── Pydantic Core Schemas
 │   │   ├── Request Validation Pipeline
 │   │   ├── Response Validation Pipeline
 │   │   └── Serialization Pipeline
-│   ├── Framework Extension
+│   ├── Lesson 31.7 — Framework Extension
 │   │   ├── Custom APIRoute Classes
 │   │   ├── Custom Request Classes
 │   │   ├── Custom Route Handlers
 │   │   ├── Custom ASGI Applications
 │   │   ├── Custom Middleware
 │   │   └── Reusable FastAPI Libraries
-│   └── Framework Maintenance
+│   └── Lesson 31.8 — Framework Maintenance
 │       ├── Public vs Internal APIs
 │       ├── FastAPI Version Upgrades
 │       ├── Starlette Compatibility
@@ -1826,61 +1854,61 @@ FastAPI
 │       └── Regression Testing
 └── 32. Real-World FastAPI Projects
     ├── Level 1 — Beginner
-    │   ├── In-Memory Task Management API
+    │   ├── Lesson 32.1.1 — In-Memory Task Management API
     │   │   ├── Routing
     │   │   ├── Request Validation
     │   │   ├── Response Models
     │   │   └── CRUD Operations
-    │   ├── Contact Management API
-    │   └── Personal Expense API
+    │   ├── Lesson 32.1.2 — Contact Management API
+    │   └── Lesson 32.1.3 — Personal Expense API
     ├── Level 2 — Database-Driven Applications
-    │   ├── Blog Management API
+    │   ├── Lesson 32.2.1 — Blog Management API
     │   │   ├── Users
     │   │   ├── Posts
     │   │   ├── Comments
     │   │   ├── ORM Relationships
     │   │   └── Database Migrations
-    │   ├── Inventory Management API
-    │   └── Library Management API
+    │   ├── Lesson 32.2.2 — Inventory Management API
+    │   └── Lesson 32.2.3 — Library Management API
     ├── Level 3 — Secure Applications
-    │   ├── Authentication Service
+    │   ├── Lesson 32.3.1 — Authentication Service
     │   │   ├── Registration
     │   │   ├── Login
     │   │   ├── Token Management
     │   │   └── Password Recovery
-    │   ├── Role-Based Administration API
-    │   └── Multi-Tenant SaaS API
+    │   ├── Lesson 32.3.2 — Role-Based Administration API
+    │   └── Lesson 32.3.3 — Multi-Tenant SaaS API
     ├── Level 4 — Integration Applications
-    │   ├── E-Commerce Backend
+    │   ├── Lesson 32.4.1 — E-Commerce Backend
     │   │   ├── Product Catalog
     │   │   ├── Shopping Cart
     │   │   ├── Inventory Transactions
     │   │   ├── Order Processing
     │   │   ├── Payment Integration
     │   │   └── Payment Webhooks
-    │   ├── Document Processing Service
-    │   └── Notification Service
+    │   ├── Lesson 32.4.2 — Document Processing Service
+    │   └── Lesson 32.4.3 — Notification Service
     ├── Level 5 — Real-Time Applications
-    │   ├── WebSocket Chat Server
-    │   ├── Live Notification System
-    │   ├── Real-Time Analytics Dashboard
-    │   └── Distributed Background Job API
+    │   ├── Lesson 32.5.1 — WebSocket Chat Server
+    │   ├── Lesson 32.5.2 — Live Notification System
+    │   ├── Lesson 32.5.3 — Real-Time Analytics Dashboard
+    │   └── Lesson 32.5.4 — Distributed Background Job API
     ├── Level 6 — AI Application Backends
-    │   ├── Machine Learning Inference API
+    │   ├── Lesson 32.6.1 — Machine Learning Inference API
     │   │   ├── Model Loading
     │   │   ├── Lifespan Resource Management
     │   │   ├── Inference Input Validation
     │   │   ├── Prediction Responses
     │   │   ├── Bounded Inference Concurrency
     │   │   └── Model Versioning
-    │   ├── LLM Streaming API
+    │   ├── Lesson 32.6.2 — LLM Streaming API
     │   │   ├── Prompt Request Models
     │   │   ├── External Model Integration
     │   │   ├── Token Streaming
     │   │   ├── Server-Sent Events
     │   │   ├── Generation Cancellation
     │   │   └── Usage Tracking
-    │   └── RAG Application Backend
+    │   └── Lesson 32.6.3 — RAG Application Backend
     │       ├── Document Ingestion Endpoints
     │       ├── Background Indexing
     │       ├── Retrieval Endpoints
@@ -1888,7 +1916,7 @@ FastAPI
     │       ├── Streaming Responses
     │       └── Document-Level Authorization
     └── Level 7 — Production Capstone
-        └── Production-Grade SaaS Backend
+        └── Lesson 32.7.1 — Production-Grade SaaS Backend
             ├── Requirements and API Contracts
             ├── Modular Application Architecture
             ├── PostgreSQL Persistence
