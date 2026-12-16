@@ -899,3 +899,849 @@ Lesson 8.5 — Declarative Optimization and Reasoning Complexity
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 9.1 section:
+```
+09. Structured and Relational Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.1 — Entity, Attribute and Relationship Modeling
+│   │   ├── 9.1.1 — Entities and Unique Identifiers
+│   │   ├── 9.1.2 — Attributes, Values and Data Types
+│   │   ├── 9.1.3 — Binary and N-Ary Relationships
+│   │   ├── 9.1.4 — Relationship Cardinality and Participation Constraints
+│   │   ├── 9.1.5 — Relational Schemas and Knowledge Records
+│   │   └── 9.1.6 — Transforming Domain Knowledge into Structured Representations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 9.2 section:
+```
+09. Structured and Relational Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.2 — Semantic Networks and Frame-Based Knowledge
+│   │   ├── 9.2.1 — Concepts and Semantic Relationship Networks
+│   │   ├── 9.2.2 — IS-A, INSTANCE-OF and PART-OF Relationships
+│   │   ├── 9.2.3 — Concept Hierarchies and Property Inheritance
+│   │   ├── 9.2.4 — Frames, Slots, Facets and Fillers
+│   │   ├── 9.2.5 — Default Values and Multiple Inheritance
+│   │   ├── 9.2.6 — Scripts and Structured Event Knowledge
+│   │   └── 9.2.7 — Comparing Frame-Based and Logic-Based Knowledge Representations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 9.3 section:
+```
+09. Structured and Relational Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.3 — Knowledge Graph Foundations
+│   │   ├── 9.3.1 — Nodes, Edges and Typed Relationships
+│   │   ├── 9.3.2 — Schema-Level and Instance-Level Knowledge
+│   │   ├── 9.3.3 — Knowledge Triples and Graph Connectivity
+│   │   ├── 9.3.4 — Labeled Property Graphs
+│   │   ├── 9.3.5 — Graph Traversal and Multi-Hop Relationships
+│   │   ├── 9.3.6 — Explicit Facts versus Inferred Relationships
+│   │   └── 9.3.7 — Constructing and Querying a Domain Knowledge Graph
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 9.4 section:
+```
+09. Structured and Relational Knowledge Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 9.4 — Ontology Engineering from First Principles
+│       ├── 9.4.1 — Conceptualization and Shared Domain Vocabularies
+│       ├── 9.4.2 — Taxonomies, Thesauri and Formal Ontologies
+│       ├── 9.4.3 — Upper, Domain and Application Ontologies
+│       ├── 9.4.4 — Class Hierarchies and Relationship Definitions
+│       ├── 9.4.5 — Formal Axioms and Domain Constraints
+│       ├── 9.4.6 — Competency Questions and Ontological Requirements
+│       └── 9.4.7 — Designing Ontologies that Support Intended Reasoning Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 10.1 section:
+```
+10. RDF, Linked Data and SPARQL Querying
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.1 — Resource Description Framework
+│   │   ├── 10.1.1 — Resources and Internationalized Resource Identifiers
+│   │   ├── 10.1.2 — Subjects, Predicates and Objects
+│   │   ├── 10.1.3 — RDF Literals and Data Types
+│   │   ├── 10.1.4 — Blank Nodes and Existential Meaning
+│   │   ├── 10.1.5 — RDF Graphs and RDF Datasets
+│   │   ├── 10.1.6 — Turtle, N-Triples, RDF/XML and JSON-LD
+│   │   └── 10.1.7 — Constructing and Parsing RDF Knowledge Graphs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 10.2 section:
+```
+10. RDF, Linked Data and SPARQL Querying
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.2 — RDF Schema and Semantic Entailment
+│   │   ├── 10.2.1 — RDF Classes and Properties
+│   │   ├── 10.2.2 — Class Membership and RDF Type Assertions
+│   │   ├── 10.2.3 — Subclass and Subproperty Relationships
+│   │   ├── 10.2.4 — Property Domain and Range Semantics
+│   │   ├── 10.2.5 — RDF and RDFS Entailment
+│   │   ├── 10.2.6 — Inferring Implicit Types and Relationships
+│   │   └── 10.2.7 — Calculating RDF Schema Entailment Closure
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 10.3 section:
+```
+10. RDF, Linked Data and SPARQL Querying
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.3 — SPARQL Querying from First Principles
+│   │   ├── 10.3.1 — Triple Patterns and Query Variables
+│   │   ├── 10.3.2 — Basic Graph Pattern Matching
+│   │   ├── 10.3.3 — SELECT, ASK, CONSTRUCT and DESCRIBE Queries
+│   │   ├── 10.3.4 — FILTER Expressions and Variable Bindings
+│   │   ├── 10.3.5 — OPTIONAL and UNION Graph Patterns
+│   │   ├── 10.3.6 — Ordering, Distinct Results and Pagination
+│   │   └── 10.3.7 — Executing and Interpreting Queries over RDF Data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 10.4 section:
+```
+10. RDF, Linked Data and SPARQL Querying
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.4 — Advanced SPARQL and Distributed Knowledge Queries
+│   │   ├── 10.4.1 — Graph Joins and Intermediate Solution Mappings
+│   │   ├── 10.4.2 — Property Paths and Transitive Relationships
+│   │   ├── 10.4.3 — Aggregation, GROUP BY and HAVING
+│   │   ├── 10.4.4 — Subqueries, EXISTS, NOT EXISTS and MINUS
+│   │   ├── 10.4.5 — Named Graphs and Dataset Selection
+│   │   ├── 10.4.6 — SPARQL UPDATE and Knowledge Modifications
+│   │   ├── 10.4.7 — Federated Queries and SERVICE Clauses
+│   │   └── 10.4.8 — Distinguishing Graph Pattern Matching from Logical Entailment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 10.5 section:
+```
+10. RDF, Linked Data and SPARQL Querying
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 10.5 — Linked Data and Semantic Knowledge Integration
+│       ├── 10.5.1 — Linked Data Principles and Resource Dereferencing
+│       ├── 10.5.2 — Shared Identifiers and Vocabulary Reuse
+│       ├── 10.5.3 — SKOS Concept Schemes and Controlled Vocabularies
+│       ├── 10.5.4 — Entity Linking and Identity Resolution
+│       ├── 10.5.5 — Named Graphs and Source-Specific Knowledge
+│       ├── 10.5.6 — Representing Statement Metadata and Provenance
+│       └── 10.5.7 — Integrating Knowledge from Multiple Semantic Data Sources
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 11.1 section:
+```
+11. Description Logics and Ontological Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.1 — Description Logic from First Principles
+│   │   ├── 11.1.1 — Concepts, Roles and Individuals
+│   │   ├── 11.1.2 — Atomic and Complex Concepts
+│   │   ├── 11.1.3 — Top and Bottom Concepts
+│   │   ├── 11.1.4 — Concept Intersection, Union and Negation
+│   │   ├── 11.1.5 — Existential and Universal Role Restrictions
+│   │   ├── 11.1.6 — The ALC Description Logic
+│   │   └── 11.1.7 — Translating Concept Descriptions into First-Order Logic
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 11.2 section:
+```
+11. Description Logics and Ontological Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.2 — Terminological and Assertional Knowledge
+│   │   ├── 11.2.1 — TBox Terminological Axioms
+│   │   ├── 11.2.2 — ABox Individual Assertions
+│   │   ├── 11.2.3 — RBox Role Axioms
+│   │   ├── 11.2.4 — General Concept Inclusions and Concept Equivalence
+│   │   ├── 11.2.5 — Interpretation Functions and Description Logic Models
+│   │   ├── 11.2.6 — Open-World Semantics and Individual Identity
+│   │   └── 11.2.7 — Constructing a Formal Description Logic Knowledge Base
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 11.3 section:
+```
+11. Description Logics and Ontological Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.3 — Core Description Logic Reasoning Tasks
+│   │   ├── 11.3.1 — Concept Satisfiability
+│   │   ├── 11.3.2 — Concept Subsumption and Equivalence
+│   │   ├── 11.3.3 — Ontology Consistency
+│   │   ├── 11.3.4 — Classification and Inferred Concept Hierarchies
+│   │   ├── 11.3.5 — Instance Checking and Realization
+│   │   ├── 11.3.6 — Instance Retrieval and Query Answering
+│   │   └── 11.3.7 — Reducing Ontological Reasoning Tasks to Satisfiability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 11.4 section:
+```
+11. Description Logics and Ontological Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.4 — Description Logic Algorithms and Expressiveness
+│       ├── 11.4.1 — Tableau-Based Concept Expansion
+│       ├── 11.4.2 — Clash Detection and Blocking
+│       ├── 11.4.3 — Completion-Based Reasoning for EL
+│       ├── 11.4.4 — Cardinality Restrictions and Qualified Number Restrictions
+│       ├── 11.4.5 — Inverse Roles, Transitive Roles and Role Hierarchies
+│       ├── 11.4.6 — The DL-Lite Family and Expressive Description Logics
+│       └── 11.4.7 — Comparing Ontology Expressiveness, Decidability and Reasoning Complexity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 12.1 section:
+```
+12. OWL Ontologies, Semantic Reasoners and Graph Validation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.1 — Web Ontology Language from First Principles
+    │   ├── 12.1.1 — OWL Classes and Individuals
+    │   ├── 12.1.2 — Object Properties and Data Properties
+    │   ├── 12.1.3 — Equivalent and Disjoint Classes
+    │   ├── 12.1.4 — Property Characteristics and Inverse Properties
+    │   ├── 12.1.5 — Class Restrictions and Cardinality Constraints
+    │   ├── 12.1.6 — Individual Equality and Inequality
+    │   └── 12.1.7 — Constructing Formal Ontologies using OWL 2
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 12.2 section:
+```
+12. OWL Ontologies, Semantic Reasoners and Graph Validation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.2 — OWL Semantics and Ontology Profiles
+    │   ├── 12.2.1 — OWL Structural Representation
+    │   ├── 12.2.2 — Direct Semantics and RDF-Based Semantics
+    │   ├── 12.2.3 — OWL 2 DL and Structural Restrictions
+    │   ├── 12.2.4 — OWL 2 EL and Large Concept Hierarchies
+    │   ├── 12.2.5 — OWL 2 QL and Query Rewriting
+    │   ├── 12.2.6 — OWL 2 RL and Rule-Based Reasoning
+    │   └── 12.2.7 — Selecting Ontology Profiles according to Reasoning Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 12.3 section:
+```
+12. OWL Ontologies, Semantic Reasoners and Graph Validation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.3 — Ontology Authoring and Semantic Reasoning Tools
+    │   ├── 12.3.1 — Ontology Construction with Protégé
+    │   ├── 12.3.2 — Asserted and Inferred Class Hierarchies
+    │   ├── 12.3.3 — HermiT and Tableau-Based OWL Reasoning
+    │   ├── 12.3.4 — ELK and Profile-Specific Reasoning
+    │   ├── 12.3.5 — Programmatic Ontology Access with OWL API and Owlready2
+    │   ├── 12.3.6 — Identifying Unsatisfiable Classes and Inconsistent Assertions
+    │   └── 12.3.7 — Explaining and Debugging Ontology Inferences
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 12.4 section:
+```
+12. OWL Ontologies, Semantic Reasoners and Graph Validation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.4 — Semantic Graph Validation with SHACL
+    │   ├── 12.4.1 — Data Validation versus Ontological Inference
+    │   ├── 12.4.2 — Data Graphs and Shapes Graphs
+    │   ├── 12.4.3 — Focus Nodes, Targets and Property Paths
+    │   ├── 12.4.4 — Node Shapes and Property Shapes
+    │   ├── 12.4.5 — Cardinality, Datatype and Value Constraints
+    │   ├── 12.4.6 — Logical Constraint Components and Closed Shapes
+    │   ├── 12.4.7 — Validation Reports and Constraint Violations
+    │   └── 12.4.8 — Implementing Automated RDF Validation with SHACL
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 12.5 section:
+```
+12. OWL Ontologies, Semantic Reasoners and Graph Validation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.5 — Ontology-Based Data Access and Scalable Semantic Inference
+        ├── 12.5.1 — Ontology-Mediated Queries
+        ├── 12.5.2 — Materialization and Precomputed Entailments
+        ├── 12.5.3 — Query Rewriting and Virtual Knowledge Graphs
+        ├── 12.5.4 — Mapping Relational Data to RDF
+        ├── 12.5.5 — Combining Rule-Based Inference with Ontologies
+        ├── 12.5.6 — Incremental Reasoning and Knowledge Updates
+        └── 12.5.7 — Comparing Semantic Reasoning Approaches by Correctness and Scalability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 13.1 section:
+```
+13. Nonmonotonic Reasoning, Defaults and Belief Revision
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Reasoning with Incomplete and Changing Knowledge
+│   │   ├── 13.1.1 — Monotonicity in Classical Logic
+│   │   ├── 13.1.2 — Nonmonotonic Logical Consequences
+│   │   ├── 13.1.3 — Open-World and Closed-World Assumptions
+│   │   ├── 13.1.4 — Explicit Negation versus Negation as Failure
+│   │   ├── 13.1.5 — Unknown Information and Absence of Evidence
+│   │   └── 13.1.6 — Revising Previously Derived Conclusions after New Observations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 13.2 section:
+```
+13. Nonmonotonic Reasoning, Defaults and Belief Revision
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Default Logic and Defeasible Reasoning
+│   │   ├── 13.2.1 — General Assumptions and Exceptional Cases
+│   │   ├── 13.2.2 — Reiter Default Logic and Default Rules
+│   │   ├── 13.2.3 — Prerequisites, Justifications and Consequents
+│   │   ├── 13.2.4 — Default Extensions and Competing Conclusions
+│   │   ├── 13.2.5 — Strict Rules, Defeasible Rules and Defeaters
+│   │   ├── 13.2.6 — Specificity and Priority-Based Exception Handling
+│   │   └── 13.2.7 — Credulous and Skeptical Reasoning over Defeasible Knowledge
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 13.3 section:
+```
+13. Nonmonotonic Reasoning, Defaults and Belief Revision
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Circumscription and Alternative Nonmonotonic Semantics
+│   │   ├── 13.3.1 — Minimal Models and Preferred Interpretations
+│   │   ├── 13.3.2 — Predicate Minimization
+│   │   ├── 13.3.3 — Abnormality Predicates and Circumscription
+│   │   ├── 13.3.4 — Autoepistemic Logic and Reasoning about Beliefs
+│   │   ├── 13.3.5 — Three-Valued Logic and Undefined Truth Values
+│   │   └── 13.3.6 — Comparing Classical, Minimal-Model and Nonmonotonic Conclusions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 13.4 section:
+```
+13. Nonmonotonic Reasoning, Defaults and Belief Revision
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Belief Revision and Truth Maintenance
+│   │   ├── 13.4.1 — Belief Sets and Belief Bases
+│   │   ├── 13.4.2 — Belief Expansion, Contraction and Revision
+│   │   ├── 13.4.3 — AGM Belief Revision Principles
+│   │   ├── 13.4.4 — Justifications and Dependency Networks
+│   │   ├── 13.4.5 — Justification-Based Truth Maintenance Systems
+│   │   ├── 13.4.6 — Assumption-Based Truth Maintenance Systems
+│   │   └── 13.4.7 — Retracting Unsupported Beliefs without Removing Independent Evidence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 13.5 section:
+```
+13. Nonmonotonic Reasoning, Defaults and Belief Revision
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Inconsistency-Tolerant Reasoning and Argumentation
+│       ├── 13.5.1 — Contradictory Knowledge and the Principle of Explosion
+│       ├── 13.5.2 — Paraconsistent Logic
+│       ├── 13.5.3 — Consistent Repairs and Inconsistency-Tolerant Query Answering
+│       ├── 13.5.4 — Arguments, Attacks and Argumentation Frameworks
+│       ├── 13.5.5 — Dung's Abstract Argumentation Framework
+│       ├── 13.5.6 — Grounded, Preferred and Stable Extensions
+│       └── 13.5.7 — Evaluating Competing Arguments and Justified Conclusions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 14.1 section:
+```
+14. Answer Set Programming and Nonmonotonic Logic Programs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Stable Model and Well-Founded Semantics
+│   │   ├── 14.1.1 — Logic Programs with Negation
+│   │   ├── 14.1.2 — Positive Programs and Least Models
+│   │   ├── 14.1.3 — Candidate Interpretations
+│   │   ├── 14.1.4 — Gelfond-Lifschitz Reduct
+│   │   ├── 14.1.5 — Stable Models and Answer Sets
+│   │   ├── 14.1.6 — Well-Founded Semantics and Undefined Atoms
+│   │   └── 14.1.7 — Calculating Stable Models for Small Logic Programs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 14.2 section:
+```
+14. Answer Set Programming and Nonmonotonic Logic Programs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Answer Set Programming Language Foundations
+│   │   ├── 14.2.1 — Facts, Rules and Integrity Constraints
+│   │   ├── 14.2.2 — Default Negation and Strong Negation
+│   │   ├── 14.2.3 — Choice Rules and Alternative Solutions
+│   │   ├── 14.2.4 — Disjunctive Rules
+│   │   ├── 14.2.5 — Cardinality Constraints and Aggregates
+│   │   ├── 14.2.6 — Weak Constraints and Optimization
+│   │   └── 14.2.7 — Modeling Combinatorial Knowledge Problems Declaratively
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 14.3 section:
+```
+14. Answer Set Programming and Nonmonotonic Logic Programs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Answer Set Solving with clingo
+│   │   ├── 14.3.1 — clingo Execution Environment and Program Structure
+│   │   ├── 14.3.2 — Grounding and Ground Program Construction
+│   │   ├── 14.3.3 — Answer Set Computation and Solver Architecture
+│   │   ├── 14.3.4 — Enumerating and Filtering Answer Sets
+│   │   ├── 14.3.5 — Brave and Cautious Consequence Computation
+│   │   ├── 14.3.6 — Optimization and Incremental Solving
+│   │   └── 14.3.7 — Integrating Answer Set Programs into Python Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 14.4 section:
+```
+14. Answer Set Programming and Nonmonotonic Logic Programs
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Declarative Diagnosis, Abduction and Planning
+│       ├── 14.4.1 — Observations and Candidate Explanations
+│       ├── 14.4.2 — Abducible Predicates and Integrity Constraints
+│       ├── 14.4.3 — Minimal and Preferred Explanations
+│       ├── 14.4.4 — Encoding Diagnosis Problems with Answer Set Programs
+│       ├── 14.4.5 — Encoding Configuration and Scheduling Problems
+│       ├── 14.4.6 — Encoding Bounded Action Planning Problems
+│       └── 14.4.7 — Verifying Answer Sets against Independent Problem Specifications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 15.1 section:
+```
+15. Temporal Knowledge, Actions and Reasoning about Change
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Temporal Knowledge Representation
+│   │   ├── 15.1.1 — Time Points, Intervals and Temporal Ordering
+│   │   ├── 15.1.2 — States, Events and Time-Dependent Facts
+│   │   ├── 15.1.3 — Allen's Interval Algebra
+│   │   ├── 15.1.4 — Interval Relation Composition
+│   │   ├── 15.1.5 — Temporal Constraint Networks
+│   │   └── 15.1.6 — Checking Temporal Consistency and Inferring Event Relationships
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 15.2 section:
+```
+15. Temporal Knowledge, Actions and Reasoning about Change
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Situation Calculus and Action Representation
+│   │   ├── 15.2.1 — Actions, Situations and Fluents
+│   │   ├── 15.2.2 — Initial Situations and Action Histories
+│   │   ├── 15.2.3 — Action Preconditions and Executability
+│   │   ├── 15.2.4 — Action Effects and Successor State Axioms
+│   │   ├── 15.2.5 — The Frame, Qualification and Ramification Problems
+│   │   ├── 15.2.6 — Regression and Progression Reasoning
+│   │   └── 15.2.7 — Predicting Knowledge States after Sequences of Actions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 15.3 section:
+```
+15. Temporal Knowledge, Actions and Reasoning about Change
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Event Calculus and Temporal Inference
+│   │   ├── 15.3.1 — Events, Fluents and Explicit Time
+│   │   ├── 15.3.2 — Happens, Initiates and Terminates Predicates
+│   │   ├── 15.3.3 — HoldsAt and Fluent Persistence
+│   │   ├── 15.3.4 — Inertia and Interrupted State Persistence
+│   │   ├── 15.3.5 — Reasoning about Concurrent and Indirect Events
+│   │   ├── 15.3.6 — Abductive Event Explanations
+│   │   └── 15.3.7 — Constructing Temporal Narratives with Event Calculus
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 15.4 section:
+```
+15. Temporal Knowledge, Actions and Reasoning about Change
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Knowledge Representation for Automated Planning
+│       ├── 15.4.1 — Initial States, Goals and Action Models
+│       ├── 15.4.2 — STRIPS Preconditions and Add-Delete Effects
+│       ├── 15.4.3 — Planning Domain Definition Language
+│       ├── 15.4.4 — State-Space and Logical Planning Formulations
+│       ├── 15.4.5 — Satisfiability-Based Planning
+│       ├── 15.4.6 — Conditional, Temporal and Resource-Constrained Actions
+│       └── 15.4.7 — Validating Plans against Formal Knowledge and Action Constraints
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 16.1 section:
+```
+16. Modal, Epistemic, Spatial and Commonsense Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Modal Logic and Possible-World Semantics
+    │   ├── 16.1.1 — Necessity and Possibility Operators
+    │   ├── 16.1.2 — Possible Worlds and Accessibility Relations
+    │   ├── 16.1.3 — Kripke Frames and Kripke Models
+    │   ├── 16.1.4 — Modal Formula Satisfaction
+    │   ├── 16.1.5 — Modal Systems K, T, S4 and S5
+    │   ├── 16.1.6 — Frame Properties and Modal Axioms
+    │   └── 16.1.7 — Evaluating Modal Statements over Possible-World Structures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 16.2 section:
+```
+16. Modal, Epistemic, Spatial and Commonsense Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Epistemic, Doxastic and Multi-Agent Knowledge
+    │   ├── 16.2.1 — Representing Knowledge and Belief with Modal Operators
+    │   ├── 16.2.2 — Knowledge, Belief and Truth
+    │   ├── 16.2.3 — Individual Agent Knowledge and Information Access
+    │   ├── 16.2.4 — Distributed Knowledge and Common Knowledge
+    │   ├── 16.2.5 — Public Announcement Logic
+    │   ├── 16.2.6 — Dynamic Epistemic Logic and Information Updates
+    │   └── 16.2.7 — Reasoning about What Different Agents Know or Believe
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 16.3 section:
+```
+16. Modal, Epistemic, Spatial and Commonsense Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Temporal Logic and Formal Behavioral Verification
+    │   ├── 16.3.1 — Transition Systems and Execution Paths
+    │   ├── 16.3.2 — Linear Temporal Logic Operators
+    │   ├── 16.3.3 — Next, Eventually, Always and Until
+    │   ├── 16.3.4 — Computation Tree Logic and Branching Time
+    │   ├── 16.3.5 — Safety and Liveness Properties
+    │   ├── 16.3.6 — Temporal Model Checking and Counterexample Traces
+    │   └── 16.3.7 — Verifying Behavioral Requirements over State Transition Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 16.4 section:
+```
+16. Modal, Epistemic, Spatial and Commonsense Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Qualitative Spatial and Commonsense Reasoning
+        ├── 16.4.1 — Spatial Regions and Topological Relationships
+        ├── 16.4.2 — Region Connection Calculus and RCC8
+        ├── 16.4.3 — Directional, Distance and Containment Relationships
+        ├── 16.4.4 — Qualitative Spatial Constraint Propagation
+        ├── 16.4.5 — Commonsense Physical and Everyday Knowledge
+        ├── 16.4.6 — Contextual Reasoning and Background Assumptions
+        └── 16.4.7 — Combining Spatial, Temporal and Commonsense Constraints
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
