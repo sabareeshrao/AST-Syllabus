@@ -1186,3 +1186,1210 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 ===
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Natural Language Processing
+
+create lesson 11.1 section:
+```
+11. Distributional Semantics and Word Embeddings
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.1 — Distributional Representation of Language
+│   │   ├── 11.1.1 — Limitations of Sparse Word Representations
+│   │   ├── 11.1.2 — Distributional Hypothesis
+│   │   ├── 11.1.3 — Word Context Windows
+│   │   ├── 11.1.4 — Word Co-Occurrence Matrices
+│   │   ├── 11.1.5 — Pointwise Mutual Information and Positive PMI
+│   │   ├── 11.1.6 — Low-Rank Word Context Representations
+│   │   └── 11.1.7 — Learning Semantic Relationships from Word Usage
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 11.2 section:
+```
+11. Distributional Semantics and Word Embeddings
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.2 — Word2Vec Continuous Bag-of-Words
+│   │   ├── 11.2.1 — Dense Word Embedding Vectors
+│   │   ├── 11.2.2 — Constructing Context-Target Training Pairs
+│   │   ├── 11.2.3 — Continuous Bag-of-Words Architecture
+│   │   ├── 11.2.4 — Embedding Lookup and Context Averaging
+│   │   ├── 11.2.5 — Vocabulary Prediction and Softmax
+│   │   ├── 11.2.6 — CBOW Training Objective and Parameter Updates
+│   │   └── 11.2.7 — Numerical CBOW Forward Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 11.3 section:
+```
+11. Distributional Semantics and Word Embeddings
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.3 — Word2Vec Skip-Gram and Efficient Training
+│   │   ├── 11.3.1 — Predicting Context Words from a Center Word
+│   │   ├── 11.3.2 — Skip-Gram Architecture
+│   │   ├── 11.3.3 — Skip-Gram Likelihood Objective
+│   │   ├── 11.3.4 — Positive and Negative Training Pairs
+│   │   ├── 11.3.5 — Negative Sampling Objective
+│   │   ├── 11.3.6 — Hierarchical Softmax
+│   │   ├── 11.3.7 — Subsampling Frequent Words
+│   │   └── 11.3.8 — Implementing and Comparing CBOW and Skip-Gram
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 11.4 section:
+```
+11. Distributional Semantics and Word Embeddings
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.4 — GloVe and FastText Embeddings
+│   │   ├── 11.4.1 — Global versus Local Word Co-Occurrence Information
+│   │   ├── 11.4.2 — GloVe Co-Occurrence Ratios
+│   │   ├── 11.4.3 — GloVe Weighted Least-Squares Objective
+│   │   ├── 11.4.4 — Character N-Gram Representations
+│   │   ├── 11.4.5 — FastText Subword Embedding Composition
+│   │   ├── 11.4.6 — Representing Rare and Unseen Word Forms
+│   │   └── 11.4.7 — Comparing Word2Vec, GloVe and FastText
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 11.5 section:
+```
+11. Distributional Semantics and Word Embeddings
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 11.5 — Word Embedding Analysis and Evaluation
+│       ├── 11.5.1 — Cosine Similarity between Word Vectors
+│       ├── 11.5.2 — Nearest-Neighbor Semantic Search
+│       ├── 11.5.3 — Word Analogy and Vector Arithmetic
+│       ├── 11.5.4 — PCA, t-SNE and UMAP Embedding Visualization
+│       ├── 11.5.5 — Intrinsic and Extrinsic Embedding Evaluation
+│       ├── 11.5.6 — Social Bias in Word Representations
+│       └── 11.5.7 — Limitations of Static Word Embeddings for Polysemous Words
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 12.1 section:
+```
+12. Subword Tokenization and Neural Text Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.1 — Character, Word and Subword Tokenization
+│   │   ├── 12.1.1 — Fixed Vocabulary Limitations
+│   │   ├── 12.1.2 — Character-Level Text Representation
+│   │   ├── 12.1.3 — Byte-Level Text Representation
+│   │   ├── 12.1.4 — Word-Level Tokenization
+│   │   ├── 12.1.5 — Subword Units and Compositional Word Representation
+│   │   └── 12.1.6 — Vocabulary Size versus Sequence Length Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 12.2 section:
+```
+12. Subword Tokenization and Neural Text Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.2 — Byte Pair Encoding
+│   │   ├── 12.2.1 — Initial Symbol Vocabulary
+│   │   ├── 12.2.2 — Adjacent Symbol Pair Frequencies
+│   │   ├── 12.2.3 — Iterative Frequent Pair Merging
+│   │   ├── 12.2.4 — Recording Vocabulary and Merge Rules
+│   │   ├── 12.2.5 — Applying Learned Merges to Unseen Text
+│   │   ├── 12.2.6 — Byte-Level Byte Pair Encoding
+│   │   └── 12.2.7 — Implementing a BPE Tokenizer from Scratch
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 12.3 section:
+```
+12. Subword Tokenization and Neural Text Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.3 — WordPiece and Unigram Tokenization
+│   │   ├── 12.3.1 — WordPiece Vocabulary Construction
+│   │   ├── 12.3.2 — WordPiece Longest-Match Segmentation
+│   │   ├── 12.3.3 — Unigram Subword Probability Models
+│   │   ├── 12.3.4 — Probabilistic Segmentation and Vocabulary Pruning
+│   │   ├── 12.3.5 — SentencePiece Text Tokenization
+│   │   ├── 12.3.6 — Subword Regularization and Alternative Segmentations
+│   │   └── 12.3.7 — Comparing BPE, WordPiece and Unigram Tokenizers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 12.4 section:
+```
+12. Subword Tokenization and Neural Text Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.4 — Tokenizer Encoding and Decoding Pipelines
+│   │   ├── 12.4.1 — Text Normalization and Pretokenization
+│   │   ├── 12.4.2 — Token-to-ID and ID-to-Token Mapping
+│   │   ├── 12.4.3 — Unknown, Padding and Special Tokens
+│   │   ├── 12.4.4 — Beginning, Ending and Separator Tokens
+│   │   ├── 12.4.5 — Token Offset Mapping
+│   │   ├── 12.4.6 — Detokenization and Text Reconstruction
+│   │   └── 12.4.7 — Validating Tokenizer and Model Vocabulary Compatibility
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 12.5 section:
+```
+12. Subword Tokenization and Neural Text Representation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 12.5 — Preparing Neural NLP Input Batches
+│       ├── 12.5.1 — Variable-Length Token Sequences
+│       ├── 12.5.2 — Left and Right Padding
+│       ├── 12.5.3 — Sequence Truncation
+│       ├── 12.5.4 — Padding Masks and Attention Masks
+│       ├── 12.5.5 — Label Alignment across Subword Tokens
+│       ├── 12.5.6 — Dynamic Batching and Length Bucketing
+│       └── 12.5.7 — Building Efficient and Correct NLP Data Collators
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Natural Language Processing
+
+create lesson 13.1 section:
+```
+13. Neural Network Foundations for Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.1 — Artificial Neurons and Feedforward Networks
+│   │   ├── 13.1.1 — Numerical Inputs, Weights and Biases
+│   │   ├── 13.1.2 — Weighted Sum Computation
+│   │   ├── 13.1.3 — Sigmoid, Tanh and ReLU Activation Functions
+│   │   ├── 13.1.4 — Input, Hidden and Output Layers
+│   │   ├── 13.1.5 — Forward Propagation
+│   │   └── 13.1.6 — Learning Nonlinear Transformations of Text Features
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 13.2 section:
+```
+13. Neural Network Foundations for Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.2 — Neural Embedding Layers and Output Predictions
+│   │   ├── 13.2.1 — Learnable Embedding Matrices
+│   │   ├── 13.2.2 — Embedding Lookup from Token IDs
+│   │   ├── 13.2.3 — Tensor Shapes for Batched Token Embeddings
+│   │   ├── 13.2.4 — Mean, Max and Sum Pooling
+│   │   ├── 13.2.5 — Linear Prediction Heads and Output Logits
+│   │   ├── 13.2.6 — Softmax and Sigmoid Output Distributions
+│   │   └── 13.2.7 — Updating Embeddings through Task-Specific Learning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 13.3 section:
+```
+13. Neural Network Foundations for Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.3 — Neural Loss Functions and Backpropagation
+│   │   ├── 13.3.1 — Predicted Distributions and Target Labels
+│   │   ├── 13.3.2 — Binary and Categorical Cross-Entropy
+│   │   ├── 13.3.3 — Softmax Cross-Entropy Gradient
+│   │   ├── 13.3.4 — Computational Graphs and Chain Rule
+│   │   ├── 13.3.5 — Layer-Wise Gradient Propagation
+│   │   ├── 13.3.6 — Automatic Differentiation
+│   │   └── 13.3.7 — Numerical Gradient Verification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 13.4 section:
+```
+13. Neural Network Foundations for Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.4 — Neural NLP Training and Optimization
+│   │   ├── 13.4.1 — Mini-Batch Gradient Descent
+│   │   ├── 13.4.2 — Momentum and Adaptive Learning Rates
+│   │   ├── 13.4.3 — Adam and AdamW Optimizers
+│   │   ├── 13.4.4 — Weight Initialization and Gradient Clipping
+│   │   ├── 13.4.5 — Dropout and Weight Regularization
+│   │   ├── 13.4.6 — Early Stopping and Learning Rate Scheduling
+│   │   └── 13.4.7 — Diagnosing Neural Language Model Training Failures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 13.5 section:
+```
+13. Neural Network Foundations for Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 13.5 — Implementing Neural Text Models with PyTorch
+│       ├── 13.5.1 — Tensors and Device Placement
+│       ├── 13.5.2 — Neural Network Modules and Parameters
+│       ├── 13.5.3 — Dataset and DataLoader Abstractions
+│       ├── 13.5.4 — Implementing a Neural Text Classification Model
+│       ├── 13.5.5 — Loss Computation and Optimizer Updates
+│       ├── 13.5.6 — Training and Evaluation Modes
+│       └── 13.5.7 — Saving and Reloading Trained Model Parameters
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 14.1 section:
+```
+14. Convolutional and Recurrent Neural NLP
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.1 — Convolutional Neural Networks for Text
+│   │   ├── 14.1.1 — Token Embeddings as Sequential Feature Maps
+│   │   ├── 14.1.2 — One-Dimensional Convolution
+│   │   ├── 14.1.3 — Convolution Filters and Local N-Gram Features
+│   │   ├── 14.1.4 — Filter Width, Padding and Stride
+│   │   ├── 14.1.5 — Max-over-Time Pooling
+│   │   ├── 14.1.6 — Multi-Filter Text CNN Architecture
+│   │   └── 14.1.7 — Training a Convolutional Text Classifier
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 14.2 section:
+```
+14. Convolutional and Recurrent Neural NLP
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.2 — Recurrent Neural Network Architecture
+│   │   ├── 14.2.1 — Ordered Tokens and Sequential Dependencies
+│   │   ├── 14.2.2 — Recurrent Hidden State Representation
+│   │   ├── 14.2.3 — Recurrent State Update Equation
+│   │   ├── 14.2.4 — Parameter Sharing across Time Steps
+│   │   ├── 14.2.5 — Unrolling Recurrent Computation
+│   │   ├── 14.2.6 — Many-to-One and Many-to-Many Outputs
+│   │   └── 14.2.7 — Numerical Recurrent Forward Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 14.3 section:
+```
+14. Convolutional and Recurrent Neural NLP
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.3 — Backpropagation through Time
+│   │   ├── 14.3.1 — Temporal Computational Graphs
+│   │   ├── 14.3.2 — Sequence-Level and Token-Level Losses
+│   │   ├── 14.3.3 — Recurrent Weight Gradient Accumulation
+│   │   ├── 14.3.4 — Vanishing and Exploding Gradients
+│   │   ├── 14.3.5 — Truncated Backpropagation through Time
+│   │   ├── 14.3.6 — Hidden State Detachment
+│   │   └── 14.3.7 — Limitations of Vanilla Recurrent Language Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 14.4 section:
+```
+14. Convolutional and Recurrent Neural NLP
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.4 — Long Short-Term Memory Networks
+│   │   ├── 14.4.1 — Long-Range Language Dependencies
+│   │   ├── 14.4.2 — Cell State and Hidden State
+│   │   ├── 14.4.3 — Forget Gate Computation
+│   │   ├── 14.4.4 — Input Gate and Candidate Cell State
+│   │   ├── 14.4.5 — Cell State Update Equation
+│   │   ├── 14.4.6 — Output Gate and Hidden State Computation
+│   │   ├── 14.4.7 — Gradient Flow through LSTM Memory
+│   │   └── 14.4.8 — Implementing an LSTM Cell from Scratch
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 14.5 section:
+```
+14. Convolutional and Recurrent Neural NLP
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 14.5 — GRU, Bidirectional and Stacked Recurrent Networks
+│       ├── 14.5.1 — Gated Recurrent Unit Architecture
+│       ├── 14.5.2 — Reset Gate and Update Gate
+│       ├── 14.5.3 — Candidate and Final Hidden State Computation
+│       ├── 14.5.4 — Forward and Backward Contextual Processing
+│       ├── 14.5.5 — Stacked Recurrent Network Layers
+│       ├── 14.5.6 — Packed Sequences and Padding-Aware Training
+│       └── 14.5.7 — Comparing RNN, LSTM and GRU Language Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Natural Language Processing
+
+create lesson 15.1 section:
+```
+15. Neural Language Modeling and Sequence-to-Sequence Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.1 — Neural Autoregressive Language Models
+    │   ├── 15.1.1 — Predicting the Next Token from Previous Context
+    │   ├── 15.1.2 — Feedforward Neural Language Models
+    │   ├── 15.1.3 — Recurrent Neural Language Models
+    │   ├── 15.1.4 — Shifted Input and Target Token Sequences
+    │   ├── 15.1.5 — Token-Level Vocabulary Prediction
+    │   ├── 15.1.6 — Language Modeling Loss with Padding Masks
+    │   └── 15.1.7 — Training and Evaluating a Neural Language Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 15.2 section:
+```
+15. Neural Language Modeling and Sequence-to-Sequence Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.2 — Contextual Word Representations
+    │   ├── 15.2.1 — Static versus Contextual Word Embeddings
+    │   ├── 15.2.2 — Contextual Hidden State Representations
+    │   ├── 15.2.3 — Bidirectional Language Modeling
+    │   ├── 15.2.4 — Character-Based Word Representation
+    │   ├── 15.2.5 — ELMo Architecture and Contextual Embeddings
+    │   └── 15.2.6 — Transferring Contextual Representations to Downstream Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 15.3 section:
+```
+15. Neural Language Modeling and Sequence-to-Sequence Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.3 — Neural Sequence-to-Sequence Architecture
+    │   ├── 15.3.1 — Mapping Variable-Length Input and Output Sequences
+    │   ├── 15.3.2 — Recurrent Encoder Networks
+    │   ├── 15.3.3 — Fixed-Length Context Vectors
+    │   ├── 15.3.4 — Recurrent Decoder Networks
+    │   ├── 15.3.5 — Decoder Initialization from Encoder States
+    │   ├── 15.3.6 — Teacher Forcing and Target Sequence Training
+    │   └── 15.3.7 — Exposure Bias and Encoder Context Bottlenecks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 15.4 section:
+```
+15. Neural Language Modeling and Sequence-to-Sequence Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.4 — Autoregressive Decoding and Sequence Search
+    │   ├── 15.4.1 — Iterative Token Generation
+    │   ├── 15.4.2 — Greedy Decoding
+    │   ├── 15.4.3 — Beam Search and Candidate Sequence Scores
+    │   ├── 15.4.4 — Length Normalization in Beam Search
+    │   ├── 15.4.5 — Temperature-Based Sampling
+    │   ├── 15.4.6 — Top-K and Top-P Sampling
+    │   └── 15.4.7 — Termination Conditions and Decoding Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 15.5 section:
+```
+15. Neural Language Modeling and Sequence-to-Sequence Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 15.5 — Neural Sequence Labeling and Translation Projects
+        ├── 15.5.1 — Token-Level Recurrent Feature Representations
+        ├── 15.5.2 — Bidirectional LSTM-CRF Sequence Labeling
+        ├── 15.5.3 — Preparing Parallel Source and Target Corpora
+        ├── 15.5.4 — Training an Encoder-Decoder Translation Model
+        ├── 15.5.5 — Implementing Greedy and Beam Search Decoding
+        ├── 15.5.6 — Evaluating Sequence Predictions and Translation Outputs
+        └── 15.5.7 — Analyzing Long-Sequence Errors and Context Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 16.1 section:
+```
+16. Attention Mechanisms for Natural Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.1 — Attention from First Principles
+│   │   ├── 16.1.1 — Limitations of Fixed-Length Context Vectors
+│   │   ├── 16.1.2 — Relevance-Based Information Selection
+│   │   ├── 16.1.3 — Encoder Hidden States and Decoder Queries
+│   │   ├── 16.1.4 — Attention Alignment Scores
+│   │   ├── 16.1.5 — Normalizing Attention Weights with Softmax
+│   │   ├── 16.1.6 — Weighted Context Vector Computation
+│   │   └── 16.1.7 — Complete Numerical Attention Calculation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 16.2 section:
+```
+16. Attention Mechanisms for Natural Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.2 — Additive and Multiplicative Attention
+│   │   ├── 16.2.1 — Bahdanau Additive Attention
+│   │   ├── 16.2.2 — Learnable Alignment Networks
+│   │   ├── 16.2.3 — Luong Multiplicative Attention
+│   │   ├── 16.2.4 — Dot-Product and General Attention Scores
+│   │   ├── 16.2.5 — Global and Local Attention
+│   │   └── 16.2.6 — Integrating Attention into Recurrent Encoder-Decoder Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 16.3 section:
+```
+16. Attention Mechanisms for Natural Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.3 — Query, Key and Value Representations
+│   │   ├── 16.3.1 — Queries as Information Requests
+│   │   ├── 16.3.2 — Keys as Matching Representations
+│   │   ├── 16.3.3 — Values as Retrieved Information
+│   │   ├── 16.3.4 — Learnable Query, Key and Value Projections
+│   │   ├── 16.3.5 — Query-Key Similarity Matrix
+│   │   ├── 16.3.6 — Scaled Dot-Product Attention
+│   │   └── 16.3.7 — Deriving and Implementing QKV Attention Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 16.4 section:
+```
+16. Attention Mechanisms for Natural Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.4 — Self-Attention and Cross-Attention
+│   │   ├── 16.4.1 — Relationships among Tokens within a Sequence
+│   │   ├── 16.4.2 — Bidirectional Self-Attention
+│   │   ├── 16.4.3 — Contextualized Token Representations
+│   │   ├── 16.4.4 — Pairwise Token Attention Matrices
+│   │   ├── 16.4.5 — Cross-Attention between Source and Target Sequences
+│   │   ├── 16.4.6 — Tensor Shapes in Self-Attention and Cross-Attention
+│   │   └── 16.4.7 — Implementing Self-Attention from Scratch
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 16.5 section:
+```
+16. Attention Mechanisms for Natural Language Processing
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 16.5 — Multi-Head Attention and Attention Masking
+│       ├── 16.5.1 — Multiple Learned Attention Subspaces
+│       ├── 16.5.2 — Splitting Projections into Attention Heads
+│       ├── 16.5.3 — Parallel Head Computation
+│       ├── 16.5.4 — Concatenating and Projecting Attention Outputs
+│       ├── 16.5.5 — Padding Attention Masks
+│       ├── 16.5.6 — Causal Attention Masks
+│       ├── 16.5.7 — Attention Time and Memory Complexity
+│       └── 16.5.8 — Implementing and Testing Multi-Head Attention
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Natural Language Processing
+
+create lesson 17.1 section:
+```
+17. Transformer Architecture and Language Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.1 — Positional Information in Transformer Models
+│   │   ├── 17.1.1 — Permutation Equivariance of Unmasked Self-Attention
+│   │   ├── 17.1.2 — Why Transformers Require Positional Information
+│   │   ├── 17.1.3 — Sinusoidal Positional Encoding
+│   │   ├── 17.1.4 — Learnable Absolute Position Embeddings
+│   │   ├── 17.1.5 — Relative Position Representations
+│   │   ├── 17.1.6 — Rotary Position Embeddings
+│   │   └── 17.1.7 — Positional Biases and ALiBi
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 17.2 section:
+```
+17. Transformer Architecture and Language Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.2 — Anatomy of a Transformer Block
+│   │   ├── 17.2.1 — Input Hidden Representation Matrices
+│   │   ├── 17.2.2 — Multi-Head Self-Attention Sublayer
+│   │   ├── 17.2.3 — Residual Connections
+│   │   ├── 17.2.4 — Layer Normalization and RMSNorm
+│   │   ├── 17.2.5 — Position-Wise Feedforward Networks
+│   │   ├── 17.2.6 — Pre-Normalization and Post-Normalization Architectures
+│   │   └── 17.2.7 — Complete Transformer Block Forward Computation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 17.3 section:
+```
+17. Transformer Architecture and Language Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.3 — Transformer Encoder Architecture
+│   │   ├── 17.3.1 — Token and Position Embedding Inputs
+│   │   ├── 17.3.2 — Bidirectional Attention across Input Tokens
+│   │   ├── 17.3.3 — Stacked Transformer Encoder Blocks
+│   │   ├── 17.3.4 — Contextual Hidden Representations
+│   │   ├── 17.3.5 — Token-Level and Sequence-Level Prediction Heads
+│   │   └── 17.3.6 — Encoder Models for Language Understanding
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 17.4 section:
+```
+17. Transformer Architecture and Language Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.4 — Transformer Decoder and Encoder-Decoder Architectures
+│   │   ├── 17.4.1 — Masked Decoder Self-Attention
+│   │   ├── 17.4.2 — Decoder Cross-Attention over Encoder Outputs
+│   │   ├── 17.4.3 — Decoder Feedforward and Residual Computation
+│   │   ├── 17.4.4 — Decoder-Only Transformer Architecture
+│   │   ├── 17.4.5 — Encoder-Decoder Transformer Architecture
+│   │   ├── 17.4.6 — Vocabulary Projection and Next-Token Prediction
+│   │   └── 17.4.7 — Comparing Transformer Architecture Families
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 17.5 section:
+```
+17. Transformer Architecture and Language Modeling
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 17.5 — Implementing a Transformer from Scratch
+│       ├── 17.5.1 — Constructing Token and Position Embeddings
+│       ├── 17.5.2 — Implementing Multi-Head Attention
+│       ├── 17.5.3 — Implementing Feedforward and Normalization Layers
+│       ├── 17.5.4 — Stacking Transformer Blocks
+│       ├── 17.5.5 — Constructing Causal and Padding Masks
+│       ├── 17.5.6 — Training on a Small Text Corpus
+│       ├── 17.5.7 — Autoregressive Transformer Text Generation
+│       └── 17.5.8 — Verifying Tensor Shapes, Gradients and Attention Behavior
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 18.1 section:
+```
+18. Pretrained Language Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.1 — Language Model Pretraining
+│   │   ├── 18.1.1 — Pretraining and Downstream Task Adaptation
+│   │   ├── 18.1.2 — Self-Supervision from Unlabeled Text
+│   │   ├── 18.1.3 — Masked Language Modeling
+│   │   ├── 18.1.4 — Causal Language Modeling
+│   │   ├── 18.1.5 — Denoising and Span Reconstruction Objectives
+│   │   ├── 18.1.6 — Pretraining Corpus Quality and Deduplication
+│   │   └── 18.1.7 — Learning Generalizable Language Representations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 18.2 section:
+```
+18. Pretrained Language Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.2 — BERT and Bidirectional Encoder Models
+│   │   ├── 18.2.1 — BERT Encoder Architecture
+│   │   ├── 18.2.2 — Token, Segment and Position Embeddings
+│   │   ├── 18.2.3 — CLS, SEP and MASK Special Tokens
+│   │   ├── 18.2.4 — Masked Language Model Training
+│   │   ├── 18.2.5 — Original Next Sentence Prediction Objective
+│   │   ├── 18.2.6 — Contextual Hidden State Extraction
+│   │   └── 18.2.7 — Fine-Tuning BERT for Language Understanding Tasks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 18.3 section:
+```
+18. Pretrained Language Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.3 — Advanced Encoder-Based Language Models
+│   │   ├── 18.3.1 — RoBERTa and Improved Pretraining Strategies
+│   │   ├── 18.3.2 — ALBERT Parameter Sharing and Factorized Embeddings
+│   │   ├── 18.3.3 — DistilBERT and Model Distillation
+│   │   ├── 18.3.4 — ELECTRA Replaced Token Detection
+│   │   ├── 18.3.5 — DeBERTa Disentangled Attention
+│   │   ├── 18.3.6 — Multilingual Encoder Models
+│   │   └── 18.3.7 — Selecting Encoder Models by Task, Quality and Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 18.4 section:
+```
+18. Pretrained Language Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.4 — GPT-Style Autoregressive Language Models
+│   │   ├── 18.4.1 — Decoder-Only Language Model Architecture
+│   │   ├── 18.4.2 — Causal Next-Token Pretraining
+│   │   ├── 18.4.3 — Context Windows and Autoregressive Prediction
+│   │   ├── 18.4.4 — Prompt Conditioning and In-Context Learning
+│   │   ├── 18.4.5 — Zero-Shot and Few-Shot Language Tasks
+│   │   ├── 18.4.6 — Instruction-Tuned versus Base Language Models
+│   │   └── 18.4.7 — Limitations of Generative Language Understanding
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 18.5 section:
+```
+18. Pretrained Language Model Architectures
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 18.5 — T5, BART and Sequence-to-Sequence Pretraining
+│       ├── 18.5.1 — Unified Text-to-Text Task Representation
+│       ├── 18.5.2 — T5 Encoder-Decoder Architecture
+│       ├── 18.5.3 — Span Corruption and Sentinel Tokens
+│       ├── 18.5.4 — BART Denoising Autoencoder Pretraining
+│       ├── 18.5.5 — Source Text Corruption and Reconstruction
+│       ├── 18.5.6 — Adapting Text-to-Text Models for NLP Tasks
+│       └── 18.5.7 — Comparing Encoder, Decoder and Text-to-Text Model Families
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+Subject Natural Language Processing
+
+create lesson 19.1 section:
+```
+19. Transfer Learning and Language Model Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.1 — Using Pretrained Models and Tokenizers
+│   │   ├── 19.1.1 — Model Checkpoints and Architecture Configurations
+│   │   ├── 19.1.2 — Matching Models with Compatible Tokenizers
+│   │   ├── 19.1.3 — Loading Pretrained Language Model Parameters
+│   │   ├── 19.1.4 — Extracting Hidden States and Prediction Logits
+│   │   ├── 19.1.5 — Model Hub Metadata, Licenses and Model Cards
+│   │   ├── 19.1.6 — Hugging Face Transformers Inference Workflows
+│   │   └── 19.1.7 — Validating Model Inputs and Output Semantics
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 19.2 section:
+```
+19. Transfer Learning and Language Model Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.2 — Fine-Tuning Pretrained Language Models
+│   │   ├── 19.2.1 — Adding Task-Specific Prediction Heads
+│   │   ├── 19.2.2 — Frozen Feature Extraction
+│   │   ├── 19.2.3 — Partial and Full Parameter Fine-Tuning
+│   │   ├── 19.2.4 — Task-Specific Loss Functions
+│   │   ├── 19.2.5 — Layer-Wise Learning Rates
+│   │   ├── 19.2.6 — Validation-Based Fine-Tuning and Early Stopping
+│   │   └── 19.2.7 — Evaluating Adaptation Quality and Catastrophic Forgetting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 19.3 section:
+```
+19. Transfer Learning and Language Model Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.3 — Parameter-Efficient Language Model Adaptation
+│   │   ├── 19.3.1 — Computational Cost of Full Fine-Tuning
+│   │   ├── 19.3.2 — Adapter Modules
+│   │   ├── 19.3.3 — Low-Rank Adaptation
+│   │   ├── 19.3.4 — LoRA Rank, Scaling and Trainable Parameters
+│   │   ├── 19.3.5 — Prompt Tuning and Prefix Tuning
+│   │   ├── 19.3.6 — Quantized Low-Rank Adaptation
+│   │   └── 19.3.7 — Comparing Adaptation Quality, Memory and Training Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 19.4 section:
+```
+19. Transfer Learning and Language Model Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.4 — Domain Adaptation and Low-Resource NLP
+│   │   ├── 19.4.1 — Domain Shift in Vocabulary and Language Usage
+│   │   ├── 19.4.2 — Domain-Adaptive Continued Pretraining
+│   │   ├── 19.4.3 — Task-Adaptive Pretraining
+│   │   ├── 19.4.4 — Weak Supervision and Pseudo-Labeling
+│   │   ├── 19.4.5 — Text Data Augmentation
+│   │   ├── 19.4.6 — Active Learning for Annotation Selection
+│   │   └── 19.4.7 — Evaluating Low-Resource Adaptation and Negative Transfer
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 19.5 section:
+```
+19. Transfer Learning and Language Model Adaptation
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 19.5 — Instruction Tuning and Preference-Based Language Learning
+│       ├── 19.5.1 — Instruction, Input and Response Training Examples
+│       ├── 19.5.2 — Chat Templates and Conversation Formatting
+│       ├── 19.5.3 — Supervised Instruction Fine-Tuning
+│       ├── 19.5.4 — Response-Only Loss Masking
+│       ├── 19.5.5 — Human Preference Data and Reward Models
+│       ├── 19.5.6 — Reinforcement Learning from Human Feedback
+│       ├── 19.5.7 — Direct Preference Optimization
+│       └── 19.5.8 — Evaluating Instruction Following and Behavioral Alignment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 20.1 section:
+```
+20. Sentence Embeddings and Neural Semantic Representations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.1 — Sentence and Document Embeddings
+    │   ├── 20.1.1 — From Contextual Tokens to Sentence Representations
+    │   ├── 20.1.2 — CLS Token Pooling
+    │   ├── 20.1.3 — Attention-Masked Mean Pooling
+    │   ├── 20.1.4 — Max Pooling and Learnable Pooling
+    │   ├── 20.1.5 — Embedding Normalization
+    │   └── 20.1.6 — Document Representation through Chunk-Level Embeddings
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 20.2 section:
+```
+20. Sentence Embeddings and Neural Semantic Representations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.2 — Siamese Networks and Sentence Transformers
+    │   ├── 20.2.1 — Shared-Weight Text Encoder Architectures
+    │   ├── 20.2.2 — Independent Encoding of Sentence Pairs
+    │   ├── 20.2.3 — Sentence-BERT Architecture
+    │   ├── 20.2.4 — Semantic Similarity Training Objectives
+    │   ├── 20.2.5 — Triplet Loss and Margin-Based Learning
+    │   └── 20.2.6 — Efficient Sentence Similarity and Retrieval
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 20.3 section:
+```
+20. Sentence Embeddings and Neural Semantic Representations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.3 — Contrastive Learning for Text Embeddings
+    │   ├── 20.3.1 — Positive and Negative Text Pairs
+    │   ├── 20.3.2 — Contrastive Representation Learning
+    │   ├── 20.3.3 — InfoNCE and Temperature-Scaled Similarity
+    │   ├── 20.3.4 — In-Batch Negatives
+    │   ├── 20.3.5 — Hard Negative Mining and False Negatives
+    │   ├── 20.3.6 — Supervised and Unsupervised SimCSE
+    │   └── 20.3.7 — Training a Task-Specific Text Embedding Model
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 20.4 section:
+```
+20. Sentence Embeddings and Neural Semantic Representations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.4 — Bi-Encoders, Cross-Encoders and Late Interaction
+    │   ├── 20.4.1 — Independent Query and Document Encoding
+    │   ├── 20.4.2 — Joint Query-Document Encoding
+    │   ├── 20.4.3 — Cross-Encoder Relevance Scoring
+    │   ├── 20.4.4 — Token-Level Late Interaction and MaxSim
+    │   ├── 20.4.5 — Retrieval versus Reranking Architectures
+    │   └── 20.4.6 — Comparing Accuracy and Computational Efficiency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Natural Language Processing
+
+create lesson 20.5 section:
+```
+20. Sentence Embeddings and Neural Semantic Representations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 20.5 — Evaluating and Improving Semantic Representations
+        ├── 20.5.1 — Semantic Textual Similarity Evaluation
+        ├── 20.5.2 — Pearson and Spearman Correlation
+        ├── 20.5.3 — Embedding Clustering and Retrieval Evaluation
+        ├── 20.5.4 — Embedding Anisotropy and Representation Collapse
+        ├── 20.5.5 — Multilingual and Cross-Lingual Embedding Alignment
+        ├── 20.5.6 — Domain-Specific Embedding Benchmarking
+        └── 20.5.7 — Selecting Embeddings for Downstream Language Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
