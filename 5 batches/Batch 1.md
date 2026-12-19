@@ -1,5 +1,13 @@
 # Batch 1
 
+## Subjects in this batch
+
+- Reinforcement Learning
+- Computer Vision
+- Multimodal AI
+- Docker
+- PostgreSQL
+
 ## AI
 
 ### Reinforcement Learning
