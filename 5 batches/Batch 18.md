@@ -2,461 +2,241 @@
 
 ## Subjects in this batch
 
-- Vue.js
-- XML
-- jQuery
+- HTML
+- Internet of Things (IoT)
+- Jenkins
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 1.1 section:
 ```
-01. Vue.js Foundations and Development Environment
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Vue.js
-│   │   ├── 1.1.1 — What Is Vue.js?
-│   │   ├── 1.1.2 — Progressive JavaScript Framework Architecture
-│   │   ├── 1.1.3 — Declarative versus Imperative Rendering
-│   │   ├── 1.1.4 — Component-Based User Interfaces
-│   │   ├── 1.1.5 — Reactive User Interface Updates
-│   │   └── 1.1.6 — Vue Core and Its Ecosystem
+Lesson 1.1 — Understanding the World Wide Web
+│   │   ├── 1.1.1 — Internet and World Wide Web
+│   │   ├── 1.1.2 — Websites and Web Pages
+│   │   ├── 1.1.3 — Web Browsers and Web Servers
+│   │   ├── 1.1.4 — URLs and Web Resources
+│   │   ├── 1.1.5 — HTTP Request and Response
+│   │   └── 1.1.6 — How a Web Page Reaches the Browser
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 1.2 section:
 ```
-01. Vue.js Foundations and Development Environment
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Web Development Foundations
-│   │   ├── 1.2.1 — HTML Elements and Document Structure
-│   │   ├── 1.2.2 — CSS Styling and Layout
-│   │   ├── 1.2.3 — JavaScript and Browser Execution
-│   │   ├── 1.2.4 — Document Object Model
-│   │   ├── 1.2.5 — Browser Events and User Interaction
-│   │   └── 1.2.6 — Client and Server Communication
+Lesson 1.2 — Introduction to HTML
+│   │   ├── 1.2.1 — What Is HTML?
+│   │   ├── 1.2.2 — Hypertext and Markup Languages
+│   │   ├── 1.2.3 — Structure versus Presentation
+│   │   ├── 1.2.4 — HTML, CSS and JavaScript Responsibilities
+│   │   ├── 1.2.5 — Evolution of HTML
+│   │   └── 1.2.6 — HTML Living Standard
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 1.3 section:
 ```
-01. Vue.js Foundations and Development Environment
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — JavaScript Essentials for Vue
-│   │   ├── 1.3.1 — Variables, Constants and Data Types
-│   │   ├── 1.3.2 — Functions and Arrow Functions
-│   │   ├── 1.3.3 — Objects and Arrays
-│   │   ├── 1.3.4 — Destructuring and Spread Syntax
-│   │   ├── 1.3.5 — Array Transformation Methods
-│   │   ├── 1.3.6 — JavaScript Modules
-│   │   └── 1.3.7 — Promises and Async/Await
+Lesson 1.3 — HTML Development Environment
+│   │   ├── 1.3.1 — Creating HTML Files
+│   │   ├── 1.3.2 — Text Editors and Code Editors
+│   │   ├── 1.3.3 — Opening HTML Files in Browsers
+│   │   ├── 1.3.4 — Organizing Website Files
+│   │   ├── 1.3.5 — Local Development Servers
+│   │   └── 1.3.6 — Browser Developer Tools
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 1.4 section:
 ```
-01. Vue.js Foundations and Development Environment
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Vue Development Environment
-│   │   ├── 1.4.1 — Node.js and npm
-│   │   ├── 1.4.2 — Creating Projects with create-vue
-│   │   ├── 1.4.3 — Vite Development Server
-│   │   ├── 1.4.4 — Project Dependencies and Configuration
-│   │   ├── 1.4.5 — Vue Language Tools and Editor Support
-│   │   └── 1.4.6 — Vue DevTools and Browser Inspection
+Lesson 1.4 — HTML Elements and Syntax
+│   │   ├── 1.4.1 — Opening and Closing Tags
+│   │   ├── 1.4.2 — Elements and Text Content
+│   │   ├── 1.4.3 — HTML Attributes and Values
+│   │   ├── 1.4.4 — Boolean Attributes
+│   │   ├── 1.4.5 — Void Elements
+│   │   ├── 1.4.6 — Nested Elements
+│   │   └── 1.4.7 — Comments and Whitespace
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 1.5 section:
 ```
-01. Vue.js Foundations and Development Environment
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Creating the First Vue Application
-│       ├── 1.5.1 — HTML Application Entry Point
-│       ├── 1.5.2 — JavaScript Application Entry Module
-│       ├── 1.5.3 — Creating Applications with createApp
-│       ├── 1.5.4 — Mounting the Root Component
-│       ├── 1.5.5 — Application Configuration and Global Assets
-│       └── 1.5.6 — Understanding Application Execution Flow
+Lesson 1.5 — HTML Document Anatomy
+│       ├── 1.5.1 — Document Type Declaration
+│       ├── 1.5.2 — Root html Element
+│       ├── 1.5.3 — Document head Element
+│       ├── 1.5.4 — Document body Element
+│       ├── 1.5.5 — Page Title and Character Encoding
+│       └── 1.5.6 — Creating a Complete HTML Document
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 2.1 section:
 ```
-02. Vue Single-File Components and API Styles
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Single-File Component Fundamentals
-│   │   ├── 2.1.1 — Vue Component File Structure
-│   │   ├── 2.1.2 — The template Block
-│   │   ├── 2.1.3 — The script Block
-│   │   ├── 2.1.4 — The style Block
-│   │   ├── 2.1.5 — Component Compilation
-│   │   └── 2.1.6 — Organizing Single-File Components
+Lesson 2.1 — Headings and Paragraphs
+│   │   ├── 2.1.1 — Heading Elements h1 to h6
+│   │   ├── 2.1.2 — Logical Heading Hierarchy
+│   │   ├── 2.1.3 — Paragraph Elements
+│   │   ├── 2.1.4 — Line Breaks with br
+│   │   ├── 2.1.5 — Thematic Breaks with hr
+│   │   └── 2.1.6 — Structuring Readable Documents
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 2.2 section:
 ```
-02. Vue Single-File Components and API Styles
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Introduction to Options API
-│   │   ├── 2.2.1 — Component Options Objects
-│   │   ├── 2.2.2 — Reactive State with data()
-│   │   ├── 2.2.3 — Component Methods
-│   │   ├── 2.2.4 — Computed and Watch Options
-│   │   ├── 2.2.5 — Component Instance and this
-│   │   └── 2.2.6 — Options API Component Organization
+Lesson 2.2 — Semantic Text Formatting
+│   │   ├── 2.2.1 — Importance with strong
+│   │   ├── 2.2.2 — Emphasis with em
+│   │   ├── 2.2.3 — Attention and Alternate Voice with b and i
+│   │   ├── 2.2.4 — Highlighting with mark
+│   │   ├── 2.2.5 — Side Comments with small
+│   │   ├── 2.2.6 — Annotations and Inaccuracy with u and s
+│   │   └── 2.2.7 — Semantic Meaning versus Visual Appearance
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 2.3 section:
 ```
-02. Vue Single-File Components and API Styles
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Composition API Fundamentals
-│   │   ├── 2.3.1 — Function-Based Component Logic
-│   │   ├── 2.3.2 — The setup() Function
-│   │   ├── 2.3.3 — Exposing Values to Templates
-│   │   ├── 2.3.4 — Importing Composition API Functions
-│   │   ├── 2.3.5 — Setup Context and Component Initialization
-│   │   └── 2.3.6 — Composition API versus Options API
+Lesson 2.3 — Specialized Text Elements
+│   │   ├── 2.3.1 — Superscript and Subscript
+│   │   ├── 2.3.2 — Inserted and Deleted Content
+│   │   ├── 2.3.3 — Abbreviations with abbr
+│   │   ├── 2.3.4 — Definitions with dfn
+│   │   ├── 2.3.5 — Machine-Readable Dates with time
+│   │   └── 2.3.6 — Machine-Readable Values with data
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 2.4 section:
 ```
-02. Vue Single-File Components and API Styles
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Working with script setup
-│   │   ├── 2.4.1 — Compile-Time script setup Syntax
-│   │   ├── 2.4.2 — Top-Level Template Bindings
-│   │   ├── 2.4.3 — Automatic Component Availability
-│   │   ├── 2.4.4 — Per-Instance Setup Execution
-│   │   ├── 2.4.5 — Compiler Macros and Runtime Functions
-│   │   └── 2.4.6 — Component Options with defineOptions
+Lesson 2.4 — Quotations and Technical Content
+│   │   ├── 2.4.1 — Inline Quotations with q
+│   │   ├── 2.4.2 — Block Quotations with blockquote
+│   │   ├── 2.4.3 — Work Titles and Citations
+│   │   ├── 2.4.4 — Preformatted Text with pre
+│   │   ├── 2.4.5 — Source Code with code
+│   │   ├── 2.4.6 — Keyboard Input with kbd
+│   │   └── 2.4.7 — Sample Output and Variables
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Vue.js
+Subject HTML
 
 create lesson 2.5 section:
 ```
-02. Vue Single-File Components and API Styles
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Component Styling and File Organization
-│       ├── 2.5.1 — Global Application Styles
-│       ├── 2.5.2 — Scoped Component Styles
-│       ├── 2.5.3 — CSS Modules in Vue Components
-│       ├── 2.5.4 — Dynamic CSS Values with v-bind()
-│       ├── 2.5.5 — Deep, Slotted and Global Style Selectors
-│       └── 2.5.6 — Feature-Based Component Organization
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject XML
-
-create lesson 1.1 section:
-```
-01. XML Foundations and Document Syntax
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to XML
-│   │   ├── 1.1.1 — What Is XML?
-│   │   ├── 1.1.2 — Markup Languages and Structured Information
-│   │   ├── 1.1.3 — Extensible and Self-Describing Documents
-│   │   ├── 1.1.4 — Platform-Independent Data Exchange
-│   │   └── 1.1.5 — Real-World Applications of XML
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 1.2 section:
-```
-01. XML Foundations and Document Syntax
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — XML Document Structure
-│   │   ├── 1.2.1 — XML Declaration
-│   │   ├── 1.2.2 — Document Root Element
-│   │   ├── 1.2.3 — Opening and Closing Tags
-│   │   ├── 1.2.4 — Empty Elements
-│   │   └── 1.2.5 — Parent, Child and Sibling Elements
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 1.3 section:
-```
-01. XML Foundations and Document Syntax
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — XML Elements and Attributes
-│   │   ├── 1.3.1 — Element Names and Content
-│   │   ├── 1.3.2 — Attribute Names and Values
-│   │   ├── 1.3.3 — Attribute Quoting Rules
-│   │   ├── 1.3.4 — Element-Based versus Attribute-Based Representation
-│   │   └── 1.3.5 — XML Naming and Case Sensitivity
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 1.4 section:
-```
-01. XML Foundations and Document Syntax
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — XML Characters and Special Constructs
-│   │   ├── 1.4.1 — Character Encoding and Unicode
-│   │   ├── 1.4.2 — Reserved Characters and Predefined Entities
-│   │   ├── 1.4.3 — Numeric Character References
-│   │   ├── 1.4.4 — CDATA Sections
-│   │   └── 1.4.5 — Comments and Processing Instructions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 1.5 section:
-```
-01. XML Foundations and Document Syntax
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — XML Well-Formedness and Syntax Errors
-│   │   ├── 1.5.1 — Rules of Well-Formed XML
-│   │   ├── 1.5.2 — Matching Tags and Proper Nesting
-│   │   ├── 1.5.3 — Attribute Uniqueness and Quoting Errors
-│   │   ├── 1.5.4 — Character and Entity Reference Errors
-│   │   └── 1.5.5 — Well-Formed versus Valid XML Documents
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 2.1 section:
-```
-02. XML Hierarchical Structures and Data Modeling
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — XML Tree Representation
-│   │   ├── 2.1.1 — Document Nodes and Element Nodes
-│   │   ├── 2.1.2 — Attribute and Text Nodes
-│   │   ├── 2.1.3 — Ancestors and Descendants
-│   │   ├── 2.1.4 — Document Order and Node Relationships
-│   │   └── 2.1.5 — Mapping XML Documents to Hierarchical Trees
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 2.2 section:
-```
-02. XML Hierarchical Structures and Data Modeling
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — XML Content Models
-│   │   ├── 2.2.1 — Text-Only Element Content
-│   │   ├── 2.2.2 — Element-Only Content
-│   │   ├── 2.2.3 — Mixed Content
-│   │   ├── 2.2.4 — Empty Element Content
-│   │   └── 2.2.5 — Whitespace and the xml:space Attribute
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 2.3 section:
-```
-02. XML Hierarchical Structures and Data Modeling
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Modeling Structured Data with XML
-│   │   ├── 2.3.1 — Mapping Entities to XML Elements
-│   │   ├── 2.3.2 — Representing Records and Collections
-│   │   ├── 2.3.3 — Modeling One-to-One Relationships
-│   │   ├── 2.3.4 — Modeling One-to-Many Relationships
-│   │   └── 2.3.5 — Embedded Structures and Identifier References
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 2.4 section:
-```
-02. XML Hierarchical Structures and Data Modeling
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — XML Data Representation Conventions
-│   │   ├── 2.4.1 — Representing Numbers and Boolean Values
-│   │   ├── 2.4.2 — Representing Dates and Times
-│   │   ├── 2.4.3 — Missing Elements and Empty Values
-│   │   ├── 2.4.4 — Representing Binary Data with Base64
-│   │   └── 2.4.5 — Language Metadata with xml:lang
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject XML
-
-create lesson 2.5 section:
-```
-02. XML Hierarchical Structures and Data Modeling
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — XML Document Design
-│   │   ├── 2.5.1 — Data-Centric and Document-Centric XML
-│   │   ├── 2.5.2 — Consistent Element and Attribute Naming
-│   │   ├── 2.5.3 — Flat and Deeply Nested Document Structures
-│   │   ├── 2.5.4 — Reusable and Extensible Document Models
-│   │   └── 2.5.5 — XML Document Design Trade-offs
+Lesson 2.5 — Characters and Text Direction
+│       ├── 2.5.1 — Unicode and UTF-8 Encoding
+│       ├── 2.5.2 — Named Character References
+│       ├── 2.5.3 — Numeric Character References
+│       ├── 2.5.4 — Reserved Characters and Escaping
+│       ├── 2.5.5 — Nonbreaking Spaces and Word Breaks
+│       └── 2.5.6 — Text Direction, bdi and bdo
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -465,231 +245,461 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 1.1 section:
 ```
-01. jQuery Foundations and Development Environment
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to jQuery
-│   │   ├── 1.1.1 — What Is jQuery?
-│   │   ├── 1.1.2 — JavaScript Libraries and Their Responsibilities
-│   │   ├── 1.1.3 — Cross-Browser JavaScript Abstractions
-│   │   ├── 1.1.4 — Simplifying DOM Manipulation and Events
-│   │   ├── 1.1.5 — jQuery versus Native JavaScript
-│   │   └── 1.1.6 — Modern jQuery Use Cases and Limitations
+Lesson 1.1 — Introduction to the Internet of Things
+│   │   ├── 1.1.1 — What Is the Internet of Things?
+│   │   ├── 1.1.2 — Physical Objects and Connected Devices
+│   │   ├── 1.1.3 — Sensing, Communication and Actuation
+│   │   ├── 1.1.4 — Traditional Computing Versus IoT
+│   │   ├── 1.1.5 — Machine-to-Machine Communication
+│   │   └── 1.1.6 — IoT Applications Across Industries
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 1.2 section:
 ```
-01. jQuery Foundations and Development Environment
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Web Development Foundations for jQuery
-│   │   ├── 1.2.1 — HTML Elements and Document Structure
-│   │   ├── 1.2.2 — CSS Selectors and Style Rules
-│   │   ├── 1.2.3 — JavaScript and Browser Execution
-│   │   ├── 1.2.4 — Document Object Model
-│   │   ├── 1.2.5 — Browser Events and User Interaction
-│   │   └── 1.2.6 — Client and Server Communication
+Lesson 1.2 — IoT System Architecture
+│   │   ├── 1.2.1 — Device, Network and Application Layers
+│   │   ├── 1.2.2 — Sensors and Actuators
+│   │   ├── 1.2.3 — Embedded Processing Units
+│   │   ├── 1.2.4 — Gateways and Edge Nodes
+│   │   ├── 1.2.5 — Cloud Platforms and Backend Services
+│   │   └── 1.2.6 — End-to-End IoT Data Flow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 1.3 section:
 ```
-01. jQuery Foundations and Development Environment
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — JavaScript Essentials for jQuery
-│   │   ├── 1.3.1 — Variables, Constants and Data Types
-│   │   ├── 1.3.2 — Functions and Callback Functions
-│   │   ├── 1.3.3 — Objects and Arrays
-│   │   ├── 1.3.4 — Conditional Statements and Iteration
-│   │   ├── 1.3.5 — Function Scope and Closures
-│   │   ├── 1.3.6 — Function Context and the this Keyword
-│   │   └── 1.3.7 — Asynchronous JavaScript Fundamentals
+Lesson 1.3 — IoT Communication and Interaction Models
+│   │   ├── 1.3.1 — Device-to-Device Communication
+│   │   ├── 1.3.2 — Device-to-Gateway Communication
+│   │   ├── 1.3.3 — Device-to-Cloud Communication
+│   │   ├── 1.3.4 — Request-Response Communication
+│   │   ├── 1.3.5 — Publish-Subscribe Communication
+│   │   └── 1.3.6 — Event-Driven IoT Systems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 1.4 section:
 ```
-01. jQuery Foundations and Development Environment
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Installing and Configuring jQuery
-│   │   ├── 1.4.1 — jQuery Distribution Files
-│   │   ├── 1.4.2 — Loading jQuery through a CDN
-│   │   ├── 1.4.3 — Downloading and Hosting jQuery Locally
-│   │   ├── 1.4.4 — Installing jQuery with npm
-│   │   ├── 1.4.5 — Full versus Slim jQuery Builds
-│   │   └── 1.4.6 — Version Compatibility and Script Loading Order
+Lesson 1.4 — IoT Data and Device State
+│   │   ├── 1.4.1 — Sensor Measurements and Telemetry
+│   │   ├── 1.4.2 — Device Metadata and Unique Identity
+│   │   ├── 1.4.3 — Device Events and Notifications
+│   │   ├── 1.4.4 — Commands and Configuration Messages
+│   │   ├── 1.4.5 — Reported State and Desired State
+│   │   └── 1.4.6 — Device State Synchronization
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 1.5 section:
 ```
-01. jQuery Foundations and Development Environment
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Creating the First jQuery Application
-│       ├── 1.5.1 — Connecting jQuery to an HTML Document
-│       ├── 1.5.2 — The jQuery Function and Dollar Alias
-│       ├── 1.5.3 — Waiting for DOM Readiness
-│       ├── 1.5.4 — Selecting the First HTML Element
-│       ├── 1.5.5 — Responding to a Button Click
-│       └── 1.5.6 — Inspecting Execution with Browser Developer Tools
+Lesson 1.5 — IoT System Design Requirements
+│       ├── 1.5.1 — Functional and Nonfunctional Requirements
+│       ├── 1.5.2 — Latency and Communication Bandwidth
+│       ├── 1.5.3 — Power Consumption and Battery Life
+│       ├── 1.5.4 — Reliability and Availability
+│       ├── 1.5.5 — Scalability and Interoperability
+│       └── 1.5.6 — Security, Privacy and Lifecycle Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 2.1 section:
 ```
-02. jQuery Objects, Selectors and Element Collections
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Understanding jQuery Objects
-│   │   ├── 2.1.1 — Native DOM Elements versus jQuery Objects
-│   │   ├── 2.1.2 — Wrapping DOM Elements with jQuery
-│   │   ├── 2.1.3 — Matched Element Collections
-│   │   ├── 2.1.4 — Collection Length and Indexed Access
-│   │   ├── 2.1.5 — Retrieving Native Elements with get()
-│   │   └── 2.1.6 — Method Chaining and Collection Return Values
+Lesson 2.1 — Electrical and Circuit Foundations
+│   │   ├── 2.1.1 — Voltage, Current and Resistance
+│   │   ├── 2.1.2 — Ohm's Law
+│   │   ├── 2.1.3 — Electrical Power and Energy
+│   │   ├── 2.1.4 — Series and Parallel Circuits
+│   │   ├── 2.1.5 — Ground and Voltage References
+│   │   └── 2.1.6 — Basic Electrical Circuit Measurements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 2.2 section:
 ```
-02. jQuery Objects, Selectors and Element Collections
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Basic jQuery Selectors
-│   │   ├── 2.2.1 — Element Type Selectors
-│   │   ├── 2.2.2 — ID Selectors
-│   │   ├── 2.2.3 — Class Selectors
-│   │   ├── 2.2.4 — Universal Selectors
-│   │   ├── 2.2.5 — Combined and Multiple Selectors
-│   │   └── 2.2.6 — Descendant and Child Selectors
+Lesson 2.2 — Electronic Components
+│   │   ├── 2.2.1 — Resistors and Capacitors
+│   │   ├── 2.2.2 — Diodes and LEDs
+│   │   ├── 2.2.3 — Transistors and MOSFETs
+│   │   ├── 2.2.4 — Switches and Push Buttons
+│   │   ├── 2.2.5 — Voltage Regulators and Power Conversion
+│   │   └── 2.2.6 — Protection Components and Safe Circuit Design
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 2.3 section:
 ```
-02. jQuery Objects, Selectors and Element Collections
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Attribute and Structural Selectors
-│   │   ├── 2.3.1 — Attribute Presence Selectors
-│   │   ├── 2.3.2 — Exact Attribute Value Matching
-│   │   ├── 2.3.3 — Attribute Prefix, Suffix and Substring Matching
-│   │   ├── 2.3.4 — Sibling Selectors
-│   │   ├── 2.3.5 — Child Position and Structural Pseudo-Classes
-│   │   └── 2.3.6 — Combining Attribute and Structural Conditions
+Lesson 2.3 — Digital and Analog Signals
+│   │   ├── 2.3.1 — Continuous and Discrete Electrical Signals
+│   │   ├── 2.3.2 — Digital Logic States and Voltage Thresholds
+│   │   ├── 2.3.3 — Pull-Up and Pull-Down Resistors
+│   │   ├── 2.3.4 — Analog-to-Digital Conversion
+│   │   ├── 2.3.5 — Digital-to-Analog Conversion
+│   │   └── 2.3.6 — Pulse-Width Modulation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 2.4 section:
 ```
-02. jQuery Objects, Selectors and Element Collections
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — jQuery-Specific Selector Extensions
-│   │   ├── 2.4.1 — Visibility Filters
-│   │   ├── 2.4.2 — Text Content Matching with :contains
-│   │   ├── 2.4.3 — Descendant Matching with :has
-│   │   ├── 2.4.4 — Form Input Type Selectors
-│   │   ├── 2.4.5 — Checked, Selected and Disabled State Selectors
-│   │   └── 2.4.6 — Deprecated Positional Selectors and Modern Alternatives
+Lesson 2.4 — GPIO and Peripheral Interfacing
+│   │   ├── 2.4.1 — General-Purpose Input/Output
+│   │   ├── 2.4.2 — Digital Input and Output Configuration
+│   │   ├── 2.4.3 — Pin Multiplexing and Alternate Functions
+│   │   ├── 2.4.4 — Logic-Level Conversion
+│   │   ├── 2.4.5 — Current Limits and Peripheral Drivers
+│   │   └── 2.4.6 — Safe Low-Voltage Hardware Interfacing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject jQuery
+Subject Internet of Things (IoT)
 
 create lesson 2.5 section:
 ```
-02. jQuery Objects, Selectors and Element Collections
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Selector Context and Collection Processing
-│       ├── 2.5.1 — Selecting Elements within a Context
-│       ├── 2.5.2 — Implicit Iteration over Collections
-│       ├── 2.5.3 — Explicit Iteration with .each()
-│       ├── 2.5.4 — Collection Transformation with .map()
-│       ├── 2.5.5 — Converting Collections to Arrays
-│       └── 2.5.6 — Handling Empty and Dynamically Changing Collections
+Lesson 2.5 — Circuit Prototyping and Hardware Diagnostics
+│       ├── 2.5.1 — Circuit Schematics and Breadboards
+│       ├── 2.5.2 — Component Selection and Datasheet Interpretation
+│       ├── 2.5.3 — Multimeter-Based Circuit Inspection
+│       ├── 2.5.4 — Oscilloscopes and Logic Analyzers
+│       ├── 2.5.5 — Signal Integrity and Electrical Noise
+│       └── 2.5.6 — Diagnosing Wiring and Component Failures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Jenkins
+
+create lesson 1.1 section:
+```
+01. Continuous Integration and Jenkins Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Software Delivery
+│   │   ├── 1.1.1 — Software Development Lifecycle
+│   │   ├── 1.1.2 — Source Code, Builds and Executable Artifacts
+│   │   ├── 1.1.3 — Development, Testing and Production Environments
+│   │   ├── 1.1.4 — Manual Software Delivery Workflows
+│   │   ├── 1.1.5 — Challenges of Manual Integration
+│   │   └── 1.1.6 — Automated Software Delivery
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 1.2 section:
+```
+01. Continuous Integration and Jenkins Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Continuous Integration and Continuous Delivery
+│   │   ├── 1.2.1 — Continuous Integration (CI)
+│   │   ├── 1.2.2 — Continuous Delivery
+│   │   ├── 1.2.3 — Continuous Deployment
+│   │   ├── 1.2.4 — CI/CD Pipeline Stages
+│   │   ├── 1.2.5 — Automated Feedback Loops
+│   │   └── 1.2.6 — Differences Between CI, Delivery and Deployment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 1.3 section:
+```
+01. Continuous Integration and Jenkins Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Introduction to Jenkins
+│   │   ├── 1.3.1 — What Is Jenkins?
+│   │   ├── 1.3.2 — Jenkins as an Automation Server
+│   │   ├── 1.3.3 — Jobs, Builds and Pipelines
+│   │   ├── 1.3.4 — Jenkins Plugin Architecture
+│   │   ├── 1.3.5 — Jenkins Integration Ecosystem
+│   │   └── 1.3.6 — Jenkins Software Delivery Workflows
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 1.4 section:
+```
+01. Continuous Integration and Jenkins Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Jenkins System Architecture
+│   │   ├── 1.4.1 — Jenkins Controller
+│   │   ├── 1.4.2 — Jenkins Agents
+│   │   ├── 1.4.3 — Nodes and Executors
+│   │   ├── 1.4.4 — Build Queue and Scheduling
+│   │   ├── 1.4.5 — Job Configuration and Workspaces
+│   │   └── 1.4.6 — Controller-Agent Communication and Build Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 1.5 section:
+```
+01. Continuous Integration and Jenkins Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Software Delivery Prerequisites
+│       ├── 1.5.1 — Version Control and Source Repositories
+│       ├── 1.5.2 — Branches, Commits and Merge Requests
+│       ├── 1.5.3 — Command-Line and Shell Script Basics
+│       ├── 1.5.4 — Build Tools and Dependency Management
+│       ├── 1.5.5 — Automated Testing Fundamentals
+│       └── 1.5.6 — Build Artifacts and Deployment Targets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 2.1 section:
+```
+02. Jenkins Installation and Initial Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Preparing a Jenkins Environment
+│   │   ├── 2.1.1 — Hardware and Software Requirements
+│   │   ├── 2.1.2 — Java Runtime and Jenkins Compatibility
+│   │   ├── 2.1.3 — Long-Term Support and Weekly Releases
+│   │   ├── 2.1.4 — Local and Remote Jenkins Installations
+│   │   └── 2.1.5 — Network Ports and Storage Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 2.2 section:
+```
+02. Jenkins Installation and Initial Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Installing Jenkins
+│   │   ├── 2.2.1 — Package-Based Installation on Linux
+│   │   ├── 2.2.2 — Windows-Based Installation
+│   │   ├── 2.2.3 — Running Jenkins with a WAR File
+│   │   ├── 2.2.4 — Running Jenkins in a Docker Container
+│   │   ├── 2.2.5 — Starting and Stopping Jenkins
+│   │   └── 2.2.6 — Verifying Installation and Service Health
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 2.3 section:
+```
+02. Jenkins Installation and Initial Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Initial Jenkins Setup
+│   │   ├── 2.3.1 — Accessing the Jenkins Web Interface
+│   │   ├── 2.3.2 — Initial Administrator Password
+│   │   ├── 2.3.3 — Setup Wizard and Initial Plugins
+│   │   ├── 2.3.4 — Creating an Administrator Account
+│   │   ├── 2.3.5 — Configuring the Jenkins URL
+│   │   └── 2.3.6 — Completing Initial Security Configuration
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 2.4 section:
+```
+02. Jenkins Installation and Initial Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Navigating the Jenkins Dashboard
+│   │   ├── 2.4.1 — Dashboard and Job Overview
+│   │   ├── 2.4.2 — Build Status and Build History
+│   │   ├── 2.4.3 — Build Queue and Executor Status
+│   │   ├── 2.4.4 — Job Configuration Interface
+│   │   ├── 2.4.5 — Build Console Output
+│   │   └── 2.4.6 — Jenkins Management and System Information
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Jenkins
+
+create lesson 2.5 section:
+```
+02. Jenkins Installation and Initial Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Global Configuration and Tools
+│       ├── 2.5.1 — System Configuration
+│       ├── 2.5.2 — Global Environment Variables
+│       ├── 2.5.3 — JDK Tool Configuration
+│       ├── 2.5.4 — Git, Maven and Gradle Tool Configuration
+│       ├── 2.5.5 — Automatic and Manual Tool Installation
+│       └── 2.5.6 — JENKINS_HOME and Persistent Configuration
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

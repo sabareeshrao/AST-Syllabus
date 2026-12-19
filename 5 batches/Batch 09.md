@@ -2,452 +2,238 @@
 
 ## Subjects in this batch
 
-- Data Science
-- Distributed Systems
-- Elasticsearch
-- Embedded Systems
-- Express.js
+- Python for Data Analysis
+- Retrieval-Augmented Generation (RAG)
+- Speech and Audio AI
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 1.1 section:
 ```
-01. Data Science Foundations
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Data Science
-│   │   ├── 1.1.1 — What Is Data Science?
-│   │   ├── 1.1.2 — Data Science vs. Analytics and Engineering
-│   │   ├── 1.1.3 — Descriptive, Predictive and Prescriptive Tasks
-│   │   ├── 1.1.4 — Roles in a Data Science Team
-│   │   └── 1.1.5 — Real-World Data Science Applications
+Lesson 1.1 — Introduction to Data Analysis
+│   │   ├── 1.1.1 — What Is Data?
+│   │   ├── 1.1.2 — What Is Data Analysis?
+│   │   ├── 1.1.3 — Raw Data, Information and Insights
+│   │   ├── 1.1.4 — Descriptive, Diagnostic, Predictive and Prescriptive Analysis
+│   │   ├── 1.1.5 — Data Analysis Lifecycle
+│   │   └── 1.1.6 — Role of Python in Data Analysis
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 1.2 section:
 ```
-01. Data Science Foundations
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Data Science Lifecycle
-│   │   ├── 1.2.1 — Problem Definition
-│   │   ├── 1.2.2 — Data Acquisition and Preparation
-│   │   ├── 1.2.3 — Exploratory Analysis
-│   │   ├── 1.2.4 — Model Building and Evaluation
-│   │   └── 1.2.5 — Deployment and Monitoring
+Lesson 1.2 — Understanding Data Structures and Types
+│   │   ├── 1.2.1 — Structured, Semi-Structured and Unstructured Data
+│   │   ├── 1.2.2 — Observations, Variables and Datasets
+│   │   ├── 1.2.3 — Numerical and Categorical Variables
+│   │   ├── 1.2.4 — Discrete and Continuous Variables
+│   │   ├── 1.2.5 — Nominal, Ordinal, Interval and Ratio Scales
+│   │   └── 1.2.6 — Tabular, Time-Series and Hierarchical Data
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 1.3 section:
 ```
-01. Data Science Foundations
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Problem Framing and Success Metrics
-│   │   ├── 1.3.1 — Business and Research Questions
-│   │   ├── 1.3.2 — Defining Prediction Targets
-│   │   ├── 1.3.3 — Choosing Units of Analysis
-│   │   ├── 1.3.4 — Baseline and Success Criteria
-│   │   └── 1.3.5 — Identifying Constraints and Risks
+Lesson 1.3 — Python Data Analysis Ecosystem
+│   │   ├── 1.3.1 — Python Interpreter and Package Ecosystem
+│   │   ├── 1.3.2 — NumPy and Numerical Computing
+│   │   ├── 1.3.3 — pandas and Tabular Data Analysis
+│   │   ├── 1.3.4 — Matplotlib and Data Visualization
+│   │   ├── 1.3.5 — Seaborn and Statistical Visualization
+│   │   └── 1.3.6 — SciPy and Statistical Computing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 1.4 section:
 ```
-01. Data Science Foundations
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Data Concepts and Measurement
-│   │   ├── 1.4.1 — Structured and Unstructured Data
-│   │   ├── 1.4.2 — Categorical and Numerical Variables
-│   │   ├── 1.4.3 — Measurement Scales
-│   │   ├── 1.4.4 — Observations, Features and Targets
-│   │   └── 1.4.5 — Data Quality and Representativeness
+Lesson 1.4 — Setting Up an Analysis Environment
+│   │   ├── 1.4.1 — Installing Python
+│   │   ├── 1.4.2 — Package Management with pip
+│   │   ├── 1.4.3 — Virtual Environments
+│   │   ├── 1.4.4 — Conda Environment Management
+│   │   ├── 1.4.5 — JupyterLab and Notebook Setup
+│   │   └── 1.4.6 — Dependency Management and Environment Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 1.5 section:
 ```
-01. Data Science Foundations
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Data Science Tooling and Environments
-│       ├── 1.5.1 — Python and SQL Ecosystem
-│       ├── 1.5.2 — Notebooks and Interactive Analysis
-│       ├── 1.5.3 — Package and Environment Management
-│       ├── 1.5.4 — File and Project Organization
-│       └── 1.5.5 — Reproducible Experiment Workflows
+Lesson 1.5 — Jupyter Notebook Workflows
+│       ├── 1.5.1 — Code and Markdown Cells
+│       ├── 1.5.2 — Notebook Kernels and Execution State
+│       ├── 1.5.3 — Cell Execution Order and Variable Persistence
+│       ├── 1.5.4 — Displaying Tables, Expressions and Charts
+│       ├── 1.5.5 — Magic Commands and Notebook Utilities
+│       └── 1.5.6 — Reproducible Notebook Execution
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 2.1 section:
 ```
-02. Python Programming for Data Science
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Python Programming Foundations
-│   │   ├── 2.1.1 — Variables and Data Types
-│   │   ├── 2.1.2 — Lists, Tuples and Dictionaries
-│   │   ├── 2.1.3 — Operators and Expressions
-│   │   ├── 2.1.4 — Conditionals and Loops
-│   │   └── 2.1.5 — Functions and Modules
+Lesson 2.1 — Variables and Fundamental Data Types
+│   │   ├── 2.1.1 — Variables and Value Assignment
+│   │   ├── 2.1.2 — Integers and Floating-Point Numbers
+│   │   ├── 2.1.3 — Strings and Boolean Values
+│   │   ├── 2.1.4 — None and Missing Information
+│   │   ├── 2.1.5 — Type Inspection and Conversion
+│   │   └── 2.1.6 — Dynamic Typing and Object References
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 2.2 section:
 ```
-02. Python Programming for Data Science
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Scientific Python Foundations
-│   │   ├── 2.2.1 — NumPy Arrays
-│   │   ├── 2.2.2 — Array Shapes and Indexing
-│   │   ├── 2.2.3 — Vectorized Operations
-│   │   ├── 2.2.4 — Broadcasting
-│   │   └── 2.2.5 — Numerical Aggregation
+Lesson 2.2 — Python Operators and Expressions
+│   │   ├── 2.2.1 — Arithmetic Operators
+│   │   ├── 2.2.2 — Comparison Operators
+│   │   ├── 2.2.3 — Boolean and Logical Operators
+│   │   ├── 2.2.4 — Membership and Identity Operators
+│   │   ├── 2.2.5 — Operator Precedence
+│   │   └── 2.2.6 — Building Analytical Expressions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 2.3 section:
 ```
-02. Python Programming for Data Science
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Pandas Fundamentals
-│   │   ├── 2.3.1 — Series and DataFrames
-│   │   ├── 2.3.2 — Reading and Inspecting Data
-│   │   ├── 2.3.3 — Selecting and Filtering Data
-│   │   ├── 2.3.4 — Sorting and Column Transformations
-│   │   └── 2.3.5 — Grouping and Aggregating Data
+Lesson 2.3 — Conditional Logic and Iteration
+│   │   ├── 2.3.1 — if, elif and else Statements
+│   │   ├── 2.3.2 — Boolean Conditions and Compound Expressions
+│   │   ├── 2.3.3 — for Loops and Iteration
+│   │   ├── 2.3.4 — while Loops
+│   │   ├── 2.3.5 — range, break and continue
+│   │   └── 2.3.6 — Conditional Data Processing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 2.4 section:
 ```
-02. Python Programming for Data Science
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Python Data Integration
-│   │   ├── 2.4.1 — Joining DataFrames
-│   │   ├── 2.4.2 — Concatenating and Reshaping Data
-│   │   ├── 2.4.3 — Working with Dates and Times
-│   │   ├── 2.4.4 — Reading and Writing File Formats
-│   │   └── 2.4.5 — Validating DataFrame Operations
+Lesson 2.4 — Python Functions and Reusable Calculations
+│   │   ├── 2.4.1 — Function Definition and Invocation
+│   │   ├── 2.4.2 — Parameters and Arguments
+│   │   ├── 2.4.3 — Return Values
+│   │   ├── 2.4.4 — Default and Keyword Arguments
+│   │   ├── 2.4.5 — Variable Scope
+│   │   └── 2.4.6 — Lambda Functions and Analytical Transformations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Data Science
+Subject Python for Data Analysis
 
 create lesson 2.5 section:
 ```
-02. Python Programming for Data Science
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Reusable Data Science Code
-│       ├── 2.5.1 — Functions for Data Processing
-│       ├── 2.5.2 — Exception Handling
-│       ├── 2.5.3 — Configuration and Logging
-│       ├── 2.5.4 — Testing Analysis Functions
-│       └── 2.5.5 — Organizing Notebooks and Scripts
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Distributed Systems
-
-create lesson 1.1 section:
-```
-01. Distributed System Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Distributed Systems
-│   │   ├── 1.1.1 — What Is a Distributed System?
-│   │   ├── 1.1.2 — Independent Nodes and Network Communication
-│   │   ├── 1.1.3 — Shared Goals and Coordinated Computation
-│   │   ├── 1.1.4 — Centralized Versus Distributed Systems
-│   │   └── 1.1.5 — Real-World Distributed System Examples
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 1.2 section:
-```
-01. Distributed System Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Distributed System Characteristics
-│   │   ├── 1.2.1 — Concurrency and Independent Execution
-│   │   ├── 1.2.2 — Absence of a Global Clock
-│   │   ├── 1.2.3 — Partial Failures
-│   │   ├── 1.2.4 — Geographic and Network Distribution
-│   │   └── 1.2.5 — Heterogeneity and Component Autonomy
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 1.3 section:
-```
-01. Distributed System Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Distributed System Architectures
-│   │   ├── 1.3.1 — Client-Server Architecture
-│   │   ├── 1.3.2 — Peer-to-Peer Architecture
-│   │   ├── 1.3.3 — Multitier Distributed Architecture
-│   │   ├── 1.3.4 — Cluster-Based and Decentralized Architecture
-│   │   └── 1.3.5 — Service-Oriented and Microservice Architecture
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 1.4 section:
-```
-01. Distributed System Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Distribution Transparency
-│   │   ├── 1.4.1 — Access and Location Transparency
-│   │   ├── 1.4.2 — Replication Transparency
-│   │   ├── 1.4.3 — Concurrency and Migration Transparency
-│   │   ├── 1.4.4 — Failure Transparency
-│   │   └── 1.4.5 — Transparency Limitations and Trade-Offs
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 1.5 section:
-```
-01. Distributed System Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Distributed System Design Objectives
-│       ├── 1.5.1 — Scalability and Elasticity
-│       ├── 1.5.2 — Availability and Reliability
-│       ├── 1.5.3 — Consistency and Correctness
-│       ├── 1.5.4 — Latency and Throughput
-│       └── 1.5.5 — Fundamental Distributed System Trade-Offs
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 2.1 section:
-```
-02. Distributed Computation Models and Failure Assumptions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Distributed Processes and State
-│   │   ├── 2.1.1 — Processes, Nodes and Execution Contexts
-│   │   ├── 2.1.2 — Local State and Global State
-│   │   ├── 2.1.3 — Local Events and Communication Events
-│   │   ├── 2.1.4 — Distributed State Machines
-│   │   └── 2.1.5 — System Execution and Event Traces
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 2.2 section:
-```
-02. Distributed Computation Models and Failure Assumptions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Distributed Timing Models
-│   │   ├── 2.2.1 — Synchronous System Assumptions
-│   │   ├── 2.2.2 — Asynchronous System Assumptions
-│   │   ├── 2.2.3 — Partially Synchronous Systems
-│   │   ├── 2.2.4 — Process Speed and Message Delay Bounds
-│   │   └── 2.2.5 — Timing Assumptions and Algorithm Guarantees
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 2.3 section:
-```
-02. Distributed Computation Models and Failure Assumptions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Communication and Network Failure Models
-│   │   ├── 2.3.1 — Reliable and Unreliable Communication
-│   │   ├── 2.3.2 — Message Loss, Duplication and Reordering
-│   │   ├── 2.3.3 — Variable Network Latency
-│   │   ├── 2.3.4 — Network Partitions and Unidirectional Failures
-│   │   └── 2.3.5 — Distinguishing Slow Nodes from Failed Nodes
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 2.4 section:
-```
-02. Distributed Computation Models and Failure Assumptions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Process Failure Models
-│   │   ├── 2.4.1 — Crash-Stop Failures
-│   │   ├── 2.4.2 — Crash-Recovery Failures
-│   │   ├── 2.4.3 — Omission and Timing Failures
-│   │   ├── 2.4.4 — Byzantine Failures
-│   │   └── 2.4.5 — Fault Models and Failure Assumptions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Distributed Systems
-
-create lesson 2.5 section:
-```
-02. Distributed Computation Models and Failure Assumptions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Distributed Correctness and Impossibility
-│       ├── 2.5.1 — Safety Properties
-│       ├── 2.5.2 — Liveness Properties
-│       ├── 2.5.3 — Distributed Invariants
-│       ├── 2.5.4 — Fairness and Termination Assumptions
-│       └── 2.5.5 — Limits of Coordination Under Uncertainty
+Lesson 2.5 — Errors, Modules and Python Code Organization
+│       ├── 2.5.1 — Syntax and Runtime Errors
+│       ├── 2.5.2 — Exceptions and Tracebacks
+│       ├── 2.5.3 — try, except, else and finally
+│       ├── 2.5.4 — Importing Modules and Packages
+│       ├── 2.5.5 — Creating Reusable Analysis Modules
+│       └── 2.5.6 — Debugging and Validating Python Calculations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -456,220 +242,234 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.1 section:
 ```
-01. Elasticsearch and Search Engine Foundations
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Elasticsearch
-│   │   ├── 1.1.1 — What Is Elasticsearch?
-│   │   ├── 1.1.2 — Search Engines and Databases
-│   │   ├── 1.1.3 — Document-Oriented Storage
-│   │   ├── 1.1.4 — Search and Analytics Capabilities
-│   │   └── 1.1.5 — Real-World Elasticsearch Use Cases
+Lesson 1.1 — Understanding Retrieval-Augmented Generation
+│   │   ├── 1.1.1 — What Is Artificial Intelligence?
+│   │   ├── 1.1.2 — What Is a Generative Language Model?
+│   │   ├── 1.1.3 — Knowledge Stored within Model Parameters
+│   │   ├── 1.1.4 — External Knowledge Sources
+│   │   ├── 1.1.5 — What Is Retrieval-Augmented Generation?
+│   │   └── 1.1.6 — Generating Answers from Retrieved Evidence
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.2 section:
 ```
-01. Elasticsearch and Search Engine Foundations
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Full-Text Search Fundamentals
-│   │   ├── 1.2.1 — Structured and Unstructured Data
-│   │   ├── 1.2.2 — Exact Matching and Text Search
-│   │   ├── 1.2.3 — Words, Terms and Tokens
-│   │   ├── 1.2.4 — Matching Documents to Queries
-│   │   └── 1.2.5 — Introduction to Search Relevance
+Lesson 1.2 — Why Language Models Need Retrieval
+│   │   ├── 1.2.1 — Training Data and Knowledge Cutoffs
+│   │   ├── 1.2.2 — Hallucinations and Unsupported Claims
+│   │   ├── 1.2.3 — Private and Organization-Specific Knowledge
+│   │   ├── 1.2.4 — Frequently Changing Information
+│   │   ├── 1.2.5 — Limited Context Windows
+│   │   └── 1.2.6 — Evidence Traceability and Answer Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.3 section:
 ```
-01. Elasticsearch and Search Engine Foundations
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Apache Lucene and Inverted Indexes
-│   │   ├── 1.3.1 — What Is Apache Lucene?
-│   │   ├── 1.3.2 — Forward and Inverted Indexes
-│   │   ├── 1.3.3 — Term Dictionaries
-│   │   ├── 1.3.4 — Posting Lists and Document References
-│   │   └── 1.3.5 — Retrieving Documents Using an Inverted Index
+Lesson 1.3 — Fundamental RAG Architecture
+│   │   ├── 1.3.1 — Source Documents and Knowledge Collections
+│   │   ├── 1.3.2 — Document Processing and Indexing
+│   │   ├── 1.3.3 — User Queries and Retrieval
+│   │   ├── 1.3.4 — Selecting Relevant Information
+│   │   ├── 1.3.5 — Constructing Evidence-Augmented Prompts
+│   │   ├── 1.3.6 — Generating Grounded Answers
+│   │   └── 1.3.7 — Complete Offline Indexing and Online Answering Pipelines
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.4 section:
 ```
-01. Elasticsearch and Search Engine Foundations
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Elasticsearch Core Building Blocks
-│   │   ├── 1.4.1 — Clusters and Nodes
-│   │   ├── 1.4.2 — Indexes and Documents
-│   │   ├── 1.4.3 — Fields and Document Identifiers
-│   │   ├── 1.4.4 — Primary and Replica Shards
-│   │   └── 1.4.5 — Relationships Between Core Components
+Lesson 1.4 — RAG versus Alternative Knowledge Integration Methods
+│   │   ├── 1.4.1 — Direct Prompting with Existing Knowledge
+│   │   ├── 1.4.2 — Long-Context Document Processing
+│   │   ├── 1.4.3 — Continued Model Pretraining
+│   │   ├── 1.4.4 — Supervised Fine-Tuning
+│   │   ├── 1.4.5 — External Database and Tool-Based Question Answering
+│   │   └── 1.4.6 — Selecting RAG, Fine-Tuning or Direct Context according to Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.5 section:
 ```
-01. Elasticsearch and Search Engine Foundations
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Elasticsearch Ecosystem
-│       ├── 1.5.1 — Elasticsearch as the Search Engine
-│       ├── 1.5.2 — Kibana and Data Exploration
-│       ├── 1.5.3 — Logstash and Data Processing
-│       ├── 1.5.4 — Elastic Agent and Data Collection
-│       └── 1.5.5 — End-to-End Elastic Stack Data Flow
+Lesson 1.5 — RAG Applications and Architectural Evolution
+│       ├── 1.5.1 — Document Question Answering
+│       ├── 1.5.2 — Enterprise Knowledge Assistants
+│       ├── 1.5.3 — Technical Documentation and Code Search
+│       ├── 1.5.4 — Research and Multi-Document Knowledge Discovery
+│       ├── 1.5.5 — Naive, Advanced and Modular RAG
+│       ├── 1.5.6 — Graph-Based, Multimodal and Agentic RAG
+│       └── 1.5.7 — Understanding the Capabilities and Limitations of RAG Systems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.1 section:
 ```
-02. Installation, Configuration and Developer Tools
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Setting Up Elasticsearch
-│   │   ├── 2.1.1 — Local and Cloud Deployment Options
-│   │   ├── 2.1.2 — Operating System and Resource Requirements
-│   │   ├── 2.1.3 — Running Elasticsearch Locally
-│   │   ├── 2.1.4 — Running Elasticsearch Using Docker
-│   │   └── 2.1.5 — Verifying a Running Instance
+Lesson 2.1 — Algebra and Mathematical Functions
+│   │   ├── 2.1.1 — Variables, Constants and Parameters
+│   │   ├── 2.1.2 — Mathematical Functions and Domains
+│   │   ├── 2.1.3 — Linear and Nonlinear Functions
+│   │   ├── 2.1.4 — Exponential and Logarithmic Functions
+│   │   ├── 2.1.5 — Summation and Product Notation
+│   │   └── 2.1.6 — Numerical Evaluation of Retrieval Scoring Functions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.2 section:
 ```
-02. Installation, Configuration and Developer Tools
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Elasticsearch Configuration
-│   │   ├── 2.2.1 — Configuration Files and Settings
-│   │   ├── 2.2.2 — Cluster and Node Names
-│   │   ├── 2.2.3 — Network Interfaces and Ports
-│   │   ├── 2.2.4 — Data and Log Directories
-│   │   └── 2.2.5 — Static and Dynamic Settings
+Lesson 2.2 — Vectors and Feature Representation
+│   │   ├── 2.2.1 — Scalars, Vectors and Feature Dimensions
+│   │   ├── 2.2.2 — Vector Addition and Scalar Multiplication
+│   │   ├── 2.2.3 — Dot Products and Vector Magnitudes
+│   │   ├── 2.2.4 — Sparse and Dense Vector Representations
+│   │   ├── 2.2.5 — Vector Normalization
+│   │   └── 2.2.6 — Representing Documents and Queries as Vectors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.3 section:
 ```
-02. Installation, Configuration and Developer Tools
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Elasticsearch REST API
-│   │   ├── 2.3.1 — HTTP Requests and Responses
-│   │   ├── 2.3.2 — REST API Endpoints
-│   │   ├── 2.3.3 — JSON Request Bodies
-│   │   ├── 2.3.4 — Authentication and HTTPS Requests
-│   │   └── 2.3.5 — Understanding API Response Codes
+Lesson 2.3 — Distance and Similarity Measures
+│   │   ├── 2.3.1 — Euclidean Distance
+│   │   ├── 2.3.2 — Manhattan Distance
+│   │   ├── 2.3.3 — Cosine Similarity and Cosine Distance
+│   │   ├── 2.3.4 — Inner Product Similarity
+│   │   ├── 2.3.5 — Jaccard Similarity and Set Overlap
+│   │   ├── 2.3.6 — Relationships between Normalized Dot Products and Euclidean Distance
+│   │   └── 2.3.7 — Numerical Similarity Calculation and Candidate Ranking
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.4 section:
 ```
-02. Installation, Configuration and Developer Tools
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Kibana and Developer Tools
-│   │   ├── 2.4.1 — Connecting Kibana to Elasticsearch
-│   │   ├── 2.4.2 — Navigating the Kibana Interface
-│   │   ├── 2.4.3 — Using the Dev Tools Console
-│   │   ├── 2.4.4 — Executing and Inspecting API Requests
-│   │   └── 2.4.5 — Exploring Sample Data
+Lesson 2.4 — Matrices, Tensors and Dimensionality
+│   │   ├── 2.4.1 — Matrix Dimensions and Tensor Axes
+│   │   ├── 2.4.2 — Matrix Multiplication and Transposition
+│   │   ├── 2.4.3 — Batched Query-Document Similarity Computation
+│   │   ├── 2.4.4 — Linear Transformations and Feature Projection
+│   │   ├── 2.4.5 — Principal Component Analysis and Singular Value Decomposition
+│   │   └── 2.4.6 — High-Dimensional Geometry and the Curse of Dimensionality
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Elasticsearch
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.5 section:
 ```
-02. Installation, Configuration and Developer Tools
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Inspecting Cluster Information
-│       ├── 2.5.1 — Elasticsearch Info API
-│       ├── 2.5.2 — Cluster Health API
-│       ├── 2.5.3 — CAT APIs
-│       ├── 2.5.4 — Node and Index Statistics
-│       └── 2.5.5 — Diagnosing Basic Connection Problems
+Lesson 2.5 — Probability, Statistics and Information Theory
+│       ├── 2.5.1 — Random Variables and Probability Distributions
+│       ├── 2.5.2 — Joint and Conditional Probability
+│       ├── 2.5.3 — Bayes' Theorem and Probabilistic Relevance
+│       ├── 2.5.4 — Mean, Variance and Sampling Variability
+│       ├── 2.5.5 — Entropy and Information Content
+│       ├── 2.5.6 — Cross-Entropy and KL Divergence
+│       └── 2.5.7 — Statistical Comparison of Retrieval and Generation Results
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -678,468 +478,237 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 1.1 section:
 ```
-01. Embedded Systems Foundations
+01. Introduction to Speech and Audio Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Embedded Systems
-│   │   ├── 1.1.1 — What Is an Embedded System?
-│   │   ├── 1.1.2 — Dedicated Computing and Application-Specific Functions
-│   │   ├── 1.1.3 — Embedded Systems Versus General-Purpose Computers
-│   │   ├── 1.1.4 — Hardware, Firmware and Software Integration
-│   │   ├── 1.1.5 — Input, Processing and Output Architecture
-│   │   └── 1.1.6 — Embedded System Applications Across Industries
+Lesson 1.1 — Understanding Speech and Audio AI
+│   │   ├── 1.1.1 — What Is Sound?
+│   │   ├── 1.1.2 — What Is Audio?
+│   │   ├── 1.1.3 — Speech versus General Environmental Audio
+│   │   ├── 1.1.4 — What Is Speech and Audio Artificial Intelligence?
+│   │   ├── 1.1.5 — Representing Acoustic Information Computationally
+│   │   └── 1.1.6 — Transforming Audio into Predictions and Generated Outputs
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 1.2 section:
 ```
-01. Embedded Systems Foundations
+01. Introduction to Speech and Audio Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Embedded System Classification
-│   │   ├── 1.2.1 — Standalone Embedded Systems
-│   │   ├── 1.2.2 — Networked Embedded Systems
-│   │   ├── 1.2.3 — Portable and Battery-Powered Systems
-│   │   ├── 1.2.4 — Real-Time Embedded Systems
-│   │   ├── 1.2.5 — Safety-Critical and Mission-Critical Systems
-│   │   └── 1.2.6 — Cyber-Physical Systems and IoT Devices
+Lesson 1.2 — Fundamental Speech and Audio AI Tasks
+│   │   ├── 1.2.1 — Automatic Speech Recognition
+│   │   ├── 1.2.2 — Text-to-Speech Synthesis
+│   │   ├── 1.2.3 — Speaker Recognition and Diarization
+│   │   ├── 1.2.4 — Audio Classification and Sound Event Detection
+│   │   ├── 1.2.5 — Speech Enhancement and Source Separation
+│   │   ├── 1.2.6 — Music Information Retrieval
+│   │   └── 1.2.7 — Audio Generation and Spoken Language Understanding
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 1.3 section:
 ```
-01. Embedded Systems Foundations
+01. Introduction to Speech and Audio Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Embedded Hardware and Software Architecture
-│   │   ├── 1.3.1 — Processing Units and Memory
-│   │   ├── 1.3.2 — Sensors, Actuators and Communication Interfaces
-│   │   ├── 1.3.3 — Firmware and Device Drivers
-│   │   ├── 1.3.4 — Hardware Abstraction Layers
-│   │   ├── 1.3.5 — Bare-Metal and Operating System-Based Architecture
-│   │   └── 1.3.6 — End-to-End Embedded Data and Control Flow
+Lesson 1.3 — Evolution of Speech and Audio AI
+│   │   ├── 1.3.1 — Classical Acoustic Signal Processing
+│   │   ├── 1.3.2 — Template-Based Speech Recognition
+│   │   ├── 1.3.3 — Statistical Acoustic Modeling
+│   │   ├── 1.3.4 — Deep Neural Acoustic Models
+│   │   ├── 1.3.5 — End-to-End Speech Learning
+│   │   └── 1.3.6 — Audio Foundation Models and Neural Audio Generation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 1.4 section:
 ```
-01. Embedded Systems Foundations
+01. Introduction to Speech and Audio Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Embedded System Design Constraints
-│   │   ├── 1.4.1 — Processing and Memory Limitations
-│   │   ├── 1.4.2 — Real-Time Deadlines and Determinism
-│   │   ├── 1.4.3 — Energy and Thermal Constraints
-│   │   ├── 1.4.4 — Physical Size and Hardware Cost
-│   │   ├── 1.4.5 — Reliability and Environmental Requirements
-│   │   └── 1.4.6 — Hardware-Software Design Trade-Offs
+Lesson 1.4 — Challenges of Computational Audio Understanding
+│   │   ├── 1.4.1 — Background Noise and Acoustic Interference
+│   │   ├── 1.4.2 — Speaker, Accent and Pronunciation Variation
+│   │   ├── 1.4.3 — Reverberation and Recording Environment
+│   │   ├── 1.4.4 — Overlapping Speech and Multiple Sound Sources
+│   │   ├── 1.4.5 — Temporal Dependencies and Variable-Length Signals
+│   │   ├── 1.4.6 — Ambiguity in Spoken Language
+│   │   └── 1.4.7 — Generalization across Devices, Languages and Environments
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 1.5 section:
 ```
-01. Embedded Systems Foundations
+01. Introduction to Speech and Audio Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Embedded System Development Lifecycle
-│       ├── 1.5.1 — Functional and Nonfunctional Requirements
-│       ├── 1.5.2 — System Architecture and Component Selection
-│       ├── 1.5.3 — Hardware and Firmware Prototyping
-│       ├── 1.5.4 — System Integration and Verification
-│       ├── 1.5.5 — Manufacturing and Device Deployment
-│       └── 1.5.6 — Maintenance and Product Lifecycle Management
+Lesson 1.5 — End-to-End Audio AI Workflow
+│       ├── 1.5.1 — Defining an Acoustic or Spoken Language Problem
+│       ├── 1.5.2 — Acquiring and Annotating Audio Recordings
+│       ├── 1.5.3 — Preparing Waveforms and Acoustic Features
+│       ├── 1.5.4 — Selecting and Training Audio Models
+│       ├── 1.5.5 — Evaluating Acoustic Predictions and Generated Audio
+│       ├── 1.5.6 — Deploying Audio Processing Applications
+│       └── 1.5.7 — Monitoring Real-World Audio System Performance
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 2.1 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. Physics of Sound and Human Speech Production
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Basic Electrical Quantities
-│   │   ├── 2.1.1 — Electric Charge and Current
-│   │   ├── 2.1.2 — Voltage and Potential Difference
-│   │   ├── 2.1.3 — Resistance and Conductance
-│   │   ├── 2.1.4 — Ohm's Law
-│   │   ├── 2.1.5 — Electrical Power and Energy
-│   │   └── 2.1.6 — Ground and Voltage References
+Lesson 2.1 — Sound Wave Fundamentals
+│   │   ├── 2.1.1 — Mechanical Vibrations and Pressure Waves
+│   │   ├── 2.1.2 — Wave Amplitude and Period
+│   │   ├── 2.1.3 — Frequency and Wavelength
+│   │   ├── 2.1.4 — Phase and Wave Propagation
+│   │   ├── 2.1.5 — Speed of Sound in Different Media
+│   │   └── 2.1.6 — Superposition and Interference of Sound Waves
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 2.2 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. Physics of Sound and Human Speech Production
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Electrical Circuit Analysis
-│   │   ├── 2.2.1 — Open and Closed Electrical Circuits
-│   │   ├── 2.2.2 — Series and Parallel Connections
-│   │   ├── 2.2.3 — Kirchhoff's Current Law
-│   │   ├── 2.2.4 — Kirchhoff's Voltage Law
-│   │   ├── 2.2.5 — Voltage Dividers and Current Dividers
-│   │   └── 2.2.6 — Circuit Loading and Source Impedance
+Lesson 2.2 — Acoustic Energy and Human Hearing
+│   │   ├── 2.2.1 — Sound Pressure and Acoustic Intensity
+│   │   ├── 2.2.2 — Decibel Scale and Logarithmic Measurements
+│   │   ├── 2.2.3 — Sound Pressure Level versus Digital Signal Level
+│   │   ├── 2.2.4 — Human Auditory Frequency Range
+│   │   ├── 2.2.5 — Pitch, Loudness and Timbre
+│   │   ├── 2.2.6 — Frequency Masking and Auditory Perception
+│   │   └── 2.2.7 — Psychoacoustic Foundations of Audio Representations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 2.3 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. Physics of Sound and Human Speech Production
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Passive and Semiconductor Components
-│   │   ├── 2.3.1 — Resistors and Tolerance
-│   │   ├── 2.3.2 — Capacitors and Charge Storage
-│   │   ├── 2.3.3 — Inductors and Magnetic Energy
-│   │   ├── 2.3.4 — Diodes and Rectification
-│   │   ├── 2.3.5 — Bipolar Junction Transistors
-│   │   ├── 2.3.6 — MOSFETs and Electronic Switching
-│   │   └── 2.3.7 — Operational Amplifiers and Signal Conditioning
+Lesson 2.3 — Human Speech Production Mechanisms
+│   │   ├── 2.3.1 — Respiratory System and Airflow
+│   │   ├── 2.3.2 — Vocal Folds and Phonation
+│   │   ├── 2.3.3 — Vocal Tract Resonance
+│   │   ├── 2.3.4 — Tongue, Lips and Articulatory Structures
+│   │   ├── 2.3.5 — Voiced and Unvoiced Speech
+│   │   ├── 2.3.6 — Fundamental Frequency and Harmonics
+│   │   └── 2.3.7 — Source-Filter Model of Speech Production
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 2.4 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. Physics of Sound and Human Speech Production
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Power Supply and Circuit Protection
-│   │   ├── 2.4.1 — DC Power Sources and Regulated Supplies
-│   │   ├── 2.4.2 — Linear and Switching Voltage Regulators
-│   │   ├── 2.4.3 — Buck and Boost Converter Fundamentals
-│   │   ├── 2.4.4 — Decoupling and Bypass Capacitors
-│   │   ├── 2.4.5 — Overcurrent and Reverse-Polarity Protection
-│   │   ├── 2.4.6 — Transient Suppression and Flyback Protection
-│   │   └── 2.4.7 — Power Supply Noise and Voltage Stability
+Lesson 2.4 — Phonetics and Linguistic Speech Units
+│   │   ├── 2.4.1 — Phones, Phonemes and Allophones
+│   │   ├── 2.4.2 — Vowels and Consonants
+│   │   ├── 2.4.3 — Place and Manner of Articulation
+│   │   ├── 2.4.4 — International Phonetic Alphabet
+│   │   ├── 2.4.5 — Syllables and Phonotactic Constraints
+│   │   ├── 2.4.6 — Graphemes and Phoneme Correspondence
+│   │   └── 2.4.7 — Coarticulation and Context-Dependent Pronunciation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject Speech and Audio AI
 
 create lesson 2.5 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. Physics of Sound and Human Speech Production
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Circuit Prototyping and Safe Measurement
-│       ├── 2.5.1 — Circuit Symbols and Schematic Reading
-│       ├── 2.5.2 — Breadboards and Prototype Connections
-│       ├── 2.5.3 — Multimeter Measurements
-│       ├── 2.5.4 — Oscilloscopes and Waveform Interpretation
-│       ├── 2.5.5 — Logic Analyzers and Digital Signal Inspection
-│       ├── 2.5.6 — Electrostatic Discharge and Component Handling
-│       └── 2.5.7 — Safe Low-Voltage Circuit Testing and Troubleshooting
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Express.js
-
-create lesson 1.1 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Express.js
-│   │   ├── 1.1.1 — What Is Express.js?
-│   │   ├── 1.1.2 — Web Frameworks and Their Responsibilities
-│   │   ├── 1.1.3 — Node.js Runtime and Express Framework Relationships
-│   │   ├── 1.1.4 — Routing and Middleware Architecture
-│   │   ├── 1.1.5 — Express versus Native HTTP Servers
-│   │   └── 1.1.6 — Express.js Use Cases and Limitations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.2 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — JavaScript Essentials for Express
-│   │   ├── 1.2.1 — Variables, Values and Data Types
-│   │   ├── 1.2.2 — Functions and Callback Functions
-│   │   ├── 1.2.3 — Objects, Arrays and Destructuring
-│   │   ├── 1.2.4 — Conditional Statements and Collection Processing
-│   │   ├── 1.2.5 — Scope, Closures and Higher-Order Functions
-│   │   ├── 1.2.6 — Promises and Async/Await
-│   │   └── 1.2.7 — JavaScript Modules and Exception Handling
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.3 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Node.js Foundations for Express
-│   │   ├── 1.3.1 — Server-Side JavaScript Execution
-│   │   ├── 1.3.2 — Node.js Event Loop and Nonblocking I/O
-│   │   ├── 1.3.3 — CommonJS and ECMAScript Modules
-│   │   ├── 1.3.4 — npm and Package Dependencies
-│   │   ├── 1.3.5 — Environment Variables and Process Configuration
-│   │   └── 1.3.6 — Node.js HTTP Server Fundamentals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.4 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Express Installation and Project Setup
-│   │   ├── 1.4.1 — Selecting a Supported Node.js Release
-│   │   ├── 1.4.2 — Initializing an npm Project
-│   │   ├── 1.4.3 — Installing Express and Managing Versions
-│   │   ├── 1.4.4 — Creating the Application Entry Point
-│   │   ├── 1.4.5 — Development Scripts and Automatic Restart
-│   │   └── 1.4.6 — Organizing Configuration and Source Files
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.5 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Building the First Express Application
-│       ├── 1.5.1 — Creating an Application with express()
-│       ├── 1.5.2 — Defining the First HTTP Route
-│       ├── 1.5.3 — Starting the Server with app.listen()
-│       ├── 1.5.4 — Sending Text and JSON Responses
-│       ├── 1.5.5 — Testing Requests with Browser and HTTP Clients
-│       └── 1.5.6 — Debugging Application Startup and Connection Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.1 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Web Communication Fundamentals
-│   │   ├── 2.1.1 — Clients, Servers and Network Connections
-│   │   ├── 2.1.2 — IP Addresses, Ports and Domain Names
-│   │   ├── 2.1.3 — Uniform Resource Locators
-│   │   ├── 2.1.4 — HTTP Request and Response Messages
-│   │   ├── 2.1.5 — Stateless Communication and Persistent Connections
-│   │   └── 2.1.6 — HTTP versus HTTPS
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.2 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — HTTP Methods and Response Status Codes
-│   │   ├── 2.2.1 — Retrieving Resources with GET
-│   │   ├── 2.2.2 — Creating Resources with POST
-│   │   ├── 2.2.3 — Replacing and Updating Resources with PUT and PATCH
-│   │   ├── 2.2.4 — Removing Resources with DELETE
-│   │   ├── 2.2.5 — HEAD and OPTIONS Requests
-│   │   ├── 2.2.6 — HTTP Status Code Categories
-│   │   └── 2.2.7 — Safe and Idempotent HTTP Method Semantics
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.3 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — HTTP Headers, Message Bodies and Content Types
-│   │   ├── 2.3.1 — HTTP Header Names and Values
-│   │   ├── 2.3.2 — Content-Type and Accept Headers
-│   │   ├── 2.3.3 — JSON and URL-Encoded Message Bodies
-│   │   ├── 2.3.4 — Multipart and Binary Request Bodies
-│   │   ├── 2.3.5 — Authorization and Cookie Headers
-│   │   └── 2.3.6 — Cache-Control and Conditional Request Headers
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.4 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Express Application and Request Lifecycle
-│   │   ├── 2.4.1 — Incoming Network Connections
-│   │   ├── 2.4.2 — Node.js HTTP Request Parsing
-│   │   ├── 2.4.3 — Express Request and Response Object Extensions
-│   │   ├── 2.4.4 — Middleware Stack Traversal
-│   │   ├── 2.4.5 — Route Matching and Handler Execution
-│   │   ├── 2.4.6 — Response Serialization and Transmission
-│   │   └── 2.4.7 — Request Completion and Resource Cleanup
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.5 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Express Application Configuration
-│       ├── 2.5.1 — Application Settings with app.set()
-│       ├── 2.5.2 — Reading Settings with app.get()
-│       ├── 2.5.3 — Enabling and Disabling Application Options
-│       ├── 2.5.4 — Application-Level Data with app.locals
-│       ├── 2.5.5 — Development and Production Environments
-│       └── 2.5.6 — Configuration Boundaries and Application Initialization
+Lesson 2.5 — Prosody, Rhythm and Acoustic Environments
+│       ├── 2.5.1 — Stress and Intonation
+│       ├── 2.5.2 — Speech Rhythm, Pauses and Speaking Rate
+│       ├── 2.5.3 — Tonal Languages and Pitch-Dependent Meaning
+│       ├── 2.5.4 — Acoustic Reflection and Absorption
+│       ├── 2.5.5 — Echo, Reverberation and Room Impulse Responses
+│       ├── 2.5.6 — Distance, Directivity and Spatial Sound
+│       └── 2.5.7 — Recording Environment Effects on Speech Characteristics
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
