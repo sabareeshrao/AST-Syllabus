@@ -6,9 +6,8 @@
 
 #### 01. Introduction to Reinforcement Learning
 
-##### Lesson 1.1 — Understanding Reinforcement Learning
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 1.1 section:
@@ -29,11 +28,9 @@ Lesson 1.1 — Understanding Reinforcement Learning
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.2 — Agent and Environment Interaction
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 1.2 section:
@@ -54,11 +51,9 @@ Lesson 1.2 — Agent and Environment Interaction
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.3 — Reinforcement Learning Objectives
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 1.3 section:
@@ -79,11 +74,9 @@ Lesson 1.3 — Reinforcement Learning Objectives
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.4 — Fundamental Reinforcement Learning Components
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 1.4 section:
@@ -104,11 +97,9 @@ Lesson 1.4 — Fundamental Reinforcement Learning Components
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.5 — Reinforcement Learning Taxonomy
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 1.5 section:
@@ -130,13 +121,11 @@ Lesson 1.5 — Reinforcement Learning Taxonomy
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 02. Mathematical Foundations for Reinforcement Learning
 
-##### Lesson 2.1 — Mathematical Functions and Notation
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 2.1 section:
@@ -157,11 +146,9 @@ Lesson 2.1 — Mathematical Functions and Notation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.2 — Linear Algebra Foundations
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 2.2 section:
@@ -183,11 +170,9 @@ Lesson 2.2 — Linear Algebra Foundations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.3 — Probability Fundamentals
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 2.3 section:
@@ -210,11 +195,9 @@ Lesson 2.3 — Probability Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.4 — Random Variables and Expected Values
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 2.4 section:
@@ -237,11 +220,9 @@ Lesson 2.4 — Random Variables and Expected Values
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.5 — Sampling and Statistical Estimation
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 2.5 section:
@@ -263,11 +244,9 @@ Lesson 2.5 — Sampling and Statistical Estimation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.6 — Calculus and Optimization Foundations
+===
 
-````
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 Subject Reinforcement Learning
@@ -291,13 +270,11 @@ Lesson 2.6 — Calculus and Optimization Foundations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 03. Programming and Reinforcement Learning Environments
 
-##### Lesson 3.1 — Python Programming Foundations
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 3.1 section:
@@ -318,11 +295,9 @@ Lesson 3.1 — Python Programming Foundations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.2 — Numerical Computing with NumPy
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 3.2 section:
@@ -343,11 +318,9 @@ Lesson 3.2 — Numerical Computing with NumPy
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.3 — Designing a Reinforcement Learning Environment
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 3.3 section:
@@ -368,11 +341,9 @@ Lesson 3.3 — Designing a Reinforcement Learning Environment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.4 — Gymnasium Environment Interface
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 3.4 section:
@@ -393,11 +364,9 @@ Lesson 3.4 — Gymnasium Environment Interface
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.5 — Recording and Visualizing Experience
+===
 
-````
 Subject Reinforcement Learning
 
 create lesson 3.5 section:
@@ -418,15 +387,13 @@ Lesson 3.5 — Recording and Visualizing Experience
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 ### Computer Vision
 
 #### 01. Introduction to Computer Vision
 
-##### Lesson 1.1 — Understanding Computer Vision
+===
 
-````
 Subject Computer Vision
 
 create lesson 1.1 section:
@@ -447,11 +414,9 @@ Lesson 1.1 — Understanding Computer Vision
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.2 — Fundamental Computer Vision Tasks
+===
 
-````
 Subject Computer Vision
 
 create lesson 1.2 section:
@@ -473,11 +438,9 @@ Lesson 1.2 — Fundamental Computer Vision Tasks
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.3 — Evolution of Computer Vision
+===
 
-````
 Subject Computer Vision
 
 create lesson 1.3 section:
@@ -498,11 +461,9 @@ Lesson 1.3 — Evolution of Computer Vision
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.4 — Challenges of Visual Understanding
+===
 
-````
 Subject Computer Vision
 
 create lesson 1.4 section:
@@ -524,11 +485,9 @@ Lesson 1.4 — Challenges of Visual Understanding
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.5 — End-to-End Computer Vision Workflow
+===
 
-````
 Subject Computer Vision
 
 create lesson 1.5 section:
@@ -550,13 +509,11 @@ Lesson 1.5 — End-to-End Computer Vision Workflow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 02. Image Formation and Digital Image Representation
 
-##### Lesson 2.1 — Light, Optics and Camera Fundamentals
+===
 
-````
 Subject Computer Vision
 
 create lesson 2.1 section:
@@ -577,11 +534,9 @@ Lesson 2.1 — Light, Optics and Camera Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.2 — Digital Camera Sensors and Image Acquisition
+===
 
-````
 Subject Computer Vision
 
 create lesson 2.2 section:
@@ -603,11 +558,9 @@ Lesson 2.2 — Digital Camera Sensors and Image Acquisition
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.3 — Pixels, Resolution and Image Sampling
+===
 
-````
 Subject Computer Vision
 
 create lesson 2.3 section:
@@ -629,11 +582,9 @@ Lesson 2.3 — Pixels, Resolution and Image Sampling
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.4 — Color Models and Color Spaces
+===
 
-````
 Subject Computer Vision
 
 create lesson 2.4 section:
@@ -655,11 +606,9 @@ Lesson 2.4 — Color Models and Color Spaces
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.5 — Image Formats and Computational Storage
+===
 
-````
 Subject Computer Vision
 
 create lesson 2.5 section:
@@ -681,13 +630,11 @@ Lesson 2.5 — Image Formats and Computational Storage
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 03. Mathematical Foundations for Computer Vision
 
-##### Lesson 3.1 — Algebra and Coordinate Systems
+===
 
-````
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 Subject Computer Vision
@@ -710,11 +657,9 @@ Lesson 3.1 — Algebra and Coordinate Systems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.2 — Linear Algebra for Image Computation
+===
 
-````
 Subject Computer Vision
 
 create lesson 3.2 section:
@@ -736,11 +681,9 @@ Lesson 3.2 — Linear Algebra for Image Computation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.3 — Calculus and Numerical Optimization
+===
 
-````
 Subject Computer Vision
 
 create lesson 3.3 section:
@@ -762,11 +705,9 @@ Lesson 3.3 — Calculus and Numerical Optimization
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.4 — Geometric Transformations
+===
 
-````
 Subject Computer Vision
 
 create lesson 3.4 section:
@@ -788,11 +729,9 @@ Lesson 3.4 — Geometric Transformations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.5 — Signal Processing and Frequency Foundations
+===
 
-````
 Subject Computer Vision
 
 create lesson 3.5 section:
@@ -814,15 +753,13 @@ Lesson 3.5 — Signal Processing and Frequency Foundations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 ### Multimodal AI
 
 #### 01. Introduction to Multimodal Artificial Intelligence
 
-##### Lesson 1.1 — Understanding Multimodal AI
+===
 
-````
 Subject Multimodal AI
 
 create lesson 1.1 section:
@@ -843,11 +780,9 @@ Lesson 1.1 — Understanding Multimodal AI
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.2 — Fundamental Multimodal Learning Tasks
+===
 
-````
 Subject Multimodal AI
 
 create lesson 1.2 section:
@@ -869,11 +804,9 @@ Lesson 1.2 — Fundamental Multimodal Learning Tasks
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.3 — Evolution of Multimodal AI
+===
 
-````
 Subject Multimodal AI
 
 create lesson 1.3 section:
@@ -894,11 +827,9 @@ Lesson 1.3 — Evolution of Multimodal AI
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.4 — Core Challenges of Multimodal Learning
+===
 
-````
 Subject Multimodal AI
 
 create lesson 1.4 section:
@@ -920,11 +851,9 @@ Lesson 1.4 — Core Challenges of Multimodal Learning
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.5 — End-to-End Multimodal AI Workflow
+===
 
-````
 Subject Multimodal AI
 
 create lesson 1.5 section:
@@ -946,13 +875,11 @@ Lesson 1.5 — End-to-End Multimodal AI Workflow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 02. Mathematical Foundations for Multimodal Learning
 
-##### Lesson 2.1 — Algebra and Mathematical Functions
+===
 
-````
 Subject Multimodal AI
 
 create lesson 2.1 section:
@@ -973,11 +900,9 @@ Lesson 2.1 — Algebra and Mathematical Functions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.2 — Vector Spaces and Representation Geometry
+===
 
-````
 Subject Multimodal AI
 
 create lesson 2.2 section:
@@ -998,11 +923,9 @@ Lesson 2.2 — Vector Spaces and Representation Geometry
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.3 — Matrices, Tensors and Feature Transformations
+===
 
-````
 Subject Multimodal AI
 
 create lesson 2.3 section:
@@ -1023,11 +946,9 @@ Lesson 2.3 — Matrices, Tensors and Feature Transformations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.4 — Calculus and Optimization
+===
 
-````
 Subject Multimodal AI
 
 create lesson 2.4 section:
@@ -1048,11 +969,9 @@ Lesson 2.4 — Calculus and Optimization
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.5 — Spatial and Temporal Mathematical Representations
+===
 
-````
 Subject Multimodal AI
 
 create lesson 2.5 section:
@@ -1074,13 +993,11 @@ Lesson 2.5 — Spatial and Temporal Mathematical Representations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 03. Probability, Statistics and Information Theory
 
-##### Lesson 3.1 — Probability Foundations
+===
 
-````
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 Subject Multimodal AI
@@ -1103,11 +1020,9 @@ Lesson 3.1 — Probability Foundations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.2 — Statistical Relationships across Modalities
+===
 
-````
 Subject Multimodal AI
 
 create lesson 3.2 section:
@@ -1128,11 +1043,9 @@ Lesson 3.2 — Statistical Relationships across Modalities
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.3 — Likelihood and Probabilistic Learning
+===
 
-````
 Subject Multimodal AI
 
 create lesson 3.3 section:
@@ -1153,11 +1066,9 @@ Lesson 3.3 — Likelihood and Probabilistic Learning
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.4 — Information Theory for Multimodal Representations
+===
 
-````
 Subject Multimodal AI
 
 create lesson 3.4 section:
@@ -1178,11 +1089,9 @@ Lesson 3.4 — Information Theory for Multimodal Representations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.5 — Statistical Uncertainty and Experimental Design
+===
 
-````
 Subject Multimodal AI
 
 create lesson 3.5 section:
@@ -1203,7 +1112,6 @@ Lesson 3.5 — Statistical Uncertainty and Experimental Design
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 ## Non-AI
 
@@ -1211,9 +1119,8 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 #### 01. Computing, Operating Systems and Container Foundations
 
-##### Lesson 1.1 — Computing Infrastructure Fundamentals
+===
 
-````
 Subject Docker
 
 create lesson 1.1 section:
@@ -1233,11 +1140,9 @@ Lesson 1.1 — Computing Infrastructure Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.2 — Application Deployment Fundamentals
+===
 
-````
 Subject Docker
 
 create lesson 1.2 section:
@@ -1257,11 +1162,9 @@ Lesson 1.2 — Application Deployment Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.3 — Virtualization and Virtual Machines
+===
 
-````
 Subject Docker
 
 create lesson 1.3 section:
@@ -1281,11 +1184,9 @@ Lesson 1.3 — Virtualization and Virtual Machines
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.4 — Introduction to Containers
+===
 
-````
 Subject Docker
 
 create lesson 1.4 section:
@@ -1305,11 +1206,9 @@ Lesson 1.4 — Introduction to Containers
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.5 — Introduction to Docker
+===
 
-````
 Subject Docker
 
 create lesson 1.5 section:
@@ -1329,13 +1228,11 @@ Lesson 1.5 — Introduction to Docker
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 02. Docker Installation and Development Environment
 
-##### Lesson 2.1 — Linux Command-Line Fundamentals
+===
 
-````
 Subject Docker
 
 create lesson 2.1 section:
@@ -1355,11 +1252,9 @@ Lesson 2.1 — Linux Command-Line Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.2 — Installing Docker Engine on Linux
+===
 
-````
 Subject Docker
 
 create lesson 2.2 section:
@@ -1379,11 +1274,9 @@ Lesson 2.2 — Installing Docker Engine on Linux
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.3 — Docker Desktop on Windows and macOS
+===
 
-````
 Subject Docker
 
 create lesson 2.3 section:
@@ -1403,11 +1296,9 @@ Lesson 2.3 — Docker Desktop on Windows and macOS
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.4 — Docker CLI and Development Tools
+===
 
-````
 Subject Docker
 
 create lesson 2.4 section:
@@ -1427,11 +1318,9 @@ Lesson 2.4 — Docker CLI and Development Tools
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.5 — Docker Configuration and Contexts
+===
 
-````
 Subject Docker
 
 create lesson 2.5 section:
@@ -1451,13 +1340,11 @@ Lesson 2.5 — Docker Configuration and Contexts
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 03. Docker Architecture and Container Runtime
 
-##### Lesson 3.1 — Docker Client-Server Architecture
+===
 
-````
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 Subject Docker
@@ -1479,11 +1366,9 @@ Lesson 3.1 — Docker Client-Server Architecture
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.2 — Docker Runtime Components
+===
 
-````
 Subject Docker
 
 create lesson 3.2 section:
@@ -1503,11 +1388,9 @@ Lesson 3.2 — Docker Runtime Components
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.3 — Container Standards and OCI
+===
 
-````
 Subject Docker
 
 create lesson 3.3 section:
@@ -1527,11 +1410,9 @@ Lesson 3.3 — Container Standards and OCI
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.4 — Container Image Architecture
+===
 
-````
 Subject Docker
 
 create lesson 3.4 section:
@@ -1551,11 +1432,9 @@ Lesson 3.4 — Container Image Architecture
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.5 — Container Lifecycle Fundamentals
+===
 
-````
 Subject Docker
 
 create lesson 3.5 section:
@@ -1575,15 +1454,13 @@ Lesson 3.5 — Container Lifecycle Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 ### PostgreSQL
 
 #### 01. PostgreSQL and Relational Database Foundations
 
-##### Lesson 1.1 — Introduction to Databases
+===
 
-````
 Subject PostgreSQL
 
 create lesson 1.1 section:
@@ -1603,11 +1480,9 @@ Lesson 1.1 — Introduction to Databases
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.2 — Introduction to PostgreSQL
+===
 
-````
 Subject PostgreSQL
 
 create lesson 1.2 section:
@@ -1627,11 +1502,9 @@ Lesson 1.2 — Introduction to PostgreSQL
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.3 — PostgreSQL Architecture
+===
 
-````
 Subject PostgreSQL
 
 create lesson 1.3 section:
@@ -1651,11 +1524,9 @@ Lesson 1.3 — PostgreSQL Architecture
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.4 — PostgreSQL Database Object Hierarchy
+===
 
-````
 Subject PostgreSQL
 
 create lesson 1.4 section:
@@ -1675,11 +1546,9 @@ Lesson 1.4 — PostgreSQL Database Object Hierarchy
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 1.5 — SQL and PostgreSQL Fundamentals
+===
 
-````
 Subject PostgreSQL
 
 create lesson 1.5 section:
@@ -1699,13 +1568,11 @@ Lesson 1.5 — SQL and PostgreSQL Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 02. PostgreSQL Installation and Working Environment
 
-##### Lesson 2.1 — Installing PostgreSQL
+===
 
-````
 Subject PostgreSQL
 
 create lesson 2.1 section:
@@ -1725,11 +1592,9 @@ Lesson 2.1 — Installing PostgreSQL
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.2 — Database Cluster Initialization
+===
 
-````
 Subject PostgreSQL
 
 create lesson 2.2 section:
@@ -1749,11 +1614,9 @@ Lesson 2.2 — Database Cluster Initialization
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.3 — PostgreSQL Client Connections
+===
 
-````
 Subject PostgreSQL
 
 create lesson 2.3 section:
@@ -1773,11 +1636,9 @@ Lesson 2.3 — PostgreSQL Client Connections
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.4 — PostgreSQL Command-Line Client
+===
 
-````
 Subject PostgreSQL
 
 create lesson 2.4 section:
@@ -1797,11 +1658,9 @@ Lesson 2.4 — PostgreSQL Command-Line Client
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 2.5 — Graphical Tools and Practice Environment
+===
 
-````
 Subject PostgreSQL
 
 create lesson 2.5 section:
@@ -1821,13 +1680,11 @@ Lesson 2.5 — Graphical Tools and Practice Environment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
 #### 03. Databases, Schemas, Tables and Constraints
 
-##### Lesson 3.1 — Database and Schema Management
+===
 
-````
 ---
 
 Subject PostgreSQL
@@ -1849,11 +1706,9 @@ Lesson 3.1 — Database and Schema Management
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.2 — Creating and Modifying Tables
+===
 
-````
 Subject PostgreSQL
 
 create lesson 3.2 section:
@@ -1873,11 +1728,9 @@ Lesson 3.2 — Creating and Modifying Tables
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.3 — Primary Keys and Unique Constraints
+===
 
-````
 Subject PostgreSQL
 
 create lesson 3.3 section:
@@ -1897,11 +1750,9 @@ Lesson 3.3 — Primary Keys and Unique Constraints
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.4 — Foreign Keys and Referential Integrity
+===
 
-````
 Subject PostgreSQL
 
 create lesson 3.4 section:
@@ -1921,11 +1772,9 @@ Lesson 3.4 — Foreign Keys and Referential Integrity
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
 
-##### Lesson 3.5 — Column Validation and Generated Values
+===
 
-````
 Subject PostgreSQL
 
 create lesson 3.5 section:
@@ -1945,4 +1794,3 @@ Lesson 3.5 — Column Validation and Generated Values
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-````
