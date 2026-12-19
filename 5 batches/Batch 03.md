@@ -4,7 +4,7 @@
 
 - AI Safety, Security and Alignment
 - Artificial General Intelligence (AGI)
-- CUDA Programming
+- Claude Code
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -470,220 +470,220 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 1.1 section:
 ```
-01. Introduction to CUDA and Accelerated Computing
+01. Introduction to Claude Code and Agentic Software Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Accelerated Computing
-│   │   ├── 1.1.1 — What Is Computation?
-│   │   ├── 1.1.2 — Sequential and Parallel Processing
-│   │   ├── 1.1.3 — General-Purpose and Specialized Processors
-│   │   ├── 1.1.4 — Hardware Acceleration and Computational Offloading
-│   │   └── 1.1.5 — Applications of Accelerated Computing
+Lesson 1.1 — Artificial Intelligence and Coding Assistants
+│   │   ├── 1.1.1 — Artificial Intelligence and Large Language Models
+│   │   ├── 1.1.2 — Understanding AI-Generated Code
+│   │   ├── 1.1.3 — Code Completion versus Conversational Coding
+│   │   ├── 1.1.4 — AI Coding Assistants versus Coding Agents
+│   │   └── 1.1.5 — Capabilities and Limitations of AI-Assisted Development
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 1.2 section:
 ```
-01. Introduction to CUDA and Accelerated Computing
+01. Introduction to Claude Code and Agentic Software Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Introduction to GPU Computing
-│   │   ├── 1.2.1 — What Is a Graphics Processing Unit?
-│   │   ├── 1.2.2 — Graphics Processing versus General-Purpose GPU Computing
-│   │   ├── 1.2.3 — CPU versus GPU Execution
-│   │   ├── 1.2.4 — Throughput-Oriented and Latency-Oriented Computing
-│   │   └── 1.2.5 — Identifying GPU-Suitable Workloads
+Lesson 1.2 — Understanding Claude Code
+│   │   ├── 1.2.1 — What Is Claude Code?
+│   │   ├── 1.2.2 — Claude Models and the Coding Agent Harness
+│   │   ├── 1.2.3 — Codebase Understanding and Multi-File Editing
+│   │   ├── 1.2.4 — Terminal Commands and External Tool Integration
+│   │   └── 1.2.5 — Claude Code versus Traditional Development Tools
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 1.3 section:
 ```
-01. Introduction to CUDA and Accelerated Computing
+01. Introduction to Claude Code and Agentic Software Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Understanding CUDA
-│   │   ├── 1.3.1 — What Is CUDA?
-│   │   ├── 1.3.2 — CUDA as a Parallel Computing Platform
-│   │   ├── 1.3.3 — CUDA Programming Model
-│   │   ├── 1.3.4 — CUDA Software and Hardware Ecosystem
-│   │   └── 1.3.5 — CUDA Applications in AI, Science and Engineering
+Lesson 1.3 — Claude Code Agentic Execution Architecture
+│   │   ├── 1.3.1 — User Instructions and Task Interpretation
+│   │   ├── 1.3.2 — Context Gathering and Repository Exploration
+│   │   ├── 1.3.3 — Tool Selection and Action Execution
+│   │   ├── 1.3.4 — Result Verification and Iterative Correction
+│   │   └── 1.3.5 — Agent Termination and Human Intervention
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 1.4 section:
 ```
-01. Introduction to CUDA and Accelerated Computing
+01. Introduction to Claude Code and Agentic Software Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Heterogeneous Computing Fundamentals
-│   │   ├── 1.4.1 — Host and Device Terminology
-│   │   ├── 1.4.2 — Host Memory and Device Memory
-│   │   ├── 1.4.3 — Computational Task Offloading
-│   │   ├── 1.4.4 — Data Transfer and Execution Lifecycle
-│   │   └── 1.4.5 — Heterogeneous Computing Performance Trade-Offs
+Lesson 1.4 — Claude Code Development Interfaces
+│   │   ├── 1.4.1 — Command-Line Interface and Terminal Sessions
+│   │   ├── 1.4.2 — VS Code Integration
+│   │   ├── 1.4.3 — IntelliJ IDEA and JetBrains Integration
+│   │   ├── 1.4.4 — Desktop and Cloud Development Sessions
+│   │   └── 1.4.5 — Selecting Interfaces Based on Development Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 1.5 section:
 ```
-01. Introduction to CUDA and Accelerated Computing
+01. Introduction to Claude Code and Agentic Software Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — CUDA Application Development Lifecycle
-│       ├── 1.5.1 — Identifying Computational Bottlenecks
-│       ├── 1.5.2 — Decomposing Problems into Parallel Tasks
-│       ├── 1.5.3 — Implementing GPU Computation
-│       ├── 1.5.4 — Validating Numerical Correctness
-│       └── 1.5.5 — Benchmarking and Iterative Optimization
+Lesson 1.5 — Human-Agent Software Development Workflow
+│       ├── 1.5.1 — Translating Requirements into Development Tasks
+│       ├── 1.5.2 — Planning and Reviewing Implementation Changes
+│       ├── 1.5.3 — Testing and Verifying Generated Code
+│       ├── 1.5.4 — Human Approval and Source Control
+│       └── 1.5.5 — Maintaining Developer Ownership and Accountability
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 2.1 section:
 ```
-02. C and C++ Programming Foundations for CUDA
+02. Terminal, Filesystem and Git Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — C and C++ Language Essentials
-│   │   ├── 2.1.1 — Source Files and Program Entry Points
-│   │   ├── 2.1.2 — Variables, Constants and Primitive Data Types
-│   │   ├── 2.1.3 — Arithmetic, Logical and Bitwise Operators
-│   │   ├── 2.1.4 — Conditional Statements and Loops
-│   │   └── 2.1.5 — Functions, Parameters and Return Values
+Lesson 2.1 — Command-Line Fundamentals
+│   │   ├── 2.1.1 — Terminals, Shells and Command-Line Programs
+│   │   ├── 2.1.2 — Bash, PowerShell and Platform Differences
+│   │   ├── 2.1.3 — Commands, Arguments and Environment Variables
+│   │   ├── 2.1.4 — Standard Input, Standard Output and Standard Error
+│   │   └── 2.1.5 — Pipes, Redirection and Command Exit Codes
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 2.2 section:
 ```
-02. C and C++ Programming Foundations for CUDA
+02. Terminal, Filesystem and Git Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Arrays, Pointers and Memory Addresses
-│   │   ├── 2.2.1 — One-Dimensional and Multidimensional Arrays
-│   │   ├── 2.2.2 — Memory Addresses and Pointer Variables
-│   │   ├── 2.2.3 — Pointer Dereferencing and Pointer Arithmetic
-│   │   ├── 2.2.4 — Array Indexing and Contiguous Memory
-│   │   └── 2.2.5 — Passing Arrays and Pointers to Functions
+Lesson 2.2 — Filesystem and Project Navigation
+│   │   ├── 2.2.1 — Files, Directories and Working Directories
+│   │   ├── 2.2.2 — Absolute and Relative File Paths
+│   │   ├── 2.2.3 — Listing, Searching and Reading Files
+│   │   ├── 2.2.4 — File Permissions and Hidden Configuration Files
+│   │   └── 2.2.5 — Understanding Software Project Directory Structures
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 2.3 section:
 ```
-02. C and C++ Programming Foundations for CUDA
+02. Terminal, Filesystem and Git Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — C and C++ Memory Management
-│   │   ├── 2.3.1 — Stack, Heap and Static Storage
-│   │   ├── 2.3.2 — Dynamic Memory Allocation
-│   │   ├── 2.3.3 — malloc, calloc, free, new and delete
-│   │   ├── 2.3.4 — Object Lifetime and Resource Ownership
-│   │   └── 2.3.5 — Memory Leaks and Invalid Memory Access
+Lesson 2.3 — Software Development Toolchain Fundamentals
+│   │   ├── 2.3.1 — Programming Languages and Runtime Environments
+│   │   ├── 2.3.2 — Package Managers and Dependency Manifests
+│   │   ├── 2.3.3 — Build Tools and Compilation
+│   │   ├── 2.3.4 — Testing Frameworks, Linters and Formatters
+│   │   └── 2.3.5 — Environment Configuration and Reproducible Builds
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 2.4 section:
 ```
-02. C and C++ Programming Foundations for CUDA
+02. Terminal, Filesystem and Git Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Data Layout and Memory-Efficient Programming
-│   │   ├── 2.4.1 — Structures and Classes
-│   │   ├── 2.4.2 — Data Alignment and Structure Padding
-│   │   ├── 2.4.3 — Array of Structures
-│   │   ├── 2.4.4 — Structure of Arrays
-│   │   └── 2.4.5 — Data Layout Impact on Memory Access Performance
+Lesson 2.4 — Git Version Control Fundamentals
+│   │   ├── 2.4.1 — Git Repositories and Working Trees
+│   │   ├── 2.4.2 — Tracking Files, Staging Changes and Commits
+│   │   ├── 2.4.3 — Git Status, Diff and Commit History
+│   │   ├── 2.4.4 — Branches, Merges and Merge Conflicts
+│   │   └── 2.4.5 — Restoring Changes and Protecting Existing Work
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CUDA Programming
+Subject Claude Code
 
 create lesson 2.5 section:
 ```
-02. C and C++ Programming Foundations for CUDA
+02. Terminal, Filesystem and Git Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Modern C++ Foundations for CUDA
-│       ├── 2.5.1 — References and Const Correctness
-│       ├── 2.5.2 — Function and Class Templates
-│       ├── 2.5.3 — Lambda Expressions and Function Objects
-│       ├── 2.5.4 — Resource Acquisition Is Initialization
-│       └── 2.5.5 — Move Semantics and Resource-Safe Abstractions
+Lesson 2.5 — GitHub and Collaborative Development
+│       ├── 2.5.1 — Local and Remote Repositories
+│       ├── 2.5.2 — Cloning, Fetching, Pulling and Pushing
+│       ├── 2.5.3 — GitHub Issues and Development Tasks
+│       ├── 2.5.4 — Pull Requests and Code Review
+│       └── 2.5.5 — Repository Permissions and Branch Protection
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

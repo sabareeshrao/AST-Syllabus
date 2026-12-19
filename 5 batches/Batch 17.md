@@ -2,242 +2,9 @@
 
 ## Subjects in this batch
 
-- GitHub Actions
 - Graph Databases
 - GraphQL
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject GitHub Actions
-
-create lesson 1.1 section:
-```
-01. Software Automation and GitHub Actions Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Software Automation
-│   │   ├── 1.1.1 — Software Development Lifecycle
-│   │   ├── 1.1.2 — Source Code, Builds and Artifacts
-│   │   ├── 1.1.3 — Manual Build and Deployment Workflows
-│   │   ├── 1.1.4 — Repetitive Development Operations
-│   │   ├── 1.1.5 — Event-Driven Automation
-│   │   └── 1.1.6 — Automated Software Delivery
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 1.2 section:
-```
-01. Software Automation and GitHub Actions Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Continuous Integration and Continuous Delivery
-│   │   ├── 1.2.1 — Continuous Integration (CI)
-│   │   ├── 1.2.2 — Continuous Delivery
-│   │   ├── 1.2.3 — Continuous Deployment
-│   │   ├── 1.2.4 — Build, Test and Deployment Stages
-│   │   ├── 1.2.5 — Automated Feedback and Quality Gates
-│   │   └── 1.2.6 — CI/CD Workflow Design
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 1.3 section:
-```
-01. Software Automation and GitHub Actions Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Introduction to GitHub Actions
-│   │   ├── 1.3.1 — What Is GitHub Actions?
-│   │   ├── 1.3.2 — Repository-Integrated Automation
-│   │   ├── 1.3.3 — Workflows and Workflow Runs
-│   │   ├── 1.3.4 — Events, Jobs and Steps
-│   │   ├── 1.3.5 — Actions and Runners
-│   │   └── 1.3.6 — GitHub Actions Use Cases and Limitations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 1.4 section:
-```
-01. Software Automation and GitHub Actions Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Git and GitHub Prerequisites
-│   │   ├── 1.4.1 — Git Repository Fundamentals
-│   │   ├── 1.4.2 — Commits and Commit Identifiers
-│   │   ├── 1.4.3 — Branches, Tags and References
-│   │   ├── 1.4.4 — Remote Repositories and Push Operations
-│   │   ├── 1.4.5 — Pull Requests and Merge Operations
-│   │   └── 1.4.6 — GitHub Repository Settings and Permissions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 1.5 section:
-```
-01. Software Automation and GitHub Actions Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — GitHub Actions Execution Architecture
-│       ├── 1.5.1 — GitHub Event Processing
-│       ├── 1.5.2 — Workflow Definition and Job Scheduling
-│       ├── 1.5.3 — Runner Allocation
-│       ├── 1.5.4 — Execution Environment Preparation
-│       ├── 1.5.5 — Step Execution and Result Collection
-│       └── 1.5.6 — Workflow Completion and Status Reporting
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 2.1 section:
-```
-02. YAML and Workflow Configuration
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — YAML Fundamentals
-│   │   ├── 2.1.1 — What Is YAML?
-│   │   ├── 2.1.2 — Key-Value Pairs and Scalar Values
-│   │   ├── 2.1.3 — Lists and Sequences
-│   │   ├── 2.1.4 — Nested Mappings and Indentation
-│   │   ├── 2.1.5 — Quoted and Unquoted Values
-│   │   ├── 2.1.6 — Multi-Line Block Scalars
-│   │   └── 2.1.7 — YAML Parsing and Common Syntax Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 2.2 section:
-```
-02. YAML and Workflow Configuration
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — GitHub Actions Workflow File Structure
-│   │   ├── 2.2.1 — The .github/workflows Directory
-│   │   ├── 2.2.2 — Workflow File Naming
-│   │   ├── 2.2.3 — Workflow Name and Run Name
-│   │   ├── 2.2.4 — Trigger Configuration with on
-│   │   ├── 2.2.5 — Job Configuration with jobs
-│   │   └── 2.2.6 — Workflow-Level Properties and Schema
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 2.3 section:
-```
-02. YAML and Workflow Configuration
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Creating the First Workflow
-│   │   ├── 2.3.1 — Creating a Workflow YAML File
-│   │   ├── 2.3.2 — Selecting a Triggering Event
-│   │   ├── 2.3.3 — Defining a Job Identifier
-│   │   ├── 2.3.4 — Selecting a Runner with runs-on
-│   │   ├── 2.3.5 — Running Commands with steps and run
-│   │   └── 2.3.6 — Committing and Executing the Workflow
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 2.4 section:
-```
-02. YAML and Workflow Configuration
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Workflow Runs and GitHub Actions Interface
-│   │   ├── 2.4.1 — Navigating the Actions Tab
-│   │   ├── 2.4.2 — Workflow Run History
-│   │   ├── 2.4.3 — Job Graph and Step Status
-│   │   ├── 2.4.4 — Viewing Execution Logs
-│   │   ├── 2.4.5 — Cancelling and Re-Running Workflows
-│   │   └── 2.4.6 — Understanding Success, Failure and Skipped Statuses
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject GitHub Actions
-
-create lesson 2.5 section:
-```
-02. YAML and Workflow Configuration
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Using Existing Actions
-│       ├── 2.5.1 — Actions as Reusable Automation Components
-│       ├── 2.5.2 — GitHub Marketplace and Action Repositories
-│       ├── 2.5.3 — Referencing Actions with uses
-│       ├── 2.5.4 — Action Versions, Tags and Commit SHAs
-│       ├── 2.5.5 — Passing Action Inputs with with
-│       └── 2.5.6 — Reading Action Documentation and Metadata
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- HTML
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -693,6 +460,241 @@ Lesson 2.5 — Directives and Advanced Operation Composition
 │       ├── 2.5.5 — Documents Containing Multiple Operations
 │       ├── 2.5.6 — Operation Selection with operationName
 │       └── 2.5.7 — Building Reusable and Maintainable GraphQL Documents
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject HTML
+
+create lesson 1.1 section:
+```
+01. Web Foundations and HTML Introduction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding the World Wide Web
+│   │   ├── 1.1.1 — Internet and World Wide Web
+│   │   ├── 1.1.2 — Websites and Web Pages
+│   │   ├── 1.1.3 — Web Browsers and Web Servers
+│   │   ├── 1.1.4 — URLs and Web Resources
+│   │   ├── 1.1.5 — HTTP Request and Response
+│   │   └── 1.1.6 — How a Web Page Reaches the Browser
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 1.2 section:
+```
+01. Web Foundations and HTML Introduction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Introduction to HTML
+│   │   ├── 1.2.1 — What Is HTML?
+│   │   ├── 1.2.2 — Hypertext and Markup Languages
+│   │   ├── 1.2.3 — Structure versus Presentation
+│   │   ├── 1.2.4 — HTML, CSS and JavaScript Responsibilities
+│   │   ├── 1.2.5 — Evolution of HTML
+│   │   └── 1.2.6 — HTML Living Standard
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 1.3 section:
+```
+01. Web Foundations and HTML Introduction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — HTML Development Environment
+│   │   ├── 1.3.1 — Creating HTML Files
+│   │   ├── 1.3.2 — Text Editors and Code Editors
+│   │   ├── 1.3.3 — Opening HTML Files in Browsers
+│   │   ├── 1.3.4 — Organizing Website Files
+│   │   ├── 1.3.5 — Local Development Servers
+│   │   └── 1.3.6 — Browser Developer Tools
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 1.4 section:
+```
+01. Web Foundations and HTML Introduction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — HTML Elements and Syntax
+│   │   ├── 1.4.1 — Opening and Closing Tags
+│   │   ├── 1.4.2 — Elements and Text Content
+│   │   ├── 1.4.3 — HTML Attributes and Values
+│   │   ├── 1.4.4 — Boolean Attributes
+│   │   ├── 1.4.5 — Void Elements
+│   │   ├── 1.4.6 — Nested Elements
+│   │   └── 1.4.7 — Comments and Whitespace
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 1.5 section:
+```
+01. Web Foundations and HTML Introduction
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — HTML Document Anatomy
+│       ├── 1.5.1 — Document Type Declaration
+│       ├── 1.5.2 — Root html Element
+│       ├── 1.5.3 — Document head Element
+│       ├── 1.5.4 — Document body Element
+│       ├── 1.5.5 — Page Title and Character Encoding
+│       └── 1.5.6 — Creating a Complete HTML Document
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 2.1 section:
+```
+02. Text Content and Semantic Formatting
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Headings and Paragraphs
+│   │   ├── 2.1.1 — Heading Elements h1 to h6
+│   │   ├── 2.1.2 — Logical Heading Hierarchy
+│   │   ├── 2.1.3 — Paragraph Elements
+│   │   ├── 2.1.4 — Line Breaks with br
+│   │   ├── 2.1.5 — Thematic Breaks with hr
+│   │   └── 2.1.6 — Structuring Readable Documents
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 2.2 section:
+```
+02. Text Content and Semantic Formatting
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Semantic Text Formatting
+│   │   ├── 2.2.1 — Importance with strong
+│   │   ├── 2.2.2 — Emphasis with em
+│   │   ├── 2.2.3 — Attention and Alternate Voice with b and i
+│   │   ├── 2.2.4 — Highlighting with mark
+│   │   ├── 2.2.5 — Side Comments with small
+│   │   ├── 2.2.6 — Annotations and Inaccuracy with u and s
+│   │   └── 2.2.7 — Semantic Meaning versus Visual Appearance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 2.3 section:
+```
+02. Text Content and Semantic Formatting
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Specialized Text Elements
+│   │   ├── 2.3.1 — Superscript and Subscript
+│   │   ├── 2.3.2 — Inserted and Deleted Content
+│   │   ├── 2.3.3 — Abbreviations with abbr
+│   │   ├── 2.3.4 — Definitions with dfn
+│   │   ├── 2.3.5 — Machine-Readable Dates with time
+│   │   └── 2.3.6 — Machine-Readable Values with data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 2.4 section:
+```
+02. Text Content and Semantic Formatting
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Quotations and Technical Content
+│   │   ├── 2.4.1 — Inline Quotations with q
+│   │   ├── 2.4.2 — Block Quotations with blockquote
+│   │   ├── 2.4.3 — Work Titles and Citations
+│   │   ├── 2.4.4 — Preformatted Text with pre
+│   │   ├── 2.4.5 — Source Code with code
+│   │   ├── 2.4.6 — Keyboard Input with kbd
+│   │   └── 2.4.7 — Sample Output and Variables
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject HTML
+
+create lesson 2.5 section:
+```
+02. Text Content and Semantic Formatting
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Characters and Text Direction
+│       ├── 2.5.1 — Unicode and UTF-8 Encoding
+│       ├── 2.5.2 — Named Character References
+│       ├── 2.5.3 — Numeric Character References
+│       ├── 2.5.4 — Reserved Characters and Escaping
+│       ├── 2.5.5 — Nonbreaking Spaces and Word Breaks
+│       └── 2.5.6 — Text Direction, bdi and bdo
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

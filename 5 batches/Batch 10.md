@@ -2,231 +2,9 @@
 
 ## Subjects in this batch
 
-- TensorFlow
 - Vibe Coding
 - .NET
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject TensorFlow
-
-create lesson 1.1 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding Artificial Intelligence and Deep Learning
-│   │   ├── 1.1.1 — Artificial Intelligence and Machine Learning
-│   │   ├── 1.1.2 — Learning Mathematical Patterns from Data
-│   │   ├── 1.1.3 — Model Parameters and Predictions
-│   │   ├── 1.1.4 — Neural Networks and Deep Learning
-│   │   └── 1.1.5 — Practical Applications of Deep Learning
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.2 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Understanding TensorFlow
-│   │   ├── 1.2.1 — What Is TensorFlow?
-│   │   ├── 1.2.2 — Tensors and Numerical Computation
-│   │   ├── 1.2.3 — Dataflow and Computational Graphs
-│   │   ├── 1.2.4 — Automatic Differentiation and Model Training
-│   │   └── 1.2.5 — TensorFlow Framework Architecture
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.3 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — TensorFlow Development Environment
-│   │   ├── 1.3.1 — Python Installation and Virtual Environments
-│   │   ├── 1.3.2 — Installing TensorFlow and Managing Dependencies
-│   │   ├── 1.3.3 — Notebook and Local Development Environments
-│   │   ├── 1.3.4 — CPU and Accelerator Availability Verification
-│   │   └── 1.3.5 — Executing the First TensorFlow Program
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.4 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — TensorFlow and Keras Ecosystem
-│   │   ├── 1.4.1 — TensorFlow Core Operations
-│   │   ├── 1.4.2 — Keras and TensorFlow Backend Integration
-│   │   ├── 1.4.3 — TensorFlow Data and Dataset Tools
-│   │   ├── 1.4.4 — TensorBoard and Model Development Utilities
-│   │   └── 1.4.5 — TensorFlow Training and Deployment Ecosystem
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.5 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — TensorFlow Model Development Lifecycle
-│       ├── 1.5.1 — Defining a Machine Learning Problem
-│       ├── 1.5.2 — Preparing Data and Designing Models
-│       ├── 1.5.3 — Training and Optimizing Model Parameters
-│       ├── 1.5.4 — Evaluating and Exporting Trained Models
-│       └── 1.5.5 — Deploying and Monitoring Prediction Systems
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.1 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Python Language Fundamentals
-│   │   ├── 2.1.1 — Variables and Primitive Data Types
-│   │   ├── 2.1.2 — Arithmetic and Logical Operators
-│   │   ├── 2.1.3 — Conditional Statements and Branching
-│   │   ├── 2.1.4 — Loops and Iteration
-│   │   └── 2.1.5 — Functions, Arguments and Return Values
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.2 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Python Collections and Data Processing
-│   │   ├── 2.2.1 — Lists, Tuples and Dictionaries
-│   │   ├── 2.2.2 — Indexing, Slicing and Comprehensions
-│   │   ├── 2.2.3 — Iterators and Generators
-│   │   ├── 2.2.4 — Reading CSV, JSON and Text Files
-│   │   └── 2.2.5 — Processing Structured and Unstructured Data
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.3 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Object-Oriented Programming for TensorFlow
-│   │   ├── 2.3.1 — Classes, Objects and Constructors
-│   │   ├── 2.3.2 — Instance Attributes and Methods
-│   │   ├── 2.3.3 — Inheritance and Method Overriding
-│   │   ├── 2.3.4 — Callable Objects and Special Methods
-│   │   └── 2.3.5 — Composition and Reusable Model Components
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.4 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Numerical Python with NumPy
-│   │   ├── 2.4.1 — NumPy Arrays and Numerical Data Types
-│   │   ├── 2.4.2 — Array Dimensions, Shapes and Indexing
-│   │   ├── 2.4.3 — Vectorized Mathematical Operations
-│   │   ├── 2.4.4 — Broadcasting and Statistical Aggregation
-│   │   └── 2.4.5 — NumPy and TensorFlow Interoperability
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.5 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Reliable Python Development Practices
-│       ├── 2.5.1 — Modules and Package Organization
-│       ├── 2.5.2 — Exception Handling and Input Validation
-│       ├── 2.5.3 — Decorators and Context Managers
-│       ├── 2.5.4 — Logging, Debugging and Unit Testing
-│       └── 2.5.5 — Reproducible Python Project Environments
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- API Engineering
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -668,6 +446,228 @@ Lesson 2.5 — Collections and Declarative Processing
 │   │   ├── 2.5.3 — Delegates and Lambda Expressions
 │   │   ├── 2.5.4 — LINQ Filtering and Transformation
 │   │   └── 2.5.5 — Enumeration and Deferred Execution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject API Engineering
+
+create lesson 1.1 section:
+```
+01. API and Software Communication Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to APIs
+│   │   ├── 1.1.1 — What Is an API?
+│   │   ├── 1.1.2 — Software Communication and Interfaces
+│   │   ├── 1.1.3 — API Consumers and Providers
+│   │   ├── 1.1.4 — Requests, Responses and Contracts
+│   │   └── 1.1.5 — Real-World API Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 1.2 section:
+```
+01. API and Software Communication Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Client-Server Architecture
+│   │   ├── 1.2.1 — Client and Server Responsibilities
+│   │   ├── 1.2.2 — Frontend and Backend Communication
+│   │   ├── 1.2.3 — Request Processing Lifecycle
+│   │   ├── 1.2.4 — Synchronous and Asynchronous Communication
+│   │   └── 1.2.5 — Stateless and Stateful Communication
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 1.3 section:
+```
+01. API and Software Communication Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — API Types and Architectural Styles
+│   │   ├── 1.3.1 — Internal and Public APIs
+│   │   ├── 1.3.2 — Partner APIs
+│   │   ├── 1.3.3 — Local and Remote APIs
+│   │   ├── 1.3.4 — REST, RPC and GraphQL
+│   │   └── 1.3.5 — Event-Based and Streaming APIs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 1.4 section:
+```
+01. API and Software Communication Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — API Contracts and Abstraction
+│   │   ├── 1.4.1 — Interface and Implementation Separation
+│   │   ├── 1.4.2 — Input and Output Definitions
+│   │   ├── 1.4.3 — Contract-Based Communication
+│   │   ├── 1.4.4 — Encapsulation and Loose Coupling
+│   │   └── 1.4.5 — Contract Violations and Compatibility
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 1.5 section:
+```
+01. API and Software Communication Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — API Development Environment
+│   │   ├── 1.5.1 — API Development Tools
+│   │   ├── 1.5.2 — Sending Requests with curl
+│   │   ├── 1.5.3 — Graphical API Clients
+│   │   ├── 1.5.4 — Local API Servers and Mock Endpoints
+│   │   └── 1.5.5 — Inspecting Requests and Responses
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 2.1 section:
+```
+02. Networking and Web Communication
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Network Communication Fundamentals
+│   │   ├── 2.1.1 — Network Hosts and Connections
+│   │   ├── 2.1.2 — IP Addresses
+│   │   ├── 2.1.3 — Ports and Network Sockets
+│   │   ├── 2.1.4 — TCP and UDP Communication
+│   │   └── 2.1.5 — Network Latency and Packet Loss
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 2.2 section:
+```
+02. Networking and Web Communication
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — DNS, URLs and Resource Identification
+│   │   ├── 2.2.1 — Domain Names and DNS Resolution
+│   │   ├── 2.2.2 — URI and URL Concepts
+│   │   ├── 2.2.3 — Schemes, Hosts and Ports
+│   │   ├── 2.2.4 — Paths and Query Parameters
+│   │   └── 2.2.5 — URL Encoding and Reserved Characters
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 2.3 section:
+```
+02. Networking and Web Communication
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Transport and Connection Management
+│   │   ├── 2.3.1 — TCP Connection Establishment
+│   │   ├── 2.3.2 — Reliable Byte-Stream Communication
+│   │   ├── 2.3.3 — Persistent Connections
+│   │   ├── 2.3.4 — Connection Reuse and Pooling
+│   │   └── 2.3.5 — Connection Timeouts and Failures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 2.4 section:
+```
+02. Networking and Web Communication
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — HTTPS and Secure Communication
+│   │   ├── 2.4.1 — Plaintext and Encrypted Communication
+│   │   ├── 2.4.2 — TLS Fundamentals
+│   │   ├── 2.4.3 — Digital Certificates and Trust Chains
+│   │   ├── 2.4.4 — TLS Handshake and Certificate Verification
+│   │   └── 2.4.5 — Secure API Connection Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject API Engineering
+
+create lesson 2.5 section:
+```
+02. Networking and Web Communication
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Web Infrastructure Components
+│   │   ├── 2.5.1 — Web Servers and Application Servers
+│   │   ├── 2.5.2 — Forward and Reverse Proxies
+│   │   ├── 2.5.3 — Load Balancers
+│   │   ├── 2.5.4 — API Gateways
+│   │   └── 2.5.5 — End-to-End Network Request Flow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

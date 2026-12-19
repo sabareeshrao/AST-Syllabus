@@ -2,231 +2,9 @@
 
 ## Subjects in this batch
 
-- Elasticsearch
 - Embedded Systems
 - Express.js
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Elasticsearch
-
-create lesson 1.1 section:
-```
-01. Elasticsearch and Search Engine Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Elasticsearch
-│   │   ├── 1.1.1 — What Is Elasticsearch?
-│   │   ├── 1.1.2 — Search Engines and Databases
-│   │   ├── 1.1.3 — Document-Oriented Storage
-│   │   ├── 1.1.4 — Search and Analytics Capabilities
-│   │   └── 1.1.5 — Real-World Elasticsearch Use Cases
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 1.2 section:
-```
-01. Elasticsearch and Search Engine Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Full-Text Search Fundamentals
-│   │   ├── 1.2.1 — Structured and Unstructured Data
-│   │   ├── 1.2.2 — Exact Matching and Text Search
-│   │   ├── 1.2.3 — Words, Terms and Tokens
-│   │   ├── 1.2.4 — Matching Documents to Queries
-│   │   └── 1.2.5 — Introduction to Search Relevance
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 1.3 section:
-```
-01. Elasticsearch and Search Engine Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Apache Lucene and Inverted Indexes
-│   │   ├── 1.3.1 — What Is Apache Lucene?
-│   │   ├── 1.3.2 — Forward and Inverted Indexes
-│   │   ├── 1.3.3 — Term Dictionaries
-│   │   ├── 1.3.4 — Posting Lists and Document References
-│   │   └── 1.3.5 — Retrieving Documents Using an Inverted Index
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 1.4 section:
-```
-01. Elasticsearch and Search Engine Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Elasticsearch Core Building Blocks
-│   │   ├── 1.4.1 — Clusters and Nodes
-│   │   ├── 1.4.2 — Indexes and Documents
-│   │   ├── 1.4.3 — Fields and Document Identifiers
-│   │   ├── 1.4.4 — Primary and Replica Shards
-│   │   └── 1.4.5 — Relationships Between Core Components
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 1.5 section:
-```
-01. Elasticsearch and Search Engine Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Elasticsearch Ecosystem
-│       ├── 1.5.1 — Elasticsearch as the Search Engine
-│       ├── 1.5.2 — Kibana and Data Exploration
-│       ├── 1.5.3 — Logstash and Data Processing
-│       ├── 1.5.4 — Elastic Agent and Data Collection
-│       └── 1.5.5 — End-to-End Elastic Stack Data Flow
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 2.1 section:
-```
-02. Installation, Configuration and Developer Tools
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Setting Up Elasticsearch
-│   │   ├── 2.1.1 — Local and Cloud Deployment Options
-│   │   ├── 2.1.2 — Operating System and Resource Requirements
-│   │   ├── 2.1.3 — Running Elasticsearch Locally
-│   │   ├── 2.1.4 — Running Elasticsearch Using Docker
-│   │   └── 2.1.5 — Verifying a Running Instance
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 2.2 section:
-```
-02. Installation, Configuration and Developer Tools
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Elasticsearch Configuration
-│   │   ├── 2.2.1 — Configuration Files and Settings
-│   │   ├── 2.2.2 — Cluster and Node Names
-│   │   ├── 2.2.3 — Network Interfaces and Ports
-│   │   ├── 2.2.4 — Data and Log Directories
-│   │   └── 2.2.5 — Static and Dynamic Settings
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 2.3 section:
-```
-02. Installation, Configuration and Developer Tools
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Elasticsearch REST API
-│   │   ├── 2.3.1 — HTTP Requests and Responses
-│   │   ├── 2.3.2 — REST API Endpoints
-│   │   ├── 2.3.3 — JSON Request Bodies
-│   │   ├── 2.3.4 — Authentication and HTTPS Requests
-│   │   └── 2.3.5 — Understanding API Response Codes
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 2.4 section:
-```
-02. Installation, Configuration and Developer Tools
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Kibana and Developer Tools
-│   │   ├── 2.4.1 — Connecting Kibana to Elasticsearch
-│   │   ├── 2.4.2 — Navigating the Kibana Interface
-│   │   ├── 2.4.3 — Using the Dev Tools Console
-│   │   ├── 2.4.4 — Executing and Inspecting API Requests
-│   │   └── 2.4.5 — Exploring Sample Data
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Elasticsearch
-
-create lesson 2.5 section:
-```
-02. Installation, Configuration and Developer Tools
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Inspecting Cluster Information
-│       ├── 2.5.1 — Elasticsearch Info API
-│       ├── 2.5.2 — Cluster Health API
-│       ├── 2.5.3 — CAT APIs
-│       ├── 2.5.4 — Node and Index Statistics
-│       └── 2.5.5 — Diagnosing Basic Connection Problems
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Flutter
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -694,6 +472,228 @@ Lesson 2.5 — Express Application Configuration
 │       ├── 2.5.4 — Application-Level Data with app.locals
 │       ├── 2.5.5 — Development and Production Environments
 │       └── 2.5.6 — Configuration Boundaries and Application Initialization
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Flutter
+
+create lesson 1.1 section:
+```
+01. Programming and Flutter Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Programming
+│   │   ├── 1.1.1 — Programs and Instructions
+│   │   ├── 1.1.2 — Input, Processing and Output
+│   │   ├── 1.1.3 — Algorithms and Problem Decomposition
+│   │   ├── 1.1.4 — Source Code and Program Execution
+│   │   └── 1.1.5 — Programming Languages and Application Development
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 1.2 section:
+```
+01. Programming and Flutter Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Introduction to Application Development
+│   │   ├── 1.2.1 — User Interfaces and Application Logic
+│   │   ├── 1.2.2 — Native Application Development
+│   │   ├── 1.2.3 — Cross-Platform Application Development
+│   │   ├── 1.2.4 — Application State and User Events
+│   │   └── 1.2.5 — Frontend and Backend Responsibilities
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 1.3 section:
+```
+01. Programming and Flutter Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Introduction to Flutter
+│   │   ├── 1.3.1 — What Is Flutter?
+│   │   ├── 1.3.2 — Flutter Framework and Dart Language
+│   │   ├── 1.3.3 — Declarative and Widget-Based UI Development
+│   │   ├── 1.3.4 — Flutter Rendering and Platform Independence
+│   │   └── 1.3.5 — Flutter Application Targets and Use Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 1.4 section:
+```
+01. Programming and Flutter Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Flutter Development Environment
+│   │   ├── 1.4.1 — Flutter SDK and Dart SDK
+│   │   ├── 1.4.2 — Development Editors and Flutter Plugins
+│   │   ├── 1.4.3 — Android SDK, Xcode and Platform Toolchains
+│   │   ├── 1.4.4 — Emulators, Simulators and Physical Devices
+│   │   └── 1.4.5 — Environment Verification with flutter doctor
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 1.5 section:
+```
+01. Programming and Flutter Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Creating and Running Flutter Applications
+│   │   ├── 1.5.1 — Creating a Flutter Project
+│   │   ├── 1.5.2 — Flutter Project Directory Structure
+│   │   ├── 1.5.3 — The pubspec.yaml Configuration File
+│   │   ├── 1.5.4 — Debug Execution and Device Selection
+│   │   └── 1.5.5 — Hot Reload, Hot Restart and Full Restart
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 2.1 section:
+```
+02. Dart Syntax, Types and Control Flow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Dart Program Structure
+│   │   ├── 2.1.1 — Dart Source Files and the main Function
+│   │   ├── 2.1.2 — Statements and Expressions
+│   │   ├── 2.1.3 — Identifiers, Keywords and Comments
+│   │   ├── 2.1.4 — Libraries and Import Declarations
+│   │   └── 2.1.5 — Dart Compilation and Execution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 2.2 section:
+```
+02. Dart Syntax, Types and Control Flow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Variables and Data Types
+│   │   ├── 2.2.1 — Variable Declarations and Type Inference
+│   │   ├── 2.2.2 — Integer and Floating-Point Types
+│   │   ├── 2.2.3 — Boolean and String Types
+│   │   ├── 2.2.4 — Object, dynamic, void and Never
+│   │   └── 2.2.5 — final, const and Runtime versus Compile-Time Values
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 2.3 section:
+```
+02. Dart Syntax, Types and Control Flow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Operators and Expressions
+│   │   ├── 2.3.1 — Arithmetic and Assignment Operators
+│   │   ├── 2.3.2 — Equality and Relational Operators
+│   │   ├── 2.3.3 — Logical Operators and Short-Circuit Evaluation
+│   │   ├── 2.3.4 — Bitwise Operators and Type Tests
+│   │   └── 2.3.5 — Operator Precedence and Conditional Expressions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 2.4 section:
+```
+02. Dart Syntax, Types and Control Flow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Conditional Logic and Pattern Matching
+│   │   ├── 2.4.1 — If, Else and Nested Conditions
+│   │   ├── 2.4.2 — Switch Statements and Expressions
+│   │   ├── 2.4.3 — Variable and Destructuring Patterns
+│   │   ├── 2.4.4 — Conditional Pattern Matching and Guard Clauses
+│   │   └── 2.4.5 — Exhaustiveness and Branch Selection
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Flutter
+
+create lesson 2.5 section:
+```
+02. Dart Syntax, Types and Control Flow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Loops and Iterative Programming
+│   │   ├── 2.5.1 — For and For-In Loops
+│   │   ├── 2.5.2 — While and Do-While Loops
+│   │   ├── 2.5.3 — Break, Continue and Labeled Statements
+│   │   ├── 2.5.4 — Counters, Accumulators and Nested Iteration
+│   │   └── 2.5.5 — Loop Tracing and Boundary Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

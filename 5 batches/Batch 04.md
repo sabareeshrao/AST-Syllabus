@@ -2,231 +2,9 @@
 
 ## Subjects in this batch
 
-- Claude Code
 - Codex
 - Edge AI
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Claude Code
-
-create lesson 1.1 section:
-```
-01. Introduction to Claude Code and Agentic Software Development
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Artificial Intelligence and Coding Assistants
-│   │   ├── 1.1.1 — Artificial Intelligence and Large Language Models
-│   │   ├── 1.1.2 — Understanding AI-Generated Code
-│   │   ├── 1.1.3 — Code Completion versus Conversational Coding
-│   │   ├── 1.1.4 — AI Coding Assistants versus Coding Agents
-│   │   └── 1.1.5 — Capabilities and Limitations of AI-Assisted Development
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 1.2 section:
-```
-01. Introduction to Claude Code and Agentic Software Development
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Understanding Claude Code
-│   │   ├── 1.2.1 — What Is Claude Code?
-│   │   ├── 1.2.2 — Claude Models and the Coding Agent Harness
-│   │   ├── 1.2.3 — Codebase Understanding and Multi-File Editing
-│   │   ├── 1.2.4 — Terminal Commands and External Tool Integration
-│   │   └── 1.2.5 — Claude Code versus Traditional Development Tools
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 1.3 section:
-```
-01. Introduction to Claude Code and Agentic Software Development
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Claude Code Agentic Execution Architecture
-│   │   ├── 1.3.1 — User Instructions and Task Interpretation
-│   │   ├── 1.3.2 — Context Gathering and Repository Exploration
-│   │   ├── 1.3.3 — Tool Selection and Action Execution
-│   │   ├── 1.3.4 — Result Verification and Iterative Correction
-│   │   └── 1.3.5 — Agent Termination and Human Intervention
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 1.4 section:
-```
-01. Introduction to Claude Code and Agentic Software Development
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Claude Code Development Interfaces
-│   │   ├── 1.4.1 — Command-Line Interface and Terminal Sessions
-│   │   ├── 1.4.2 — VS Code Integration
-│   │   ├── 1.4.3 — IntelliJ IDEA and JetBrains Integration
-│   │   ├── 1.4.4 — Desktop and Cloud Development Sessions
-│   │   └── 1.4.5 — Selecting Interfaces Based on Development Requirements
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 1.5 section:
-```
-01. Introduction to Claude Code and Agentic Software Development
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Human-Agent Software Development Workflow
-│       ├── 1.5.1 — Translating Requirements into Development Tasks
-│       ├── 1.5.2 — Planning and Reviewing Implementation Changes
-│       ├── 1.5.3 — Testing and Verifying Generated Code
-│       ├── 1.5.4 — Human Approval and Source Control
-│       └── 1.5.5 — Maintaining Developer Ownership and Accountability
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 2.1 section:
-```
-02. Terminal, Filesystem and Git Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Command-Line Fundamentals
-│   │   ├── 2.1.1 — Terminals, Shells and Command-Line Programs
-│   │   ├── 2.1.2 — Bash, PowerShell and Platform Differences
-│   │   ├── 2.1.3 — Commands, Arguments and Environment Variables
-│   │   ├── 2.1.4 — Standard Input, Standard Output and Standard Error
-│   │   └── 2.1.5 — Pipes, Redirection and Command Exit Codes
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 2.2 section:
-```
-02. Terminal, Filesystem and Git Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Filesystem and Project Navigation
-│   │   ├── 2.2.1 — Files, Directories and Working Directories
-│   │   ├── 2.2.2 — Absolute and Relative File Paths
-│   │   ├── 2.2.3 — Listing, Searching and Reading Files
-│   │   ├── 2.2.4 — File Permissions and Hidden Configuration Files
-│   │   └── 2.2.5 — Understanding Software Project Directory Structures
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 2.3 section:
-```
-02. Terminal, Filesystem and Git Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Software Development Toolchain Fundamentals
-│   │   ├── 2.3.1 — Programming Languages and Runtime Environments
-│   │   ├── 2.3.2 — Package Managers and Dependency Manifests
-│   │   ├── 2.3.3 — Build Tools and Compilation
-│   │   ├── 2.3.4 — Testing Frameworks, Linters and Formatters
-│   │   └── 2.3.5 — Environment Configuration and Reproducible Builds
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 2.4 section:
-```
-02. Terminal, Filesystem and Git Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Git Version Control Fundamentals
-│   │   ├── 2.4.1 — Git Repositories and Working Trees
-│   │   ├── 2.4.2 — Tracking Files, Staging Changes and Commits
-│   │   ├── 2.4.3 — Git Status, Diff and Commit History
-│   │   ├── 2.4.4 — Branches, Merges and Merge Conflicts
-│   │   └── 2.4.5 — Restoring Changes and Protecting Existing Work
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Claude Code
-
-create lesson 2.5 section:
-```
-02. Terminal, Filesystem and Git Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — GitHub and Collaborative Development
-│       ├── 2.5.1 — Local and Remote Repositories
-│       ├── 2.5.2 — Cloning, Fetching, Pulling and Pushing
-│       ├── 2.5.3 — GitHub Issues and Development Tasks
-│       ├── 2.5.4 — Pull Requests and Code Review
-│       └── 2.5.5 — Repository Permissions and Branch Protection
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Embodied AI
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -668,6 +446,219 @@ Lesson 2.5 — Edge AI Hardware Selection
 │       ├── 2.5.3 — Sensor and Peripheral Compatibility
 │       ├── 2.5.4 — Power Consumption and Thermal Constraints
 │       └── 2.5.5 — Hardware Cost and Application Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Embodied AI
+
+create lesson 1.1 section:
+```
+01. Introduction to Embodied Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding Embodied Intelligence
+│   │   ├── 1.1.1 — What Is Artificial Intelligence?
+│   │   ├── 1.1.2 — What Is an Embodied Agent?
+│   │   ├── 1.1.3 — Intelligence through Environment Interaction
+│   │   ├── 1.1.4 — Physical and Virtual Embodiment
+│   │   ├── 1.1.5 — Embodied AI versus Disembodied Artificial Intelligence
+│   │   └── 1.1.6 — Relationships between Embodied AI, Robotics and Agentic Intelligence
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 1.2 section:
+```
+01. Introduction to Embodied Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Perception-Action and Sensorimotor Intelligence
+│   │   ├── 1.2.1 — Environment States and Sensory Observations
+│   │   ├── 1.2.2 — Sensors and Actuators
+│   │   ├── 1.2.3 — Perception, Cognition and Action
+│   │   ├── 1.2.4 — Sensorimotor Feedback Loops
+│   │   ├── 1.2.5 — Learning through Physical Interaction
+│   │   └── 1.2.6 — Tracing Information through an Embodied Agent
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 1.3 section:
+```
+01. Introduction to Embodied Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Situated Cognition and Physical Intelligence
+│   │   ├── 1.3.1 — Situated Intelligence and Environmental Context
+│   │   ├── 1.3.2 — Affordances and Environment-Dependent Action Possibilities
+│   │   ├── 1.3.3 — Morphology and Body-Environment Interaction
+│   │   ├── 1.3.4 — Morphological Computation
+│   │   ├── 1.3.5 — Developmental and Social Embodied Intelligence
+│   │   └── 1.3.6 — Evaluating the Role of Embodiment in Intelligent Behavior
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 1.4 section:
+```
+01. Introduction to Embodied Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Embodied AI Systems and Development Lifecycle
+│       ├── 1.4.1 — Mobile Robots, Manipulators and Humanoid Systems
+│       ├── 1.4.2 — Virtual Embodied Agents and Interactive Simulators
+│       ├── 1.4.3 — Task Goals, Environment Constraints and Success Criteria
+│       ├── 1.4.4 — Perception, Planning, Learning and Control Components
+│       ├── 1.4.5 — Simulation-Based Development and Physical Validation
+│       └── 1.4.6 — Understanding the Capabilities and Limitations of Embodied AI
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 2.1 section:
+```
+02. Mathematical Foundations for Embodied Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Algebra, Trigonometry and Mathematical Functions
+│   │   ├── 2.1.1 — Variables, Constants and Parameters
+│   │   ├── 2.1.2 — Mathematical Functions and Function Composition
+│   │   ├── 2.1.3 — Linear and Nonlinear Relationships
+│   │   ├── 2.1.4 — Angles, Radians and Trigonometric Functions
+│   │   ├── 2.1.5 — Exponential and Logarithmic Functions
+│   │   └── 2.1.6 — Representing Physical and Computational Relationships Mathematically
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 2.2 section:
+```
+02. Mathematical Foundations for Embodied Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Linear Algebra and Spatial Geometry
+│   │   ├── 2.2.1 — Scalars, Vectors, Matrices and Tensors
+│   │   ├── 2.2.2 — Vector Addition, Dot Products and Cross Products
+│   │   ├── 2.2.3 — Vector Norms, Distance and Direction
+│   │   ├── 2.2.4 — Matrix Multiplication and Linear Transformations
+│   │   ├── 2.2.5 — Matrix Inverses, Rank and Pseudoinverses
+│   │   ├── 2.2.6 — Eigenvalues and Singular Value Decomposition
+│   │   └── 2.2.7 — Representing Spatial Positions, Directions and Physical Relationships
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 2.3 section:
+```
+02. Mathematical Foundations for Embodied Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Coordinate Systems and Rigid-Body Transformations
+│   │   ├── 2.3.1 — Cartesian Coordinate Systems and Reference Frames
+│   │   ├── 2.3.2 — Translation and Rotation in Two and Three Dimensions
+│   │   ├── 2.3.3 — Rotation Matrices and Euler Angles
+│   │   ├── 2.3.4 — Quaternions and Orientation Representation
+│   │   ├── 2.3.5 — Homogeneous Transformation Matrices
+│   │   ├── 2.3.6 — SO(3), SE(3) and Transformation Composition
+│   │   └── 2.3.7 — Converting Spatial Observations between Robot and World Frames
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 2.4 section:
+```
+02. Mathematical Foundations for Embodied Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Calculus, Differential Equations and Optimization
+│   │   ├── 2.4.1 — Derivatives, Rates of Change and Integration
+│   │   ├── 2.4.2 — Partial Derivatives and Gradients
+│   │   ├── 2.4.3 — Chain Rule and Jacobian Matrices
+│   │   ├── 2.4.4 — Ordinary Differential Equations and Dynamical Systems
+│   │   ├── 2.4.5 — Numerical Integration and Discretization
+│   │   ├── 2.4.6 — Gradient-Based and Constrained Optimization
+│   │   └── 2.4.7 — Applying Optimization to Physical Motion and Learned Policies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Embodied AI
+
+create lesson 2.5 section:
+```
+02. Mathematical Foundations for Embodied Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Probability, Statistics and Uncertain Observations
+│       ├── 2.5.1 — Random Variables and Probability Distributions
+│       ├── 2.5.2 — Joint, Marginal and Conditional Probability
+│       ├── 2.5.3 — Bayes' Theorem and Posterior Beliefs
+│       ├── 2.5.4 — Gaussian Distributions and Multivariate Covariance
+│       ├── 2.5.5 — Expectation, Variance and Statistical Estimation
+│       ├── 2.5.6 — Sampling, Entropy and Information Gain
+│       └── 2.5.7 — Modeling Sensor Noise and Uncertain Environment States
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

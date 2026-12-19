@@ -2,453 +2,9 @@
 
 ## Subjects in this batch
 
-- Kotlin
-- Kubernetes
 - Laravel
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Kotlin
-
-create lesson 1.1 section:
-```
-01. Kotlin and Programming Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Programming
-│   │   ├── 1.1.1 — Programs and Instructions
-│   │   ├── 1.1.2 — Input, Processing and Output
-│   │   ├── 1.1.3 — Algorithms and Problem Decomposition
-│   │   ├── 1.1.4 — Source Code and Program Execution
-│   │   └── 1.1.5 — Compiled and Interpreted Languages
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 1.2 section:
-```
-01. Kotlin and Programming Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Introduction to Kotlin
-│   │   ├── 1.2.1 — What Is Kotlin?
-│   │   ├── 1.2.2 — Kotlin Language Characteristics
-│   │   ├── 1.2.3 — Static Typing and Type Inference
-│   │   ├── 1.2.4 — Kotlin JVM, Native, JavaScript and WebAssembly
-│   │   └── 1.2.5 — Kotlin Application Areas
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 1.3 section:
-```
-01. Kotlin and Programming Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Kotlin Development Environment
-│   │   ├── 1.3.1 — Kotlin Compiler and JDK
-│   │   ├── 1.3.2 — Installing IntelliJ IDEA
-│   │   ├── 1.3.3 — Creating a Kotlin Project
-│   │   ├── 1.3.4 — Gradle Project Configuration
-│   │   └── 1.3.5 — Compiling and Running Kotlin Code
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 1.4 section:
-```
-01. Kotlin and Programming Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Kotlin Program Structure
-│   │   ├── 1.4.1 — Kotlin Source Files
-│   │   ├── 1.4.2 — The main Function
-│   │   ├── 1.4.3 — Statements and Expressions
-│   │   ├── 1.4.4 — Packages and Imports
-│   │   └── 1.4.5 — Top-Level Declarations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 1.5 section:
-```
-01. Kotlin and Programming Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Kotlin Syntax and Coding Conventions
-│   │   ├── 1.5.1 — Keywords and Identifiers
-│   │   ├── 1.5.2 — Code Blocks and Semicolon Rules
-│   │   ├── 1.5.3 — Comments and KDoc
-│   │   ├── 1.5.4 — Naming and Formatting Conventions
-│   │   └── 1.5.5 — Compiler Diagnostics and Syntax Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 2.1 section:
-```
-02. Variables, Data Types and Expressions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Variables and Value Declarations
-│   │   ├── 2.1.1 — Declaring Variables with var
-│   │   ├── 2.1.2 — Read-Only References with val
-│   │   ├── 2.1.3 — Explicit Type Declarations
-│   │   ├── 2.1.4 — Type Inference and Initialization
-│   │   └── 2.1.5 — Reference Mutability versus Object Mutability
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 2.2 section:
-```
-02. Variables, Data Types and Expressions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Numeric Data Types
-│   │   ├── 2.2.1 — Byte, Short, Int and Long
-│   │   ├── 2.2.2 — Float and Double
-│   │   ├── 2.2.3 — Signed and Unsigned Integers
-│   │   ├── 2.2.4 — Numeric Literals and Type Suffixes
-│   │   └── 2.2.5 — Overflow and Floating-Point Precision
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 2.3 section:
-```
-02. Variables, Data Types and Expressions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Boolean, Character and Special Types
-│   │   ├── 2.3.1 — Boolean Values
-│   │   ├── 2.3.2 — Character Values and Unicode
-│   │   ├── 2.3.3 — The Any Type
-│   │   ├── 2.3.4 — The Unit Type
-│   │   └── 2.3.5 — The Nothing Type
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 2.4 section:
-```
-02. Variables, Data Types and Expressions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Type Conversion and Type Checking
-│   │   ├── 2.4.1 — Explicit Numeric Conversions
-│   │   ├── 2.4.2 — String-to-Number Conversion
-│   │   ├── 2.4.3 — Type Checking with is and !is
-│   │   ├── 2.4.4 — Explicit and Safe Type Casting
-│   │   └── 2.4.5 — Smart Cast Fundamentals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kotlin
-
-create lesson 2.5 section:
-```
-02. Variables, Data Types and Expressions
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Constants and Variable Scope
-│   │   ├── 2.5.1 — Compile-Time Constants with const val
-│   │   ├── 2.5.2 — Local and Top-Level Variables
-│   │   ├── 2.5.3 — Block Scope and Name Visibility
-│   │   ├── 2.5.4 — Variable Shadowing
-│   │   └── 2.5.5 — Initialization and Definite Assignment
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Kubernetes
-
-create lesson 1.1 section:
-```
-01. Computing, Containers and Orchestration Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Computing Infrastructure Fundamentals
-│   │   ├── 1.1.1 — CPU, Memory, Storage and Networking
-│   │   ├── 1.1.2 — Operating Systems and Kernel Responsibilities
-│   │   ├── 1.1.3 — Programs, Processes and Threads
-│   │   ├── 1.1.4 — Physical Servers and Virtual Machines
-│   │   └── 1.1.5 — Application Runtime and Infrastructure Dependencies
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 1.2 section:
-```
-01. Computing, Containers and Orchestration Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Linux and Command-Line Foundations
-│   │   ├── 1.2.1 — Terminal and Shell Execution
-│   │   ├── 1.2.2 — Filesystem Navigation and File Operations
-│   │   ├── 1.2.3 — Users, Groups and File Permissions
-│   │   ├── 1.2.4 — Processes, Signals and Environment Variables
-│   │   └── 1.2.5 — Linux Services and Basic Shell Automation
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 1.3 section:
-```
-01. Computing, Containers and Orchestration Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Container Technology Fundamentals
-│   │   ├── 1.3.1 — Containers as Isolated Processes
-│   │   ├── 1.3.2 — Linux Namespaces and Control Groups
-│   │   ├── 1.3.3 — Container Images and Layered Filesystems
-│   │   ├── 1.3.4 — Containers versus Virtual Machines
-│   │   └── 1.3.5 — Container Runtime and OCI Standards
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 1.4 section:
-```
-01. Computing, Containers and Orchestration Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Building and Running Containerized Applications
-│   │   ├── 1.4.1 — Dockerfiles and Container Image Builds
-│   │   ├── 1.4.2 — Image Registries, Tags and Digests
-│   │   ├── 1.4.3 — Container Ports and Environment Configuration
-│   │   ├── 1.4.4 — Container Networks and Persistent Volumes
-│   │   └── 1.4.5 — Running a Multi-Container Application
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 1.5 section:
-```
-01. Computing, Containers and Orchestration Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Introduction to Container Orchestration
-│   │   ├── 1.5.1 — Limitations of Manual Container Management
-│   │   ├── 1.5.2 — Distributed Application Workloads
-│   │   ├── 1.5.3 — Scheduling, Scaling and Automated Recovery
-│   │   ├── 1.5.4 — Desired State and Declarative Management
-│   │   └── 1.5.5 — What Is Kubernetes?
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 2.1 section:
-```
-02. Kubernetes Architecture and Distributed Control Plane
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Kubernetes Cluster Architecture
-│   │   ├── 2.1.1 — Kubernetes Clusters and Nodes
-│   │   ├── 2.1.2 — Control Plane and Worker Node Responsibilities
-│   │   ├── 2.1.3 — Workloads and Kubernetes Resources
-│   │   ├── 2.1.4 — Declarative Configuration and Reconciliation
-│   │   └── 2.1.5 — Cluster Component Communication
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 2.2 section:
-```
-02. Kubernetes Architecture and Distributed Control Plane
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Kubernetes Control Plane Components
-│   │   ├── 2.2.1 — kube-apiserver and API Request Processing
-│   │   ├── 2.2.2 — etcd and Cluster State Persistence
-│   │   ├── 2.2.3 — kube-scheduler and Pod Placement
-│   │   ├── 2.2.4 — kube-controller-manager and Control Loops
-│   │   └── 2.2.5 — cloud-controller-manager and Cloud Integration
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 2.3 section:
-```
-02. Kubernetes Architecture and Distributed Control Plane
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Kubernetes Worker Node Components
-│   │   ├── 2.3.1 — kubelet and Node-Level Workload Management
-│   │   ├── 2.3.2 — Container Runtime Interface
-│   │   ├── 2.3.3 — containerd and CRI-O
-│   │   ├── 2.3.4 — kube-proxy and Alternative Service Data Planes
-│   │   └── 2.3.5 — Container Networking and Storage Plugins
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 2.4 section:
-```
-02. Kubernetes Architecture and Distributed Control Plane
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Kubernetes Reconciliation and Resource Ownership
-│   │   ├── 2.4.1 — Desired State and Observed State
-│   │   ├── 2.4.2 — Controller Reconciliation Loops
-│   │   ├── 2.4.3 — Resource Watches and Event Notifications
-│   │   ├── 2.4.4 — Owner References and Resource Dependencies
-│   │   └── 2.4.5 — Garbage Collection and Finalizers
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Kubernetes
-
-create lesson 2.5 section:
-```
-02. Kubernetes Architecture and Distributed Control Plane
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — End-to-End Kubernetes Execution Flow
-│   │   ├── 2.5.1 — Submitting a Workload to the API Server
-│   │   ├── 2.5.2 — Persisting Resource State in etcd
-│   │   ├── 2.5.3 — Controller Processing and Scheduler Decisions
-│   │   ├── 2.5.4 — kubelet, Image Pulling and Container Startup
-│   │   └── 2.5.5 — Status Reporting and Continuous Reconciliation
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Mathematics
+- Matplotlib
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -681,6 +237,450 @@ Lesson 2.5 — Modern PHP Features and Package Architecture
 │       ├── 2.5.5 — PHP Attributes and Reflection
 │       ├── 2.5.6 — Iterators and Generators
 │       └── 2.5.7 — Applying Modern PHP Features in Laravel
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Mathematics
+
+create lesson 1.1 section:
+```
+01. Mathematical Foundations and Number Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Mathematical Thinking
+│   │   ├── 1.1.1 — Mathematical Objects and Relationships
+│   │   ├── 1.1.2 — Symbols and Notation
+│   │   ├── 1.1.3 — Patterns and Generalization
+│   │   ├── 1.1.4 — Exact vs. Approximate Results
+│   │   └── 1.1.5 — Problem-Solving Strategies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 1.2 section:
+```
+01. Mathematical Foundations and Number Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Natural Numbers and Integers
+│   │   ├── 1.2.1 — Counting and Place Value
+│   │   ├── 1.2.2 — Whole Numbers and Integers
+│   │   ├── 1.2.3 — Number Lines and Ordering
+│   │   ├── 1.2.4 — Positive and Negative Numbers
+│   │   └── 1.2.5 — Absolute Value
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 1.3 section:
+```
+01. Mathematical Foundations and Number Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Rational and Irrational Numbers
+│   │   ├── 1.3.1 — Fractions as Ratios
+│   │   ├── 1.3.2 — Equivalent Fractions
+│   │   ├── 1.3.3 — Terminating and Repeating Decimals
+│   │   ├── 1.3.4 — Irrational Numbers
+│   │   └── 1.3.5 — Real Number Classification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 1.4 section:
+```
+01. Mathematical Foundations and Number Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Factors, Multiples and Divisibility
+│   │   ├── 1.4.1 — Divisibility Rules
+│   │   ├── 1.4.2 — Prime and Composite Numbers
+│   │   ├── 1.4.3 — Prime Factorization
+│   │   ├── 1.4.4 — Greatest Common Divisor
+│   │   └── 1.4.5 — Least Common Multiple
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 1.5 section:
+```
+01. Mathematical Foundations and Number Systems
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Number Bases and Scientific Notation
+│       ├── 1.5.1 — Positional Number Systems
+│       ├── 1.5.2 — Binary and Hexadecimal Numbers
+│       ├── 1.5.3 — Base Conversions
+│       ├── 1.5.4 — Powers of Ten
+│       └── 1.5.5 — Scientific Notation and Orders of Magnitude
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 2.1 section:
+```
+02. Arithmetic, Ratios and Measurement
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Arithmetic Operations
+│   │   ├── 2.1.1 — Addition and Subtraction
+│   │   ├── 2.1.2 — Multiplication and Division
+│   │   ├── 2.1.3 — Properties of Arithmetic
+│   │   ├── 2.1.4 — Order of Operations
+│   │   └── 2.1.5 — Estimating and Checking Results
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 2.2 section:
+```
+02. Arithmetic, Ratios and Measurement
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Fraction and Decimal Arithmetic
+│   │   ├── 2.2.1 — Adding and Subtracting Fractions
+│   │   ├── 2.2.2 — Multiplying Fractions
+│   │   ├── 2.2.3 — Dividing Fractions
+│   │   ├── 2.2.4 — Decimal Arithmetic
+│   │   └── 2.2.5 — Converting Fractions and Decimals
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 2.3 section:
+```
+02. Arithmetic, Ratios and Measurement
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Ratios and Proportions
+│   │   ├── 2.3.1 — Writing and Simplifying Ratios
+│   │   ├── 2.3.2 — Unit Rates
+│   │   ├── 2.3.3 — Equivalent Ratios
+│   │   ├── 2.3.4 — Direct Proportion
+│   │   └── 2.3.5 — Inverse Proportion
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 2.4 section:
+```
+02. Arithmetic, Ratios and Measurement
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Percentages and Applied Arithmetic
+│   │   ├── 2.4.1 — Converting Percentages
+│   │   ├── 2.4.2 — Percentage of a Quantity
+│   │   ├── 2.4.3 — Percentage Change
+│   │   ├── 2.4.4 — Successive Percentage Changes
+│   │   └── 2.4.5 — Weighted Averages
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Mathematics
+
+create lesson 2.5 section:
+```
+02. Arithmetic, Ratios and Measurement
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Measurement and Approximation
+│       ├── 2.5.1 — Units and Dimensions
+│       ├── 2.5.2 — Unit Conversion
+│       ├── 2.5.3 — Significant Figures
+│       ├── 2.5.4 — Rounding and Absolute Error
+│       └── 2.5.5 — Relative and Percentage Error
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Matplotlib
+
+create lesson 1.1 section:
+```
+01. Matplotlib Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Matplotlib
+│   │   ├── 1.1.1 — What Is Matplotlib?
+│   │   ├── 1.1.2 — Python Visualization Ecosystem
+│   │   ├── 1.1.3 — Matplotlib vs. Seaborn and Plotly
+│   │   ├── 1.1.4 — Scientific and Analytical Plotting
+│   │   └── 1.1.5 — Common Visualization Use Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 1.2 section:
+```
+01. Matplotlib Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Installation and Plotting Environment
+│   │   ├── 1.2.1 — Installing Matplotlib
+│   │   ├── 1.2.2 — Importing pyplot
+│   │   ├── 1.2.3 — Working in Python Scripts
+│   │   ├── 1.2.4 — Working in Jupyter Notebooks
+│   │   └── 1.2.5 — Displaying and Closing Figures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 1.3 section:
+```
+01. Matplotlib Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — First Matplotlib Plots
+│   │   ├── 1.3.1 — Preparing X and Y Data
+│   │   ├── 1.3.2 — Creating a Line Plot
+│   │   ├── 1.3.3 — Adding Titles and Labels
+│   │   ├── 1.3.4 — Displaying a Plot
+│   │   └── 1.3.5 — Saving a First Figure
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 1.4 section:
+```
+01. Matplotlib Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Matplotlib Figure Anatomy
+│   │   ├── 1.4.1 — Figure Object
+│   │   ├── 1.4.2 — Axes Object
+│   │   ├── 1.4.3 — Axis Objects
+│   │   ├── 1.4.4 — Artists and Plot Elements
+│   │   └── 1.4.5 — Figure and Axes Hierarchy
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 1.5 section:
+```
+01. Matplotlib Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Plotting Interfaces and Workflow
+│       ├── 1.5.1 — pyplot Stateful Interface
+│       ├── 1.5.2 — Object-Oriented Plotting Interface
+│       ├── 1.5.3 — Creating Figures and Axes Explicitly
+│       ├── 1.5.4 — Plotting Multiple Datasets
+│       └── 1.5.5 — Choosing a Plotting Interface
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 2.1 section:
+```
+02. Data Preparation and Core Plot Types
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Preparing Data for Visualization
+│   │   ├── 2.1.1 — Python Lists and NumPy Arrays
+│   │   ├── 2.1.2 — Pandas Series and DataFrames
+│   │   ├── 2.1.3 — Matching Data Dimensions
+│   │   ├── 2.1.4 — Handling Missing Values
+│   │   └── 2.1.5 — Sorting Data for Accurate Plots
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 2.2 section:
+```
+02. Data Preparation and Core Plot Types
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Line Plots
+│   │   ├── 2.2.1 — Single and Multiple Lines
+│   │   ├── 2.2.2 — Line Styles and Widths
+│   │   ├── 2.2.3 — Markers and Marker Sizes
+│   │   ├── 2.2.4 — Plotting Ordered Data
+│   │   └── 2.2.5 — Comparing Trends
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 2.3 section:
+```
+02. Data Preparation and Core Plot Types
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Scatter Plots
+│   │   ├── 2.3.1 — X and Y Point Coordinates
+│   │   ├── 2.3.2 — Marker Shapes and Sizes
+│   │   ├── 2.3.3 — Mapping Colors to Values
+│   │   ├── 2.3.4 — Transparency and Overplotting
+│   │   └── 2.3.5 — Interpreting Relationships
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 2.4 section:
+```
+02. Data Preparation and Core Plot Types
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Bar Charts
+│   │   ├── 2.4.1 — Vertical and Horizontal Bars
+│   │   ├── 2.4.2 — Grouped Bar Charts
+│   │   ├── 2.4.3 — Stacked Bar Charts
+│   │   ├── 2.4.4 — Bar Positions and Widths
+│   │   └── 2.4.5 — Displaying Values and Comparisons
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Matplotlib
+
+create lesson 2.5 section:
+```
+02. Data Preparation and Core Plot Types
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Area, Step and Stem Plots
+│       ├── 2.5.1 — Filled Area Charts
+│       ├── 2.5.2 — Stacked Area Charts
+│       ├── 2.5.3 — Step Plots
+│       ├── 2.5.4 — Stem Plots
+│       └── 2.5.5 — Choosing Suitable Plot Types
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

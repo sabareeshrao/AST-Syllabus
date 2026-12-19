@@ -2,222 +2,9 @@
 
 ## Subjects in this batch
 
-- Knowledge Representation and Reasoning
 - LLMOps
 - LangChain
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 1.1 section:
-```
-01. Introduction to Knowledge Representation and Reasoning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding Knowledge and Intelligent Reasoning
-│   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — Data, Information and Knowledge
-│   │   ├── 1.1.3 — What Is Knowledge Representation?
-│   │   ├── 1.1.4 — What Is Automated Reasoning?
-│   │   ├── 1.1.5 — Explicit and Implicit Knowledge
-│   │   └── 1.1.6 — Deriving New Knowledge from Existing Information
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 1.2 section:
-```
-01. Introduction to Knowledge Representation and Reasoning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Forms and Characteristics of Knowledge
-│   │   ├── 1.2.1 — Declarative and Procedural Knowledge
-│   │   ├── 1.2.2 — Factual and Conceptual Knowledge
-│   │   ├── 1.2.3 — Structural and Relational Knowledge
-│   │   ├── 1.2.4 — Heuristic Knowledge and Metaknowledge
-│   │   ├── 1.2.5 — Commonsense and Domain-Specific Knowledge
-│   │   └── 1.2.6 — Selecting Representations according to Knowledge Characteristics
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 1.3 section:
-```
-01. Introduction to Knowledge Representation and Reasoning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Knowledge-Based System Architecture
-│   │   ├── 1.3.1 — Knowledge Bases and Knowledge Assertions
-│   │   ├── 1.3.2 — Knowledge Representation Languages
-│   │   ├── 1.3.3 — Inference Engines and Reasoning Procedures
-│   │   ├── 1.3.4 — Queries, Goals and Derived Conclusions
-│   │   ├── 1.3.5 — Knowledge Acquisition and Knowledge Maintenance
-│   │   ├── 1.3.6 — Representational Adequacy and Inferential Efficiency
-│   │   └── 1.3.7 — Tracing Knowledge through a Complete Reasoning System
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 1.4 section:
-```
-01. Introduction to Knowledge Representation and Reasoning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Major Knowledge Representation and Reasoning Paradigms
-│       ├── 1.4.1 — Logic-Based Knowledge Representation
-│       ├── 1.4.2 — Rules, Semantic Networks and Frames
-│       ├── 1.4.3 — Ontologies and Knowledge Graphs
-│       ├── 1.4.4 — Probabilistic and Fuzzy Representations
-│       ├── 1.4.5 — Neural and Neuro-Symbolic Representations
-│       ├── 1.4.6 — Deductive, Inductive and Abductive Reasoning
-│       └── 1.4.7 — Comparing Representational Expressiveness and Computational Cost
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 2.1 section:
-```
-02. Mathematical and Computational Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Set Theory from First Principles
-│   │   ├── 2.1.1 — Elements, Sets and Membership
-│   │   ├── 2.1.2 — Subsets, Supersets and Power Sets
-│   │   ├── 2.1.3 — Union, Intersection, Difference and Complement
-│   │   ├── 2.1.4 — Cartesian Products
-│   │   ├── 2.1.5 — Finite and Infinite Sets
-│   │   └── 2.1.6 — Representing Concepts and Categories using Sets
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 2.2 section:
-```
-02. Mathematical and Computational Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Relations, Functions and Mathematical Structures
-│   │   ├── 2.2.1 — Ordered Pairs and Relations
-│   │   ├── 2.2.2 — Reflexive, Symmetric and Transitive Relations
-│   │   ├── 2.2.3 — Equivalence Relations and Equivalence Classes
-│   │   ├── 2.2.4 — Partial Orders and Hierarchical Structures
-│   │   ├── 2.2.5 — Functions, Domains and Ranges
-│   │   └── 2.2.6 — Modeling Entities and Relationships Mathematically
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 2.3 section:
-```
-02. Mathematical and Computational Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Boolean Algebra and Combinatorial Mathematics
-│   │   ├── 2.3.1 — Binary Values and Boolean Variables
-│   │   ├── 2.3.2 — Boolean Operations and Algebraic Identities
-│   │   ├── 2.3.3 — De Morgan's Laws
-│   │   ├── 2.3.4 — Permutations and Combinations
-│   │   ├── 2.3.5 — Counting Possible Truth Assignments
-│   │   └── 2.3.6 — Understanding Combinatorial Growth in Reasoning Problems
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 2.4 section:
-```
-02. Mathematical and Computational Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Graph Theory and Algorithmic Foundations
-│   │   ├── 2.4.1 — Nodes, Edges and Directed Graphs
-│   │   ├── 2.4.2 — Paths, Cycles and Connected Components
-│   │   ├── 2.4.3 — Trees and Directed Acyclic Graphs
-│   │   ├── 2.4.4 — Breadth-First and Depth-First Search
-│   │   ├── 2.4.5 — Recursion and Recursive Graph Traversal
-│   │   ├── 2.4.6 — Time and Space Complexity
-│   │   └── 2.4.7 — Representing Inference Dependencies as Graph Structures
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Knowledge Representation and Reasoning
-
-create lesson 2.5 section:
-```
-02. Mathematical and Computational Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Python Programming for Knowledge-Based Systems
-│       ├── 2.5.1 — Python Execution Environments and Packages
-│       ├── 2.5.2 — Variables, Data Types and Boolean Expressions
-│       ├── 2.5.3 — Lists, Dictionaries, Tuples and Sets
-│       ├── 2.5.4 — Conditional Statements, Loops and Functions
-│       ├── 2.5.5 — Classes, Objects and Structured Knowledge Records
-│       ├── 2.5.6 — Recursive Functions and Graph Processing
-│       └── 2.5.7 — Implementing and Testing a Simple Symbolic Knowledge Base
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- MLOps
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -659,6 +446,228 @@ Lesson 2.5 — Python Engineering for Reliable AI Applications
 │       ├── 2.5.3 — Logging and Error Classification
 │       ├── 2.5.4 — Unit Testing and Mocking External APIs
 │       └── 2.5.5 — Maintainable Application and Dependency Structure
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject MLOps
+
+create lesson 1.1 section:
+```
+01. Introduction to MLOps
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding Machine Learning Operations
+│   │   ├── 1.1.1 — What Is MLOps?
+│   │   ├── 1.1.2 — Why Machine Learning Systems Need Operations
+│   │   ├── 1.1.3 — Experimental Models versus Production Models
+│   │   ├── 1.1.4 — Challenges of Production Machine Learning
+│   │   └── 1.1.5 — Objectives and Responsibilities of MLOps
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 1.2 section:
+```
+01. Introduction to MLOps
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Machine Learning System Architecture
+│   │   ├── 1.2.1 — Data Collection and Processing Components
+│   │   ├── 1.2.2 — Model Training Components
+│   │   ├── 1.2.3 — Model Evaluation and Validation Components
+│   │   ├── 1.2.4 — Model Serving Infrastructure
+│   │   └── 1.2.5 — Monitoring and Feedback Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 1.3 section:
+```
+01. Introduction to MLOps
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Machine Learning Development Lifecycle
+│   │   ├── 1.3.1 — Problem Definition and Data Acquisition
+│   │   ├── 1.3.2 — Experimentation and Model Development
+│   │   ├── 1.3.3 — Model Validation and Packaging
+│   │   ├── 1.3.4 — Deployment and Operational Monitoring
+│   │   └── 1.3.5 — Feedback, Retraining and Model Retirement
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 1.4 section:
+```
+01. Introduction to MLOps
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — DevOps, DataOps and MLOps
+│   │   ├── 1.4.1 — Traditional Software Development Operations
+│   │   ├── 1.4.2 — Continuous Integration and Delivery
+│   │   ├── 1.4.3 — Data Operations and Pipeline Reliability
+│   │   ├── 1.4.4 — Continuous Training and Model Validation
+│   │   └── 1.4.5 — Differences between Software and ML Releases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 1.5 section:
+```
+01. Introduction to MLOps
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — MLOps Maturity and Organizational Practices
+│       ├── 1.5.1 — Manual Machine Learning Workflows
+│       ├── 1.5.2 — Automated Training Pipelines
+│       ├── 1.5.3 — Automated Model Delivery Pipelines
+│       ├── 1.5.4 — Data Scientist, ML Engineer and Platform Engineer Roles
+│       └── 1.5.5 — Production Ownership and Maturity Assessment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 2.1 section:
+```
+02. Programming and Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Python Essentials for MLOps
+│   │   ├── 2.1.1 — Variables and Data Types
+│   │   ├── 2.1.2 — Collections and Control Flow
+│   │   ├── 2.1.3 — Functions and Modular Programming
+│   │   ├── 2.1.4 — File Handling and Data Serialization
+│   │   └── 2.1.5 — Exceptions, Logging and Error Handling
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 2.2 section:
+```
+02. Programming and Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Linux and Command-Line Foundations
+│   │   ├── 2.2.1 — Linux Filesystem and Directory Navigation
+│   │   ├── 2.2.2 — File Operations and Permissions
+│   │   ├── 2.2.3 — Environment Variables and Shell Commands
+│   │   ├── 2.2.4 — Process and Resource Management
+│   │   └── 2.2.5 — Automating Tasks with Shell Scripts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 2.3 section:
+```
+02. Programming and Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Git and Source Code Management
+│   │   ├── 2.3.1 — Repositories and Commit History
+│   │   ├── 2.3.2 — Branching and Merging
+│   │   ├── 2.3.3 — Remote Repositories and Pull Requests
+│   │   ├── 2.3.4 — Git Ignore Rules and Large Artifacts
+│   │   └── 2.3.5 — Collaborative ML Development Workflows
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 2.4 section:
+```
+02. Programming and Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Reproducible Development Environments
+│   │   ├── 2.4.1 — Python Virtual Environments
+│   │   ├── 2.4.2 — Package and Dependency Management
+│   │   ├── 2.4.3 — Dependency Lockfiles
+│   │   ├── 2.4.4 — Environment Configuration and Isolation
+│   │   └── 2.4.5 — Reproducing Development Environments
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MLOps
+
+create lesson 2.5 section:
+```
+02. Programming and Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Production-Oriented ML Project Structure
+│       ├── 2.5.1 — Notebooks versus Executable Modules
+│       ├── 2.5.2 — Separating Data, Training and Serving Code
+│       ├── 2.5.3 — Configuration-Driven Development
+│       ├── 2.5.4 — Unit Testing and Code Quality
+│       └── 2.5.5 — Packaging Reusable ML Components
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

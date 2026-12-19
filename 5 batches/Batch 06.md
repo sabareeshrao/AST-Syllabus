@@ -2,231 +2,9 @@
 
 ## Subjects in this batch
 
-- Explainable AI (XAI)
 - Hugging Face
 - Inference Engineering
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.1 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding Explainable AI
-│   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — How AI Models Produce Predictions
-│   │   ├── 1.1.3 — What Is Explainable AI?
-│   │   ├── 1.1.4 — Why AI Predictions Require Explanations
-│   │   └── 1.1.5 — Real-World Applications of Explainable AI
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.2 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Understanding the Black-Box Problem
-│   │   ├── 1.2.1 — Transparent and Opaque Decision Systems
-│   │   ├── 1.2.2 — Model Complexity and Human Understanding
-│   │   ├── 1.2.3 — Hidden Representations and Nonlinear Relationships
-│   │   ├── 1.2.4 — Unexpected Predictions and Shortcut Learning
-│   │   └── 1.2.5 — Risks of Unexplained Automated Decisions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.3 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Interpretability, Explainability and Transparency
-│   │   ├── 1.3.1 — Understanding Model Interpretability
-│   │   ├── 1.3.2 — Understanding Model Explainability
-│   │   ├── 1.3.3 — Model Transparency and Simulatability
-│   │   ├── 1.3.4 — Decomposability and Algorithmic Transparency
-│   │   └── 1.3.5 — Relationships between Explanation, Trust and Accountability
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.4 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Taxonomy of Explainable AI Methods
-│   │   ├── 1.4.1 — Intrinsic and Post-Hoc Explainability
-│   │   ├── 1.4.2 — Local and Global Explanations
-│   │   ├── 1.4.3 — Model-Specific and Model-Agnostic Methods
-│   │   ├── 1.4.4 — Attribution, Example-Based and Concept-Based Explanations
-│   │   └── 1.4.5 — Selecting an Appropriate Explanation Method
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.5 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Human-Centered Explanation Requirements
-│       ├── 1.5.1 — Explanations for Developers and Data Scientists
-│       ├── 1.5.2 — Explanations for End Users
-│       ├── 1.5.3 — Explanations for Domain Experts and Auditors
-│       ├── 1.5.4 — Explanation Fidelity and Human Comprehension
-│       └── 1.5.5 — Explanation Objectives and Stakeholder Requirements
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 2.1 section:
-```
-02. Programming and Mathematical Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Python Foundations for Explainable AI
-│   │   ├── 2.1.1 — Variables, Data Types and Collections
-│   │   ├── 2.1.2 — Conditions, Loops and Functions
-│   │   ├── 2.1.3 — Python Modules and Package Management
-│   │   ├── 2.1.4 — NumPy Arrays and Numerical Operations
-│   │   └── 2.1.5 — Pandas and Dataset Exploration
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 2.2 section:
-```
-02. Programming and Mathematical Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Linear Algebra for Model Explanations
-│   │   ├── 2.2.1 — Scalars, Vectors and Matrices
-│   │   ├── 2.2.2 — Feature Vectors and Model Parameters
-│   │   ├── 2.2.3 — Dot Products and Linear Transformations
-│   │   ├── 2.2.4 — Vector Norms and Distance Metrics
-│   │   └── 2.2.5 — Geometric Interpretation of Model Predictions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 2.3 section:
-```
-02. Programming and Mathematical Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Probability and Statistical Foundations
-│   │   ├── 2.3.1 — Random Variables and Probability Distributions
-│   │   ├── 2.3.2 — Joint and Conditional Probability
-│   │   ├── 2.3.3 — Expected Value, Variance and Covariance
-│   │   ├── 2.3.4 — Sampling and Statistical Estimation
-│   │   └── 2.3.5 — Confidence Intervals and Statistical Uncertainty
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 2.4 section:
-```
-02. Programming and Mathematical Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Calculus and Optimization for Explanations
-│   │   ├── 2.4.1 — Functions and Rates of Change
-│   │   ├── 2.4.2 — Derivatives and Partial Derivatives
-│   │   ├── 2.4.3 — Gradients and the Chain Rule
-│   │   ├── 2.4.4 — Objective Functions and Constrained Optimization
-│   │   └── 2.4.5 — Using Gradients to Measure Model Sensitivity
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 2.5 section:
-```
-02. Programming and Mathematical Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Data Visualization for Explainability
-│       ├── 2.5.1 — Visualizing Feature Distributions
-│       ├── 2.5.2 — Scatter Plots and Feature Relationships
-│       ├── 2.5.3 — Heatmaps and Signed Color Scales
-│       ├── 2.5.4 — Plotting Prediction and Attribution Values
-│       └── 2.5.5 — Communicating Uncertainty without Misleading Visuals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Knowledge Representation and Reasoning
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -668,6 +446,219 @@ Lesson 2.5 — Computational Complexity and Resource Estimation
 │       ├── 2.5.3 — Estimating Tensor and Model Memory Requirements
 │       ├── 2.5.4 — Arithmetic Intensity and Data Movement
 │       └── 2.5.5 — Comparing Theoretical and Measured Execution Costs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 1.1 section:
+```
+01. Introduction to Knowledge Representation and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding Knowledge and Intelligent Reasoning
+│   │   ├── 1.1.1 — What Is Artificial Intelligence?
+│   │   ├── 1.1.2 — Data, Information and Knowledge
+│   │   ├── 1.1.3 — What Is Knowledge Representation?
+│   │   ├── 1.1.4 — What Is Automated Reasoning?
+│   │   ├── 1.1.5 — Explicit and Implicit Knowledge
+│   │   └── 1.1.6 — Deriving New Knowledge from Existing Information
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 1.2 section:
+```
+01. Introduction to Knowledge Representation and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Forms and Characteristics of Knowledge
+│   │   ├── 1.2.1 — Declarative and Procedural Knowledge
+│   │   ├── 1.2.2 — Factual and Conceptual Knowledge
+│   │   ├── 1.2.3 — Structural and Relational Knowledge
+│   │   ├── 1.2.4 — Heuristic Knowledge and Metaknowledge
+│   │   ├── 1.2.5 — Commonsense and Domain-Specific Knowledge
+│   │   └── 1.2.6 — Selecting Representations according to Knowledge Characteristics
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 1.3 section:
+```
+01. Introduction to Knowledge Representation and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Knowledge-Based System Architecture
+│   │   ├── 1.3.1 — Knowledge Bases and Knowledge Assertions
+│   │   ├── 1.3.2 — Knowledge Representation Languages
+│   │   ├── 1.3.3 — Inference Engines and Reasoning Procedures
+│   │   ├── 1.3.4 — Queries, Goals and Derived Conclusions
+│   │   ├── 1.3.5 — Knowledge Acquisition and Knowledge Maintenance
+│   │   ├── 1.3.6 — Representational Adequacy and Inferential Efficiency
+│   │   └── 1.3.7 — Tracing Knowledge through a Complete Reasoning System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 1.4 section:
+```
+01. Introduction to Knowledge Representation and Reasoning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Major Knowledge Representation and Reasoning Paradigms
+│       ├── 1.4.1 — Logic-Based Knowledge Representation
+│       ├── 1.4.2 — Rules, Semantic Networks and Frames
+│       ├── 1.4.3 — Ontologies and Knowledge Graphs
+│       ├── 1.4.4 — Probabilistic and Fuzzy Representations
+│       ├── 1.4.5 — Neural and Neuro-Symbolic Representations
+│       ├── 1.4.6 — Deductive, Inductive and Abductive Reasoning
+│       └── 1.4.7 — Comparing Representational Expressiveness and Computational Cost
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 2.1 section:
+```
+02. Mathematical and Computational Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Set Theory from First Principles
+│   │   ├── 2.1.1 — Elements, Sets and Membership
+│   │   ├── 2.1.2 — Subsets, Supersets and Power Sets
+│   │   ├── 2.1.3 — Union, Intersection, Difference and Complement
+│   │   ├── 2.1.4 — Cartesian Products
+│   │   ├── 2.1.5 — Finite and Infinite Sets
+│   │   └── 2.1.6 — Representing Concepts and Categories using Sets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 2.2 section:
+```
+02. Mathematical and Computational Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Relations, Functions and Mathematical Structures
+│   │   ├── 2.2.1 — Ordered Pairs and Relations
+│   │   ├── 2.2.2 — Reflexive, Symmetric and Transitive Relations
+│   │   ├── 2.2.3 — Equivalence Relations and Equivalence Classes
+│   │   ├── 2.2.4 — Partial Orders and Hierarchical Structures
+│   │   ├── 2.2.5 — Functions, Domains and Ranges
+│   │   └── 2.2.6 — Modeling Entities and Relationships Mathematically
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 2.3 section:
+```
+02. Mathematical and Computational Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Boolean Algebra and Combinatorial Mathematics
+│   │   ├── 2.3.1 — Binary Values and Boolean Variables
+│   │   ├── 2.3.2 — Boolean Operations and Algebraic Identities
+│   │   ├── 2.3.3 — De Morgan's Laws
+│   │   ├── 2.3.4 — Permutations and Combinations
+│   │   ├── 2.3.5 — Counting Possible Truth Assignments
+│   │   └── 2.3.6 — Understanding Combinatorial Growth in Reasoning Problems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 2.4 section:
+```
+02. Mathematical and Computational Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Graph Theory and Algorithmic Foundations
+│   │   ├── 2.4.1 — Nodes, Edges and Directed Graphs
+│   │   ├── 2.4.2 — Paths, Cycles and Connected Components
+│   │   ├── 2.4.3 — Trees and Directed Acyclic Graphs
+│   │   ├── 2.4.4 — Breadth-First and Depth-First Search
+│   │   ├── 2.4.5 — Recursion and Recursive Graph Traversal
+│   │   ├── 2.4.6 — Time and Space Complexity
+│   │   └── 2.4.7 — Representing Inference Dependencies as Graph Structures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Knowledge Representation and Reasoning
+
+create lesson 2.5 section:
+```
+02. Mathematical and Computational Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Python Programming for Knowledge-Based Systems
+│       ├── 2.5.1 — Python Execution Environments and Packages
+│       ├── 2.5.2 — Variables, Data Types and Boolean Expressions
+│       ├── 2.5.3 — Lists, Dictionaries, Tuples and Sets
+│       ├── 2.5.4 — Conditional Statements, Loops and Functions
+│       ├── 2.5.5 — Classes, Objects and Structured Knowledge Records
+│       ├── 2.5.6 — Recursive Functions and Graph Processing
+│       └── 2.5.7 — Implementing and Testing a Simple Symbolic Knowledge Base
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

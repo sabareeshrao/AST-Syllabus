@@ -2,231 +2,9 @@
 
 ## Subjects in this batch
 
-- API Engineering
 - ASP.NET Core
 - Angular
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject API Engineering
-
-create lesson 1.1 section:
-```
-01. API and Software Communication Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to APIs
-│   │   ├── 1.1.1 — What Is an API?
-│   │   ├── 1.1.2 — Software Communication and Interfaces
-│   │   ├── 1.1.3 — API Consumers and Providers
-│   │   ├── 1.1.4 — Requests, Responses and Contracts
-│   │   └── 1.1.5 — Real-World API Applications
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 1.2 section:
-```
-01. API and Software Communication Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Client-Server Architecture
-│   │   ├── 1.2.1 — Client and Server Responsibilities
-│   │   ├── 1.2.2 — Frontend and Backend Communication
-│   │   ├── 1.2.3 — Request Processing Lifecycle
-│   │   ├── 1.2.4 — Synchronous and Asynchronous Communication
-│   │   └── 1.2.5 — Stateless and Stateful Communication
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 1.3 section:
-```
-01. API and Software Communication Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — API Types and Architectural Styles
-│   │   ├── 1.3.1 — Internal and Public APIs
-│   │   ├── 1.3.2 — Partner APIs
-│   │   ├── 1.3.3 — Local and Remote APIs
-│   │   ├── 1.3.4 — REST, RPC and GraphQL
-│   │   └── 1.3.5 — Event-Based and Streaming APIs
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 1.4 section:
-```
-01. API and Software Communication Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — API Contracts and Abstraction
-│   │   ├── 1.4.1 — Interface and Implementation Separation
-│   │   ├── 1.4.2 — Input and Output Definitions
-│   │   ├── 1.4.3 — Contract-Based Communication
-│   │   ├── 1.4.4 — Encapsulation and Loose Coupling
-│   │   └── 1.4.5 — Contract Violations and Compatibility
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 1.5 section:
-```
-01. API and Software Communication Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — API Development Environment
-│   │   ├── 1.5.1 — API Development Tools
-│   │   ├── 1.5.2 — Sending Requests with curl
-│   │   ├── 1.5.3 — Graphical API Clients
-│   │   ├── 1.5.4 — Local API Servers and Mock Endpoints
-│   │   └── 1.5.5 — Inspecting Requests and Responses
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 2.1 section:
-```
-02. Networking and Web Communication
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Network Communication Fundamentals
-│   │   ├── 2.1.1 — Network Hosts and Connections
-│   │   ├── 2.1.2 — IP Addresses
-│   │   ├── 2.1.3 — Ports and Network Sockets
-│   │   ├── 2.1.4 — TCP and UDP Communication
-│   │   └── 2.1.5 — Network Latency and Packet Loss
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 2.2 section:
-```
-02. Networking and Web Communication
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — DNS, URLs and Resource Identification
-│   │   ├── 2.2.1 — Domain Names and DNS Resolution
-│   │   ├── 2.2.2 — URI and URL Concepts
-│   │   ├── 2.2.3 — Schemes, Hosts and Ports
-│   │   ├── 2.2.4 — Paths and Query Parameters
-│   │   └── 2.2.5 — URL Encoding and Reserved Characters
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 2.3 section:
-```
-02. Networking and Web Communication
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Transport and Connection Management
-│   │   ├── 2.3.1 — TCP Connection Establishment
-│   │   ├── 2.3.2 — Reliable Byte-Stream Communication
-│   │   ├── 2.3.3 — Persistent Connections
-│   │   ├── 2.3.4 — Connection Reuse and Pooling
-│   │   └── 2.3.5 — Connection Timeouts and Failures
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 2.4 section:
-```
-02. Networking and Web Communication
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — HTTPS and Secure Communication
-│   │   ├── 2.4.1 — Plaintext and Encrypted Communication
-│   │   ├── 2.4.2 — TLS Fundamentals
-│   │   ├── 2.4.3 — Digital Certificates and Trust Chains
-│   │   ├── 2.4.4 — TLS Handshake and Certificate Verification
-│   │   └── 2.4.5 — Secure API Connection Lifecycle
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject API Engineering
-
-create lesson 2.5 section:
-```
-02. Networking and Web Communication
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Web Infrastructure Components
-│   │   ├── 2.5.1 — Web Servers and Application Servers
-│   │   ├── 2.5.2 — Forward and Reverse Proxies
-│   │   ├── 2.5.3 — Load Balancers
-│   │   ├── 2.5.4 — API Gateways
-│   │   └── 2.5.5 — End-to-End Network Request Flow
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Apache Kafka
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -693,6 +471,228 @@ Lesson 2.5 — TypeScript Integration with Angular
 │       ├── 2.5.4 — TypeScript Configuration Files
 │       ├── 2.5.5 — Strict Template Type Checking
 │       └── 2.5.6 — Diagnosing TypeScript Compilation Errors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Apache Kafka
+
+create lesson 1.1 section:
+```
+01. Apache Kafka Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Apache Kafka
+│   │   ├── 1.1.1 — What Is Apache Kafka?
+│   │   ├── 1.1.2 — Why Event Streaming Exists
+│   │   ├── 1.1.3 — Kafka vs. Traditional Message Queues
+│   │   ├── 1.1.4 — Kafka as a Distributed Event Log
+│   │   └── 1.1.5 — Real-World Kafka Use Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 1.2 section:
+```
+01. Apache Kafka Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Event-Driven Architecture
+│   │   ├── 1.2.1 — Events and Event Producers
+│   │   ├── 1.2.2 — Event Consumers and Subscribers
+│   │   ├── 1.2.3 — Publish-Subscribe Communication
+│   │   ├── 1.2.4 — Asynchronous Processing and Decoupling
+│   │   └── 1.2.5 — Event-Driven Data Flow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 1.3 section:
+```
+01. Apache Kafka Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Core Kafka Concepts
+│   │   ├── 1.3.1 — Kafka Clusters and Brokers
+│   │   ├── 1.3.2 — Topics and Partitions
+│   │   ├── 1.3.3 — Records and Record Keys
+│   │   ├── 1.3.4 — Offsets and Ordering
+│   │   └── 1.3.5 — Producers and Consumers
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 1.4 section:
+```
+01. Apache Kafka Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Kafka Ecosystem Overview
+│   │   ├── 1.4.1 — Kafka Broker and Client APIs
+│   │   ├── 1.4.2 — Kafka Connect
+│   │   ├── 1.4.3 — Kafka Streams
+│   │   ├── 1.4.4 — Schema Registries
+│   │   └── 1.4.5 — Kafka and External Stream Processors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 1.5 section:
+```
+01. Apache Kafka Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Local Kafka Setup
+│       ├── 1.5.1 — Java and Runtime Prerequisites
+│       ├── 1.5.2 — Running Kafka in KRaft Mode
+│       ├── 1.5.3 — Creating a Local Topic
+│       ├── 1.5.4 — Producing and Consuming Test Messages
+│       └── 1.5.5 — Inspecting Logs and Stopping Kafka
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 2.1 section:
+```
+02. Kafka Architecture and Cluster Internals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Kafka Broker Architecture
+│   │   ├── 2.1.1 — Broker Responsibilities
+│   │   ├── 2.1.2 — Network Request Handling
+│   │   ├── 2.1.3 — Partition Hosting
+│   │   ├── 2.1.4 — Broker Storage Directories
+│   │   └── 2.1.5 — Broker Configuration and Identity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 2.2 section:
+```
+02. Kafka Architecture and Cluster Internals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Kafka Topics and Partitions
+│   │   ├── 2.2.1 — Topic Organization
+│   │   ├── 2.2.2 — Partition Assignment to Brokers
+│   │   ├── 2.2.3 — Partition Leaders and Followers
+│   │   ├── 2.2.4 — Partition-Level Parallelism
+│   │   └── 2.2.5 — Ordering Within Partitions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 2.3 section:
+```
+02. Kafka Architecture and Cluster Internals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Kafka Metadata Management
+│   │   ├── 2.3.1 — Cluster Metadata
+│   │   ├── 2.3.2 — KRaft Controllers
+│   │   ├── 2.3.3 — Controller Quorum
+│   │   ├── 2.3.4 — Metadata Log and Snapshots
+│   │   └── 2.3.5 — Broker Registration and Metadata Updates
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 2.4 section:
+```
+02. Kafka Architecture and Cluster Internals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Replication Fundamentals
+│   │   ├── 2.4.1 — Partition Replicas
+│   │   ├── 2.4.2 — Replication Factor
+│   │   ├── 2.4.3 — In-Sync Replicas (ISR)
+│   │   ├── 2.4.4 — Leader and Follower Synchronization
+│   │   └── 2.4.5 — High Watermark and Committed Records
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Apache Kafka
+
+create lesson 2.5 section:
+```
+02. Kafka Architecture and Cluster Internals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Kafka Cluster Coordination
+│       ├── 2.5.1 — Controller Leader Election
+│       ├── 2.5.2 — Partition Leader Election
+│       ├── 2.5.3 — Broker Failure Detection
+│       ├── 2.5.4 — Replica Reassignment
+│       └── 2.5.5 — Cluster Recovery and Availability
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

@@ -2,231 +2,9 @@
 
 ## Subjects in this batch
 
-- Apache Kafka
 - Apache Spark
 - Bash
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Apache Kafka
-
-create lesson 1.1 section:
-```
-01. Apache Kafka Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Apache Kafka
-│   │   ├── 1.1.1 — What Is Apache Kafka?
-│   │   ├── 1.1.2 — Why Event Streaming Exists
-│   │   ├── 1.1.3 — Kafka vs. Traditional Message Queues
-│   │   ├── 1.1.4 — Kafka as a Distributed Event Log
-│   │   └── 1.1.5 — Real-World Kafka Use Cases
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 1.2 section:
-```
-01. Apache Kafka Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Event-Driven Architecture
-│   │   ├── 1.2.1 — Events and Event Producers
-│   │   ├── 1.2.2 — Event Consumers and Subscribers
-│   │   ├── 1.2.3 — Publish-Subscribe Communication
-│   │   ├── 1.2.4 — Asynchronous Processing and Decoupling
-│   │   └── 1.2.5 — Event-Driven Data Flow
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 1.3 section:
-```
-01. Apache Kafka Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Core Kafka Concepts
-│   │   ├── 1.3.1 — Kafka Clusters and Brokers
-│   │   ├── 1.3.2 — Topics and Partitions
-│   │   ├── 1.3.3 — Records and Record Keys
-│   │   ├── 1.3.4 — Offsets and Ordering
-│   │   └── 1.3.5 — Producers and Consumers
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 1.4 section:
-```
-01. Apache Kafka Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Kafka Ecosystem Overview
-│   │   ├── 1.4.1 — Kafka Broker and Client APIs
-│   │   ├── 1.4.2 — Kafka Connect
-│   │   ├── 1.4.3 — Kafka Streams
-│   │   ├── 1.4.4 — Schema Registries
-│   │   └── 1.4.5 — Kafka and External Stream Processors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 1.5 section:
-```
-01. Apache Kafka Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Local Kafka Setup
-│       ├── 1.5.1 — Java and Runtime Prerequisites
-│       ├── 1.5.2 — Running Kafka in KRaft Mode
-│       ├── 1.5.3 — Creating a Local Topic
-│       ├── 1.5.4 — Producing and Consuming Test Messages
-│       └── 1.5.5 — Inspecting Logs and Stopping Kafka
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 2.1 section:
-```
-02. Kafka Architecture and Cluster Internals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Kafka Broker Architecture
-│   │   ├── 2.1.1 — Broker Responsibilities
-│   │   ├── 2.1.2 — Network Request Handling
-│   │   ├── 2.1.3 — Partition Hosting
-│   │   ├── 2.1.4 — Broker Storage Directories
-│   │   └── 2.1.5 — Broker Configuration and Identity
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 2.2 section:
-```
-02. Kafka Architecture and Cluster Internals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Kafka Topics and Partitions
-│   │   ├── 2.2.1 — Topic Organization
-│   │   ├── 2.2.2 — Partition Assignment to Brokers
-│   │   ├── 2.2.3 — Partition Leaders and Followers
-│   │   ├── 2.2.4 — Partition-Level Parallelism
-│   │   └── 2.2.5 — Ordering Within Partitions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 2.3 section:
-```
-02. Kafka Architecture and Cluster Internals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Kafka Metadata Management
-│   │   ├── 2.3.1 — Cluster Metadata
-│   │   ├── 2.3.2 — KRaft Controllers
-│   │   ├── 2.3.3 — Controller Quorum
-│   │   ├── 2.3.4 — Metadata Log and Snapshots
-│   │   └── 2.3.5 — Broker Registration and Metadata Updates
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 2.4 section:
-```
-02. Kafka Architecture and Cluster Internals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Replication Fundamentals
-│   │   ├── 2.4.1 — Partition Replicas
-│   │   ├── 2.4.2 — Replication Factor
-│   │   ├── 2.4.3 — In-Sync Replicas (ISR)
-│   │   ├── 2.4.4 — Leader and Follower Synchronization
-│   │   └── 2.4.5 — High Watermark and Committed Records
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Apache Kafka
-
-create lesson 2.5 section:
-```
-02. Kafka Architecture and Cluster Internals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Kafka Cluster Coordination
-│       ├── 2.5.1 — Controller Leader Election
-│       ├── 2.5.2 — Partition Leader Election
-│       ├── 2.5.3 — Broker Failure Detection
-│       ├── 2.5.4 — Replica Reassignment
-│       └── 2.5.5 — Cluster Recovery and Availability
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Bootstrap
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -678,6 +456,240 @@ Lesson 2.5 — Permissions and Executable Files
 │       ├── 2.5.4 — Changing Permissions with chmod
 │       ├── 2.5.5 — Default Permissions and umask
 │       └── 2.5.6 — Executable Scripts and Directory Permissions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Bootstrap
+
+create lesson 1.1 section:
+```
+01. Bootstrap Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Bootstrap
+│   │   ├── 1.1.1 — What Is Bootstrap?
+│   │   ├── 1.1.2 — CSS Frameworks and Their Responsibilities
+│   │   ├── 1.1.3 — Prebuilt Components and Utility Classes
+│   │   ├── 1.1.4 — Responsive and Mobile-First Development
+│   │   ├── 1.1.5 — Bootstrap CSS and JavaScript Architecture
+│   │   └── 1.1.6 — Bootstrap Use Cases and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 1.2 section:
+```
+01. Bootstrap Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Web Development Foundations for Bootstrap
+│   │   ├── 1.2.1 — HTML Elements and Document Structure
+│   │   ├── 1.2.2 — CSS Selectors and Class Attributes
+│   │   ├── 1.2.3 — CSS Cascade and Specificity
+│   │   ├── 1.2.4 — CSS Box Model and Element Dimensions
+│   │   ├── 1.2.5 — Flexbox and Responsive Layout Fundamentals
+│   │   └── 1.2.6 — JavaScript and DOM Event Fundamentals
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 1.3 section:
+```
+01. Bootstrap Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Installing and Configuring Bootstrap
+│   │   ├── 1.3.1 — Bootstrap Distribution Files
+│   │   ├── 1.3.2 — Loading Bootstrap through a CDN
+│   │   ├── 1.3.3 — Downloading and Hosting Bootstrap Locally
+│   │   ├── 1.3.4 — Installing Bootstrap with npm
+│   │   ├── 1.3.5 — Bootstrap JavaScript and Popper Dependencies
+│   │   └── 1.3.6 — Version Compatibility and Dependency Management
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 1.4 section:
+```
+01. Bootstrap Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Bootstrap Project Structure
+│   │   ├── 1.4.1 — HTML Entry Documents
+│   │   ├── 1.4.2 — Viewport Metadata and Responsive Rendering
+│   │   ├── 1.4.3 — Stylesheet Loading Order
+│   │   ├── 1.4.4 — JavaScript Bundle Integration
+│   │   ├── 1.4.5 — Custom Stylesheets and Application Scripts
+│   │   └── 1.4.6 — Organizing Assets and Reusable Page Sections
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 1.5 section:
+```
+01. Bootstrap Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Building the First Bootstrap Website
+│       ├── 1.5.1 — Creating a Basic Responsive Page
+│       ├── 1.5.2 — Applying Bootstrap Classes
+│       ├── 1.5.3 — Adding Navigation and Content Regions
+│       ├── 1.5.4 — Adding an Interactive Bootstrap Component
+│       ├── 1.5.5 — Inspecting Styles with Browser Developer Tools
+│       └── 1.5.6 — Testing the Page across Screen Sizes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 2.1 section:
+```
+02. Responsive Design and Bootstrap Grid System
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Bootstrap Responsive Breakpoints
+│   │   ├── 2.1.1 — Viewport Width and Device Independence
+│   │   ├── 2.1.2 — Mobile-First Media Queries
+│   │   ├── 2.1.3 — Extra-Small and Small Breakpoints
+│   │   ├── 2.1.4 — Medium and Large Breakpoints
+│   │   ├── 2.1.5 — Extra-Large and Extra-Extra-Large Breakpoints
+│   │   └── 2.1.6 — Responsive Class Naming and Breakpoint Inheritance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 2.2 section:
+```
+02. Responsive Design and Bootstrap Grid System
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Bootstrap Containers and Layout Boundaries
+│   │   ├── 2.2.1 — Container Responsibilities
+│   │   ├── 2.2.2 — Responsive Fixed-Maximum-Width Containers
+│   │   ├── 2.2.3 — Full-Width Layouts with container-fluid
+│   │   ├── 2.2.4 — Breakpoint-Specific Containers
+│   │   ├── 2.2.5 — Container Padding and Horizontal Alignment
+│   │   └── 2.2.6 — Choosing Container Types for Page Layouts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 2.3 section:
+```
+02. Responsive Design and Bootstrap Grid System
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Twelve-Column Grid Architecture
+│   │   ├── 2.3.1 — Containers, Rows and Columns
+│   │   ├── 2.3.2 — Flexbox-Based Grid Behavior
+│   │   ├── 2.3.3 — Automatic Equal-Width Columns
+│   │   ├── 2.3.4 — Explicit Column Span Classes
+│   │   ├── 2.3.5 — Calculating Column Width Percentages
+│   │   ├── 2.3.6 — Responsive Column Sizes
+│   │   └── 2.3.7 — Column Wrapping beyond Twelve Units
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 2.4 section:
+```
+02. Responsive Design and Bootstrap Grid System
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Advanced Grid Arrangement
+│   │   ├── 2.4.1 — Horizontal and Vertical Gutters
+│   │   ├── 2.4.2 — Responsive Gutter Classes
+│   │   ├── 2.4.3 — Nested Rows and Columns
+│   │   ├── 2.4.4 — Column Offsets
+│   │   ├── 2.4.5 — Responsive Column Ordering
+│   │   ├── 2.4.6 — Automatic Row Column Counts
+│   │   └── 2.4.7 — Grid Alignment and Accessible Reading Order
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Bootstrap
+
+create lesson 2.5 section:
+```
+02. Responsive Design and Bootstrap Grid System
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Practical Responsive Layout Patterns
+│       ├── 2.5.1 — Multi-Column Content Layouts
+│       ├── 2.5.2 — Responsive Sidebar and Main Content Layouts
+│       ├── 2.5.3 — Responsive Card Galleries
+│       ├── 2.5.4 — Dashboard Grid Layouts
+│       ├── 2.5.5 — Optional Bootstrap CSS Grid Architecture
+│       └── 2.5.6 — Diagnosing Grid Overflow and Alignment Problems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

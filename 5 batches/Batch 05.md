@@ -2,222 +2,9 @@
 
 ## Subjects in this batch
 
-- Embodied AI
 - Evolutionary Computing
 - Expert Systems
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Embodied AI
-
-create lesson 1.1 section:
-```
-01. Introduction to Embodied Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding Embodied Intelligence
-│   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — What Is an Embodied Agent?
-│   │   ├── 1.1.3 — Intelligence through Environment Interaction
-│   │   ├── 1.1.4 — Physical and Virtual Embodiment
-│   │   ├── 1.1.5 — Embodied AI versus Disembodied Artificial Intelligence
-│   │   └── 1.1.6 — Relationships between Embodied AI, Robotics and Agentic Intelligence
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 1.2 section:
-```
-01. Introduction to Embodied Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Perception-Action and Sensorimotor Intelligence
-│   │   ├── 1.2.1 — Environment States and Sensory Observations
-│   │   ├── 1.2.2 — Sensors and Actuators
-│   │   ├── 1.2.3 — Perception, Cognition and Action
-│   │   ├── 1.2.4 — Sensorimotor Feedback Loops
-│   │   ├── 1.2.5 — Learning through Physical Interaction
-│   │   └── 1.2.6 — Tracing Information through an Embodied Agent
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 1.3 section:
-```
-01. Introduction to Embodied Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Situated Cognition and Physical Intelligence
-│   │   ├── 1.3.1 — Situated Intelligence and Environmental Context
-│   │   ├── 1.3.2 — Affordances and Environment-Dependent Action Possibilities
-│   │   ├── 1.3.3 — Morphology and Body-Environment Interaction
-│   │   ├── 1.3.4 — Morphological Computation
-│   │   ├── 1.3.5 — Developmental and Social Embodied Intelligence
-│   │   └── 1.3.6 — Evaluating the Role of Embodiment in Intelligent Behavior
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 1.4 section:
-```
-01. Introduction to Embodied Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Embodied AI Systems and Development Lifecycle
-│       ├── 1.4.1 — Mobile Robots, Manipulators and Humanoid Systems
-│       ├── 1.4.2 — Virtual Embodied Agents and Interactive Simulators
-│       ├── 1.4.3 — Task Goals, Environment Constraints and Success Criteria
-│       ├── 1.4.4 — Perception, Planning, Learning and Control Components
-│       ├── 1.4.5 — Simulation-Based Development and Physical Validation
-│       └── 1.4.6 — Understanding the Capabilities and Limitations of Embodied AI
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 2.1 section:
-```
-02. Mathematical Foundations for Embodied Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Algebra, Trigonometry and Mathematical Functions
-│   │   ├── 2.1.1 — Variables, Constants and Parameters
-│   │   ├── 2.1.2 — Mathematical Functions and Function Composition
-│   │   ├── 2.1.3 — Linear and Nonlinear Relationships
-│   │   ├── 2.1.4 — Angles, Radians and Trigonometric Functions
-│   │   ├── 2.1.5 — Exponential and Logarithmic Functions
-│   │   └── 2.1.6 — Representing Physical and Computational Relationships Mathematically
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 2.2 section:
-```
-02. Mathematical Foundations for Embodied Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Linear Algebra and Spatial Geometry
-│   │   ├── 2.2.1 — Scalars, Vectors, Matrices and Tensors
-│   │   ├── 2.2.2 — Vector Addition, Dot Products and Cross Products
-│   │   ├── 2.2.3 — Vector Norms, Distance and Direction
-│   │   ├── 2.2.4 — Matrix Multiplication and Linear Transformations
-│   │   ├── 2.2.5 — Matrix Inverses, Rank and Pseudoinverses
-│   │   ├── 2.2.6 — Eigenvalues and Singular Value Decomposition
-│   │   └── 2.2.7 — Representing Spatial Positions, Directions and Physical Relationships
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 2.3 section:
-```
-02. Mathematical Foundations for Embodied Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Coordinate Systems and Rigid-Body Transformations
-│   │   ├── 2.3.1 — Cartesian Coordinate Systems and Reference Frames
-│   │   ├── 2.3.2 — Translation and Rotation in Two and Three Dimensions
-│   │   ├── 2.3.3 — Rotation Matrices and Euler Angles
-│   │   ├── 2.3.4 — Quaternions and Orientation Representation
-│   │   ├── 2.3.5 — Homogeneous Transformation Matrices
-│   │   ├── 2.3.6 — SO(3), SE(3) and Transformation Composition
-│   │   └── 2.3.7 — Converting Spatial Observations between Robot and World Frames
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 2.4 section:
-```
-02. Mathematical Foundations for Embodied Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Calculus, Differential Equations and Optimization
-│   │   ├── 2.4.1 — Derivatives, Rates of Change and Integration
-│   │   ├── 2.4.2 — Partial Derivatives and Gradients
-│   │   ├── 2.4.3 — Chain Rule and Jacobian Matrices
-│   │   ├── 2.4.4 — Ordinary Differential Equations and Dynamical Systems
-│   │   ├── 2.4.5 — Numerical Integration and Discretization
-│   │   ├── 2.4.6 — Gradient-Based and Constrained Optimization
-│   │   └── 2.4.7 — Applying Optimization to Physical Motion and Learned Policies
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Embodied AI
-
-create lesson 2.5 section:
-```
-02. Mathematical Foundations for Embodied Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Probability, Statistics and Uncertain Observations
-│       ├── 2.5.1 — Random Variables and Probability Distributions
-│       ├── 2.5.2 — Joint, Marginal and Conditional Probability
-│       ├── 2.5.3 — Bayes' Theorem and Posterior Beliefs
-│       ├── 2.5.4 — Gaussian Distributions and Multivariate Covariance
-│       ├── 2.5.5 — Expectation, Variance and Statistical Estimation
-│       ├── 2.5.6 — Sampling, Entropy and Information Gain
-│       └── 2.5.7 — Modeling Sensor Noise and Uncertain Environment States
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Explainable AI (XAI)
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -670,6 +457,228 @@ Lesson 2.5 — Probability and Numerical Reasoning Foundations
 │       ├── 2.5.4 — Independence and Conditional Independence
 │       ├── 2.5.5 — Bayes' Theorem and Evidence-Based Belief Updating
 │       └── 2.5.6 — Distinguishing Logical Truth from Degrees of Belief
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 1.1 section:
+```
+01. Introduction to Explainable Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding Explainable AI
+│   │   ├── 1.1.1 — What Is Artificial Intelligence?
+│   │   ├── 1.1.2 — How AI Models Produce Predictions
+│   │   ├── 1.1.3 — What Is Explainable AI?
+│   │   ├── 1.1.4 — Why AI Predictions Require Explanations
+│   │   └── 1.1.5 — Real-World Applications of Explainable AI
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 1.2 section:
+```
+01. Introduction to Explainable Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Understanding the Black-Box Problem
+│   │   ├── 1.2.1 — Transparent and Opaque Decision Systems
+│   │   ├── 1.2.2 — Model Complexity and Human Understanding
+│   │   ├── 1.2.3 — Hidden Representations and Nonlinear Relationships
+│   │   ├── 1.2.4 — Unexpected Predictions and Shortcut Learning
+│   │   └── 1.2.5 — Risks of Unexplained Automated Decisions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 1.3 section:
+```
+01. Introduction to Explainable Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Interpretability, Explainability and Transparency
+│   │   ├── 1.3.1 — Understanding Model Interpretability
+│   │   ├── 1.3.2 — Understanding Model Explainability
+│   │   ├── 1.3.3 — Model Transparency and Simulatability
+│   │   ├── 1.3.4 — Decomposability and Algorithmic Transparency
+│   │   └── 1.3.5 — Relationships between Explanation, Trust and Accountability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 1.4 section:
+```
+01. Introduction to Explainable Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Taxonomy of Explainable AI Methods
+│   │   ├── 1.4.1 — Intrinsic and Post-Hoc Explainability
+│   │   ├── 1.4.2 — Local and Global Explanations
+│   │   ├── 1.4.3 — Model-Specific and Model-Agnostic Methods
+│   │   ├── 1.4.4 — Attribution, Example-Based and Concept-Based Explanations
+│   │   └── 1.4.5 — Selecting an Appropriate Explanation Method
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 1.5 section:
+```
+01. Introduction to Explainable Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Human-Centered Explanation Requirements
+│       ├── 1.5.1 — Explanations for Developers and Data Scientists
+│       ├── 1.5.2 — Explanations for End Users
+│       ├── 1.5.3 — Explanations for Domain Experts and Auditors
+│       ├── 1.5.4 — Explanation Fidelity and Human Comprehension
+│       └── 1.5.5 — Explanation Objectives and Stakeholder Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 2.1 section:
+```
+02. Programming and Mathematical Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Python Foundations for Explainable AI
+│   │   ├── 2.1.1 — Variables, Data Types and Collections
+│   │   ├── 2.1.2 — Conditions, Loops and Functions
+│   │   ├── 2.1.3 — Python Modules and Package Management
+│   │   ├── 2.1.4 — NumPy Arrays and Numerical Operations
+│   │   └── 2.1.5 — Pandas and Dataset Exploration
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 2.2 section:
+```
+02. Programming and Mathematical Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Linear Algebra for Model Explanations
+│   │   ├── 2.2.1 — Scalars, Vectors and Matrices
+│   │   ├── 2.2.2 — Feature Vectors and Model Parameters
+│   │   ├── 2.2.3 — Dot Products and Linear Transformations
+│   │   ├── 2.2.4 — Vector Norms and Distance Metrics
+│   │   └── 2.2.5 — Geometric Interpretation of Model Predictions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 2.3 section:
+```
+02. Programming and Mathematical Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Probability and Statistical Foundations
+│   │   ├── 2.3.1 — Random Variables and Probability Distributions
+│   │   ├── 2.3.2 — Joint and Conditional Probability
+│   │   ├── 2.3.3 — Expected Value, Variance and Covariance
+│   │   ├── 2.3.4 — Sampling and Statistical Estimation
+│   │   └── 2.3.5 — Confidence Intervals and Statistical Uncertainty
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 2.4 section:
+```
+02. Programming and Mathematical Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Calculus and Optimization for Explanations
+│   │   ├── 2.4.1 — Functions and Rates of Change
+│   │   ├── 2.4.2 — Derivatives and Partial Derivatives
+│   │   ├── 2.4.3 — Gradients and the Chain Rule
+│   │   ├── 2.4.4 — Objective Functions and Constrained Optimization
+│   │   └── 2.4.5 — Using Gradients to Measure Model Sensitivity
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Explainable AI (XAI)
+
+create lesson 2.5 section:
+```
+02. Programming and Mathematical Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Data Visualization for Explainability
+│       ├── 2.5.1 — Visualizing Feature Distributions
+│       ├── 2.5.2 — Scatter Plots and Feature Relationships
+│       ├── 2.5.3 — Heatmaps and Signed Color Scales
+│       ├── 2.5.4 — Plotting Prediction and Attribution Values
+│       └── 2.5.5 — Communicating Uncertainty without Misleading Visuals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

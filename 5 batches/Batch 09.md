@@ -2,241 +2,9 @@
 
 ## Subjects in this batch
 
-- Python for Data Analysis
 - Retrieval-Augmented Generation (RAG)
 - Speech and Audio AI
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 1.1 section:
-```
-01. Data Analysis Foundations and Python Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Data Analysis
-│   │   ├── 1.1.1 — What Is Data?
-│   │   ├── 1.1.2 — What Is Data Analysis?
-│   │   ├── 1.1.3 — Raw Data, Information and Insights
-│   │   ├── 1.1.4 — Descriptive, Diagnostic, Predictive and Prescriptive Analysis
-│   │   ├── 1.1.5 — Data Analysis Lifecycle
-│   │   └── 1.1.6 — Role of Python in Data Analysis
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 1.2 section:
-```
-01. Data Analysis Foundations and Python Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Understanding Data Structures and Types
-│   │   ├── 1.2.1 — Structured, Semi-Structured and Unstructured Data
-│   │   ├── 1.2.2 — Observations, Variables and Datasets
-│   │   ├── 1.2.3 — Numerical and Categorical Variables
-│   │   ├── 1.2.4 — Discrete and Continuous Variables
-│   │   ├── 1.2.5 — Nominal, Ordinal, Interval and Ratio Scales
-│   │   └── 1.2.6 — Tabular, Time-Series and Hierarchical Data
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 1.3 section:
-```
-01. Data Analysis Foundations and Python Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Python Data Analysis Ecosystem
-│   │   ├── 1.3.1 — Python Interpreter and Package Ecosystem
-│   │   ├── 1.3.2 — NumPy and Numerical Computing
-│   │   ├── 1.3.3 — pandas and Tabular Data Analysis
-│   │   ├── 1.3.4 — Matplotlib and Data Visualization
-│   │   ├── 1.3.5 — Seaborn and Statistical Visualization
-│   │   └── 1.3.6 — SciPy and Statistical Computing
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 1.4 section:
-```
-01. Data Analysis Foundations and Python Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Setting Up an Analysis Environment
-│   │   ├── 1.4.1 — Installing Python
-│   │   ├── 1.4.2 — Package Management with pip
-│   │   ├── 1.4.3 — Virtual Environments
-│   │   ├── 1.4.4 — Conda Environment Management
-│   │   ├── 1.4.5 — JupyterLab and Notebook Setup
-│   │   └── 1.4.6 — Dependency Management and Environment Verification
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 1.5 section:
-```
-01. Data Analysis Foundations and Python Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Jupyter Notebook Workflows
-│       ├── 1.5.1 — Code and Markdown Cells
-│       ├── 1.5.2 — Notebook Kernels and Execution State
-│       ├── 1.5.3 — Cell Execution Order and Variable Persistence
-│       ├── 1.5.4 — Displaying Tables, Expressions and Charts
-│       ├── 1.5.5 — Magic Commands and Notebook Utilities
-│       └── 1.5.6 — Reproducible Notebook Execution
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 2.1 section:
-```
-02. Python Programming Fundamentals for Analysts
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Variables and Fundamental Data Types
-│   │   ├── 2.1.1 — Variables and Value Assignment
-│   │   ├── 2.1.2 — Integers and Floating-Point Numbers
-│   │   ├── 2.1.3 — Strings and Boolean Values
-│   │   ├── 2.1.4 — None and Missing Information
-│   │   ├── 2.1.5 — Type Inspection and Conversion
-│   │   └── 2.1.6 — Dynamic Typing and Object References
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 2.2 section:
-```
-02. Python Programming Fundamentals for Analysts
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Python Operators and Expressions
-│   │   ├── 2.2.1 — Arithmetic Operators
-│   │   ├── 2.2.2 — Comparison Operators
-│   │   ├── 2.2.3 — Boolean and Logical Operators
-│   │   ├── 2.2.4 — Membership and Identity Operators
-│   │   ├── 2.2.5 — Operator Precedence
-│   │   └── 2.2.6 — Building Analytical Expressions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 2.3 section:
-```
-02. Python Programming Fundamentals for Analysts
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Conditional Logic and Iteration
-│   │   ├── 2.3.1 — if, elif and else Statements
-│   │   ├── 2.3.2 — Boolean Conditions and Compound Expressions
-│   │   ├── 2.3.3 — for Loops and Iteration
-│   │   ├── 2.3.4 — while Loops
-│   │   ├── 2.3.5 — range, break and continue
-│   │   └── 2.3.6 — Conditional Data Processing
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 2.4 section:
-```
-02. Python Programming Fundamentals for Analysts
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Python Functions and Reusable Calculations
-│   │   ├── 2.4.1 — Function Definition and Invocation
-│   │   ├── 2.4.2 — Parameters and Arguments
-│   │   ├── 2.4.3 — Return Values
-│   │   ├── 2.4.4 — Default and Keyword Arguments
-│   │   ├── 2.4.5 — Variable Scope
-│   │   └── 2.4.6 — Lambda Functions and Analytical Transformations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Python for Data Analysis
-
-create lesson 2.5 section:
-```
-02. Python Programming Fundamentals for Analysts
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Errors, Modules and Python Code Organization
-│       ├── 2.5.1 — Syntax and Runtime Errors
-│       ├── 2.5.2 — Exceptions and Tracebacks
-│       ├── 2.5.3 — try, except, else and finally
-│       ├── 2.5.4 — Importing Modules and Packages
-│       ├── 2.5.5 — Creating Reusable Analysis Modules
-│       └── 2.5.6 — Debugging and Validating Python Calculations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- TensorFlow
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -709,6 +477,228 @@ Lesson 2.5 — Prosody, Rhythm and Acoustic Environments
 │       ├── 2.5.5 — Echo, Reverberation and Room Impulse Responses
 │       ├── 2.5.6 — Distance, Directivity and Spatial Sound
 │       └── 2.5.7 — Recording Environment Effects on Speech Characteristics
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject TensorFlow
+
+create lesson 1.1 section:
+```
+01. Introduction to TensorFlow and Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding Artificial Intelligence and Deep Learning
+│   │   ├── 1.1.1 — Artificial Intelligence and Machine Learning
+│   │   ├── 1.1.2 — Learning Mathematical Patterns from Data
+│   │   ├── 1.1.3 — Model Parameters and Predictions
+│   │   ├── 1.1.4 — Neural Networks and Deep Learning
+│   │   └── 1.1.5 — Practical Applications of Deep Learning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 1.2 section:
+```
+01. Introduction to TensorFlow and Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Understanding TensorFlow
+│   │   ├── 1.2.1 — What Is TensorFlow?
+│   │   ├── 1.2.2 — Tensors and Numerical Computation
+│   │   ├── 1.2.3 — Dataflow and Computational Graphs
+│   │   ├── 1.2.4 — Automatic Differentiation and Model Training
+│   │   └── 1.2.5 — TensorFlow Framework Architecture
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 1.3 section:
+```
+01. Introduction to TensorFlow and Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — TensorFlow Development Environment
+│   │   ├── 1.3.1 — Python Installation and Virtual Environments
+│   │   ├── 1.3.2 — Installing TensorFlow and Managing Dependencies
+│   │   ├── 1.3.3 — Notebook and Local Development Environments
+│   │   ├── 1.3.4 — CPU and Accelerator Availability Verification
+│   │   └── 1.3.5 — Executing the First TensorFlow Program
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 1.4 section:
+```
+01. Introduction to TensorFlow and Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — TensorFlow and Keras Ecosystem
+│   │   ├── 1.4.1 — TensorFlow Core Operations
+│   │   ├── 1.4.2 — Keras and TensorFlow Backend Integration
+│   │   ├── 1.4.3 — TensorFlow Data and Dataset Tools
+│   │   ├── 1.4.4 — TensorBoard and Model Development Utilities
+│   │   └── 1.4.5 — TensorFlow Training and Deployment Ecosystem
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 1.5 section:
+```
+01. Introduction to TensorFlow and Deep Learning
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — TensorFlow Model Development Lifecycle
+│       ├── 1.5.1 — Defining a Machine Learning Problem
+│       ├── 1.5.2 — Preparing Data and Designing Models
+│       ├── 1.5.3 — Training and Optimizing Model Parameters
+│       ├── 1.5.4 — Evaluating and Exporting Trained Models
+│       └── 1.5.5 — Deploying and Monitoring Prediction Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 2.1 section:
+```
+02. Python Programming for TensorFlow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Python Language Fundamentals
+│   │   ├── 2.1.1 — Variables and Primitive Data Types
+│   │   ├── 2.1.2 — Arithmetic and Logical Operators
+│   │   ├── 2.1.3 — Conditional Statements and Branching
+│   │   ├── 2.1.4 — Loops and Iteration
+│   │   └── 2.1.5 — Functions, Arguments and Return Values
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 2.2 section:
+```
+02. Python Programming for TensorFlow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Python Collections and Data Processing
+│   │   ├── 2.2.1 — Lists, Tuples and Dictionaries
+│   │   ├── 2.2.2 — Indexing, Slicing and Comprehensions
+│   │   ├── 2.2.3 — Iterators and Generators
+│   │   ├── 2.2.4 — Reading CSV, JSON and Text Files
+│   │   └── 2.2.5 — Processing Structured and Unstructured Data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 2.3 section:
+```
+02. Python Programming for TensorFlow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Object-Oriented Programming for TensorFlow
+│   │   ├── 2.3.1 — Classes, Objects and Constructors
+│   │   ├── 2.3.2 — Instance Attributes and Methods
+│   │   ├── 2.3.3 — Inheritance and Method Overriding
+│   │   ├── 2.3.4 — Callable Objects and Special Methods
+│   │   └── 2.3.5 — Composition and Reusable Model Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 2.4 section:
+```
+02. Python Programming for TensorFlow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Numerical Python with NumPy
+│   │   ├── 2.4.1 — NumPy Arrays and Numerical Data Types
+│   │   ├── 2.4.2 — Array Dimensions, Shapes and Indexing
+│   │   ├── 2.4.3 — Vectorized Mathematical Operations
+│   │   ├── 2.4.4 — Broadcasting and Statistical Aggregation
+│   │   └── 2.4.5 — NumPy and TensorFlow Interoperability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject TensorFlow
+
+create lesson 2.5 section:
+```
+02. Python Programming for TensorFlow
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Reliable Python Development Practices
+│       ├── 2.5.1 — Modules and Package Organization
+│       ├── 2.5.2 — Exception Handling and Input Validation
+│       ├── 2.5.3 — Decorators and Context Managers
+│       ├── 2.5.4 — Logging, Debugging and Unit Testing
+│       └── 2.5.5 — Reproducible Python Project Environments
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

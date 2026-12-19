@@ -2,453 +2,9 @@
 
 ## Subjects in this batch
 
-- Mathematics
-- Matplotlib
 - Microservices
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Mathematics
-
-create lesson 1.1 section:
-```
-01. Mathematical Foundations and Number Systems
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Mathematical Thinking
-│   │   ├── 1.1.1 — Mathematical Objects and Relationships
-│   │   ├── 1.1.2 — Symbols and Notation
-│   │   ├── 1.1.3 — Patterns and Generalization
-│   │   ├── 1.1.4 — Exact vs. Approximate Results
-│   │   └── 1.1.5 — Problem-Solving Strategies
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 1.2 section:
-```
-01. Mathematical Foundations and Number Systems
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Natural Numbers and Integers
-│   │   ├── 1.2.1 — Counting and Place Value
-│   │   ├── 1.2.2 — Whole Numbers and Integers
-│   │   ├── 1.2.3 — Number Lines and Ordering
-│   │   ├── 1.2.4 — Positive and Negative Numbers
-│   │   └── 1.2.5 — Absolute Value
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 1.3 section:
-```
-01. Mathematical Foundations and Number Systems
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Rational and Irrational Numbers
-│   │   ├── 1.3.1 — Fractions as Ratios
-│   │   ├── 1.3.2 — Equivalent Fractions
-│   │   ├── 1.3.3 — Terminating and Repeating Decimals
-│   │   ├── 1.3.4 — Irrational Numbers
-│   │   └── 1.3.5 — Real Number Classification
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 1.4 section:
-```
-01. Mathematical Foundations and Number Systems
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Factors, Multiples and Divisibility
-│   │   ├── 1.4.1 — Divisibility Rules
-│   │   ├── 1.4.2 — Prime and Composite Numbers
-│   │   ├── 1.4.3 — Prime Factorization
-│   │   ├── 1.4.4 — Greatest Common Divisor
-│   │   └── 1.4.5 — Least Common Multiple
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 1.5 section:
-```
-01. Mathematical Foundations and Number Systems
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Number Bases and Scientific Notation
-│       ├── 1.5.1 — Positional Number Systems
-│       ├── 1.5.2 — Binary and Hexadecimal Numbers
-│       ├── 1.5.3 — Base Conversions
-│       ├── 1.5.4 — Powers of Ten
-│       └── 1.5.5 — Scientific Notation and Orders of Magnitude
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 2.1 section:
-```
-02. Arithmetic, Ratios and Measurement
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Arithmetic Operations
-│   │   ├── 2.1.1 — Addition and Subtraction
-│   │   ├── 2.1.2 — Multiplication and Division
-│   │   ├── 2.1.3 — Properties of Arithmetic
-│   │   ├── 2.1.4 — Order of Operations
-│   │   └── 2.1.5 — Estimating and Checking Results
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 2.2 section:
-```
-02. Arithmetic, Ratios and Measurement
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Fraction and Decimal Arithmetic
-│   │   ├── 2.2.1 — Adding and Subtracting Fractions
-│   │   ├── 2.2.2 — Multiplying Fractions
-│   │   ├── 2.2.3 — Dividing Fractions
-│   │   ├── 2.2.4 — Decimal Arithmetic
-│   │   └── 2.2.5 — Converting Fractions and Decimals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 2.3 section:
-```
-02. Arithmetic, Ratios and Measurement
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Ratios and Proportions
-│   │   ├── 2.3.1 — Writing and Simplifying Ratios
-│   │   ├── 2.3.2 — Unit Rates
-│   │   ├── 2.3.3 — Equivalent Ratios
-│   │   ├── 2.3.4 — Direct Proportion
-│   │   └── 2.3.5 — Inverse Proportion
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 2.4 section:
-```
-02. Arithmetic, Ratios and Measurement
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Percentages and Applied Arithmetic
-│   │   ├── 2.4.1 — Converting Percentages
-│   │   ├── 2.4.2 — Percentage of a Quantity
-│   │   ├── 2.4.3 — Percentage Change
-│   │   ├── 2.4.4 — Successive Percentage Changes
-│   │   └── 2.4.5 — Weighted Averages
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Mathematics
-
-create lesson 2.5 section:
-```
-02. Arithmetic, Ratios and Measurement
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Measurement and Approximation
-│       ├── 2.5.1 — Units and Dimensions
-│       ├── 2.5.2 — Unit Conversion
-│       ├── 2.5.3 — Significant Figures
-│       ├── 2.5.4 — Rounding and Absolute Error
-│       └── 2.5.5 — Relative and Percentage Error
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Matplotlib
-
-create lesson 1.1 section:
-```
-01. Matplotlib Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Matplotlib
-│   │   ├── 1.1.1 — What Is Matplotlib?
-│   │   ├── 1.1.2 — Python Visualization Ecosystem
-│   │   ├── 1.1.3 — Matplotlib vs. Seaborn and Plotly
-│   │   ├── 1.1.4 — Scientific and Analytical Plotting
-│   │   └── 1.1.5 — Common Visualization Use Cases
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 1.2 section:
-```
-01. Matplotlib Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Installation and Plotting Environment
-│   │   ├── 1.2.1 — Installing Matplotlib
-│   │   ├── 1.2.2 — Importing pyplot
-│   │   ├── 1.2.3 — Working in Python Scripts
-│   │   ├── 1.2.4 — Working in Jupyter Notebooks
-│   │   └── 1.2.5 — Displaying and Closing Figures
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 1.3 section:
-```
-01. Matplotlib Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — First Matplotlib Plots
-│   │   ├── 1.3.1 — Preparing X and Y Data
-│   │   ├── 1.3.2 — Creating a Line Plot
-│   │   ├── 1.3.3 — Adding Titles and Labels
-│   │   ├── 1.3.4 — Displaying a Plot
-│   │   └── 1.3.5 — Saving a First Figure
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 1.4 section:
-```
-01. Matplotlib Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Matplotlib Figure Anatomy
-│   │   ├── 1.4.1 — Figure Object
-│   │   ├── 1.4.2 — Axes Object
-│   │   ├── 1.4.3 — Axis Objects
-│   │   ├── 1.4.4 — Artists and Plot Elements
-│   │   └── 1.4.5 — Figure and Axes Hierarchy
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 1.5 section:
-```
-01. Matplotlib Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Plotting Interfaces and Workflow
-│       ├── 1.5.1 — pyplot Stateful Interface
-│       ├── 1.5.2 — Object-Oriented Plotting Interface
-│       ├── 1.5.3 — Creating Figures and Axes Explicitly
-│       ├── 1.5.4 — Plotting Multiple Datasets
-│       └── 1.5.5 — Choosing a Plotting Interface
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 2.1 section:
-```
-02. Data Preparation and Core Plot Types
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Preparing Data for Visualization
-│   │   ├── 2.1.1 — Python Lists and NumPy Arrays
-│   │   ├── 2.1.2 — Pandas Series and DataFrames
-│   │   ├── 2.1.3 — Matching Data Dimensions
-│   │   ├── 2.1.4 — Handling Missing Values
-│   │   └── 2.1.5 — Sorting Data for Accurate Plots
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 2.2 section:
-```
-02. Data Preparation and Core Plot Types
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Line Plots
-│   │   ├── 2.2.1 — Single and Multiple Lines
-│   │   ├── 2.2.2 — Line Styles and Widths
-│   │   ├── 2.2.3 — Markers and Marker Sizes
-│   │   ├── 2.2.4 — Plotting Ordered Data
-│   │   └── 2.2.5 — Comparing Trends
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 2.3 section:
-```
-02. Data Preparation and Core Plot Types
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Scatter Plots
-│   │   ├── 2.3.1 — X and Y Point Coordinates
-│   │   ├── 2.3.2 — Marker Shapes and Sizes
-│   │   ├── 2.3.3 — Mapping Colors to Values
-│   │   ├── 2.3.4 — Transparency and Overplotting
-│   │   └── 2.3.5 — Interpreting Relationships
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 2.4 section:
-```
-02. Data Preparation and Core Plot Types
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Bar Charts
-│   │   ├── 2.4.1 — Vertical and Horizontal Bars
-│   │   ├── 2.4.2 — Grouped Bar Charts
-│   │   ├── 2.4.3 — Stacked Bar Charts
-│   │   ├── 2.4.4 — Bar Positions and Widths
-│   │   └── 2.4.5 — Displaying Values and Comparisons
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Matplotlib
-
-create lesson 2.5 section:
-```
-02. Data Preparation and Core Plot Types
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Area, Step and Stem Plots
-│       ├── 2.5.1 — Filled Area Charts
-│       ├── 2.5.2 — Stacked Area Charts
-│       ├── 2.5.3 — Step Plots
-│       ├── 2.5.4 — Stem Plots
-│       └── 2.5.5 — Choosing Suitable Plot Types
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Microsoft Excel
+- MongoDB
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -668,6 +224,450 @@ Lesson 2.5 — Service Boundary Evaluation
 │   │   ├── 2.5.3 — Communication Frequency Analysis
 │   │   ├── 2.5.4 — Service Splitting and Merging
 │   │   └── 2.5.5 — Designing Service Boundaries for an Example System
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Microsoft Excel
+
+create lesson 1.1 section:
+```
+01. Microsoft Excel Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Microsoft Excel
+│   │   ├── 1.1.1 — What Is Microsoft Excel?
+│   │   ├── 1.1.2 — Workbooks and Worksheets
+│   │   ├── 1.1.3 — Rows, Columns and Cells
+│   │   ├── 1.1.4 — Excel Use Cases
+│   │   └── 1.1.5 — Spreadsheet vs. Database Concepts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 1.2 section:
+```
+01. Microsoft Excel Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Exploring the Excel Interface
+│   │   ├── 1.2.1 — Ribbon and Tabs
+│   │   ├── 1.2.2 — Formula Bar and Name Box
+│   │   ├── 1.2.3 — Workbook and Worksheet Navigation
+│   │   ├── 1.2.4 — Quick Access Toolbar
+│   │   └── 1.2.5 — View and Zoom Controls
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 1.3 section:
+```
+01. Microsoft Excel Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Workbook and Worksheet Management
+│   │   ├── 1.3.1 — Creating and Saving Workbooks
+│   │   ├── 1.3.2 — Excel File Formats
+│   │   ├── 1.3.3 — Adding, Renaming and Deleting Worksheets
+│   │   ├── 1.3.4 — Moving and Copying Worksheets
+│   │   └── 1.3.5 — Opening, Closing and Recovering Workbooks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 1.4 section:
+```
+01. Microsoft Excel Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Cell Selection and Data Entry
+│   │   ├── 1.4.1 — Selecting Cells and Ranges
+│   │   ├── 1.4.2 — Entering Text, Numbers and Dates
+│   │   ├── 1.4.3 — Editing and Clearing Cell Contents
+│   │   ├── 1.4.4 — Copying, Cutting and Pasting
+│   │   └── 1.4.5 — AutoFill and Fill Series
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 1.5 section:
+```
+01. Microsoft Excel Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Spreadsheet Navigation and Productivity
+│       ├── 1.5.1 — Keyboard Navigation and Shortcuts
+│       ├── 1.5.2 — Find and Replace
+│       ├── 1.5.3 — Go To and Go To Special
+│       ├── 1.5.4 — Freezing Panes and Splitting Windows
+│       └── 1.5.5 — Managing Large Worksheets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 2.1 section:
+```
+02. Cell Formatting and Spreadsheet Organization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Number Formatting
+│   │   ├── 2.1.1 — General and Number Formats
+│   │   ├── 2.1.2 — Currency and Accounting Formats
+│   │   ├── 2.1.3 — Percentage and Fraction Formats
+│   │   ├── 2.1.4 — Date and Time Formats
+│   │   └── 2.1.5 — Custom Number Formats
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 2.2 section:
+```
+02. Cell Formatting and Spreadsheet Organization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Cell Appearance and Alignment
+│   │   ├── 2.2.1 — Font Styles and Colors
+│   │   ├── 2.2.2 — Borders and Fill Colors
+│   │   ├── 2.2.3 — Horizontal and Vertical Alignment
+│   │   ├── 2.2.4 — Text Wrapping and Orientation
+│   │   └── 2.2.5 — Cell Styles and Format Painter
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 2.3 section:
+```
+02. Cell Formatting and Spreadsheet Organization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Rows, Columns and Worksheet Layout
+│   │   ├── 2.3.1 — Changing Row Heights and Column Widths
+│   │   ├── 2.3.2 — Inserting and Deleting Rows and Columns
+│   │   ├── 2.3.3 — Hiding and Unhiding Data
+│   │   ├── 2.3.4 — Grouping and Outlining
+│   │   └── 2.3.5 — Merging Cells and Layout Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 2.4 section:
+```
+02. Cell Formatting and Spreadsheet Organization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Conditional Formatting Fundamentals
+│   │   ├── 2.4.1 — Highlight Cell Rules
+│   │   ├── 2.4.2 — Top and Bottom Rules
+│   │   ├── 2.4.3 — Data Bars
+│   │   ├── 2.4.4 — Color Scales
+│   │   └── 2.4.5 — Icon Sets
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Microsoft Excel
+
+create lesson 2.5 section:
+```
+02. Cell Formatting and Spreadsheet Organization
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Printing and Page Setup
+│       ├── 2.5.1 — Page Orientation and Margins
+│       ├── 2.5.2 — Print Areas
+│       ├── 2.5.3 — Page Breaks and Scaling
+│       ├── 2.5.4 — Print Titles, Headers and Footers
+│       └── 2.5.5 — Print Preview and PDF Export
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject MongoDB
+
+create lesson 1.1 section:
+```
+01. MongoDB and Document Database Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Databases
+│   │   ├── 1.1.1 — Data and Persistent Storage
+│   │   ├── 1.1.2 — Database Management Systems
+│   │   ├── 1.1.3 — Relational and Non-Relational Databases
+│   │   ├── 1.1.4 — Structured and Semi-Structured Data
+│   │   └── 1.1.5 — Selecting Database Models for Different Workloads
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 1.2 section:
+```
+01. MongoDB and Document Database Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Understanding MongoDB
+│   │   ├── 1.2.1 — What Is MongoDB?
+│   │   ├── 1.2.2 — Document-Oriented Database Model
+│   │   ├── 1.2.3 — Flexible Schemas
+│   │   ├── 1.2.4 — MongoDB Features and Ecosystem
+│   │   └── 1.2.5 — MongoDB Use Cases and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 1.3 section:
+```
+01. MongoDB and Document Database Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — MongoDB Architecture
+│   │   ├── 1.3.1 — Client-Server Database Architecture
+│   │   ├── 1.3.2 — mongod Database Server
+│   │   ├── 1.3.3 — Network Protocol and Driver Communication
+│   │   ├── 1.3.4 — Query Execution and Storage Engine Layers
+│   │   └── 1.3.5 — MongoDB Request and Response Lifecycle
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 1.4 section:
+```
+01. MongoDB and Document Database Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — MongoDB Database Object Hierarchy
+│   │   ├── 1.4.1 — Databases and Namespaces
+│   │   ├── 1.4.2 — Collections and Documents
+│   │   ├── 1.4.3 — Fields and Nested Documents
+│   │   ├── 1.4.4 — Indexes and Views
+│   │   └── 1.4.5 — Logical Data Organization and Relationships
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 1.5 section:
+```
+01. MongoDB and Document Database Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — MongoDB Deployment Models
+│       ├── 1.5.1 — Standalone MongoDB Servers
+│       ├── 1.5.2 — Replica Set Fundamentals
+│       ├── 1.5.3 — Sharded Cluster Fundamentals
+│       ├── 1.5.4 — Self-Managed versus Managed MongoDB
+│       └── 1.5.5 — Deployment Selection and Workload Requirements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 2.1 section:
+```
+02. MongoDB Installation and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Installing MongoDB
+│   │   ├── 2.1.1 — MongoDB Community and Enterprise Editions
+│   │   ├── 2.1.2 — Installing MongoDB on Windows
+│   │   ├── 2.1.3 — Installing MongoDB on Linux
+│   │   ├── 2.1.4 — Installing MongoDB on macOS
+│   │   └── 2.1.5 — Verifying Installation and Server Availability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 2.2 section:
+```
+02. MongoDB Installation and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — MongoDB Server Configuration
+│   │   ├── 2.2.1 — Database and Log Directories
+│   │   ├── 2.2.2 — MongoDB Configuration Files
+│   │   ├── 2.2.3 — Network Interfaces and Listening Ports
+│   │   ├── 2.2.4 — Starting and Stopping mongod
+│   │   └── 2.2.5 — Inspecting Server Configuration
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 2.3 section:
+```
+02. MongoDB Installation and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — MongoDB Client Connections
+│   │   ├── 2.3.1 — Hosts, Ports and Database Connections
+│   │   ├── 2.3.2 — MongoDB Connection URI Structure
+│   │   ├── 2.3.3 — Authentication Database and Credentials
+│   │   ├── 2.3.4 — Standard and DNS Seed List Connection Strings
+│   │   └── 2.3.5 — Diagnosing Basic Connection Failures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 2.4 section:
+```
+02. MongoDB Installation and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — MongoDB Shell
+│   │   ├── 2.4.1 — Connecting with mongosh
+│   │   ├── 2.4.2 — JavaScript-Based Shell Interaction
+│   │   ├── 2.4.3 — Database and Collection Inspection
+│   │   ├── 2.4.4 — Executing MongoDB Commands
+│   │   └── 2.4.5 — Running Shell Scripts and Formatting Results
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject MongoDB
+
+create lesson 2.5 section:
+```
+02. MongoDB Installation and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — MongoDB Compass and Practice Environment
+│       ├── 2.5.1 — MongoDB Compass Interface
+│       ├── 2.5.2 — Registering Database Connections
+│       ├── 2.5.3 — Browsing Databases and Documents
+│       ├── 2.5.4 — Visual Query and Aggregation Interfaces
+│       └── 2.5.5 — Creating an Isolated Practice Database
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

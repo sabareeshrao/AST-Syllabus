@@ -2,464 +2,9 @@
 
 ## Subjects in this batch
 
-- React
-- Redis
 - Ruby on Rails
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject React
-
-create lesson 1.1 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding React
-│   │   ├── 1.1.1 — What Is React?
-│   │   ├── 1.1.2 — Traditional Web Page Development
-│   │   ├── 1.1.3 — Declarative versus Imperative Interfaces
-│   │   ├── 1.1.4 — Component-Based User Interfaces
-│   │   ├── 1.1.5 — React and React DOM
-│   │   └── 1.1.6 — React Application Architecture
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.2 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Web Development Foundations for React
-│   │   ├── 1.2.1 — HTML Elements and Document Structure
-│   │   ├── 1.2.2 — CSS Styling Fundamentals
-│   │   ├── 1.2.3 — JavaScript and Browser Execution
-│   │   ├── 1.2.4 — Document Object Model
-│   │   ├── 1.2.5 — Browser Events and User Interaction
-│   │   └── 1.2.6 — Dynamic User Interface Updates
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.3 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — JavaScript Essentials for React
-│   │   ├── 1.3.1 — Variables and Constants
-│   │   ├── 1.3.2 — Functions and Arrow Functions
-│   │   ├── 1.3.3 — Objects and Arrays
-│   │   ├── 1.3.4 — Destructuring and Spread Syntax
-│   │   ├── 1.3.5 — Array Mapping, Filtering and Reduction
-│   │   ├── 1.3.6 — JavaScript Modules and Imports
-│   │   └── 1.3.7 — Promises and Async/Await
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.4 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Setting Up a React Environment
-│   │   ├── 1.4.1 — Node.js and JavaScript Development Tooling
-│   │   ├── 1.4.2 — npm and Package Management
-│   │   ├── 1.4.3 — Creating React Projects with Vite
-│   │   ├── 1.4.4 — Project Files and Directory Structure
-│   │   ├── 1.4.5 — Development Server and Hot Updates
-│   │   └── 1.4.6 — React Developer Tools
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.5 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Creating the First React Application
-│       ├── 1.5.1 — HTML Application Entry Point
-│       ├── 1.5.2 — JavaScript Application Entry Module
-│       ├── 1.5.3 — Creating a React Root with createRoot
-│       ├── 1.5.4 — Rendering the App Component
-│       ├── 1.5.5 — React Strict Mode
-│       └── 1.5.6 — Understanding Application Execution Flow
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.1 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Introduction to JSX
-│   │   ├── 2.1.1 — What Is JSX?
-│   │   ├── 2.1.2 — JSX versus HTML
-│   │   ├── 2.1.3 — JSX as JavaScript Syntax
-│   │   ├── 2.1.4 — JSX Compilation
-│   │   ├── 2.1.5 — React Elements and JSX Output
-│   │   └── 2.1.6 — JSX Syntax Rules
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.2 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Writing JSX Markup
-│   │   ├── 2.2.1 — JSX Element Nesting
-│   │   ├── 2.2.2 — Closing and Self-Closing Elements
-│   │   ├── 2.2.3 — Single Parent Expressions
-│   │   ├── 2.2.4 — React Fragments
-│   │   ├── 2.2.5 — JSX Comments
-│   │   └── 2.2.6 — Organizing Multiline JSX
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.3 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — JavaScript Expressions in JSX
-│   │   ├── 2.3.1 — Embedding Variables with Curly Braces
-│   │   ├── 2.3.2 — Arithmetic and String Expressions
-│   │   ├── 2.3.3 — Function Calls in JSX
-│   │   ├── 2.3.4 — Accessing Object Properties
-│   │   ├── 2.3.5 — Rendering Supported JavaScript Values
-│   │   └── 2.3.6 — Expressions versus Statements
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.4 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — JSX Attributes and Element Properties
-│   │   ├── 2.4.1 — String and Expression Attributes
-│   │   ├── 2.4.2 — className and htmlFor
-│   │   ├── 2.4.3 — Boolean Attributes
-│   │   ├── 2.4.4 — Inline Style Objects
-│   │   ├── 2.4.5 — Attribute Spreading
-│   │   └── 2.4.6 — Data and Accessibility Attributes
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.5 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — React Element Trees
-│       ├── 2.5.1 — React Elements as UI Descriptions
-│       ├── 2.5.2 — Element Types and Properties
-│       ├── 2.5.3 — Child Element Relationships
-│       ├── 2.5.4 — React Element Immutability
-│       ├── 2.5.5 — Element Trees versus DOM Trees
-│       └── 2.5.6 — Inspecting JSX and Rendered Output
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Redis
-
-create lesson 1.1 section:
-```
-01. Redis Foundations and Working Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Redis
-│   │   ├── 1.1.1 — In-Memory Data Storage
-│   │   ├── 1.1.2 — Key-Value Database Fundamentals
-│   │   ├── 1.1.3 — What Is Redis?
-│   │   ├── 1.1.4 — Redis as a Data Structure Server
-│   │   └── 1.1.5 — Redis Use Cases and Limitations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 1.2 section:
-```
-01. Redis Foundations and Working Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Redis Architecture
-│   │   ├── 1.2.1 — Client-Server Architecture
-│   │   ├── 1.2.2 — In-Memory Dataset Organization
-│   │   ├── 1.2.3 — Redis Command Execution Model
-│   │   ├── 1.2.4 — Memory, Persistence and Network Interaction
-│   │   └── 1.2.5 — Standalone, Replicated and Clustered Deployments
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 1.3 section:
-```
-01. Redis Foundations and Working Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Installing Redis
-│   │   ├── 1.3.1 — Redis Distributions and Release Families
-│   │   ├── 1.3.2 — Installing Redis on Linux
-│   │   ├── 1.3.3 — Installing Redis on macOS
-│   │   ├── 1.3.4 — Redis on Windows through WSL and Containers
-│   │   └── 1.3.5 — Installation Verification
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 1.4 section:
-```
-01. Redis Foundations and Working Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Redis Server and Client Environment
-│   │   ├── 1.4.1 — Starting and Stopping redis-server
-│   │   ├── 1.4.2 — Redis Configuration Files
-│   │   ├── 1.4.3 — Connecting with redis-cli
-│   │   ├── 1.4.4 — Hosts, Ports, Authentication and Connection URIs
-│   │   └── 1.4.5 — Connection Testing and Troubleshooting
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 1.5 section:
-```
-01. Redis Foundations and Working Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Redis Development Tools
-│       ├── 1.5.1 — Redis CLI Interactive Commands
-│       ├── 1.5.2 — Command Documentation and HELP
-│       ├── 1.5.3 — Redis Insight and Graphical Data Inspection
-│       ├── 1.5.4 — Inspecting Server Information with INFO
-│       └── 1.5.5 — Creating an Isolated Redis Practice Environment
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 2.1 section:
-```
-02. Redis Keys, Namespaces and Data Lifecycle
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Redis Key and Value Fundamentals
-│   │   ├── 2.1.1 — Keys and Values
-│   │   ├── 2.1.2 — Binary-Safe Key Representation
-│   │   ├── 2.1.3 — Redis Value Data Types
-│   │   ├── 2.1.4 — Inspecting Existing Keys with EXISTS and TYPE
-│   │   └── 2.1.5 — Redis Logical Databases and SELECT
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 2.2 section:
-```
-02. Redis Keys, Namespaces and Data Lifecycle
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Key Naming and Organization
-│   │   ├── 2.2.1 — Key Naming Conventions
-│   │   ├── 2.2.2 — Prefix-Based Namespaces
-│   │   ├── 2.2.3 — Entity Identifiers and Composite Keys
-│   │   ├── 2.2.4 — Application and Tenant Namespacing
-│   │   └── 2.2.5 — Key Naming and Memory Trade-Offs
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 2.3 section:
-```
-02. Redis Keys, Namespaces and Data Lifecycle
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Key Management Operations
-│   │   ├── 2.3.1 — Deleting Keys with DEL
-│   │   ├── 2.3.2 — Asynchronous Key Reclamation with UNLINK
-│   │   ├── 2.3.3 — RENAME and RENAMENX
-│   │   ├── 2.3.4 — COPY and MOVE
-│   │   └── 2.3.5 — Safe Key Deletion and Database Cleanup
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 2.4 section:
-```
-02. Redis Keys, Namespaces and Data Lifecycle
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Key Expiration and Time-to-Live
-│   │   ├── 2.4.1 — Temporary Keys and Expiration Semantics
-│   │   ├── 2.4.2 — EXPIRE, PEXPIRE and Absolute Expiration
-│   │   ├── 2.4.3 — Inspecting Expiration with TTL and PTTL
-│   │   ├── 2.4.4 — Removing Expiration with PERSIST
-│   │   └── 2.4.5 — Expiration Behavior During Key Modification
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Redis
-
-create lesson 2.5 section:
-```
-02. Redis Keys, Namespaces and Data Lifecycle
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Key Discovery and Iteration
-│       ├── 2.5.1 — Key Pattern Matching
-│       ├── 2.5.2 — KEYS and Its Operational Limitations
-│       ├── 2.5.3 — Incremental Iteration with SCAN
-│       ├── 2.5.4 — MATCH, COUNT and Cursor-Based Iteration
-│       └── 2.5.5 — Safe Iteration During Concurrent Key Changes
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- SQLite
+- Sass
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -692,6 +237,461 @@ Lesson 2.5 — Advanced Ruby Features Used by Rails
 │       ├── 2.5.5 — Ruby Threads, Fibers and Process Fundamentals
 │       ├── 2.5.6 — Active Support Core Extensions
 │       └── 2.5.7 — Applying Ruby Language Features in Rails Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject SQLite
+
+create lesson 1.1 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to SQLite
+│   │   ├── 1.1.1 — Databases and Persistent Storage
+│   │   ├── 1.1.2 — Relational Database Fundamentals
+│   │   ├── 1.1.3 — What Is SQLite?
+│   │   ├── 1.1.4 — Embedded and Serverless Database Architecture
+│   │   └── 1.1.5 — SQLite Use Cases and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.2 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — SQLite Architecture
+│   │   ├── 1.2.1 — SQLite as an Embedded Software Library
+│   │   ├── 1.2.2 — Application and Database File Interaction
+│   │   ├── 1.2.3 — SQL Compiler and Virtual Machine
+│   │   ├── 1.2.4 — B-Tree and Pager Layers
+│   │   └── 1.2.5 — Virtual File System and Operating System Interaction
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.3 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Installing SQLite
+│   │   ├── 1.3.1 — SQLite Library and Command-Line Executable
+│   │   ├── 1.3.2 — Installing SQLite on Windows
+│   │   ├── 1.3.3 — Installing SQLite on Linux and macOS
+│   │   ├── 1.3.4 — Version and Compile-Time Feature Inspection
+│   │   └── 1.3.5 — Creating a Practice Database
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.4 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — SQLite Command-Line Interface
+│   │   ├── 1.4.1 — Opening and Creating Database Files
+│   │   ├── 1.4.2 — Executing SQL Statements
+│   │   ├── 1.4.3 — Dot Commands and Schema Inspection
+│   │   ├── 1.4.4 — Output Modes and Result Formatting
+│   │   └── 1.4.5 — Executing SQL Scripts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.5 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — SQLite Database Organization
+│       ├── 1.5.1 — Database Files and File Naming
+│       ├── 1.5.2 — Tables, Views, Indexes and Triggers
+│       ├── 1.5.3 — Main and Temporary Databases
+│       ├── 1.5.4 — In-Memory Databases
+│       └── 1.5.5 — Attaching and Detaching Database Files
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.1 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Creating and Managing Tables
+│   │   ├── 2.1.1 — CREATE TABLE Syntax
+│   │   ├── 2.1.2 — Column Definitions
+│   │   ├── 2.1.3 — DEFAULT Values and Expressions
+│   │   ├── 2.1.4 — ALTER TABLE Operations and Limitations
+│   │   └── 2.1.5 — DROP TABLE and Schema Dependencies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.2 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — SQLite Storage Classes and Type Affinity
+│   │   ├── 2.2.1 — Dynamic Typing in SQLite
+│   │   ├── 2.2.2 — NULL, INTEGER, REAL, TEXT and BLOB
+│   │   ├── 2.2.3 — Declared Types and Column Type Affinity
+│   │   ├── 2.2.4 — Type Conversion and Comparison Rules
+│   │   └── 2.2.5 — STRICT Tables and Type Enforcement
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.3 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Primary Keys, ROWID and Identifiers
+│   │   ├── 2.3.1 — Primary Key and Unique Constraints
+│   │   ├── 2.3.2 — ROWID and Internal Row Identification
+│   │   ├── 2.3.3 — INTEGER PRIMARY KEY and ROWID Aliasing
+│   │   ├── 2.3.4 — Automatic ROWID Generation and AUTOINCREMENT
+│   │   └── 2.3.5 — WITHOUT ROWID Tables
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.4 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Foreign Keys and Referential Integrity
+│   │   ├── 2.4.1 — Parent and Child Table Relationships
+│   │   ├── 2.4.2 — FOREIGN KEY Constraint Definitions
+│   │   ├── 2.4.3 — Enabling Foreign Key Enforcement
+│   │   ├── 2.4.4 — Referential Update and Delete Actions
+│   │   └── 2.4.5 — Immediate and Deferred Foreign Key Constraints
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.5 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Data Validation and Generated Columns
+│       ├── 2.5.1 — NOT NULL Constraints
+│       ├── 2.5.2 — CHECK Constraints
+│       ├── 2.5.3 — Composite Keys and Constraint Evaluation
+│       ├── 2.5.4 — Virtual and Stored Generated Columns
+│       └── 2.5.5 — Constraint Violations and Validation Strategies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 1.1 section:
+```
+01. Sass Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Sass
+│   │   ├── 1.1.1 — What Is Sass?
+│   │   ├── 1.1.2 — Limitations of Unstructured CSS
+│   │   ├── 1.1.3 — CSS Preprocessing Fundamentals
+│   │   ├── 1.1.4 — Sass versus Plain CSS
+│   │   ├── 1.1.5 — Compile-Time versus Browser Runtime Execution
+│   │   └── 1.1.6 — Sass Use Cases and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 1.2 section:
+```
+01. Sass Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — CSS Foundations for Sass
+│   │   ├── 1.2.1 — CSS Selectors and Declarations
+│   │   ├── 1.2.2 — Cascade, Specificity and Inheritance
+│   │   ├── 1.2.3 — CSS Box Model and Measurement Units
+│   │   ├── 1.2.4 — Colors and Typography
+│   │   ├── 1.2.5 — Responsive Layouts and Media Queries
+│   │   └── 1.2.6 — CSS Custom Properties and Native Nesting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 1.3 section:
+```
+01. Sass Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Sass Implementations and Syntax Styles
+│   │   ├── 1.3.1 — Dart Sass Compiler Architecture
+│   │   ├── 1.3.2 — SCSS Syntax
+│   │   ├── 1.3.3 — Indented Sass Syntax
+│   │   ├── 1.3.4 — Comparing SCSS and Indented Sass
+│   │   ├── 1.3.5 — Legacy Ruby Sass and LibSass
+│   │   └── 1.3.6 — Selecting a Modern Sass Implementation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 1.4 section:
+```
+01. Sass Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Installing and Configuring Sass
+│   │   ├── 1.4.1 — Standalone Dart Sass Installation
+│   │   ├── 1.4.2 — Node.js and npm Fundamentals
+│   │   ├── 1.4.3 — Installing Sass through npm
+│   │   ├── 1.4.4 — Sass Command-Line Interface
+│   │   ├── 1.4.5 — Editor Support and Syntax Highlighting
+│   │   └── 1.4.6 — Compiler Version and Dependency Management
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 1.5 section:
+```
+01. Sass Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Creating the First Sass Project
+│       ├── 1.5.1 — Creating SCSS Source Files
+│       ├── 1.5.2 — Compiling SCSS into CSS
+│       ├── 1.5.3 — Connecting Generated CSS to HTML
+│       ├── 1.5.4 — Automatic Compilation with Watch Mode
+│       ├── 1.5.5 — Source and Output Directory Organization
+│       └── 1.5.6 — Inspecting Compiled Styles in the Browser
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 2.1 section:
+```
+02. Sass Syntax, Variables and Selector Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Sass Stylesheet Structure
+│   │   ├── 2.1.1 — Style Rules and Property Declarations
+│   │   ├── 2.1.2 — Sass Statements and Expressions
+│   │   ├── 2.1.3 — Silent and Loud Comments
+│   │   ├── 2.1.4 — Sass At-Rules
+│   │   ├── 2.1.5 — Whitespace and Statement Boundaries
+│   │   └── 2.1.6 — Sass Parsing and Compilation Errors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 2.2 section:
+```
+02. Sass Syntax, Variables and Selector Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Sass Variables and Scope
+│   │   ├── 2.2.1 — Declaring Variables with the Dollar Prefix
+│   │   ├── 2.2.2 — Referencing Variable Values
+│   │   ├── 2.2.3 — Variable Reassignment and Evaluation Order
+│   │   ├── 2.2.4 — Global and Local Variable Scope
+│   │   ├── 2.2.5 — Default Variables with !default
+│   │   ├── 2.2.6 — Global Assignment with !global
+│   │   └── 2.2.7 — Sass Variables versus CSS Custom Properties
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 2.3 section:
+```
+02. Sass Syntax, Variables and Selector Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Nested Style Rules
+│   │   ├── 2.3.1 — Parent and Child Selector Relationships
+│   │   ├── 2.3.2 — Nested Descendant Selectors
+│   │   ├── 2.3.3 — Nesting Selector Lists and Combinators
+│   │   ├── 2.3.4 — Nested Property Declarations
+│   │   ├── 2.3.5 — Mixed Declarations and Nested Rule Ordering
+│   │   └── 2.3.6 — Avoiding Deep Nesting and Specificity Growth
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 2.4 section:
+```
+02. Sass Syntax, Variables and Selector Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Parent Selectors and Dynamic Selector Construction
+│   │   ├── 2.4.1 — Parent Selector References with &
+│   │   ├── 2.4.2 — Pseudo-Class and Pseudo-Element Nesting
+│   │   ├── 2.4.3 — Parent Selector Prefixes and Suffixes
+│   │   ├── 2.4.4 — Contextual Selector Construction
+│   │   ├── 2.4.5 — Interpolation in Selectors
+│   │   └── 2.4.6 — Sass Nesting versus Native CSS Nesting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Sass (SCSS)
+
+create lesson 2.5 section:
+```
+02. Sass Syntax, Variables and Selector Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Interpolation and CSS At-Rule Integration
+│       ├── 2.5.1 — Interpolation Syntax and Expression Substitution
+│       ├── 2.5.2 — Dynamic Property Names and Values
+│       ├── 2.5.3 — Interpolation in Strings and Custom Properties
+│       ├── 2.5.4 — Nested Media Queries and Feature Queries
+│       ├── 2.5.5 — Escaping Nested Rules with @at-root
+│       └── 2.5.6 — Predicting Generated CSS Rule Structures
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

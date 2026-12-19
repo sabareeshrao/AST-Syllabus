@@ -2,463 +2,9 @@
 
 ## Subjects in this batch
 
-- Playwright
-- Power BI
 - Raspberry Pi
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Playwright
-
-create lesson 1.1 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Browser Automation
-│   │   ├── 1.1.1 — What Is Browser Automation?
-│   │   ├── 1.1.2 — Manual and Automated Browser Testing
-│   │   ├── 1.1.3 — Functional and End-to-End Testing
-│   │   ├── 1.1.4 — Browser Automation Use Cases
-│   │   ├── 1.1.5 — Test Automation Benefits and Limitations
-│   │   └── 1.1.6 — Selecting Tests for Browser Automation
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.2 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Web Application Fundamentals
-│   │   ├── 1.2.1 — Web Clients and Servers
-│   │   ├── 1.2.2 — URLs and HTTP Communication
-│   │   ├── 1.2.3 — HTML Elements and Attributes
-│   │   ├── 1.2.4 — CSS Selectors and Styles
-│   │   ├── 1.2.5 — JavaScript and Dynamic Web Pages
-│   │   └── 1.2.6 — Document Object Model (DOM)
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.3 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Browser Behavior and Application State
-│   │   ├── 1.3.1 — Browser Rendering and Page Loading
-│   │   ├── 1.3.2 — Client-Side Routing and Single-Page Applications
-│   │   ├── 1.3.3 — Browser Events and User Interactions
-│   │   ├── 1.3.4 — Cookies and Sessions
-│   │   ├── 1.3.5 — Local Storage and Session Storage
-│   │   └── 1.3.6 — Asynchronous Network Requests
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.4 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Introduction to Playwright
-│   │   ├── 1.4.1 — What Is Playwright?
-│   │   ├── 1.4.2 — Playwright Browser Automation Library
-│   │   ├── 1.4.3 — Playwright Test Runner
-│   │   ├── 1.4.4 — Supported Browser Engines
-│   │   ├── 1.4.5 — Supported Programming Languages
-│   │   └── 1.4.6 — Playwright Versus Selenium and Cypress
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.5 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Software Testing Prerequisites
-│       ├── 1.5.1 — Test Scenarios and Test Cases
-│       ├── 1.5.2 — Expected Results and Assertions
-│       ├── 1.5.3 — Positive and Negative Test Cases
-│       ├── 1.5.4 — Test Preconditions and Test Data
-│       ├── 1.5.5 — Test Isolation and Repeatability
-│       └── 1.5.6 — Smoke and Regression Test Suites
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.1 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — JavaScript Programming Fundamentals
-│   │   ├── 2.1.1 — Variables with let and const
-│   │   ├── 2.1.2 — Primitive Data Types
-│   │   ├── 2.1.3 — Operators and Expressions
-│   │   ├── 2.1.4 — Conditional Statements
-│   │   ├── 2.1.5 — Loops and Iteration
-│   │   └── 2.1.6 — String Manipulation and Template Literals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.2 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Functions, Objects and Modules
-│   │   ├── 2.2.1 — Function Declarations and Return Values
-│   │   ├── 2.2.2 — Arrow Functions
-│   │   ├── 2.2.3 — Arrays and Array Operations
-│   │   ├── 2.2.4 — Objects and Property Access
-│   │   ├── 2.2.5 — Destructuring and Spread Syntax
-│   │   └── 2.2.6 — ES Modules, Imports and Exports
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.3 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Asynchronous JavaScript
-│   │   ├── 2.3.1 — Synchronous and Asynchronous Execution
-│   │   ├── 2.3.2 — JavaScript Event Loop Fundamentals
-│   │   ├── 2.3.3 — Promises and Promise States
-│   │   ├── 2.3.4 — Async Functions and await
-│   │   ├── 2.3.5 — Promise.all and Concurrent Operations
-│   │   └── 2.3.6 — Handling Asynchronous Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.4 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — TypeScript Fundamentals for Testing
-│   │   ├── 2.4.1 — Type Annotations and Type Inference
-│   │   ├── 2.4.2 — Interfaces and Type Aliases
-│   │   ├── 2.4.3 — Optional Properties and Union Types
-│   │   ├── 2.4.4 — Classes and Constructors
-│   │   ├── 2.4.5 — Generics and Typed Functions
-│   │   └── 2.4.6 — Working with Playwright Type Definitions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.5 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Node.js and Development Tooling
-│       ├── 2.5.1 — Node.js Runtime
-│       ├── 2.5.2 — npm and Package Management
-│       ├── 2.5.3 — package.json and Package Lock Files
-│       ├── 2.5.4 — Environment Variables
-│       ├── 2.5.5 — Reading Files and JSON Test Data
-│       └── 2.5.6 — Executing Scripts Through npm and the Command Line
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Power BI
-
-create lesson 1.1 section:
-```
-01. Power BI Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Power BI
-│   │   ├── 1.1.1 — What Is Power BI?
-│   │   ├── 1.1.2 — Business Intelligence and Analytical Reporting
-│   │   ├── 1.1.3 — Power BI Desktop and Power BI Service
-│   │   ├── 1.1.4 — Reports and Dashboards
-│   │   └── 1.1.5 — Real-World Power BI Use Cases
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 1.2 section:
-```
-01. Power BI Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Power BI Ecosystem and Architecture
-│   │   ├── 1.2.1 — Data Sources and Connectors
-│   │   ├── 1.2.2 — Power Query and Data Preparation
-│   │   ├── 1.2.3 — Semantic Models and DAX
-│   │   ├── 1.2.4 — Report Visuals and Consumption
-│   │   └── 1.2.5 — Power BI and Microsoft Fabric
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 1.3 section:
-```
-01. Power BI Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Setting Up Power BI Desktop
-│   │   ├── 1.3.1 — Installing Power BI Desktop
-│   │   ├── 1.3.2 — Navigating the Ribbon and Views
-│   │   ├── 1.3.3 — Opening and Saving PBIX Files
-│   │   ├── 1.3.4 — Regional and Language Settings
-│   │   └── 1.3.5 — Creating a First Report
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 1.4 section:
-```
-01. Power BI Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Power BI Development Workflow
-│   │   ├── 1.4.1 — Defining Business Questions
-│   │   ├── 1.4.2 — Connecting and Preparing Data
-│   │   ├── 1.4.3 — Building a Semantic Model
-│   │   ├── 1.4.4 — Creating Reports and Measures
-│   │   └── 1.4.5 — Publishing and Maintaining Reports
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 1.5 section:
-```
-01. Power BI Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Power BI Analytical Concepts
-│       ├── 1.5.1 — Dimensions and Measures
-│       ├── 1.5.2 — Data Granularity
-│       ├── 1.5.3 — Metrics and KPIs
-│       ├── 1.5.4 — Filter Context Overview
-│       └── 1.5.5 — Understanding Report Interactivity
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 2.1 section:
-```
-02. Data Connectivity and Loading
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Power BI Data Sources
-│   │   ├── 2.1.1 — Excel and CSV Sources
-│   │   ├── 2.1.2 — Relational Databases
-│   │   ├── 2.1.3 — Web and API Sources
-│   │   ├── 2.1.4 — Cloud and SaaS Sources
-│   │   └── 2.1.5 — Choosing Connectors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 2.2 section:
-```
-02. Data Connectivity and Loading
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Connecting and Importing Data
-│   │   ├── 2.2.1 — Get Data Workflow
-│   │   ├── 2.2.2 — Navigator and Data Preview
-│   │   ├── 2.2.3 — Selecting Tables and Queries
-│   │   ├── 2.2.4 — Loading vs. Transforming Data
-│   │   └── 2.2.5 — Managing Credentials
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 2.3 section:
-```
-02. Data Connectivity and Loading
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Data Storage Modes
-│   │   ├── 2.3.1 — Import Mode
-│   │   ├── 2.3.2 — DirectQuery Mode
-│   │   ├── 2.3.3 — Dual Storage Mode
-│   │   ├── 2.3.4 — Direct Lake Concepts
-│   │   └── 2.3.5 — Choosing Storage Modes
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 2.4 section:
-```
-02. Data Connectivity and Loading
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Live Connections and Composite Models
-│   │   ├── 2.4.1 — Live Connections to Semantic Models
-│   │   ├── 2.4.2 — Analysis Services Connections
-│   │   ├── 2.4.3 — Composite Model Architecture
-│   │   ├── 2.4.4 — Local and Remote Model Tables
-│   │   └── 2.4.5 — Storage Mode Trade-Offs
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Power BI
-
-create lesson 2.5 section:
-```
-02. Data Connectivity and Loading
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Data Source Configuration and Refresh
-│       ├── 2.5.1 — Data Source Settings
-│       ├── 2.5.2 — Connection Parameters
-│       ├── 2.5.3 — Privacy Levels
-│       ├── 2.5.4 — Refresh Behavior and Source Changes
-│       └── 2.5.5 — Troubleshooting Connection Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- React
+- Redis
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -689,6 +235,461 @@ Lesson 2.5 — System Configuration and Hardware Interfaces
 │       ├── 2.5.4 — Enabling I2C, SPI and UART Interfaces
 │       ├── 2.5.5 — Display and Peripheral Configuration
 │       └── 2.5.6 — Configuration Backup and Recovery
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject React
+
+create lesson 1.1 section:
+```
+01. React Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding React
+│   │   ├── 1.1.1 — What Is React?
+│   │   ├── 1.1.2 — Traditional Web Page Development
+│   │   ├── 1.1.3 — Declarative versus Imperative Interfaces
+│   │   ├── 1.1.4 — Component-Based User Interfaces
+│   │   ├── 1.1.5 — React and React DOM
+│   │   └── 1.1.6 — React Application Architecture
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 1.2 section:
+```
+01. React Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Web Development Foundations for React
+│   │   ├── 1.2.1 — HTML Elements and Document Structure
+│   │   ├── 1.2.2 — CSS Styling Fundamentals
+│   │   ├── 1.2.3 — JavaScript and Browser Execution
+│   │   ├── 1.2.4 — Document Object Model
+│   │   ├── 1.2.5 — Browser Events and User Interaction
+│   │   └── 1.2.6 — Dynamic User Interface Updates
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 1.3 section:
+```
+01. React Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — JavaScript Essentials for React
+│   │   ├── 1.3.1 — Variables and Constants
+│   │   ├── 1.3.2 — Functions and Arrow Functions
+│   │   ├── 1.3.3 — Objects and Arrays
+│   │   ├── 1.3.4 — Destructuring and Spread Syntax
+│   │   ├── 1.3.5 — Array Mapping, Filtering and Reduction
+│   │   ├── 1.3.6 — JavaScript Modules and Imports
+│   │   └── 1.3.7 — Promises and Async/Await
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 1.4 section:
+```
+01. React Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Setting Up a React Environment
+│   │   ├── 1.4.1 — Node.js and JavaScript Development Tooling
+│   │   ├── 1.4.2 — npm and Package Management
+│   │   ├── 1.4.3 — Creating React Projects with Vite
+│   │   ├── 1.4.4 — Project Files and Directory Structure
+│   │   ├── 1.4.5 — Development Server and Hot Updates
+│   │   └── 1.4.6 — React Developer Tools
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 1.5 section:
+```
+01. React Foundations and Development Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Creating the First React Application
+│       ├── 1.5.1 — HTML Application Entry Point
+│       ├── 1.5.2 — JavaScript Application Entry Module
+│       ├── 1.5.3 — Creating a React Root with createRoot
+│       ├── 1.5.4 — Rendering the App Component
+│       ├── 1.5.5 — React Strict Mode
+│       └── 1.5.6 — Understanding Application Execution Flow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 2.1 section:
+```
+02. JSX and React Element Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Introduction to JSX
+│   │   ├── 2.1.1 — What Is JSX?
+│   │   ├── 2.1.2 — JSX versus HTML
+│   │   ├── 2.1.3 — JSX as JavaScript Syntax
+│   │   ├── 2.1.4 — JSX Compilation
+│   │   ├── 2.1.5 — React Elements and JSX Output
+│   │   └── 2.1.6 — JSX Syntax Rules
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 2.2 section:
+```
+02. JSX and React Element Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Writing JSX Markup
+│   │   ├── 2.2.1 — JSX Element Nesting
+│   │   ├── 2.2.2 — Closing and Self-Closing Elements
+│   │   ├── 2.2.3 — Single Parent Expressions
+│   │   ├── 2.2.4 — React Fragments
+│   │   ├── 2.2.5 — JSX Comments
+│   │   └── 2.2.6 — Organizing Multiline JSX
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 2.3 section:
+```
+02. JSX and React Element Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — JavaScript Expressions in JSX
+│   │   ├── 2.3.1 — Embedding Variables with Curly Braces
+│   │   ├── 2.3.2 — Arithmetic and String Expressions
+│   │   ├── 2.3.3 — Function Calls in JSX
+│   │   ├── 2.3.4 — Accessing Object Properties
+│   │   ├── 2.3.5 — Rendering Supported JavaScript Values
+│   │   └── 2.3.6 — Expressions versus Statements
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 2.4 section:
+```
+02. JSX and React Element Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — JSX Attributes and Element Properties
+│   │   ├── 2.4.1 — String and Expression Attributes
+│   │   ├── 2.4.2 — className and htmlFor
+│   │   ├── 2.4.3 — Boolean Attributes
+│   │   ├── 2.4.4 — Inline Style Objects
+│   │   ├── 2.4.5 — Attribute Spreading
+│   │   └── 2.4.6 — Data and Accessibility Attributes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject React
+
+create lesson 2.5 section:
+```
+02. JSX and React Element Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — React Element Trees
+│       ├── 2.5.1 — React Elements as UI Descriptions
+│       ├── 2.5.2 — Element Types and Properties
+│       ├── 2.5.3 — Child Element Relationships
+│       ├── 2.5.4 — React Element Immutability
+│       ├── 2.5.5 — Element Trees versus DOM Trees
+│       └── 2.5.6 — Inspecting JSX and Rendered Output
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Redis
+
+create lesson 1.1 section:
+```
+01. Redis Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Redis
+│   │   ├── 1.1.1 — In-Memory Data Storage
+│   │   ├── 1.1.2 — Key-Value Database Fundamentals
+│   │   ├── 1.1.3 — What Is Redis?
+│   │   ├── 1.1.4 — Redis as a Data Structure Server
+│   │   └── 1.1.5 — Redis Use Cases and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 1.2 section:
+```
+01. Redis Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Redis Architecture
+│   │   ├── 1.2.1 — Client-Server Architecture
+│   │   ├── 1.2.2 — In-Memory Dataset Organization
+│   │   ├── 1.2.3 — Redis Command Execution Model
+│   │   ├── 1.2.4 — Memory, Persistence and Network Interaction
+│   │   └── 1.2.5 — Standalone, Replicated and Clustered Deployments
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 1.3 section:
+```
+01. Redis Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Installing Redis
+│   │   ├── 1.3.1 — Redis Distributions and Release Families
+│   │   ├── 1.3.2 — Installing Redis on Linux
+│   │   ├── 1.3.3 — Installing Redis on macOS
+│   │   ├── 1.3.4 — Redis on Windows through WSL and Containers
+│   │   └── 1.3.5 — Installation Verification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 1.4 section:
+```
+01. Redis Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Redis Server and Client Environment
+│   │   ├── 1.4.1 — Starting and Stopping redis-server
+│   │   ├── 1.4.2 — Redis Configuration Files
+│   │   ├── 1.4.3 — Connecting with redis-cli
+│   │   ├── 1.4.4 — Hosts, Ports, Authentication and Connection URIs
+│   │   └── 1.4.5 — Connection Testing and Troubleshooting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 1.5 section:
+```
+01. Redis Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Redis Development Tools
+│       ├── 1.5.1 — Redis CLI Interactive Commands
+│       ├── 1.5.2 — Command Documentation and HELP
+│       ├── 1.5.3 — Redis Insight and Graphical Data Inspection
+│       ├── 1.5.4 — Inspecting Server Information with INFO
+│       └── 1.5.5 — Creating an Isolated Redis Practice Environment
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 2.1 section:
+```
+02. Redis Keys, Namespaces and Data Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Redis Key and Value Fundamentals
+│   │   ├── 2.1.1 — Keys and Values
+│   │   ├── 2.1.2 — Binary-Safe Key Representation
+│   │   ├── 2.1.3 — Redis Value Data Types
+│   │   ├── 2.1.4 — Inspecting Existing Keys with EXISTS and TYPE
+│   │   └── 2.1.5 — Redis Logical Databases and SELECT
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 2.2 section:
+```
+02. Redis Keys, Namespaces and Data Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Key Naming and Organization
+│   │   ├── 2.2.1 — Key Naming Conventions
+│   │   ├── 2.2.2 — Prefix-Based Namespaces
+│   │   ├── 2.2.3 — Entity Identifiers and Composite Keys
+│   │   ├── 2.2.4 — Application and Tenant Namespacing
+│   │   └── 2.2.5 — Key Naming and Memory Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 2.3 section:
+```
+02. Redis Keys, Namespaces and Data Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Key Management Operations
+│   │   ├── 2.3.1 — Deleting Keys with DEL
+│   │   ├── 2.3.2 — Asynchronous Key Reclamation with UNLINK
+│   │   ├── 2.3.3 — RENAME and RENAMENX
+│   │   ├── 2.3.4 — COPY and MOVE
+│   │   └── 2.3.5 — Safe Key Deletion and Database Cleanup
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 2.4 section:
+```
+02. Redis Keys, Namespaces and Data Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Key Expiration and Time-to-Live
+│   │   ├── 2.4.1 — Temporary Keys and Expiration Semantics
+│   │   ├── 2.4.2 — EXPIRE, PEXPIRE and Absolute Expiration
+│   │   ├── 2.4.3 — Inspecting Expiration with TTL and PTTL
+│   │   ├── 2.4.4 — Removing Expiration with PERSIST
+│   │   └── 2.4.5 — Expiration Behavior During Key Modification
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Redis
+
+create lesson 2.5 section:
+```
+02. Redis Keys, Namespaces and Data Lifecycle
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Key Discovery and Iteration
+│       ├── 2.5.1 — Key Pattern Matching
+│       ├── 2.5.2 — KEYS and Its Operational Limitations
+│       ├── 2.5.3 — Incremental Iteration with SCAN
+│       ├── 2.5.4 — MATCH, COUNT and Cursor-Based Iteration
+│       └── 2.5.5 — Safe Iteration During Concurrent Key Changes
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

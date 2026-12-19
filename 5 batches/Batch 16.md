@@ -2,231 +2,9 @@
 
 ## Subjects in this batch
 
-- Flutter
 - Game Development
 - Git and GitHub
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Flutter
-
-create lesson 1.1 section:
-```
-01. Programming and Flutter Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Programming
-│   │   ├── 1.1.1 — Programs and Instructions
-│   │   ├── 1.1.2 — Input, Processing and Output
-│   │   ├── 1.1.3 — Algorithms and Problem Decomposition
-│   │   ├── 1.1.4 — Source Code and Program Execution
-│   │   └── 1.1.5 — Programming Languages and Application Development
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 1.2 section:
-```
-01. Programming and Flutter Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Introduction to Application Development
-│   │   ├── 1.2.1 — User Interfaces and Application Logic
-│   │   ├── 1.2.2 — Native Application Development
-│   │   ├── 1.2.3 — Cross-Platform Application Development
-│   │   ├── 1.2.4 — Application State and User Events
-│   │   └── 1.2.5 — Frontend and Backend Responsibilities
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 1.3 section:
-```
-01. Programming and Flutter Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Introduction to Flutter
-│   │   ├── 1.3.1 — What Is Flutter?
-│   │   ├── 1.3.2 — Flutter Framework and Dart Language
-│   │   ├── 1.3.3 — Declarative and Widget-Based UI Development
-│   │   ├── 1.3.4 — Flutter Rendering and Platform Independence
-│   │   └── 1.3.5 — Flutter Application Targets and Use Cases
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 1.4 section:
-```
-01. Programming and Flutter Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Flutter Development Environment
-│   │   ├── 1.4.1 — Flutter SDK and Dart SDK
-│   │   ├── 1.4.2 — Development Editors and Flutter Plugins
-│   │   ├── 1.4.3 — Android SDK, Xcode and Platform Toolchains
-│   │   ├── 1.4.4 — Emulators, Simulators and Physical Devices
-│   │   └── 1.4.5 — Environment Verification with flutter doctor
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 1.5 section:
-```
-01. Programming and Flutter Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Creating and Running Flutter Applications
-│   │   ├── 1.5.1 — Creating a Flutter Project
-│   │   ├── 1.5.2 — Flutter Project Directory Structure
-│   │   ├── 1.5.3 — The pubspec.yaml Configuration File
-│   │   ├── 1.5.4 — Debug Execution and Device Selection
-│   │   └── 1.5.5 — Hot Reload, Hot Restart and Full Restart
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 2.1 section:
-```
-02. Dart Syntax, Types and Control Flow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Dart Program Structure
-│   │   ├── 2.1.1 — Dart Source Files and the main Function
-│   │   ├── 2.1.2 — Statements and Expressions
-│   │   ├── 2.1.3 — Identifiers, Keywords and Comments
-│   │   ├── 2.1.4 — Libraries and Import Declarations
-│   │   └── 2.1.5 — Dart Compilation and Execution
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 2.2 section:
-```
-02. Dart Syntax, Types and Control Flow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Variables and Data Types
-│   │   ├── 2.2.1 — Variable Declarations and Type Inference
-│   │   ├── 2.2.2 — Integer and Floating-Point Types
-│   │   ├── 2.2.3 — Boolean and String Types
-│   │   ├── 2.2.4 — Object, dynamic, void and Never
-│   │   └── 2.2.5 — final, const and Runtime versus Compile-Time Values
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 2.3 section:
-```
-02. Dart Syntax, Types and Control Flow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Operators and Expressions
-│   │   ├── 2.3.1 — Arithmetic and Assignment Operators
-│   │   ├── 2.3.2 — Equality and Relational Operators
-│   │   ├── 2.3.3 — Logical Operators and Short-Circuit Evaluation
-│   │   ├── 2.3.4 — Bitwise Operators and Type Tests
-│   │   └── 2.3.5 — Operator Precedence and Conditional Expressions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 2.4 section:
-```
-02. Dart Syntax, Types and Control Flow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Conditional Logic and Pattern Matching
-│   │   ├── 2.4.1 — If, Else and Nested Conditions
-│   │   ├── 2.4.2 — Switch Statements and Expressions
-│   │   ├── 2.4.3 — Variable and Destructuring Patterns
-│   │   ├── 2.4.4 — Conditional Pattern Matching and Guard Clauses
-│   │   └── 2.4.5 — Exhaustiveness and Branch Selection
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Flutter
-
-create lesson 2.5 section:
-```
-02. Dart Syntax, Types and Control Flow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Loops and Iterative Programming
-│   │   ├── 2.5.1 — For and For-In Loops
-│   │   ├── 2.5.2 — While and Do-While Loops
-│   │   ├── 2.5.3 — Break, Continue and Labeled Statements
-│   │   ├── 2.5.4 — Counters, Accumulators and Nested Iteration
-│   │   └── 2.5.5 — Loop Tracing and Boundary Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- GitHub Actions
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -668,6 +446,239 @@ Lesson 2.5 — Creating a First Git Repository
 │   │   ├── 2.5.3 — Creating and Inspecting Project Files
 │   │   ├── 2.5.4 — Recording an Initial Commit
 │   │   └── 2.5.5 — Inspecting Repository State and History
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject GitHub Actions
+
+create lesson 1.1 section:
+```
+01. Software Automation and GitHub Actions Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Software Automation
+│   │   ├── 1.1.1 — Software Development Lifecycle
+│   │   ├── 1.1.2 — Source Code, Builds and Artifacts
+│   │   ├── 1.1.3 — Manual Build and Deployment Workflows
+│   │   ├── 1.1.4 — Repetitive Development Operations
+│   │   ├── 1.1.5 — Event-Driven Automation
+│   │   └── 1.1.6 — Automated Software Delivery
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 1.2 section:
+```
+01. Software Automation and GitHub Actions Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Continuous Integration and Continuous Delivery
+│   │   ├── 1.2.1 — Continuous Integration (CI)
+│   │   ├── 1.2.2 — Continuous Delivery
+│   │   ├── 1.2.3 — Continuous Deployment
+│   │   ├── 1.2.4 — Build, Test and Deployment Stages
+│   │   ├── 1.2.5 — Automated Feedback and Quality Gates
+│   │   └── 1.2.6 — CI/CD Workflow Design
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 1.3 section:
+```
+01. Software Automation and GitHub Actions Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Introduction to GitHub Actions
+│   │   ├── 1.3.1 — What Is GitHub Actions?
+│   │   ├── 1.3.2 — Repository-Integrated Automation
+│   │   ├── 1.3.3 — Workflows and Workflow Runs
+│   │   ├── 1.3.4 — Events, Jobs and Steps
+│   │   ├── 1.3.5 — Actions and Runners
+│   │   └── 1.3.6 — GitHub Actions Use Cases and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 1.4 section:
+```
+01. Software Automation and GitHub Actions Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Git and GitHub Prerequisites
+│   │   ├── 1.4.1 — Git Repository Fundamentals
+│   │   ├── 1.4.2 — Commits and Commit Identifiers
+│   │   ├── 1.4.3 — Branches, Tags and References
+│   │   ├── 1.4.4 — Remote Repositories and Push Operations
+│   │   ├── 1.4.5 — Pull Requests and Merge Operations
+│   │   └── 1.4.6 — GitHub Repository Settings and Permissions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 1.5 section:
+```
+01. Software Automation and GitHub Actions Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — GitHub Actions Execution Architecture
+│       ├── 1.5.1 — GitHub Event Processing
+│       ├── 1.5.2 — Workflow Definition and Job Scheduling
+│       ├── 1.5.3 — Runner Allocation
+│       ├── 1.5.4 — Execution Environment Preparation
+│       ├── 1.5.5 — Step Execution and Result Collection
+│       └── 1.5.6 — Workflow Completion and Status Reporting
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 2.1 section:
+```
+02. YAML and Workflow Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — YAML Fundamentals
+│   │   ├── 2.1.1 — What Is YAML?
+│   │   ├── 2.1.2 — Key-Value Pairs and Scalar Values
+│   │   ├── 2.1.3 — Lists and Sequences
+│   │   ├── 2.1.4 — Nested Mappings and Indentation
+│   │   ├── 2.1.5 — Quoted and Unquoted Values
+│   │   ├── 2.1.6 — Multi-Line Block Scalars
+│   │   └── 2.1.7 — YAML Parsing and Common Syntax Errors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 2.2 section:
+```
+02. YAML and Workflow Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — GitHub Actions Workflow File Structure
+│   │   ├── 2.2.1 — The .github/workflows Directory
+│   │   ├── 2.2.2 — Workflow File Naming
+│   │   ├── 2.2.3 — Workflow Name and Run Name
+│   │   ├── 2.2.4 — Trigger Configuration with on
+│   │   ├── 2.2.5 — Job Configuration with jobs
+│   │   └── 2.2.6 — Workflow-Level Properties and Schema
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 2.3 section:
+```
+02. YAML and Workflow Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Creating the First Workflow
+│   │   ├── 2.3.1 — Creating a Workflow YAML File
+│   │   ├── 2.3.2 — Selecting a Triggering Event
+│   │   ├── 2.3.3 — Defining a Job Identifier
+│   │   ├── 2.3.4 — Selecting a Runner with runs-on
+│   │   ├── 2.3.5 — Running Commands with steps and run
+│   │   └── 2.3.6 — Committing and Executing the Workflow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 2.4 section:
+```
+02. YAML and Workflow Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Workflow Runs and GitHub Actions Interface
+│   │   ├── 2.4.1 — Navigating the Actions Tab
+│   │   ├── 2.4.2 — Workflow Run History
+│   │   ├── 2.4.3 — Job Graph and Step Status
+│   │   ├── 2.4.4 — Viewing Execution Logs
+│   │   ├── 2.4.5 — Cancelling and Re-Running Workflows
+│   │   └── 2.4.6 — Understanding Success, Failure and Skipped Statuses
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GitHub Actions
+
+create lesson 2.5 section:
+```
+02. YAML and Workflow Configuration
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Using Existing Actions
+│       ├── 2.5.1 — Actions as Reusable Automation Components
+│       ├── 2.5.2 — GitHub Marketplace and Action Repositories
+│       ├── 2.5.3 — Referencing Actions with uses
+│       ├── 2.5.4 — Action Versions, Tags and Commit SHAs
+│       ├── 2.5.5 — Passing Action Inputs with with
+│       └── 2.5.6 — Reading Action Documentation and Metadata
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

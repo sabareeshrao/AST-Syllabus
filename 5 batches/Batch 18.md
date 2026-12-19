@@ -2,244 +2,9 @@
 
 ## Subjects in this batch
 
-- HTML
 - Internet of Things (IoT)
 - Jenkins
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject HTML
-
-create lesson 1.1 section:
-```
-01. Web Foundations and HTML Introduction
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding the World Wide Web
-│   │   ├── 1.1.1 — Internet and World Wide Web
-│   │   ├── 1.1.2 — Websites and Web Pages
-│   │   ├── 1.1.3 — Web Browsers and Web Servers
-│   │   ├── 1.1.4 — URLs and Web Resources
-│   │   ├── 1.1.5 — HTTP Request and Response
-│   │   └── 1.1.6 — How a Web Page Reaches the Browser
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 1.2 section:
-```
-01. Web Foundations and HTML Introduction
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Introduction to HTML
-│   │   ├── 1.2.1 — What Is HTML?
-│   │   ├── 1.2.2 — Hypertext and Markup Languages
-│   │   ├── 1.2.3 — Structure versus Presentation
-│   │   ├── 1.2.4 — HTML, CSS and JavaScript Responsibilities
-│   │   ├── 1.2.5 — Evolution of HTML
-│   │   └── 1.2.6 — HTML Living Standard
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 1.3 section:
-```
-01. Web Foundations and HTML Introduction
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — HTML Development Environment
-│   │   ├── 1.3.1 — Creating HTML Files
-│   │   ├── 1.3.2 — Text Editors and Code Editors
-│   │   ├── 1.3.3 — Opening HTML Files in Browsers
-│   │   ├── 1.3.4 — Organizing Website Files
-│   │   ├── 1.3.5 — Local Development Servers
-│   │   └── 1.3.6 — Browser Developer Tools
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 1.4 section:
-```
-01. Web Foundations and HTML Introduction
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — HTML Elements and Syntax
-│   │   ├── 1.4.1 — Opening and Closing Tags
-│   │   ├── 1.4.2 — Elements and Text Content
-│   │   ├── 1.4.3 — HTML Attributes and Values
-│   │   ├── 1.4.4 — Boolean Attributes
-│   │   ├── 1.4.5 — Void Elements
-│   │   ├── 1.4.6 — Nested Elements
-│   │   └── 1.4.7 — Comments and Whitespace
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 1.5 section:
-```
-01. Web Foundations and HTML Introduction
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — HTML Document Anatomy
-│       ├── 1.5.1 — Document Type Declaration
-│       ├── 1.5.2 — Root html Element
-│       ├── 1.5.3 — Document head Element
-│       ├── 1.5.4 — Document body Element
-│       ├── 1.5.5 — Page Title and Character Encoding
-│       └── 1.5.6 — Creating a Complete HTML Document
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 2.1 section:
-```
-02. Text Content and Semantic Formatting
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Headings and Paragraphs
-│   │   ├── 2.1.1 — Heading Elements h1 to h6
-│   │   ├── 2.1.2 — Logical Heading Hierarchy
-│   │   ├── 2.1.3 — Paragraph Elements
-│   │   ├── 2.1.4 — Line Breaks with br
-│   │   ├── 2.1.5 — Thematic Breaks with hr
-│   │   └── 2.1.6 — Structuring Readable Documents
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 2.2 section:
-```
-02. Text Content and Semantic Formatting
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Semantic Text Formatting
-│   │   ├── 2.2.1 — Importance with strong
-│   │   ├── 2.2.2 — Emphasis with em
-│   │   ├── 2.2.3 — Attention and Alternate Voice with b and i
-│   │   ├── 2.2.4 — Highlighting with mark
-│   │   ├── 2.2.5 — Side Comments with small
-│   │   ├── 2.2.6 — Annotations and Inaccuracy with u and s
-│   │   └── 2.2.7 — Semantic Meaning versus Visual Appearance
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 2.3 section:
-```
-02. Text Content and Semantic Formatting
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Specialized Text Elements
-│   │   ├── 2.3.1 — Superscript and Subscript
-│   │   ├── 2.3.2 — Inserted and Deleted Content
-│   │   ├── 2.3.3 — Abbreviations with abbr
-│   │   ├── 2.3.4 — Definitions with dfn
-│   │   ├── 2.3.5 — Machine-Readable Dates with time
-│   │   └── 2.3.6 — Machine-Readable Values with data
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 2.4 section:
-```
-02. Text Content and Semantic Formatting
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Quotations and Technical Content
-│   │   ├── 2.4.1 — Inline Quotations with q
-│   │   ├── 2.4.2 — Block Quotations with blockquote
-│   │   ├── 2.4.3 — Work Titles and Citations
-│   │   ├── 2.4.4 — Preformatted Text with pre
-│   │   ├── 2.4.5 — Source Code with code
-│   │   ├── 2.4.6 — Keyboard Input with kbd
-│   │   └── 2.4.7 — Sample Output and Variables
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject HTML
-
-create lesson 2.5 section:
-```
-02. Text Content and Semantic Formatting
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Characters and Text Direction
-│       ├── 2.5.1 — Unicode and UTF-8 Encoding
-│       ├── 2.5.2 — Named Character References
-│       ├── 2.5.3 — Numeric Character References
-│       ├── 2.5.4 — Reserved Characters and Escaping
-│       ├── 2.5.5 — Nonbreaking Spaces and Word Breaks
-│       └── 2.5.6 — Text Direction, bdi and bdo
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Kotlin
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -700,6 +465,228 @@ Lesson 2.5 — Global Configuration and Tools
 │       ├── 2.5.4 — Git, Maven and Gradle Tool Configuration
 │       ├── 2.5.5 — Automatic and Manual Tool Installation
 │       └── 2.5.6 — JENKINS_HOME and Persistent Configuration
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Kotlin
+
+create lesson 1.1 section:
+```
+01. Kotlin and Programming Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Programming
+│   │   ├── 1.1.1 — Programs and Instructions
+│   │   ├── 1.1.2 — Input, Processing and Output
+│   │   ├── 1.1.3 — Algorithms and Problem Decomposition
+│   │   ├── 1.1.4 — Source Code and Program Execution
+│   │   └── 1.1.5 — Compiled and Interpreted Languages
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 1.2 section:
+```
+01. Kotlin and Programming Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Introduction to Kotlin
+│   │   ├── 1.2.1 — What Is Kotlin?
+│   │   ├── 1.2.2 — Kotlin Language Characteristics
+│   │   ├── 1.2.3 — Static Typing and Type Inference
+│   │   ├── 1.2.4 — Kotlin JVM, Native, JavaScript and WebAssembly
+│   │   └── 1.2.5 — Kotlin Application Areas
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 1.3 section:
+```
+01. Kotlin and Programming Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Kotlin Development Environment
+│   │   ├── 1.3.1 — Kotlin Compiler and JDK
+│   │   ├── 1.3.2 — Installing IntelliJ IDEA
+│   │   ├── 1.3.3 — Creating a Kotlin Project
+│   │   ├── 1.3.4 — Gradle Project Configuration
+│   │   └── 1.3.5 — Compiling and Running Kotlin Code
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 1.4 section:
+```
+01. Kotlin and Programming Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Kotlin Program Structure
+│   │   ├── 1.4.1 — Kotlin Source Files
+│   │   ├── 1.4.2 — The main Function
+│   │   ├── 1.4.3 — Statements and Expressions
+│   │   ├── 1.4.4 — Packages and Imports
+│   │   └── 1.4.5 — Top-Level Declarations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 1.5 section:
+```
+01. Kotlin and Programming Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Kotlin Syntax and Coding Conventions
+│   │   ├── 1.5.1 — Keywords and Identifiers
+│   │   ├── 1.5.2 — Code Blocks and Semicolon Rules
+│   │   ├── 1.5.3 — Comments and KDoc
+│   │   ├── 1.5.4 — Naming and Formatting Conventions
+│   │   └── 1.5.5 — Compiler Diagnostics and Syntax Errors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 2.1 section:
+```
+02. Variables, Data Types and Expressions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Variables and Value Declarations
+│   │   ├── 2.1.1 — Declaring Variables with var
+│   │   ├── 2.1.2 — Read-Only References with val
+│   │   ├── 2.1.3 — Explicit Type Declarations
+│   │   ├── 2.1.4 — Type Inference and Initialization
+│   │   └── 2.1.5 — Reference Mutability versus Object Mutability
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 2.2 section:
+```
+02. Variables, Data Types and Expressions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Numeric Data Types
+│   │   ├── 2.2.1 — Byte, Short, Int and Long
+│   │   ├── 2.2.2 — Float and Double
+│   │   ├── 2.2.3 — Signed and Unsigned Integers
+│   │   ├── 2.2.4 — Numeric Literals and Type Suffixes
+│   │   └── 2.2.5 — Overflow and Floating-Point Precision
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 2.3 section:
+```
+02. Variables, Data Types and Expressions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Boolean, Character and Special Types
+│   │   ├── 2.3.1 — Boolean Values
+│   │   ├── 2.3.2 — Character Values and Unicode
+│   │   ├── 2.3.3 — The Any Type
+│   │   ├── 2.3.4 — The Unit Type
+│   │   └── 2.3.5 — The Nothing Type
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 2.4 section:
+```
+02. Variables, Data Types and Expressions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Type Conversion and Type Checking
+│   │   ├── 2.4.1 — Explicit Numeric Conversions
+│   │   ├── 2.4.2 — String-to-Number Conversion
+│   │   ├── 2.4.3 — Type Checking with is and !is
+│   │   ├── 2.4.4 — Explicit and Safe Type Casting
+│   │   └── 2.4.5 — Smart Cast Fundamentals
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Kotlin
+
+create lesson 2.5 section:
+```
+02. Variables, Data Types and Expressions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Constants and Variable Scope
+│   │   ├── 2.5.1 — Compile-Time Constants with const val
+│   │   ├── 2.5.2 — Local and Top-Level Variables
+│   │   ├── 2.5.3 — Block Scope and Name Visibility
+│   │   ├── 2.5.4 — Variable Shadowing
+│   │   └── 2.5.5 — Initialization and Definite Assignment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

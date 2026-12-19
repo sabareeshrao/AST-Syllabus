@@ -2,232 +2,9 @@
 
 ## Subjects in this batch
 
-- Computer Networking
 - Data Science
 - Distributed Systems
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Computer Networking
-
-create lesson 1.1 section:
-```
-01. Computer Networking Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Computer Networks
-│   │   ├── 1.1.1 — What Is a Computer Network?
-│   │   ├── 1.1.2 — Hosts, Nodes and Network Links
-│   │   ├── 1.1.3 — Data Communication and Resource Sharing
-│   │   ├── 1.1.4 — Network Interfaces and Communication Channels
-│   │   └── 1.1.5 — Local Networks and Global Connectivity
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 1.2 section:
-```
-01. Computer Networking Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Network Types and Architectures
-│   │   ├── 1.2.1 — Personal Area Networks
-│   │   ├── 1.2.2 — Local and Wireless Local Area Networks
-│   │   ├── 1.2.3 — Metropolitan and Wide Area Networks
-│   │   ├── 1.2.4 — Client-Server Networks
-│   │   └── 1.2.5 — Peer-to-Peer and Distributed Networks
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 1.3 section:
-```
-01. Computer Networking Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Network Topologies
-│   │   ├── 1.3.1 — Point-to-Point and Bus Topologies
-│   │   ├── 1.3.2 — Star and Ring Topologies
-│   │   ├── 1.3.3 — Mesh and Tree Topologies
-│   │   ├── 1.3.4 — Physical Versus Logical Topologies
-│   │   └── 1.3.5 — Fault Tolerance and Topology Trade-Offs
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 1.4 section:
-```
-01. Computer Networking Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Network Devices and Their Responsibilities
-│   │   ├── 1.4.1 — Network Interface Cards
-│   │   ├── 1.4.2 — Repeaters, Hubs and Bridges
-│   │   ├── 1.4.3 — Ethernet Switches
-│   │   ├── 1.4.4 — Routers and Gateways
-│   │   └── 1.4.5 — Access Points, Modems and Firewalls
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 1.5 section:
-```
-01. Computer Networking Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Network Communication and Performance
-│       ├── 1.5.1 — Simplex, Half-Duplex and Full-Duplex
-│       ├── 1.5.2 — Unicast, Broadcast, Multicast and Anycast
-│       ├── 1.5.3 — Bandwidth, Throughput and Goodput
-│       ├── 1.5.4 — Latency, Jitter and Packet Loss
-│       └── 1.5.5 — Transmission, Propagation, Processing and Queueing Delay
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 2.1 section:
-```
-02. Networking Models and Protocol Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Network Protocol Fundamentals
-│   │   ├── 2.1.1 — Communication Rules and Standards
-│   │   ├── 2.1.2 — Protocol Messages and Message Formats
-│   │   ├── 2.1.3 — Protocol State and Handshakes
-│   │   ├── 2.1.4 — Layering and Separation of Responsibilities
-│   │   └── 2.1.5 — IETF, IEEE and Network Standards
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 2.2 section:
-```
-02. Networking Models and Protocol Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — OSI Reference Model
-│   │   ├── 2.2.1 — Physical Layer
-│   │   ├── 2.2.2 — Data Link Layer
-│   │   ├── 2.2.3 — Network Layer
-│   │   ├── 2.2.4 — Transport Layer
-│   │   ├── 2.2.5 — Session and Presentation Layers
-│   │   └── 2.2.6 — Application Layer
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 2.3 section:
-```
-02. Networking Models and Protocol Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — TCP/IP Protocol Suite
-│   │   ├── 2.3.1 — Network Access Layer
-│   │   ├── 2.3.2 — Internet Layer
-│   │   ├── 2.3.3 — Transport Layer
-│   │   ├── 2.3.4 — Application Layer
-│   │   └── 2.3.5 — TCP/IP Versus OSI Models
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 2.4 section:
-```
-02. Networking Models and Protocol Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Encapsulation and Decapsulation
-│   │   ├── 2.4.1 — Application Messages and Payloads
-│   │   ├── 2.4.2 — Transport Segments and Datagrams
-│   │   ├── 2.4.3 — Network Packets
-│   │   ├── 2.4.4 — Data Link Frames and Physical Bits
-│   │   └── 2.4.5 — Header Processing Across Network Layers
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Computer Networking
-
-create lesson 2.5 section:
-```
-02. Networking Models and Protocol Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Packet Switching and End-to-End Communication
-│       ├── 2.5.1 — Circuit Switching Versus Packet Switching
-│       ├── 2.5.2 — Store-and-Forward Packet Processing
-│       ├── 2.5.3 — Hop-by-Hop and End-to-End Delivery
-│       ├── 2.5.4 — MAC Addresses, IP Addresses and Ports
-│       └── 2.5.5 — Complete Host-to-Host Packet Journey
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+- Elasticsearch
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -669,6 +446,228 @@ Lesson 2.5 — Distributed Correctness and Impossibility
 │       ├── 2.5.3 — Distributed Invariants
 │       ├── 2.5.4 — Fairness and Termination Assumptions
 │       └── 2.5.5 — Limits of Coordination Under Uncertainty
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Elasticsearch
+
+create lesson 1.1 section:
+```
+01. Elasticsearch and Search Engine Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Elasticsearch
+│   │   ├── 1.1.1 — What Is Elasticsearch?
+│   │   ├── 1.1.2 — Search Engines and Databases
+│   │   ├── 1.1.3 — Document-Oriented Storage
+│   │   ├── 1.1.4 — Search and Analytics Capabilities
+│   │   └── 1.1.5 — Real-World Elasticsearch Use Cases
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 1.2 section:
+```
+01. Elasticsearch and Search Engine Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Full-Text Search Fundamentals
+│   │   ├── 1.2.1 — Structured and Unstructured Data
+│   │   ├── 1.2.2 — Exact Matching and Text Search
+│   │   ├── 1.2.3 — Words, Terms and Tokens
+│   │   ├── 1.2.4 — Matching Documents to Queries
+│   │   └── 1.2.5 — Introduction to Search Relevance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 1.3 section:
+```
+01. Elasticsearch and Search Engine Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Apache Lucene and Inverted Indexes
+│   │   ├── 1.3.1 — What Is Apache Lucene?
+│   │   ├── 1.3.2 — Forward and Inverted Indexes
+│   │   ├── 1.3.3 — Term Dictionaries
+│   │   ├── 1.3.4 — Posting Lists and Document References
+│   │   └── 1.3.5 — Retrieving Documents Using an Inverted Index
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 1.4 section:
+```
+01. Elasticsearch and Search Engine Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Elasticsearch Core Building Blocks
+│   │   ├── 1.4.1 — Clusters and Nodes
+│   │   ├── 1.4.2 — Indexes and Documents
+│   │   ├── 1.4.3 — Fields and Document Identifiers
+│   │   ├── 1.4.4 — Primary and Replica Shards
+│   │   └── 1.4.5 — Relationships Between Core Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 1.5 section:
+```
+01. Elasticsearch and Search Engine Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Elasticsearch Ecosystem
+│       ├── 1.5.1 — Elasticsearch as the Search Engine
+│       ├── 1.5.2 — Kibana and Data Exploration
+│       ├── 1.5.3 — Logstash and Data Processing
+│       ├── 1.5.4 — Elastic Agent and Data Collection
+│       └── 1.5.5 — End-to-End Elastic Stack Data Flow
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 2.1 section:
+```
+02. Installation, Configuration and Developer Tools
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Setting Up Elasticsearch
+│   │   ├── 2.1.1 — Local and Cloud Deployment Options
+│   │   ├── 2.1.2 — Operating System and Resource Requirements
+│   │   ├── 2.1.3 — Running Elasticsearch Locally
+│   │   ├── 2.1.4 — Running Elasticsearch Using Docker
+│   │   └── 2.1.5 — Verifying a Running Instance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 2.2 section:
+```
+02. Installation, Configuration and Developer Tools
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Elasticsearch Configuration
+│   │   ├── 2.2.1 — Configuration Files and Settings
+│   │   ├── 2.2.2 — Cluster and Node Names
+│   │   ├── 2.2.3 — Network Interfaces and Ports
+│   │   ├── 2.2.4 — Data and Log Directories
+│   │   └── 2.2.5 — Static and Dynamic Settings
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 2.3 section:
+```
+02. Installation, Configuration and Developer Tools
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Elasticsearch REST API
+│   │   ├── 2.3.1 — HTTP Requests and Responses
+│   │   ├── 2.3.2 — REST API Endpoints
+│   │   ├── 2.3.3 — JSON Request Bodies
+│   │   ├── 2.3.4 — Authentication and HTTPS Requests
+│   │   └── 2.3.5 — Understanding API Response Codes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 2.4 section:
+```
+02. Installation, Configuration and Developer Tools
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Kibana and Developer Tools
+│   │   ├── 2.4.1 — Connecting Kibana to Elasticsearch
+│   │   ├── 2.4.2 — Navigating the Kibana Interface
+│   │   ├── 2.4.3 — Using the Dev Tools Console
+│   │   ├── 2.4.4 — Executing and Inspecting API Requests
+│   │   └── 2.4.5 — Exploring Sample Data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Elasticsearch
+
+create lesson 2.5 section:
+```
+02. Installation, Configuration and Developer Tools
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Inspecting Cluster Information
+│       ├── 2.5.1 — Elasticsearch Info API
+│       ├── 2.5.2 — Cluster Health API
+│       ├── 2.5.3 — CAT APIs
+│       ├── 2.5.4 — Node and Index Statistics
+│       └── 2.5.5 — Diagnosing Basic Connection Problems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
