@@ -2,460 +2,229 @@
 
 ## Subjects in this batch
 
-- Apache Spark
-- Bash
-- Bootstrap
+- Computer Networking
+- Data Science
+- Distributed Systems
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 1.1 section:
 ```
-01. Apache Spark Foundations
+01. Computer Networking Fundamentals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Apache Spark
-│   │   ├── 1.1.1 — What Is Apache Spark?
-│   │   ├── 1.1.2 — Why Distributed Data Processing Matters
-│   │   ├── 1.1.3 — Spark vs. Single-Machine Processing
-│   │   ├── 1.1.4 — Spark vs. Hadoop MapReduce
-│   │   └── 1.1.5 — Real-World Spark Use Cases
+Lesson 1.1 — Introduction to Computer Networks
+│   │   ├── 1.1.1 — What Is a Computer Network?
+│   │   ├── 1.1.2 — Hosts, Nodes and Network Links
+│   │   ├── 1.1.3 — Data Communication and Resource Sharing
+│   │   ├── 1.1.4 — Network Interfaces and Communication Channels
+│   │   └── 1.1.5 — Local Networks and Global Connectivity
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 1.2 section:
 ```
-01. Apache Spark Foundations
+01. Computer Networking Fundamentals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Distributed Computing Fundamentals
-│   │   ├── 1.2.1 — Nodes and Clusters
-│   │   ├── 1.2.2 — Parallel Processing and Tasks
-│   │   ├── 1.2.3 — Data Partitioning
-│   │   ├── 1.2.4 — Data Locality and Network Communication
-│   │   └── 1.2.5 — Fault Tolerance and Distributed Execution
+Lesson 1.2 — Network Types and Architectures
+│   │   ├── 1.2.1 — Personal Area Networks
+│   │   ├── 1.2.2 — Local and Wireless Local Area Networks
+│   │   ├── 1.2.3 — Metropolitan and Wide Area Networks
+│   │   ├── 1.2.4 — Client-Server Networks
+│   │   └── 1.2.5 — Peer-to-Peer and Distributed Networks
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 1.3 section:
 ```
-01. Apache Spark Foundations
+01. Computer Networking Fundamentals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Apache Spark Ecosystem
-│   │   ├── 1.3.1 — Spark Core
-│   │   ├── 1.3.2 — Spark SQL and DataFrames
-│   │   ├── 1.3.3 — Structured Streaming
-│   │   ├── 1.3.4 — MLlib and GraphX
-│   │   └── 1.3.5 — Spark Connect and Language APIs
+Lesson 1.3 — Network Topologies
+│   │   ├── 1.3.1 — Point-to-Point and Bus Topologies
+│   │   ├── 1.3.2 — Star and Ring Topologies
+│   │   ├── 1.3.3 — Mesh and Tree Topologies
+│   │   ├── 1.3.4 — Physical Versus Logical Topologies
+│   │   └── 1.3.5 — Fault Tolerance and Topology Trade-Offs
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 1.4 section:
 ```
-01. Apache Spark Foundations
+01. Computer Networking Fundamentals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Setting Up Apache Spark
-│   │   ├── 1.4.1 — Runtime and Python Prerequisites
-│   │   ├── 1.4.2 — Installing PySpark
-│   │   ├── 1.4.3 — Running Spark in Local Mode
-│   │   ├── 1.4.4 — Creating a SparkSession
-│   │   └── 1.4.5 — Running a First Spark Application
+Lesson 1.4 — Network Devices and Their Responsibilities
+│   │   ├── 1.4.1 — Network Interface Cards
+│   │   ├── 1.4.2 — Repeaters, Hubs and Bridges
+│   │   ├── 1.4.3 — Ethernet Switches
+│   │   ├── 1.4.4 — Routers and Gateways
+│   │   └── 1.4.5 — Access Points, Modems and Firewalls
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 1.5 section:
 ```
-01. Apache Spark Foundations
+01. Computer Networking Fundamentals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Spark Application Workflow
-│       ├── 1.5.1 — Reading Input Data
-│       ├── 1.5.2 — Defining Transformations
-│       ├── 1.5.3 — Triggering Computation with Actions
-│       ├── 1.5.4 — Writing Processed Results
-│       └── 1.5.5 — Inspecting Spark Application Execution
+Lesson 1.5 — Network Communication and Performance
+│       ├── 1.5.1 — Simplex, Half-Duplex and Full-Duplex
+│       ├── 1.5.2 — Unicast, Broadcast, Multicast and Anycast
+│       ├── 1.5.3 — Bandwidth, Throughput and Goodput
+│       ├── 1.5.4 — Latency, Jitter and Packet Loss
+│       └── 1.5.5 — Transmission, Propagation, Processing and Queueing Delay
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 2.1 section:
 ```
-02. Spark Architecture and Execution Model
+02. Networking Models and Protocol Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Spark Cluster Architecture
-│   │   ├── 2.1.1 — Driver Process
-│   │   ├── 2.1.2 — Executor Processes
-│   │   ├── 2.1.3 — Worker Nodes and Resources
-│   │   ├── 2.1.4 — Cluster Managers
-│   │   └── 2.1.5 — Driver-to-Executor Communication
+Lesson 2.1 — Network Protocol Fundamentals
+│   │   ├── 2.1.1 — Communication Rules and Standards
+│   │   ├── 2.1.2 — Protocol Messages and Message Formats
+│   │   ├── 2.1.3 — Protocol State and Handshakes
+│   │   ├── 2.1.4 — Layering and Separation of Responsibilities
+│   │   └── 2.1.5 — IETF, IEEE and Network Standards
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 2.2 section:
 ```
-02. Spark Architecture and Execution Model
+02. Networking Models and Protocol Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Spark Application Lifecycle
-│   │   ├── 2.2.1 — Application Submission
-│   │   ├── 2.2.2 — SparkContext and SparkSession
-│   │   ├── 2.2.3 — Executor Allocation
-│   │   ├── 2.2.4 — Task Execution and Result Collection
-│   │   └── 2.2.5 — Application Completion and Failure
+Lesson 2.2 — OSI Reference Model
+│   │   ├── 2.2.1 — Physical Layer
+│   │   ├── 2.2.2 — Data Link Layer
+│   │   ├── 2.2.3 — Network Layer
+│   │   ├── 2.2.4 — Transport Layer
+│   │   ├── 2.2.5 — Session and Presentation Layers
+│   │   └── 2.2.6 — Application Layer
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 2.3 section:
 ```
-02. Spark Architecture and Execution Model
+02. Networking Models and Protocol Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Jobs, Stages and Tasks
-│   │   ├── 2.3.1 — Jobs Triggered by Actions
-│   │   ├── 2.3.2 — Stages and Shuffle Boundaries
-│   │   ├── 2.3.3 — Tasks and Data Partitions
-│   │   ├── 2.3.4 — Task Scheduling and Parallelism
-│   │   └── 2.3.5 — Visualizing the Execution DAG
+Lesson 2.3 — TCP/IP Protocol Suite
+│   │   ├── 2.3.1 — Network Access Layer
+│   │   ├── 2.3.2 — Internet Layer
+│   │   ├── 2.3.3 — Transport Layer
+│   │   ├── 2.3.4 — Application Layer
+│   │   └── 2.3.5 — TCP/IP Versus OSI Models
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 2.4 section:
 ```
-02. Spark Architecture and Execution Model
+02. Networking Models and Protocol Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Lazy Evaluation and Execution
-│   │   ├── 2.4.1 — Transformations and Actions
-│   │   ├── 2.4.2 — Building a Logical Computation Graph
-│   │   ├── 2.4.3 — Deferred Computation
-│   │   ├── 2.4.4 — Pipelining Narrow Transformations
-│   │   └── 2.4.5 — Recomputation and Execution Costs
+Lesson 2.4 — Encapsulation and Decapsulation
+│   │   ├── 2.4.1 — Application Messages and Payloads
+│   │   ├── 2.4.2 — Transport Segments and Datagrams
+│   │   ├── 2.4.3 — Network Packets
+│   │   ├── 2.4.4 — Data Link Frames and Physical Bits
+│   │   └── 2.4.5 — Header Processing Across Network Layers
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Spark
+Subject Computer Networking
 
 create lesson 2.5 section:
 ```
-02. Spark Architecture and Execution Model
+02. Networking Models and Protocol Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Spark Deployment Modes
-│       ├── 2.5.1 — Local Mode
-│       ├── 2.5.2 — Client and Cluster Deployment Modes
-│       ├── 2.5.3 — Standalone Cluster Manager
-│       ├── 2.5.4 — YARN Cluster Manager
-│       └── 2.5.5 — Kubernetes Cluster Manager
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Bash
-
-create lesson 1.1 section:
-```
-01. Bash and Shell Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Shells and Bash
-│   │   ├── 1.1.1 — What Is a Shell?
-│   │   ├── 1.1.2 — Operating Systems, Terminals and Shells
-│   │   ├── 1.1.3 — Shell as a Command Interpreter
-│   │   ├── 1.1.4 — Bash and the Bourne Shell Family
-│   │   ├── 1.1.5 — Interactive Shells and Shell Scripts
-│   │   └── 1.1.6 — Common Bash Applications
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 1.2 section:
-```
-01. Bash and Shell Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Setting Up a Bash Environment
-│   │   ├── 1.2.1 — Bash on Linux
-│   │   ├── 1.2.2 — Bash on Windows with WSL and Git Bash
-│   │   ├── 1.2.3 — Bash on macOS
-│   │   ├── 1.2.4 — Checking the Bash Version
-│   │   ├── 1.2.5 — Starting and Exiting Bash
-│   │   └── 1.2.6 — Creating a Safe Scripting Workspace
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 1.3 section:
-```
-01. Bash and Shell Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Bash Command Structure
-│   │   ├── 1.3.1 — Command Names
-│   │   ├── 1.3.2 — Arguments and Operands
-│   │   ├── 1.3.3 — Short and Long Options
-│   │   ├── 1.3.4 — Command Separators
-│   │   ├── 1.3.5 — Command Execution Lifecycle
-│   │   └── 1.3.6 — Exit Status and Error Messages
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 1.4 section:
-```
-01. Bash and Shell Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Command Discovery and Documentation
-│   │   ├── 1.4.1 — Built-In and External Commands
-│   │   ├── 1.4.2 — Command Resolution with type
-│   │   ├── 1.4.3 — Executable Discovery with command -v
-│   │   ├── 1.4.4 — Bash Built-In Documentation with help
-│   │   ├── 1.4.5 — Manual Pages and --help
-│   │   └── 1.4.6 — Command Search Paths and Hashing
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 1.5 section:
-```
-01. Bash and Shell Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Command-Line Productivity
-│       ├── 1.5.1 — Command History
-│       ├── 1.5.2 — History Expansion
-│       ├── 1.5.3 — Tab Completion
-│       ├── 1.5.4 — Readline and Keyboard Shortcuts
-│       ├── 1.5.5 — Command Aliases
-│       └── 1.5.6 — Interactive Shell Customization
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 2.1 section:
-```
-02. Filesystem Operations and Essential Commands
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Filesystem Navigation
-│   │   ├── 2.1.1 — Files and Directory Hierarchies
-│   │   ├── 2.1.2 — Absolute and Relative Paths
-│   │   ├── 2.1.3 — Current Working Directory with pwd
-│   │   ├── 2.1.4 — Directory Navigation with cd
-│   │   ├── 2.1.5 — Listing Files with ls
-│   │   └── 2.1.6 — Directory Stacks with pushd and popd
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 2.2 section:
-```
-02. Filesystem Operations and Essential Commands
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — File and Directory Management
-│   │   ├── 2.2.1 — Creating Files with touch
-│   │   ├── 2.2.2 — Creating Directories with mkdir
-│   │   ├── 2.2.3 — Copying Files with cp
-│   │   ├── 2.2.4 — Moving and Renaming with mv
-│   │   ├── 2.2.5 — Removing Files with rm and rmdir
-│   │   └── 2.2.6 — Safe Recursive File Operations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 2.3 section:
-```
-02. Filesystem Operations and Essential Commands
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — File Inspection and Reading
-│   │   ├── 2.3.1 — Displaying File Contents with cat
-│   │   ├── 2.3.2 — Reading Large Files with less
-│   │   ├── 2.3.3 — Extracting Lines with head and tail
-│   │   ├── 2.3.4 — Monitoring File Changes with tail
-│   │   ├── 2.3.5 — File Types with file
-│   │   └── 2.3.6 — File Metadata with stat
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 2.4 section:
-```
-02. Filesystem Operations and Essential Commands
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — File Searching and Batch Operations
-│   │   ├── 2.4.1 — Finding Files with find
-│   │   ├── 2.4.2 — Searching by Name and Type
-│   │   ├── 2.4.3 — Searching by Size and Modification Time
-│   │   ├── 2.4.4 — Combining Search Conditions
-│   │   ├── 2.4.5 — Executing Commands with find -exec
-│   │   └── 2.4.6 — Null-Delimited File Processing
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Bash
-
-create lesson 2.5 section:
-```
-02. Filesystem Operations and Essential Commands
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Permissions and Executable Files
-│       ├── 2.5.1 — File Ownership and Groups
-│       ├── 2.5.2 — Read, Write and Execute Permissions
-│       ├── 2.5.3 — Symbolic and Octal Permission Notation
-│       ├── 2.5.4 — Changing Permissions with chmod
-│       ├── 2.5.5 — Default Permissions and umask
-│       └── 2.5.6 — Executable Scripts and Directory Permissions
+Lesson 2.5 — Packet Switching and End-to-End Communication
+│       ├── 2.5.1 — Circuit Switching Versus Packet Switching
+│       ├── 2.5.2 — Store-and-Forward Packet Processing
+│       ├── 2.5.3 — Hop-by-Hop and End-to-End Delivery
+│       ├── 2.5.4 — MAC Addresses, IP Addresses and Ports
+│       └── 2.5.5 — Complete Host-to-Host Packet Journey
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -464,232 +233,442 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 1.1 section:
 ```
-01. Bootstrap Foundations and Development Environment
+01. Data Science Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Bootstrap
-│   │   ├── 1.1.1 — What Is Bootstrap?
-│   │   ├── 1.1.2 — CSS Frameworks and Their Responsibilities
-│   │   ├── 1.1.3 — Prebuilt Components and Utility Classes
-│   │   ├── 1.1.4 — Responsive and Mobile-First Development
-│   │   ├── 1.1.5 — Bootstrap CSS and JavaScript Architecture
-│   │   └── 1.1.6 — Bootstrap Use Cases and Limitations
+Lesson 1.1 — Introduction to Data Science
+│   │   ├── 1.1.1 — What Is Data Science?
+│   │   ├── 1.1.2 — Data Science vs. Analytics and Engineering
+│   │   ├── 1.1.3 — Descriptive, Predictive and Prescriptive Tasks
+│   │   ├── 1.1.4 — Roles in a Data Science Team
+│   │   └── 1.1.5 — Real-World Data Science Applications
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 1.2 section:
 ```
-01. Bootstrap Foundations and Development Environment
+01. Data Science Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Web Development Foundations for Bootstrap
-│   │   ├── 1.2.1 — HTML Elements and Document Structure
-│   │   ├── 1.2.2 — CSS Selectors and Class Attributes
-│   │   ├── 1.2.3 — CSS Cascade and Specificity
-│   │   ├── 1.2.4 — CSS Box Model and Element Dimensions
-│   │   ├── 1.2.5 — Flexbox and Responsive Layout Fundamentals
-│   │   └── 1.2.6 — JavaScript and DOM Event Fundamentals
+Lesson 1.2 — Data Science Lifecycle
+│   │   ├── 1.2.1 — Problem Definition
+│   │   ├── 1.2.2 — Data Acquisition and Preparation
+│   │   ├── 1.2.3 — Exploratory Analysis
+│   │   ├── 1.2.4 — Model Building and Evaluation
+│   │   └── 1.2.5 — Deployment and Monitoring
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 1.3 section:
 ```
-01. Bootstrap Foundations and Development Environment
+01. Data Science Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Installing and Configuring Bootstrap
-│   │   ├── 1.3.1 — Bootstrap Distribution Files
-│   │   ├── 1.3.2 — Loading Bootstrap through a CDN
-│   │   ├── 1.3.3 — Downloading and Hosting Bootstrap Locally
-│   │   ├── 1.3.4 — Installing Bootstrap with npm
-│   │   ├── 1.3.5 — Bootstrap JavaScript and Popper Dependencies
-│   │   └── 1.3.6 — Version Compatibility and Dependency Management
+Lesson 1.3 — Problem Framing and Success Metrics
+│   │   ├── 1.3.1 — Business and Research Questions
+│   │   ├── 1.3.2 — Defining Prediction Targets
+│   │   ├── 1.3.3 — Choosing Units of Analysis
+│   │   ├── 1.3.4 — Baseline and Success Criteria
+│   │   └── 1.3.5 — Identifying Constraints and Risks
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 1.4 section:
 ```
-01. Bootstrap Foundations and Development Environment
+01. Data Science Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Bootstrap Project Structure
-│   │   ├── 1.4.1 — HTML Entry Documents
-│   │   ├── 1.4.2 — Viewport Metadata and Responsive Rendering
-│   │   ├── 1.4.3 — Stylesheet Loading Order
-│   │   ├── 1.4.4 — JavaScript Bundle Integration
-│   │   ├── 1.4.5 — Custom Stylesheets and Application Scripts
-│   │   └── 1.4.6 — Organizing Assets and Reusable Page Sections
+Lesson 1.4 — Data Concepts and Measurement
+│   │   ├── 1.4.1 — Structured and Unstructured Data
+│   │   ├── 1.4.2 — Categorical and Numerical Variables
+│   │   ├── 1.4.3 — Measurement Scales
+│   │   ├── 1.4.4 — Observations, Features and Targets
+│   │   └── 1.4.5 — Data Quality and Representativeness
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 1.5 section:
 ```
-01. Bootstrap Foundations and Development Environment
+01. Data Science Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Building the First Bootstrap Website
-│       ├── 1.5.1 — Creating a Basic Responsive Page
-│       ├── 1.5.2 — Applying Bootstrap Classes
-│       ├── 1.5.3 — Adding Navigation and Content Regions
-│       ├── 1.5.4 — Adding an Interactive Bootstrap Component
-│       ├── 1.5.5 — Inspecting Styles with Browser Developer Tools
-│       └── 1.5.6 — Testing the Page across Screen Sizes
+Lesson 1.5 — Data Science Tooling and Environments
+│       ├── 1.5.1 — Python and SQL Ecosystem
+│       ├── 1.5.2 — Notebooks and Interactive Analysis
+│       ├── 1.5.3 — Package and Environment Management
+│       ├── 1.5.4 — File and Project Organization
+│       └── 1.5.5 — Reproducible Experiment Workflows
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 2.1 section:
 ```
-02. Responsive Design and Bootstrap Grid System
+02. Python Programming for Data Science
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Bootstrap Responsive Breakpoints
-│   │   ├── 2.1.1 — Viewport Width and Device Independence
-│   │   ├── 2.1.2 — Mobile-First Media Queries
-│   │   ├── 2.1.3 — Extra-Small and Small Breakpoints
-│   │   ├── 2.1.4 — Medium and Large Breakpoints
-│   │   ├── 2.1.5 — Extra-Large and Extra-Extra-Large Breakpoints
-│   │   └── 2.1.6 — Responsive Class Naming and Breakpoint Inheritance
+Lesson 2.1 — Python Programming Foundations
+│   │   ├── 2.1.1 — Variables and Data Types
+│   │   ├── 2.1.2 — Lists, Tuples and Dictionaries
+│   │   ├── 2.1.3 — Operators and Expressions
+│   │   ├── 2.1.4 — Conditionals and Loops
+│   │   └── 2.1.5 — Functions and Modules
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 2.2 section:
 ```
-02. Responsive Design and Bootstrap Grid System
+02. Python Programming for Data Science
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Bootstrap Containers and Layout Boundaries
-│   │   ├── 2.2.1 — Container Responsibilities
-│   │   ├── 2.2.2 — Responsive Fixed-Maximum-Width Containers
-│   │   ├── 2.2.3 — Full-Width Layouts with container-fluid
-│   │   ├── 2.2.4 — Breakpoint-Specific Containers
-│   │   ├── 2.2.5 — Container Padding and Horizontal Alignment
-│   │   └── 2.2.6 — Choosing Container Types for Page Layouts
+Lesson 2.2 — Scientific Python Foundations
+│   │   ├── 2.2.1 — NumPy Arrays
+│   │   ├── 2.2.2 — Array Shapes and Indexing
+│   │   ├── 2.2.3 — Vectorized Operations
+│   │   ├── 2.2.4 — Broadcasting
+│   │   └── 2.2.5 — Numerical Aggregation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 2.3 section:
 ```
-02. Responsive Design and Bootstrap Grid System
+02. Python Programming for Data Science
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Twelve-Column Grid Architecture
-│   │   ├── 2.3.1 — Containers, Rows and Columns
-│   │   ├── 2.3.2 — Flexbox-Based Grid Behavior
-│   │   ├── 2.3.3 — Automatic Equal-Width Columns
-│   │   ├── 2.3.4 — Explicit Column Span Classes
-│   │   ├── 2.3.5 — Calculating Column Width Percentages
-│   │   ├── 2.3.6 — Responsive Column Sizes
-│   │   └── 2.3.7 — Column Wrapping beyond Twelve Units
+Lesson 2.3 — Pandas Fundamentals
+│   │   ├── 2.3.1 — Series and DataFrames
+│   │   ├── 2.3.2 — Reading and Inspecting Data
+│   │   ├── 2.3.3 — Selecting and Filtering Data
+│   │   ├── 2.3.4 — Sorting and Column Transformations
+│   │   └── 2.3.5 — Grouping and Aggregating Data
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 2.4 section:
 ```
-02. Responsive Design and Bootstrap Grid System
+02. Python Programming for Data Science
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Advanced Grid Arrangement
-│   │   ├── 2.4.1 — Horizontal and Vertical Gutters
-│   │   ├── 2.4.2 — Responsive Gutter Classes
-│   │   ├── 2.4.3 — Nested Rows and Columns
-│   │   ├── 2.4.4 — Column Offsets
-│   │   ├── 2.4.5 — Responsive Column Ordering
-│   │   ├── 2.4.6 — Automatic Row Column Counts
-│   │   └── 2.4.7 — Grid Alignment and Accessible Reading Order
+Lesson 2.4 — Python Data Integration
+│   │   ├── 2.4.1 — Joining DataFrames
+│   │   ├── 2.4.2 — Concatenating and Reshaping Data
+│   │   ├── 2.4.3 — Working with Dates and Times
+│   │   ├── 2.4.4 — Reading and Writing File Formats
+│   │   └── 2.4.5 — Validating DataFrame Operations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Bootstrap
+Subject Data Science
 
 create lesson 2.5 section:
 ```
-02. Responsive Design and Bootstrap Grid System
+02. Python Programming for Data Science
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Practical Responsive Layout Patterns
-│       ├── 2.5.1 — Multi-Column Content Layouts
-│       ├── 2.5.2 — Responsive Sidebar and Main Content Layouts
-│       ├── 2.5.3 — Responsive Card Galleries
-│       ├── 2.5.4 — Dashboard Grid Layouts
-│       ├── 2.5.5 — Optional Bootstrap CSS Grid Architecture
-│       └── 2.5.6 — Diagnosing Grid Overflow and Alignment Problems
+Lesson 2.5 — Reusable Data Science Code
+│       ├── 2.5.1 — Functions for Data Processing
+│       ├── 2.5.2 — Exception Handling
+│       ├── 2.5.3 — Configuration and Logging
+│       ├── 2.5.4 — Testing Analysis Functions
+│       └── 2.5.5 — Organizing Notebooks and Scripts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Distributed Systems
+
+create lesson 1.1 section:
+```
+01. Distributed System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Distributed Systems
+│   │   ├── 1.1.1 — What Is a Distributed System?
+│   │   ├── 1.1.2 — Independent Nodes and Network Communication
+│   │   ├── 1.1.3 — Shared Goals and Coordinated Computation
+│   │   ├── 1.1.4 — Centralized Versus Distributed Systems
+│   │   └── 1.1.5 — Real-World Distributed System Examples
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 1.2 section:
+```
+01. Distributed System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Distributed System Characteristics
+│   │   ├── 1.2.1 — Concurrency and Independent Execution
+│   │   ├── 1.2.2 — Absence of a Global Clock
+│   │   ├── 1.2.3 — Partial Failures
+│   │   ├── 1.2.4 — Geographic and Network Distribution
+│   │   └── 1.2.5 — Heterogeneity and Component Autonomy
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 1.3 section:
+```
+01. Distributed System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Distributed System Architectures
+│   │   ├── 1.3.1 — Client-Server Architecture
+│   │   ├── 1.3.2 — Peer-to-Peer Architecture
+│   │   ├── 1.3.3 — Multitier Distributed Architecture
+│   │   ├── 1.3.4 — Cluster-Based and Decentralized Architecture
+│   │   └── 1.3.5 — Service-Oriented and Microservice Architecture
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 1.4 section:
+```
+01. Distributed System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Distribution Transparency
+│   │   ├── 1.4.1 — Access and Location Transparency
+│   │   ├── 1.4.2 — Replication Transparency
+│   │   ├── 1.4.3 — Concurrency and Migration Transparency
+│   │   ├── 1.4.4 — Failure Transparency
+│   │   └── 1.4.5 — Transparency Limitations and Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 1.5 section:
+```
+01. Distributed System Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Distributed System Design Objectives
+│       ├── 1.5.1 — Scalability and Elasticity
+│       ├── 1.5.2 — Availability and Reliability
+│       ├── 1.5.3 — Consistency and Correctness
+│       ├── 1.5.4 — Latency and Throughput
+│       └── 1.5.5 — Fundamental Distributed System Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 2.1 section:
+```
+02. Distributed Computation Models and Failure Assumptions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Distributed Processes and State
+│   │   ├── 2.1.1 — Processes, Nodes and Execution Contexts
+│   │   ├── 2.1.2 — Local State and Global State
+│   │   ├── 2.1.3 — Local Events and Communication Events
+│   │   ├── 2.1.4 — Distributed State Machines
+│   │   └── 2.1.5 — System Execution and Event Traces
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 2.2 section:
+```
+02. Distributed Computation Models and Failure Assumptions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Distributed Timing Models
+│   │   ├── 2.2.1 — Synchronous System Assumptions
+│   │   ├── 2.2.2 — Asynchronous System Assumptions
+│   │   ├── 2.2.3 — Partially Synchronous Systems
+│   │   ├── 2.2.4 — Process Speed and Message Delay Bounds
+│   │   └── 2.2.5 — Timing Assumptions and Algorithm Guarantees
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 2.3 section:
+```
+02. Distributed Computation Models and Failure Assumptions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Communication and Network Failure Models
+│   │   ├── 2.3.1 — Reliable and Unreliable Communication
+│   │   ├── 2.3.2 — Message Loss, Duplication and Reordering
+│   │   ├── 2.3.3 — Variable Network Latency
+│   │   ├── 2.3.4 — Network Partitions and Unidirectional Failures
+│   │   └── 2.3.5 — Distinguishing Slow Nodes from Failed Nodes
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 2.4 section:
+```
+02. Distributed Computation Models and Failure Assumptions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Process Failure Models
+│   │   ├── 2.4.1 — Crash-Stop Failures
+│   │   ├── 2.4.2 — Crash-Recovery Failures
+│   │   ├── 2.4.3 — Omission and Timing Failures
+│   │   ├── 2.4.4 — Byzantine Failures
+│   │   └── 2.4.5 — Fault Models and Failure Assumptions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Distributed Systems
+
+create lesson 2.5 section:
+```
+02. Distributed Computation Models and Failure Assumptions
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Distributed Correctness and Impossibility
+│       ├── 2.5.1 — Safety Properties
+│       ├── 2.5.2 — Liveness Properties
+│       ├── 2.5.3 — Distributed Invariants
+│       ├── 2.5.4 — Fairness and Termination Assumptions
+│       └── 2.5.5 — Limits of Coordination Under Uncertainty
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

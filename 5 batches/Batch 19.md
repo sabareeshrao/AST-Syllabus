@@ -2,241 +2,228 @@
 
 ## Subjects in this batch
 
-- Laravel
-- Mathematics
-- Matplotlib
+- MongoDB
+- MySQL
+- Next.js
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 1.1 section:
 ```
-01. Laravel Foundations and Development Environment
+01. MongoDB and Document Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Laravel
-│   │   ├── 1.1.1 — What Is Laravel?
-│   │   ├── 1.1.2 — PHP and Laravel Framework Relationships
-│   │   ├── 1.1.3 — Web Framework Responsibilities
-│   │   ├── 1.1.4 — Model–View–Controller Architecture
-│   │   ├── 1.1.5 — Convention-Based Application Development
-│   │   └── 1.1.6 — Laravel Use Cases and Limitations
+Lesson 1.1 — Introduction to Databases
+│   │   ├── 1.1.1 — Data and Persistent Storage
+│   │   ├── 1.1.2 — Database Management Systems
+│   │   ├── 1.1.3 — Relational and Non-Relational Databases
+│   │   ├── 1.1.4 — Structured and Semi-Structured Data
+│   │   └── 1.1.5 — Selecting Database Models for Different Workloads
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 1.2 section:
 ```
-01. Laravel Foundations and Development Environment
+01. MongoDB and Document Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Web Application Foundations
-│   │   ├── 1.2.1 — Clients, Servers and Network Communication
-│   │   ├── 1.2.2 — HTTP Requests and Responses
-│   │   ├── 1.2.3 — Web Servers and PHP Execution
-│   │   ├── 1.2.4 — Static and Dynamic Web Content
-│   │   ├── 1.2.5 — Server-Side Rendering and Web APIs
-│   │   └── 1.2.6 — Application and Database Server Responsibilities
+Lesson 1.2 — Understanding MongoDB
+│   │   ├── 1.2.1 — What Is MongoDB?
+│   │   ├── 1.2.2 — Document-Oriented Database Model
+│   │   ├── 1.2.3 — Flexible Schemas
+│   │   ├── 1.2.4 — MongoDB Features and Ecosystem
+│   │   └── 1.2.5 — MongoDB Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 1.3 section:
 ```
-01. Laravel Foundations and Development Environment
+01. MongoDB and Document Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Installing PHP, Composer and Laravel
-│   │   ├── 1.3.1 — PHP Runtime and Required Extensions
-│   │   ├── 1.3.2 — Composer Dependency Management
-│   │   ├── 1.3.3 — Laravel Installation Methods
-│   │   ├── 1.3.4 — Local Development with Laravel Herd or Sail
-│   │   ├── 1.3.5 — Node.js and Frontend Asset Tooling
-│   │   └── 1.3.6 — Runtime Compatibility and Installation Verification
+Lesson 1.3 — MongoDB Architecture
+│   │   ├── 1.3.1 — Client-Server Database Architecture
+│   │   ├── 1.3.2 — mongod Database Server
+│   │   ├── 1.3.3 — Network Protocol and Driver Communication
+│   │   ├── 1.3.4 — Query Execution and Storage Engine Layers
+│   │   └── 1.3.5 — MongoDB Request and Response Lifecycle
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 1.4 section:
 ```
-01. Laravel Foundations and Development Environment
+01. MongoDB and Document Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Creating the First Laravel Project
-│   │   ├── 1.4.1 — Creating a Laravel Application
-│   │   ├── 1.4.2 — Exploring the Project Directory Structure
-│   │   ├── 1.4.3 — Environment File and Application Key Configuration
-│   │   ├── 1.4.4 — Configuring the Initial Database
-│   │   ├── 1.4.5 — Starting the Local Development Server
-│   │   └── 1.4.6 — Diagnosing Application Startup Errors
+Lesson 1.4 — MongoDB Database Object Hierarchy
+│   │   ├── 1.4.1 — Databases and Namespaces
+│   │   ├── 1.4.2 — Collections and Documents
+│   │   ├── 1.4.3 — Fields and Nested Documents
+│   │   ├── 1.4.4 — Indexes and Views
+│   │   └── 1.4.5 — Logical Data Organization and Relationships
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 1.5 section:
 ```
-01. Laravel Foundations and Development Environment
+01. MongoDB and Document Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Laravel Artisan and Development Workflows
-│       ├── 1.5.1 — Purpose of the Artisan Command-Line Interface
-│       ├── 1.5.2 — Discovering Commands and Command Options
-│       ├── 1.5.3 — Generating Application Classes
-│       ├── 1.5.4 — Interactive Application Exploration with Tinker
-│       ├── 1.5.5 — Running Database and Maintenance Commands
-│       └── 1.5.6 — Establishing a Repeatable Development Workflow
+Lesson 1.5 — MongoDB Deployment Models
+│       ├── 1.5.1 — Standalone MongoDB Servers
+│       ├── 1.5.2 — Replica Set Fundamentals
+│       ├── 1.5.3 — Sharded Cluster Fundamentals
+│       ├── 1.5.4 — Self-Managed versus Managed MongoDB
+│       └── 1.5.5 — Deployment Selection and Workload Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 2.1 section:
 ```
-02. PHP Essentials for Laravel Development
+02. MongoDB Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — PHP Language Syntax and Data Types
-│   │   ├── 2.1.1 — PHP Scripts and Runtime Execution
-│   │   ├── 2.1.2 — Variables, Constants and Scalar Types
-│   │   ├── 2.1.3 — Operators and Expressions
-│   │   ├── 2.1.4 — Conditional Statements and Match Expressions
-│   │   ├── 2.1.5 — Loops and Iteration
-│   │   └── 2.1.6 — Type Conversion and Strict Typing
+Lesson 2.1 — Installing MongoDB
+│   │   ├── 2.1.1 — MongoDB Community and Enterprise Editions
+│   │   ├── 2.1.2 — Installing MongoDB on Windows
+│   │   ├── 2.1.3 — Installing MongoDB on Linux
+│   │   ├── 2.1.4 — Installing MongoDB on macOS
+│   │   └── 2.1.5 — Verifying Installation and Server Availability
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 2.2 section:
 ```
-02. PHP Essentials for Laravel Development
+02. MongoDB Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — PHP Arrays and Data Processing
-│   │   ├── 2.2.1 — Indexed and Associative Arrays
-│   │   ├── 2.2.2 — Nested Arrays and Data Structures
-│   │   ├── 2.2.3 — Array Destructuring and Spread Syntax
-│   │   ├── 2.2.4 — Mapping, Filtering and Reducing Arrays
-│   │   ├── 2.2.5 — String Processing and Regular Expressions
-│   │   └── 2.2.6 — JSON Encoding and Decoding
+Lesson 2.2 — MongoDB Server Configuration
+│   │   ├── 2.2.1 — Database and Log Directories
+│   │   ├── 2.2.2 — MongoDB Configuration Files
+│   │   ├── 2.2.3 — Network Interfaces and Listening Ports
+│   │   ├── 2.2.4 — Starting and Stopping mongod
+│   │   └── 2.2.5 — Inspecting Server Configuration
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 2.3 section:
 ```
-02. PHP Essentials for Laravel Development
+02. MongoDB Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — PHP Functions and Error Handling
-│   │   ├── 2.3.1 — Function Definitions and Return Values
-│   │   ├── 2.3.2 — Typed Parameters and Return Types
-│   │   ├── 2.3.3 — Optional, Named and Variadic Arguments
-│   │   ├── 2.3.4 — Anonymous Functions and Closures
-│   │   ├── 2.3.5 — Arrow Functions and Callable Values
-│   │   ├── 2.3.6 — Exceptions and the Throwable Interface
-│   │   └── 2.3.7 — Exception Propagation and Resource Cleanup
+Lesson 2.3 — MongoDB Client Connections
+│   │   ├── 2.3.1 — Hosts, Ports and Database Connections
+│   │   ├── 2.3.2 — MongoDB Connection URI Structure
+│   │   ├── 2.3.3 — Authentication Database and Credentials
+│   │   ├── 2.3.4 — Standard and DNS Seed List Connection Strings
+│   │   └── 2.3.5 — Diagnosing Basic Connection Failures
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 2.4 section:
 ```
-02. PHP Essentials for Laravel Development
+02. MongoDB Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Object-Oriented PHP
-│   │   ├── 2.4.1 — Classes, Objects and Constructors
-│   │   ├── 2.4.2 — Properties, Methods and Visibility
-│   │   ├── 2.4.3 — Inheritance and Method Overriding
-│   │   ├── 2.4.4 — Interfaces and Abstract Classes
-│   │   ├── 2.4.5 — Traits and Reusable Class Behavior
-│   │   ├── 2.4.6 — Static Members and Late Static Binding
-│   │   └── 2.4.7 — Composition and Dependency Injection
+Lesson 2.4 — MongoDB Shell
+│   │   ├── 2.4.1 — Connecting with mongosh
+│   │   ├── 2.4.2 — JavaScript-Based Shell Interaction
+│   │   ├── 2.4.3 — Database and Collection Inspection
+│   │   ├── 2.4.4 — Executing MongoDB Commands
+│   │   └── 2.4.5 — Running Shell Scripts and Formatting Results
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Laravel
+Subject MongoDB
 
 create lesson 2.5 section:
 ```
-02. PHP Essentials for Laravel Development
+02. MongoDB Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Modern PHP Features and Package Architecture
-│       ├── 2.5.1 — Namespaces and Class Imports
-│       ├── 2.5.2 — PSR-4 Autoloading
-│       ├── 2.5.3 — Nullable, Union and Intersection Types
-│       ├── 2.5.4 — Enumerations and Read-Only Properties
-│       ├── 2.5.5 — PHP Attributes and Reflection
-│       ├── 2.5.6 — Iterators and Generators
-│       └── 2.5.7 — Applying Modern PHP Features in Laravel
+Lesson 2.5 — MongoDB Compass and Practice Environment
+│       ├── 2.5.1 — MongoDB Compass Interface
+│       ├── 2.5.2 — Registering Database Connections
+│       ├── 2.5.3 — Browsing Databases and Documents
+│       ├── 2.5.4 — Visual Query and Aggregation Interfaces
+│       └── 2.5.5 — Creating an Isolated Practice Database
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -245,220 +232,220 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 1.1 section:
 ```
-01. Mathematical Foundations and Number Systems
+01. MySQL and Relational Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Mathematical Thinking
-│   │   ├── 1.1.1 — Mathematical Objects and Relationships
-│   │   ├── 1.1.2 — Symbols and Notation
-│   │   ├── 1.1.3 — Patterns and Generalization
-│   │   ├── 1.1.4 — Exact vs. Approximate Results
-│   │   └── 1.1.5 — Problem-Solving Strategies
+Lesson 1.1 — Introduction to Databases
+│   │   ├── 1.1.1 — Data and Persistent Storage
+│   │   ├── 1.1.2 — Database Management Systems
+│   │   ├── 1.1.3 — Relational Database Concepts
+│   │   ├── 1.1.4 — Tables, Rows and Columns
+│   │   └── 1.1.5 — Relationships and Data Integrity
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 1.2 section:
 ```
-01. Mathematical Foundations and Number Systems
+01. MySQL and Relational Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Natural Numbers and Integers
-│   │   ├── 1.2.1 — Counting and Place Value
-│   │   ├── 1.2.2 — Whole Numbers and Integers
-│   │   ├── 1.2.3 — Number Lines and Ordering
-│   │   ├── 1.2.4 — Positive and Negative Numbers
-│   │   └── 1.2.5 — Absolute Value
+Lesson 1.2 — Understanding MySQL
+│   │   ├── 1.2.1 — What Is MySQL?
+│   │   ├── 1.2.2 — MySQL History and Ecosystem
+│   │   ├── 1.2.3 — Community and Enterprise Editions
+│   │   ├── 1.2.4 — MySQL Features and Capabilities
+│   │   └── 1.2.5 — MySQL Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 1.3 section:
 ```
-01. Mathematical Foundations and Number Systems
+01. MySQL and Relational Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Rational and Irrational Numbers
-│   │   ├── 1.3.1 — Fractions as Ratios
-│   │   ├── 1.3.2 — Equivalent Fractions
-│   │   ├── 1.3.3 — Terminating and Repeating Decimals
-│   │   ├── 1.3.4 — Irrational Numbers
-│   │   └── 1.3.5 — Real Number Classification
+Lesson 1.3 — MySQL Server Architecture
+│   │   ├── 1.3.1 — Client-Server Architecture
+│   │   ├── 1.3.2 — Connection Management and Authentication
+│   │   ├── 1.3.3 — SQL Parser, Optimizer and Executor
+│   │   ├── 1.3.4 — Storage Engine Interface
+│   │   └── 1.3.5 — SQL Request Execution Lifecycle
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 1.4 section:
 ```
-01. Mathematical Foundations and Number Systems
+01. MySQL and Relational Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Factors, Multiples and Divisibility
-│   │   ├── 1.4.1 — Divisibility Rules
-│   │   ├── 1.4.2 — Prime and Composite Numbers
-│   │   ├── 1.4.3 — Prime Factorization
-│   │   ├── 1.4.4 — Greatest Common Divisor
-│   │   └── 1.4.5 — Least Common Multiple
+Lesson 1.4 — MySQL Storage Engines
+│   │   ├── 1.4.1 — Pluggable Storage Engine Architecture
+│   │   ├── 1.4.2 — InnoDB Storage Engine
+│   │   ├── 1.4.3 — MyISAM Storage Engine
+│   │   ├── 1.4.4 — MEMORY and Specialized Storage Engines
+│   │   └── 1.4.5 — Selecting Appropriate Storage Engines
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 1.5 section:
 ```
-01. Mathematical Foundations and Number Systems
+01. MySQL and Relational Database Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Number Bases and Scientific Notation
-│       ├── 1.5.1 — Positional Number Systems
-│       ├── 1.5.2 — Binary and Hexadecimal Numbers
-│       ├── 1.5.3 — Base Conversions
-│       ├── 1.5.4 — Powers of Ten
-│       └── 1.5.5 — Scientific Notation and Orders of Magnitude
+Lesson 1.5 — MySQL Database Objects and SQL
+│       ├── 1.5.1 — Database and Schema Organization
+│       ├── 1.5.2 — Tables, Views and Indexes
+│       ├── 1.5.3 — Stored Programs and Database Events
+│       ├── 1.5.4 — Declarative SQL and Statement Categories
+│       └── 1.5.5 — MySQL SQL Dialect and Standards
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 2.1 section:
 ```
-02. Arithmetic, Ratios and Measurement
+02. MySQL Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Arithmetic Operations
-│   │   ├── 2.1.1 — Addition and Subtraction
-│   │   ├── 2.1.2 — Multiplication and Division
-│   │   ├── 2.1.3 — Properties of Arithmetic
-│   │   ├── 2.1.4 — Order of Operations
-│   │   └── 2.1.5 — Estimating and Checking Results
+Lesson 2.1 — Installing MySQL
+│   │   ├── 2.1.1 — MySQL Release Families and Packages
+│   │   ├── 2.1.2 — Installing MySQL on Windows
+│   │   ├── 2.1.3 — Installing MySQL on Linux
+│   │   ├── 2.1.4 — Installing MySQL on macOS
+│   │   └── 2.1.5 — Installation Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 2.2 section:
 ```
-02. Arithmetic, Ratios and Measurement
+02. MySQL Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Fraction and Decimal Arithmetic
-│   │   ├── 2.2.1 — Adding and Subtracting Fractions
-│   │   ├── 2.2.2 — Multiplying Fractions
-│   │   ├── 2.2.3 — Dividing Fractions
-│   │   ├── 2.2.4 — Decimal Arithmetic
-│   │   └── 2.2.5 — Converting Fractions and Decimals
+Lesson 2.2 — MySQL Server Initialization
+│   │   ├── 2.2.1 — MySQL Data Directory
+│   │   ├── 2.2.2 — Initializing the Database Server
+│   │   ├── 2.2.3 — Initial Administrative Accounts
+│   │   ├── 2.2.4 — Server Startup and Shutdown
+│   │   └── 2.2.5 — MySQL Configuration Files
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 2.3 section:
 ```
-02. Arithmetic, Ratios and Measurement
+02. MySQL Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Ratios and Proportions
-│   │   ├── 2.3.1 — Writing and Simplifying Ratios
-│   │   ├── 2.3.2 — Unit Rates
-│   │   ├── 2.3.3 — Equivalent Ratios
-│   │   ├── 2.3.4 — Direct Proportion
-│   │   └── 2.3.5 — Inverse Proportion
+Lesson 2.3 — Connecting to MySQL
+│   │   ├── 2.3.1 — Hostnames, Ports and Network Connections
+│   │   ├── 2.3.2 — MySQL User Accounts and Passwords
+│   │   ├── 2.3.3 — Local Sockets and TCP Connections
+│   │   ├── 2.3.4 — Selecting a Default Database
+│   │   └── 2.3.5 — Diagnosing Common Connection Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 2.4 section:
 ```
-02. Arithmetic, Ratios and Measurement
+02. MySQL Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Percentages and Applied Arithmetic
-│   │   ├── 2.4.1 — Converting Percentages
-│   │   ├── 2.4.2 — Percentage of a Quantity
-│   │   ├── 2.4.3 — Percentage Change
-│   │   ├── 2.4.4 — Successive Percentage Changes
-│   │   └── 2.4.5 — Weighted Averages
+Lesson 2.4 — MySQL Command-Line Client
+│   │   ├── 2.4.1 — Connecting with the mysql Client
+│   │   ├── 2.4.2 — Executing SQL Interactively
+│   │   ├── 2.4.3 — Statement Delimiters and Client Commands
+│   │   ├── 2.4.4 — SHOW and DESCRIBE Commands
+│   │   └── 2.4.5 — Executing SQL Script Files
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Mathematics
+Subject MySQL
 
 create lesson 2.5 section:
 ```
-02. Arithmetic, Ratios and Measurement
+02. MySQL Installation and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Measurement and Approximation
-│       ├── 2.5.1 — Units and Dimensions
-│       ├── 2.5.2 — Unit Conversion
-│       ├── 2.5.3 — Significant Figures
-│       ├── 2.5.4 — Rounding and Absolute Error
-│       └── 2.5.5 — Relative and Percentage Error
+Lesson 2.5 — MySQL Graphical Tools and Practice Setup
+│       ├── 2.5.1 — MySQL Workbench
+│       ├── 2.5.2 — Creating and Managing Server Connections
+│       ├── 2.5.3 — SQL Editors and Result Grids
+│       ├── 2.5.4 — Schema Inspection and Server Administration
+│       └── 2.5.5 — Creating an Isolated Practice Database
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -467,220 +454,231 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 1.1 section:
 ```
-01. Matplotlib Foundations
+01. Next.js Foundations and Web Application Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Matplotlib
-│   │   ├── 1.1.1 — What Is Matplotlib?
-│   │   ├── 1.1.2 — Python Visualization Ecosystem
-│   │   ├── 1.1.3 — Matplotlib vs. Seaborn and Plotly
-│   │   ├── 1.1.4 — Scientific and Analytical Plotting
-│   │   └── 1.1.5 — Common Visualization Use Cases
+Lesson 1.1 — Introduction to Next.js
+│   │   ├── 1.1.1 — What Is Next.js?
+│   │   ├── 1.1.2 — React Library versus Next.js Framework
+│   │   ├── 1.1.3 — Frontend and Full-Stack Frameworks
+│   │   ├── 1.1.4 — File-System-Based Routing
+│   │   ├── 1.1.5 — Integrated Rendering and Backend Capabilities
+│   │   └── 1.1.6 — Next.js Architecture and Use Cases
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 1.2 section:
 ```
-01. Matplotlib Foundations
+01. Next.js Foundations and Web Application Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Installation and Plotting Environment
-│   │   ├── 1.2.1 — Installing Matplotlib
-│   │   ├── 1.2.2 — Importing pyplot
-│   │   ├── 1.2.3 — Working in Python Scripts
-│   │   ├── 1.2.4 — Working in Jupyter Notebooks
-│   │   └── 1.2.5 — Displaying and Closing Figures
+Lesson 1.2 — Web Development Foundations
+│   │   ├── 1.2.1 — HTML Document Structure
+│   │   ├── 1.2.2 — CSS Styling and Responsive Layout
+│   │   ├── 1.2.3 — JavaScript and Browser Execution
+│   │   ├── 1.2.4 — Document Object Model
+│   │   ├── 1.2.5 — HTTP Requests and Responses
+│   │   └── 1.2.6 — Client, Server and Network Boundaries
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 1.3 section:
 ```
-01. Matplotlib Foundations
+01. Next.js Foundations and Web Application Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — First Matplotlib Plots
-│   │   ├── 1.3.1 — Preparing X and Y Data
-│   │   ├── 1.3.2 — Creating a Line Plot
-│   │   ├── 1.3.3 — Adding Titles and Labels
-│   │   ├── 1.3.4 — Displaying a Plot
-│   │   └── 1.3.5 — Saving a First Figure
+Lesson 1.3 — JavaScript Essentials for Next.js
+│   │   ├── 1.3.1 — Variables, Constants and Data Types
+│   │   ├── 1.3.2 — Functions and Arrow Functions
+│   │   ├── 1.3.3 — Objects, Arrays and Destructuring
+│   │   ├── 1.3.4 — Spread Syntax and Immutable Updates
+│   │   ├── 1.3.5 — Array Transformation Methods
+│   │   ├── 1.3.6 — JavaScript Modules and Dynamic Imports
+│   │   └── 1.3.7 — Promises and Async/Await
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 1.4 section:
 ```
-01. Matplotlib Foundations
+01. Next.js Foundations and Web Application Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Matplotlib Figure Anatomy
-│   │   ├── 1.4.1 — Figure Object
-│   │   ├── 1.4.2 — Axes Object
-│   │   ├── 1.4.3 — Axis Objects
-│   │   ├── 1.4.4 — Artists and Plot Elements
-│   │   └── 1.4.5 — Figure and Axes Hierarchy
+Lesson 1.4 — Node.js and Server-Side Execution
+│   │   ├── 1.4.1 — JavaScript outside the Browser
+│   │   ├── 1.4.2 — Node.js Runtime Fundamentals
+│   │   ├── 1.4.3 — Server-Side Modules and APIs
+│   │   ├── 1.4.4 — npm and Dependency Management
+│   │   ├── 1.4.5 — Environment Variables
+│   │   └── 1.4.6 — Server versus Browser Execution Environments
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 1.5 section:
 ```
-01. Matplotlib Foundations
+01. Next.js Foundations and Web Application Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Plotting Interfaces and Workflow
-│       ├── 1.5.1 — pyplot Stateful Interface
-│       ├── 1.5.2 — Object-Oriented Plotting Interface
-│       ├── 1.5.3 — Creating Figures and Axes Explicitly
-│       ├── 1.5.4 — Plotting Multiple Datasets
-│       └── 1.5.5 — Choosing a Plotting Interface
+Lesson 1.5 — Modern Web Rendering Strategies
+│       ├── 1.5.1 — Traditional Server-Rendered Websites
+│       ├── 1.5.2 — Client-Side Rendering
+│       ├── 1.5.3 — Server-Side Rendering
+│       ├── 1.5.4 — Static Site Generation
+│       ├── 1.5.5 — Incremental Static Regeneration
+│       └── 1.5.6 — Hybrid Rendering and Framework Responsibilities
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 2.1 section:
 ```
-02. Data Preparation and Core Plot Types
+02. React and TypeScript Essentials for Next.js
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Preparing Data for Visualization
-│   │   ├── 2.1.1 — Python Lists and NumPy Arrays
-│   │   ├── 2.1.2 — Pandas Series and DataFrames
-│   │   ├── 2.1.3 — Matching Data Dimensions
-│   │   ├── 2.1.4 — Handling Missing Values
-│   │   └── 2.1.5 — Sorting Data for Accurate Plots
+Lesson 2.1 — React Component Fundamentals
+│   │   ├── 2.1.1 — JSX and React Elements
+│   │   ├── 2.1.2 — Function Components
+│   │   ├── 2.1.3 — Component Hierarchies
+│   │   ├── 2.1.4 — Props and One-Way Data Flow
+│   │   ├── 2.1.5 — Conditional and Collection Rendering
+│   │   └── 2.1.6 — Component Composition and Children
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 2.2 section:
 ```
-02. Data Preparation and Core Plot Types
+02. React and TypeScript Essentials for Next.js
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Line Plots
-│   │   ├── 2.2.1 — Single and Multiple Lines
-│   │   ├── 2.2.2 — Line Styles and Widths
-│   │   ├── 2.2.3 — Markers and Marker Sizes
-│   │   ├── 2.2.4 — Plotting Ordered Data
-│   │   └── 2.2.5 — Comparing Trends
+Lesson 2.2 — React State and User Interaction
+│   │   ├── 2.2.1 — Component State with useState
+│   │   ├── 2.2.2 — Event Handlers and Callbacks
+│   │   ├── 2.2.3 — State Snapshots and Update Scheduling
+│   │   ├── 2.2.4 — Immutable Object and Array Updates
+│   │   ├── 2.2.5 — Controlled Form Inputs
+│   │   └── 2.2.6 — Shared State and Component Ownership
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 2.3 section:
 ```
-02. Data Preparation and Core Plot Types
+02. React and TypeScript Essentials for Next.js
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Scatter Plots
-│   │   ├── 2.3.1 — X and Y Point Coordinates
-│   │   ├── 2.3.2 — Marker Shapes and Sizes
-│   │   ├── 2.3.3 — Mapping Colors to Values
-│   │   ├── 2.3.4 — Transparency and Overplotting
-│   │   └── 2.3.5 — Interpreting Relationships
+Lesson 2.3 — React Hooks and Component Lifecycle
+│   │   ├── 2.3.1 — Rules of Hooks
+│   │   ├── 2.3.2 — External Synchronization with useEffect
+│   │   ├── 2.3.3 — Persistent References with useRef
+│   │   ├── 2.3.4 — Shared Context with useContext
+│   │   ├── 2.3.5 — Memoization with useMemo and useCallback
+│   │   └── 2.3.6 — Reusable Logic with Custom Hooks
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 2.4 section:
 ```
-02. Data Preparation and Core Plot Types
+02. React and TypeScript Essentials for Next.js
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Bar Charts
-│   │   ├── 2.4.1 — Vertical and Horizontal Bars
-│   │   ├── 2.4.2 — Grouped Bar Charts
-│   │   ├── 2.4.3 — Stacked Bar Charts
-│   │   ├── 2.4.4 — Bar Positions and Widths
-│   │   └── 2.4.5 — Displaying Values and Comparisons
+Lesson 2.4 — TypeScript Language Foundations
+│   │   ├── 2.4.1 — Static Type Checking
+│   │   ├── 2.4.2 — Primitive and Object Types
+│   │   ├── 2.4.3 — Interfaces and Type Aliases
+│   │   ├── 2.4.4 — Union Types and Type Narrowing
+│   │   ├── 2.4.5 — Generics and Utility Types
+│   │   └── 2.4.6 — Nullable Values and Strict Type Checking
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Matplotlib
+Subject Next.js
 
 create lesson 2.5 section:
 ```
-02. Data Preparation and Core Plot Types
+02. React and TypeScript Essentials for Next.js
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Area, Step and Stem Plots
-│       ├── 2.5.1 — Filled Area Charts
-│       ├── 2.5.2 — Stacked Area Charts
-│       ├── 2.5.3 — Step Plots
-│       ├── 2.5.4 — Stem Plots
-│       └── 2.5.5 — Choosing Suitable Plot Types
+Lesson 2.5 — Type-Safe React and Next.js Development
+│       ├── 2.5.1 — Typing React Component Props
+│       ├── 2.5.2 — Typing State, Events and References
+│       ├── 2.5.3 — Typed API Request and Response Models
+│       ├── 2.5.4 — Runtime Validation versus Static Types
+│       ├── 2.5.5 — TypeScript Configuration and Path Aliases
+│       └── 2.5.6 — Next.js Generated Route and Component Types
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

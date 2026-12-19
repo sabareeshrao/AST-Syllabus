@@ -2,241 +2,228 @@
 
 ## Subjects in this batch
 
-- Ruby on Rails
-- SQLite
-- Sass
+- Snowflake
+- Software Architecture
+- Software Testing
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 1.1 section:
 ```
-01. Ruby on Rails Foundations and Development Environment
+01. Cloud Data Platform Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Ruby on Rails
-│   │   ├── 1.1.1 — What Is Ruby on Rails?
-│   │   ├── 1.1.2 — Ruby Language and Rails Framework Relationships
-│   │   ├── 1.1.3 — Convention over Configuration
-│   │   ├── 1.1.4 — Don't Repeat Yourself and Framework Conventions
-│   │   ├── 1.1.5 — Model–View–Controller Architecture
-│   │   └── 1.1.6 — Ruby on Rails Use Cases and Limitations
+Lesson 1.1 — Introduction to Snowflake
+│   │   ├── 1.1.1 — What Is Snowflake?
+│   │   ├── 1.1.2 — Databases and Data Warehouses
+│   │   ├── 1.1.3 — Traditional and Cloud Data Platforms
+│   │   ├── 1.1.4 — Analytical and Transactional Workloads
+│   │   └── 1.1.5 — Real-World Snowflake Use Cases
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 1.2 section:
 ```
-01. Ruby on Rails Foundations and Development Environment
+01. Cloud Data Platform Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Web Application Foundations
-│   │   ├── 1.2.1 — Clients, Servers and Network Communication
-│   │   ├── 1.2.2 — URLs, Domain Names and Network Ports
-│   │   ├── 1.2.3 — HTTP Requests and Responses
-│   │   ├── 1.2.4 — Static versus Dynamic Web Content
-│   │   ├── 1.2.5 — Server-Side Rendering and Web APIs
-│   │   └── 1.2.6 — Web Servers, Application Servers and Databases
+Lesson 1.2 — Snowflake Architecture
+│   │   ├── 1.2.1 — Centralized Data Storage
+│   │   ├── 1.2.2 — Independent Compute Resources
+│   │   ├── 1.2.3 — Cloud Services Layer
+│   │   ├── 1.2.4 — Shared Data and Independent Workloads
+│   │   └── 1.2.5 — End-to-End Query Execution Architecture
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 1.3 section:
 ```
-01. Ruby on Rails Foundations and Development Environment
+01. Cloud Data Platform Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Installing Ruby and Rails
-│   │   ├── 1.3.1 — Ruby Runtime and Version Compatibility
-│   │   ├── 1.3.2 — Ruby Version Managers
-│   │   ├── 1.3.3 — RubyGems and Package Installation
-│   │   ├── 1.3.4 — Bundler and Dependency Management
-│   │   ├── 1.3.5 — Installing Rails and Database Dependencies
-│   │   └── 1.3.6 — Development Environment Verification
+Lesson 1.3 — Cloud Computing and Deployment
+│   │   ├── 1.3.1 — Cloud Infrastructure Fundamentals
+│   │   ├── 1.3.2 — Cloud Providers and Regions
+│   │   ├── 1.3.3 — Organizations and Accounts
+│   │   ├── 1.3.4 — Snowflake Editions and Feature Availability
+│   │   └── 1.3.5 — Cloud Deployment Considerations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 1.4 section:
 ```
-01. Ruby on Rails Foundations and Development Environment
+01. Cloud Data Platform Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Creating the First Rails Application
-│   │   ├── 1.4.1 — Generating Applications with rails new
-│   │   ├── 1.4.2 — Selecting Database and Frontend Options
-│   │   ├── 1.4.3 — Exploring the Generated Application
-│   │   ├── 1.4.4 — Installing Dependencies with Bundler
-│   │   ├── 1.4.5 — Starting the Rails Development Server
-│   │   └── 1.4.6 — Diagnosing Application Startup Errors
+Lesson 1.4 — Snowflake Object Hierarchy
+│   │   ├── 1.4.1 — Account-Level Objects
+│   │   ├── 1.4.2 — Databases and Schemas
+│   │   ├── 1.4.3 — Tables and Views
+│   │   ├── 1.4.4 — Warehouses and Roles
+│   │   └── 1.4.5 — Object Relationships and Naming
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 1.5 section:
 ```
-01. Ruby on Rails Foundations and Development Environment
+01. Cloud Data Platform Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Rails Command-Line Development Workflow
-│       ├── 1.5.1 — The bin/rails Command-Line Interface
-│       ├── 1.5.2 — Interactive Exploration with Rails Console
-│       ├── 1.5.3 — Generating Models and Controllers
-│       ├── 1.5.4 — Generating Resource Scaffolds
-│       ├── 1.5.5 — Inspecting Application Routes and Logs
-│       └── 1.5.6 — Understanding Generated Code rather than Relying on Scaffolding
+Lesson 1.5 — Data Warehouse Fundamentals
+│       ├── 1.5.1 — Operational and Analytical Data
+│       ├── 1.5.2 — Extract, Transform and Load
+│       ├── 1.5.3 — Extract, Load and Transform
+│       ├── 1.5.4 — Data Lakes and Lakehouses
+│       └── 1.5.5 — Snowflake in a Modern Data Architecture
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 2.1 section:
 ```
-02. Ruby Programming Essentials for Rails
+02. Account Setup and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Ruby Language Syntax and Values
-│   │   ├── 2.1.1 — Ruby Program Execution
-│   │   ├── 2.1.2 — Variables, Constants and Dynamic Typing
-│   │   ├── 2.1.3 — Numbers, Strings, Symbols and Booleans
-│   │   ├── 2.1.4 — Nil Values and Truthiness
-│   │   ├── 2.1.5 — Operators and Expressions
-│   │   └── 2.1.6 — Conditional Statements and Iteration
+Lesson 2.1 — Getting Started with Snowflake
+│   │   ├── 2.1.1 — Creating a Snowflake Account
+│   │   ├── 2.1.2 — Understanding Account Identifiers
+│   │   ├── 2.1.3 — Signing In Securely
+│   │   ├── 2.1.4 — Exploring Default Account Objects
+│   │   └── 2.1.5 — Preparing a Practice Environment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 2.2 section:
 ```
-02. Ruby Programming Essentials for Rails
+02. Account Setup and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Ruby Collections and Data Transformation
-│   │   ├── 2.2.1 — Arrays and Hashes
-│   │   ├── 2.2.2 — Ranges and Set Collections
-│   │   ├── 2.2.3 — Collection Indexing and Mutation
-│   │   ├── 2.2.4 — Enumerable and Collection Traversal
-│   │   ├── 2.2.5 — Mapping, Filtering and Reducing Collections
-│   │   └── 2.2.6 — JSON Serialization and Structured Data Processing
+Lesson 2.2 — Snowsight Interface
+│   │   ├── 2.2.1 — Navigating Snowsight
+│   │   ├── 2.2.2 — SQL Worksheets and Workspaces
+│   │   ├── 2.2.3 — Selecting Roles and Warehouses
+│   │   ├── 2.2.4 — Exploring Databases and Objects
+│   │   └── 2.2.5 — Executing and Viewing Query Results
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 2.3 section:
 ```
-02. Ruby Programming Essentials for Rails
+02. Account Setup and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Ruby Methods, Blocks and Closures
-│   │   ├── 2.3.1 — Defining Methods and Return Values
-│   │   ├── 2.3.2 — Positional and Keyword Arguments
-│   │   ├── 2.3.3 — Optional Arguments and Splat Operators
-│   │   ├── 2.3.4 — Ruby Blocks and the yield Keyword
-│   │   ├── 2.3.5 — Proc Objects and Lambda Expressions
-│   │   ├── 2.3.6 — Closures and Variable Scope
-│   │   └── 2.3.7 — Callback-Based Framework Interfaces
+Lesson 2.3 — Session Context and SQL Execution
+│   │   ├── 2.3.1 — Current User and Session
+│   │   ├── 2.3.2 — Current and Secondary Roles
+│   │   ├── 2.3.3 — Current Warehouse, Database and Schema
+│   │   ├── 2.3.4 — Switching Session Context
+│   │   └── 2.3.5 — Session Parameters and Variables
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 2.4 section:
 ```
-02. Ruby Programming Essentials for Rails
+02. Account Setup and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Object-Oriented Ruby
-│   │   ├── 2.4.1 — Classes, Objects and Instance Variables
-│   │   ├── 2.4.2 — Object Initialization and Attribute Accessors
-│   │   ├── 2.4.3 — Instance Methods and Class Methods
-│   │   ├── 2.4.4 — Inheritance and Method Overriding
-│   │   ├── 2.4.5 — Public, Protected and Private Methods
-│   │   ├── 2.4.6 — Modules, Mixins and Namespaces
-│   │   └── 2.4.7 — Method Lookup, include, extend and prepend
+Lesson 2.4 — Snowflake Developer Tools
+│   │   ├── 2.4.1 — Snowflake CLI
+│   │   ├── 2.4.2 — Connection Configuration
+│   │   ├── 2.4.3 — Executing SQL from the Command Line
+│   │   ├── 2.4.4 — JDBC, ODBC and Language Connectors
+│   │   └── 2.4.5 — Diagnosing Connection Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Ruby on Rails
+Subject Snowflake
 
 create lesson 2.5 section:
 ```
-02. Ruby Programming Essentials for Rails
+02. Account Setup and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Advanced Ruby Features Used by Rails
-│       ├── 2.5.1 — Exception Handling with begin, rescue and ensure
-│       ├── 2.5.2 — Ruby Reflection and Dynamic Method Invocation
-│       ├── 2.5.3 — Metaprogramming and Dynamic Method Definitions
-│       ├── 2.5.4 — Domain-Specific Languages and Declarative Configuration
-│       ├── 2.5.5 — Ruby Threads, Fibers and Process Fundamentals
-│       ├── 2.5.6 — Active Support Core Extensions
-│       └── 2.5.7 — Applying Ruby Language Features in Rails Applications
+Lesson 2.5 — Snowflake Metadata and Object Inspection
+│       ├── 2.5.1 — SHOW Commands
+│       ├── 2.5.2 — DESCRIBE Commands
+│       ├── 2.5.3 — INFORMATION_SCHEMA
+│       ├── 2.5.4 — ACCOUNT_USAGE Views
+│       └── 2.5.5 — Discovering Object Definitions and Dependencies
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -245,220 +232,220 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 1.1 section:
 ```
-01. SQLite Foundations and Working Environment
+01. Software Architecture Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to SQLite
-│   │   ├── 1.1.1 — Databases and Persistent Storage
-│   │   ├── 1.1.2 — Relational Database Fundamentals
-│   │   ├── 1.1.3 — What Is SQLite?
-│   │   ├── 1.1.4 — Embedded and Serverless Database Architecture
-│   │   └── 1.1.5 — SQLite Use Cases and Limitations
+Lesson 1.1 — Introduction to Software Architecture
+│   │   ├── 1.1.1 — What Is Software Architecture?
+│   │   ├── 1.1.2 — Architectural Structures and Elements
+│   │   ├── 1.1.3 — Components and Relationships
+│   │   ├── 1.1.4 — Architecture Versus Software Design
+│   │   └── 1.1.5 — Why Architectural Decisions Matter
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 1.2 section:
 ```
-01. SQLite Foundations and Working Environment
+01. Software Architecture Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — SQLite Architecture
-│   │   ├── 1.2.1 — SQLite as an Embedded Software Library
-│   │   ├── 1.2.2 — Application and Database File Interaction
-│   │   ├── 1.2.3 — SQL Compiler and Virtual Machine
-│   │   ├── 1.2.4 — B-Tree and Pager Layers
-│   │   └── 1.2.5 — Virtual File System and Operating System Interaction
+Lesson 1.2 — Software System Structure
+│   │   ├── 1.2.1 — Applications, Modules and Components
+│   │   ├── 1.2.2 — Interfaces and Implementation
+│   │   ├── 1.2.3 — Components and Connectors
+│   │   ├── 1.2.4 — Static Structure and Runtime Behavior
+│   │   └── 1.2.5 — System Boundaries and Dependencies
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 1.3 section:
 ```
-01. SQLite Foundations and Working Environment
+01. Software Architecture Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Installing SQLite
-│   │   ├── 1.3.1 — SQLite Library and Command-Line Executable
-│   │   ├── 1.3.2 — Installing SQLite on Windows
-│   │   ├── 1.3.3 — Installing SQLite on Linux and macOS
-│   │   ├── 1.3.4 — Version and Compile-Time Feature Inspection
-│   │   └── 1.3.5 — Creating a Practice Database
+Lesson 1.3 — The Role of a Software Architect
+│   │   ├── 1.3.1 — Architectural Responsibilities
+│   │   ├── 1.3.2 — Technical and Business Alignment
+│   │   ├── 1.3.3 — Collaboration with Development Teams
+│   │   ├── 1.3.4 — Managing Technical Constraints
+│   │   └── 1.3.5 — Architectural Decision Ownership
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 1.4 section:
 ```
-01. SQLite Foundations and Working Environment
+01. Software Architecture Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — SQLite Command-Line Interface
-│   │   ├── 1.4.1 — Opening and Creating Database Files
-│   │   ├── 1.4.2 — Executing SQL Statements
-│   │   ├── 1.4.3 — Dot Commands and Schema Inspection
-│   │   ├── 1.4.4 — Output Modes and Result Formatting
-│   │   └── 1.4.5 — Executing SQL Scripts
+Lesson 1.4 — Architectural Thinking
+│   │   ├── 1.4.1 — Systems Thinking
+│   │   ├── 1.4.2 — Decomposition and Composition
+│   │   ├── 1.4.3 — Abstraction Levels
+│   │   ├── 1.4.4 — Constraints and Trade-Offs
+│   │   └── 1.4.5 — Recognizing Accidental Complexity
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 1.5 section:
 ```
-01. SQLite Foundations and Working Environment
+01. Software Architecture Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — SQLite Database Organization
-│       ├── 1.5.1 — Database Files and File Naming
-│       ├── 1.5.2 — Tables, Views, Indexes and Triggers
-│       ├── 1.5.3 — Main and Temporary Databases
-│       ├── 1.5.4 — In-Memory Databases
-│       └── 1.5.5 — Attaching and Detaching Database Files
+Lesson 1.5 — Architecture Development Lifecycle
+│       ├── 1.5.1 — Architectural Discovery
+│       ├── 1.5.2 — Architecture Definition
+│       ├── 1.5.3 — Architecture Implementation
+│       ├── 1.5.4 — Architecture Evaluation
+│       └── 1.5.5 — Continuous Architectural Evolution
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 2.1 section:
 ```
-02. SQLite Tables, Data Types and Constraints
+02. Architectural Requirements and Quality Attributes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Creating and Managing Tables
-│   │   ├── 2.1.1 — CREATE TABLE Syntax
-│   │   ├── 2.1.2 — Column Definitions
-│   │   ├── 2.1.3 — DEFAULT Values and Expressions
-│   │   ├── 2.1.4 — ALTER TABLE Operations and Limitations
-│   │   └── 2.1.5 — DROP TABLE and Schema Dependencies
+Lesson 2.1 — Architectural Drivers
+│   │   ├── 2.1.1 — Business Goals
+│   │   ├── 2.1.2 — Functional Requirements
+│   │   ├── 2.1.3 — Quality Attribute Requirements
+│   │   ├── 2.1.4 — Technical and Organizational Constraints
+│   │   └── 2.1.5 — Architecturally Significant Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 2.2 section:
 ```
-02. SQLite Tables, Data Types and Constraints
+02. Architectural Requirements and Quality Attributes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — SQLite Storage Classes and Type Affinity
-│   │   ├── 2.2.1 — Dynamic Typing in SQLite
-│   │   ├── 2.2.2 — NULL, INTEGER, REAL, TEXT and BLOB
-│   │   ├── 2.2.3 — Declared Types and Column Type Affinity
-│   │   ├── 2.2.4 — Type Conversion and Comparison Rules
-│   │   └── 2.2.5 — STRICT Tables and Type Enforcement
+Lesson 2.2 — Quality Attributes
+│   │   ├── 2.2.1 — Maintainability and Modifiability
+│   │   ├── 2.2.2 — Performance and Scalability
+│   │   ├── 2.2.3 — Reliability and Availability
+│   │   ├── 2.2.4 — Security and Interoperability
+│   │   └── 2.2.5 — Testability, Deployability and Usability
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 2.3 section:
 ```
-02. SQLite Tables, Data Types and Constraints
+02. Architectural Requirements and Quality Attributes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Primary Keys, ROWID and Identifiers
-│   │   ├── 2.3.1 — Primary Key and Unique Constraints
-│   │   ├── 2.3.2 — ROWID and Internal Row Identification
-│   │   ├── 2.3.3 — INTEGER PRIMARY KEY and ROWID Aliasing
-│   │   ├── 2.3.4 — Automatic ROWID Generation and AUTOINCREMENT
-│   │   └── 2.3.5 — WITHOUT ROWID Tables
+Lesson 2.3 — Quality Attribute Scenarios
+│   │   ├── 2.3.1 — Stimulus and Stimulus Source
+│   │   ├── 2.3.2 — System Environment and Artifact
+│   │   ├── 2.3.3 — System Response
+│   │   ├── 2.3.4 — Measurable Response Criteria
+│   │   └── 2.3.5 — Writing Complete Quality Attribute Scenarios
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 2.4 section:
 ```
-02. SQLite Tables, Data Types and Constraints
+02. Architectural Requirements and Quality Attributes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Foreign Keys and Referential Integrity
-│   │   ├── 2.4.1 — Parent and Child Table Relationships
-│   │   ├── 2.4.2 — FOREIGN KEY Constraint Definitions
-│   │   ├── 2.4.3 — Enabling Foreign Key Enforcement
-│   │   ├── 2.4.4 — Referential Update and Delete Actions
-│   │   └── 2.4.5 — Immediate and Deferred Foreign Key Constraints
+Lesson 2.4 — Architectural Tactics
+│   │   ├── 2.4.1 — Modifiability Tactics
+│   │   ├── 2.4.2 — Performance Tactics
+│   │   ├── 2.4.3 — Availability Tactics
+│   │   ├── 2.4.4 — Security Tactics
+│   │   └── 2.4.5 — Selecting Tactics for Quality Attribute Goals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject SQLite
+Subject Software Architecture
 
 create lesson 2.5 section:
 ```
-02. SQLite Tables, Data Types and Constraints
+02. Architectural Requirements and Quality Attributes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Data Validation and Generated Columns
-│       ├── 2.5.1 — NOT NULL Constraints
-│       ├── 2.5.2 — CHECK Constraints
-│       ├── 2.5.3 — Composite Keys and Constraint Evaluation
-│       ├── 2.5.4 — Virtual and Stored Generated Columns
-│       └── 2.5.5 — Constraint Violations and Validation Strategies
+Lesson 2.5 — Architectural Trade-Off Analysis
+│       ├── 2.5.1 — Conflicting Quality Attributes
+│       ├── 2.5.2 — Cost and Complexity Trade-Offs
+│       ├── 2.5.3 — Sensitivity Points and Trade-Off Points
+│       ├── 2.5.4 — Risk Identification and Prioritization
+│       └── 2.5.5 — Selecting Architecture Based on Evidence
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -467,231 +454,231 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 1.1 section:
 ```
-01. Sass Foundations and Development Environment
+01. Software Testing and Quality Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Sass
-│   │   ├── 1.1.1 — What Is Sass?
-│   │   ├── 1.1.2 — Limitations of Unstructured CSS
-│   │   ├── 1.1.3 — CSS Preprocessing Fundamentals
-│   │   ├── 1.1.4 — Sass versus Plain CSS
-│   │   ├── 1.1.5 — Compile-Time versus Browser Runtime Execution
-│   │   └── 1.1.6 — Sass Use Cases and Limitations
+Lesson 1.1 — Introduction to Software Testing
+│   │   ├── 1.1.1 — What Is Software Testing?
+│   │   ├── 1.1.2 — Why Software Testing Is Necessary
+│   │   ├── 1.1.3 — Expected and Actual Software Behavior
+│   │   ├── 1.1.4 — Errors, Defects and Failures
+│   │   ├── 1.1.5 — Testing and Debugging
+│   │   └── 1.1.6 — Benefits and Limitations of Testing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 1.2 section:
 ```
-01. Sass Foundations and Development Environment
+01. Software Testing and Quality Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — CSS Foundations for Sass
-│   │   ├── 1.2.1 — CSS Selectors and Declarations
-│   │   ├── 1.2.2 — Cascade, Specificity and Inheritance
-│   │   ├── 1.2.3 — CSS Box Model and Measurement Units
-│   │   ├── 1.2.4 — Colors and Typography
-│   │   ├── 1.2.5 — Responsive Layouts and Media Queries
-│   │   └── 1.2.6 — CSS Custom Properties and Native Nesting
+Lesson 1.2 — Software Quality Fundamentals
+│   │   ├── 1.2.1 — What Is Software Quality?
+│   │   ├── 1.2.2 — Functional Suitability
+│   │   ├── 1.2.3 — Reliability and Performance Efficiency
+│   │   ├── 1.2.4 — Usability, Accessibility and Compatibility
+│   │   ├── 1.2.5 — Security and Maintainability
+│   │   └── 1.2.6 — Measuring Quality Against User Expectations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 1.3 section:
 ```
-01. Sass Foundations and Development Environment
+01. Software Testing and Quality Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Sass Implementations and Syntax Styles
-│   │   ├── 1.3.1 — Dart Sass Compiler Architecture
-│   │   ├── 1.3.2 — SCSS Syntax
-│   │   ├── 1.3.3 — Indented Sass Syntax
-│   │   ├── 1.3.4 — Comparing SCSS and Indented Sass
-│   │   ├── 1.3.5 — Legacy Ruby Sass and LibSass
-│   │   └── 1.3.6 — Selecting a Modern Sass Implementation
+Lesson 1.3 — Quality Assurance and Quality Control
+│   │   ├── 1.3.1 — Quality Assurance (QA)
+│   │   ├── 1.3.2 — Quality Control (QC)
+│   │   ├── 1.3.3 — Verification and Validation
+│   │   ├── 1.3.4 — Process-Oriented and Product-Oriented Quality
+│   │   ├── 1.3.5 — Defect Prevention and Defect Detection
+│   │   └── 1.3.6 — Responsibilities of Testing and Quality Engineers
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 1.4 section:
 ```
-01. Sass Foundations and Development Environment
+01. Software Testing and Quality Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Installing and Configuring Sass
-│   │   ├── 1.4.1 — Standalone Dart Sass Installation
-│   │   ├── 1.4.2 — Node.js and npm Fundamentals
-│   │   ├── 1.4.3 — Installing Sass through npm
-│   │   ├── 1.4.4 — Sass Command-Line Interface
-│   │   ├── 1.4.5 — Editor Support and Syntax Highlighting
-│   │   └── 1.4.6 — Compiler Version and Dependency Management
+Lesson 1.4 — Fundamental Testing Principles
+│   │   ├── 1.4.1 — Testing Shows the Presence of Defects
+│   │   ├── 1.4.2 — Exhaustive Testing Is Impossible
+│   │   ├── 1.4.3 — Early Testing and Defect Prevention
+│   │   ├── 1.4.4 — Defect Clustering
+│   │   ├── 1.4.5 — Tests Losing Their Effectiveness
+│   │   ├── 1.4.6 — Context-Dependent Testing
+│   │   └── 1.4.7 — Absence-of-Defects Fallacy
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 1.5 section:
 ```
-01. Sass Foundations and Development Environment
+01. Software Testing and Quality Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Creating the First Sass Project
-│       ├── 1.5.1 — Creating SCSS Source Files
-│       ├── 1.5.2 — Compiling SCSS into CSS
-│       ├── 1.5.3 — Connecting Generated CSS to HTML
-│       ├── 1.5.4 — Automatic Compilation with Watch Mode
-│       ├── 1.5.5 — Source and Output Directory Organization
-│       └── 1.5.6 — Inspecting Compiled Styles in the Browser
+Lesson 1.5 — Testing Classification and Terminology
+│       ├── 1.5.1 — Functional and Non-Functional Testing
+│       ├── 1.5.2 — Static and Dynamic Testing
+│       ├── 1.5.3 — Manual and Automated Testing
+│       ├── 1.5.4 — Black-Box, White-Box and Gray-Box Testing
+│       ├── 1.5.5 — Positive and Negative Testing
+│       └── 1.5.6 — Test Levels Versus Test Types
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 2.1 section:
 ```
-02. Sass Syntax, Variables and Selector Architecture
+02. Software Development Lifecycle and Testing Processes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Sass Stylesheet Structure
-│   │   ├── 2.1.1 — Style Rules and Property Declarations
-│   │   ├── 2.1.2 — Sass Statements and Expressions
-│   │   ├── 2.1.3 — Silent and Loud Comments
-│   │   ├── 2.1.4 — Sass At-Rules
-│   │   ├── 2.1.5 — Whitespace and Statement Boundaries
-│   │   └── 2.1.6 — Sass Parsing and Compilation Errors
+Lesson 2.1 — Software Development Lifecycle
+│   │   ├── 2.1.1 — Requirements and Planning
+│   │   ├── 2.1.2 — Software Design and Implementation
+│   │   ├── 2.1.3 — Testing and Deployment
+│   │   ├── 2.1.4 — Maintenance and Software Evolution
+│   │   ├── 2.1.5 — Waterfall and V-Model Development
+│   │   └── 2.1.6 — Iterative and Incremental Development
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 2.2 section:
 ```
-02. Sass Syntax, Variables and Selector Architecture
+02. Software Development Lifecycle and Testing Processes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Sass Variables and Scope
-│   │   ├── 2.2.1 — Declaring Variables with the Dollar Prefix
-│   │   ├── 2.2.2 — Referencing Variable Values
-│   │   ├── 2.2.3 — Variable Reassignment and Evaluation Order
-│   │   ├── 2.2.4 — Global and Local Variable Scope
-│   │   ├── 2.2.5 — Default Variables with !default
-│   │   ├── 2.2.6 — Global Assignment with !global
-│   │   └── 2.2.7 — Sass Variables versus CSS Custom Properties
+Lesson 2.2 — Software Testing Lifecycle
+│   │   ├── 2.2.1 — Requirement Analysis
+│   │   ├── 2.2.2 — Test Planning
+│   │   ├── 2.2.3 — Test Analysis and Design
+│   │   ├── 2.2.4 — Test Implementation and Environment Setup
+│   │   ├── 2.2.5 — Test Execution and Defect Reporting
+│   │   └── 2.2.6 — Test Completion and Evaluation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 2.3 section:
 ```
-02. Sass Syntax, Variables and Selector Architecture
+02. Software Development Lifecycle and Testing Processes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Nested Style Rules
-│   │   ├── 2.3.1 — Parent and Child Selector Relationships
-│   │   ├── 2.3.2 — Nested Descendant Selectors
-│   │   ├── 2.3.3 — Nesting Selector Lists and Combinators
-│   │   ├── 2.3.4 — Nested Property Declarations
-│   │   ├── 2.3.5 — Mixed Declarations and Nested Rule Ordering
-│   │   └── 2.3.6 — Avoiding Deep Nesting and Specificity Growth
+Lesson 2.3 — Requirements Analysis for Testing
+│   │   ├── 2.3.1 — Business and Functional Requirements
+│   │   ├── 2.3.2 — Non-Functional Requirements
+│   │   ├── 2.3.3 — User Stories and Acceptance Criteria
+│   │   ├── 2.3.4 — Identifying Ambiguous and Missing Requirements
+│   │   ├── 2.3.5 — Requirement Testability
+│   │   └── 2.3.6 — Requirements Traceability
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 2.4 section:
 ```
-02. Sass Syntax, Variables and Selector Architecture
+02. Software Development Lifecycle and Testing Processes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Parent Selectors and Dynamic Selector Construction
-│   │   ├── 2.4.1 — Parent Selector References with &
-│   │   ├── 2.4.2 — Pseudo-Class and Pseudo-Element Nesting
-│   │   ├── 2.4.3 — Parent Selector Prefixes and Suffixes
-│   │   ├── 2.4.4 — Contextual Selector Construction
-│   │   ├── 2.4.5 — Interpolation in Selectors
-│   │   └── 2.4.6 — Sass Nesting versus Native CSS Nesting
+Lesson 2.4 — Agile Testing
+│   │   ├── 2.4.1 — Agile Development Principles
+│   │   ├── 2.4.2 — Scrum Roles, Events and Iterations
+│   │   ├── 2.4.3 — Testing Within a Sprint
+│   │   ├── 2.4.4 — Agile Testing Quadrants
+│   │   ├── 2.4.5 — Definition of Ready and Definition of Done
+│   │   └── 2.4.6 — Continuous Collaboration and Feedback
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Sass (SCSS)
+Subject Software Testing
 
 create lesson 2.5 section:
 ```
-02. Sass Syntax, Variables and Selector Architecture
+02. Software Development Lifecycle and Testing Processes
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Interpolation and CSS At-Rule Integration
-│       ├── 2.5.1 — Interpolation Syntax and Expression Substitution
-│       ├── 2.5.2 — Dynamic Property Names and Values
-│       ├── 2.5.3 — Interpolation in Strings and Custom Properties
-│       ├── 2.5.4 — Nested Media Queries and Feature Queries
-│       ├── 2.5.5 — Escaping Nested Rules with @at-root
-│       └── 2.5.6 — Predicting Generated CSS Rule Structures
+Lesson 2.5 — Shift-Left and Shift-Right Testing
+│       ├── 2.5.1 — Testing During Requirements and Design
+│       ├── 2.5.2 — Early Automated Quality Checks
+│       ├── 2.5.3 — Continuous Testing in DevOps
+│       ├── 2.5.4 — Production Validation and Shift-Right Testing
+│       ├── 2.5.5 — Feedback from Production Defects
+│       └── 2.5.6 — Building Quality Across the Software Lifecycle
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

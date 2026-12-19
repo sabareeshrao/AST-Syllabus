@@ -2,476 +2,239 @@
 
 ## Subjects in this batch
 
-- Embedded Systems
-- Express.js
-- Flutter
+- GitHub Actions
+- Graph Databases
+- GraphQL
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 1.1 section:
 ```
-01. Embedded Systems Foundations
+01. Software Automation and GitHub Actions Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Embedded Systems
-│   │   ├── 1.1.1 — What Is an Embedded System?
-│   │   ├── 1.1.2 — Dedicated Computing and Application-Specific Functions
-│   │   ├── 1.1.3 — Embedded Systems Versus General-Purpose Computers
-│   │   ├── 1.1.4 — Hardware, Firmware and Software Integration
-│   │   ├── 1.1.5 — Input, Processing and Output Architecture
-│   │   └── 1.1.6 — Embedded System Applications Across Industries
+Lesson 1.1 — Introduction to Software Automation
+│   │   ├── 1.1.1 — Software Development Lifecycle
+│   │   ├── 1.1.2 — Source Code, Builds and Artifacts
+│   │   ├── 1.1.3 — Manual Build and Deployment Workflows
+│   │   ├── 1.1.4 — Repetitive Development Operations
+│   │   ├── 1.1.5 — Event-Driven Automation
+│   │   └── 1.1.6 — Automated Software Delivery
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 1.2 section:
 ```
-01. Embedded Systems Foundations
+01. Software Automation and GitHub Actions Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Embedded System Classification
-│   │   ├── 1.2.1 — Standalone Embedded Systems
-│   │   ├── 1.2.2 — Networked Embedded Systems
-│   │   ├── 1.2.3 — Portable and Battery-Powered Systems
-│   │   ├── 1.2.4 — Real-Time Embedded Systems
-│   │   ├── 1.2.5 — Safety-Critical and Mission-Critical Systems
-│   │   └── 1.2.6 — Cyber-Physical Systems and IoT Devices
+Lesson 1.2 — Continuous Integration and Continuous Delivery
+│   │   ├── 1.2.1 — Continuous Integration (CI)
+│   │   ├── 1.2.2 — Continuous Delivery
+│   │   ├── 1.2.3 — Continuous Deployment
+│   │   ├── 1.2.4 — Build, Test and Deployment Stages
+│   │   ├── 1.2.5 — Automated Feedback and Quality Gates
+│   │   └── 1.2.6 — CI/CD Workflow Design
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 1.3 section:
 ```
-01. Embedded Systems Foundations
+01. Software Automation and GitHub Actions Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Embedded Hardware and Software Architecture
-│   │   ├── 1.3.1 — Processing Units and Memory
-│   │   ├── 1.3.2 — Sensors, Actuators and Communication Interfaces
-│   │   ├── 1.3.3 — Firmware and Device Drivers
-│   │   ├── 1.3.4 — Hardware Abstraction Layers
-│   │   ├── 1.3.5 — Bare-Metal and Operating System-Based Architecture
-│   │   └── 1.3.6 — End-to-End Embedded Data and Control Flow
+Lesson 1.3 — Introduction to GitHub Actions
+│   │   ├── 1.3.1 — What Is GitHub Actions?
+│   │   ├── 1.3.2 — Repository-Integrated Automation
+│   │   ├── 1.3.3 — Workflows and Workflow Runs
+│   │   ├── 1.3.4 — Events, Jobs and Steps
+│   │   ├── 1.3.5 — Actions and Runners
+│   │   └── 1.3.6 — GitHub Actions Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 1.4 section:
 ```
-01. Embedded Systems Foundations
+01. Software Automation and GitHub Actions Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Embedded System Design Constraints
-│   │   ├── 1.4.1 — Processing and Memory Limitations
-│   │   ├── 1.4.2 — Real-Time Deadlines and Determinism
-│   │   ├── 1.4.3 — Energy and Thermal Constraints
-│   │   ├── 1.4.4 — Physical Size and Hardware Cost
-│   │   ├── 1.4.5 — Reliability and Environmental Requirements
-│   │   └── 1.4.6 — Hardware-Software Design Trade-Offs
+Lesson 1.4 — Git and GitHub Prerequisites
+│   │   ├── 1.4.1 — Git Repository Fundamentals
+│   │   ├── 1.4.2 — Commits and Commit Identifiers
+│   │   ├── 1.4.3 — Branches, Tags and References
+│   │   ├── 1.4.4 — Remote Repositories and Push Operations
+│   │   ├── 1.4.5 — Pull Requests and Merge Operations
+│   │   └── 1.4.6 — GitHub Repository Settings and Permissions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 1.5 section:
 ```
-01. Embedded Systems Foundations
+01. Software Automation and GitHub Actions Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Embedded System Development Lifecycle
-│       ├── 1.5.1 — Functional and Nonfunctional Requirements
-│       ├── 1.5.2 — System Architecture and Component Selection
-│       ├── 1.5.3 — Hardware and Firmware Prototyping
-│       ├── 1.5.4 — System Integration and Verification
-│       ├── 1.5.5 — Manufacturing and Device Deployment
-│       └── 1.5.6 — Maintenance and Product Lifecycle Management
+Lesson 1.5 — GitHub Actions Execution Architecture
+│       ├── 1.5.1 — GitHub Event Processing
+│       ├── 1.5.2 — Workflow Definition and Job Scheduling
+│       ├── 1.5.3 — Runner Allocation
+│       ├── 1.5.4 — Execution Environment Preparation
+│       ├── 1.5.5 — Step Execution and Result Collection
+│       └── 1.5.6 — Workflow Completion and Status Reporting
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 2.1 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. YAML and Workflow Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Basic Electrical Quantities
-│   │   ├── 2.1.1 — Electric Charge and Current
-│   │   ├── 2.1.2 — Voltage and Potential Difference
-│   │   ├── 2.1.3 — Resistance and Conductance
-│   │   ├── 2.1.4 — Ohm's Law
-│   │   ├── 2.1.5 — Electrical Power and Energy
-│   │   └── 2.1.6 — Ground and Voltage References
+Lesson 2.1 — YAML Fundamentals
+│   │   ├── 2.1.1 — What Is YAML?
+│   │   ├── 2.1.2 — Key-Value Pairs and Scalar Values
+│   │   ├── 2.1.3 — Lists and Sequences
+│   │   ├── 2.1.4 — Nested Mappings and Indentation
+│   │   ├── 2.1.5 — Quoted and Unquoted Values
+│   │   ├── 2.1.6 — Multi-Line Block Scalars
+│   │   └── 2.1.7 — YAML Parsing and Common Syntax Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 2.2 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. YAML and Workflow Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Electrical Circuit Analysis
-│   │   ├── 2.2.1 — Open and Closed Electrical Circuits
-│   │   ├── 2.2.2 — Series and Parallel Connections
-│   │   ├── 2.2.3 — Kirchhoff's Current Law
-│   │   ├── 2.2.4 — Kirchhoff's Voltage Law
-│   │   ├── 2.2.5 — Voltage Dividers and Current Dividers
-│   │   └── 2.2.6 — Circuit Loading and Source Impedance
+Lesson 2.2 — GitHub Actions Workflow File Structure
+│   │   ├── 2.2.1 — The .github/workflows Directory
+│   │   ├── 2.2.2 — Workflow File Naming
+│   │   ├── 2.2.3 — Workflow Name and Run Name
+│   │   ├── 2.2.4 — Trigger Configuration with on
+│   │   ├── 2.2.5 — Job Configuration with jobs
+│   │   └── 2.2.6 — Workflow-Level Properties and Schema
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 2.3 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. YAML and Workflow Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Passive and Semiconductor Components
-│   │   ├── 2.3.1 — Resistors and Tolerance
-│   │   ├── 2.3.2 — Capacitors and Charge Storage
-│   │   ├── 2.3.3 — Inductors and Magnetic Energy
-│   │   ├── 2.3.4 — Diodes and Rectification
-│   │   ├── 2.3.5 — Bipolar Junction Transistors
-│   │   ├── 2.3.6 — MOSFETs and Electronic Switching
-│   │   └── 2.3.7 — Operational Amplifiers and Signal Conditioning
+Lesson 2.3 — Creating the First Workflow
+│   │   ├── 2.3.1 — Creating a Workflow YAML File
+│   │   ├── 2.3.2 — Selecting a Triggering Event
+│   │   ├── 2.3.3 — Defining a Job Identifier
+│   │   ├── 2.3.4 — Selecting a Runner with runs-on
+│   │   ├── 2.3.5 — Running Commands with steps and run
+│   │   └── 2.3.6 — Committing and Executing the Workflow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 2.4 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. YAML and Workflow Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Power Supply and Circuit Protection
-│   │   ├── 2.4.1 — DC Power Sources and Regulated Supplies
-│   │   ├── 2.4.2 — Linear and Switching Voltage Regulators
-│   │   ├── 2.4.3 — Buck and Boost Converter Fundamentals
-│   │   ├── 2.4.4 — Decoupling and Bypass Capacitors
-│   │   ├── 2.4.5 — Overcurrent and Reverse-Polarity Protection
-│   │   ├── 2.4.6 — Transient Suppression and Flyback Protection
-│   │   └── 2.4.7 — Power Supply Noise and Voltage Stability
+Lesson 2.4 — Workflow Runs and GitHub Actions Interface
+│   │   ├── 2.4.1 — Navigating the Actions Tab
+│   │   ├── 2.4.2 — Workflow Run History
+│   │   ├── 2.4.3 — Job Graph and Step Status
+│   │   ├── 2.4.4 — Viewing Execution Logs
+│   │   ├── 2.4.5 — Cancelling and Re-Running Workflows
+│   │   └── 2.4.6 — Understanding Success, Failure and Skipped Statuses
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embedded Systems
+Subject GitHub Actions
 
 create lesson 2.5 section:
 ```
-02. Electrical and Electronic Engineering Foundations
+02. YAML and Workflow Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Circuit Prototyping and Safe Measurement
-│       ├── 2.5.1 — Circuit Symbols and Schematic Reading
-│       ├── 2.5.2 — Breadboards and Prototype Connections
-│       ├── 2.5.3 — Multimeter Measurements
-│       ├── 2.5.4 — Oscilloscopes and Waveform Interpretation
-│       ├── 2.5.5 — Logic Analyzers and Digital Signal Inspection
-│       ├── 2.5.6 — Electrostatic Discharge and Component Handling
-│       └── 2.5.7 — Safe Low-Voltage Circuit Testing and Troubleshooting
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Express.js
-
-create lesson 1.1 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Express.js
-│   │   ├── 1.1.1 — What Is Express.js?
-│   │   ├── 1.1.2 — Web Frameworks and Their Responsibilities
-│   │   ├── 1.1.3 — Node.js Runtime and Express Framework Relationships
-│   │   ├── 1.1.4 — Routing and Middleware Architecture
-│   │   ├── 1.1.5 — Express versus Native HTTP Servers
-│   │   └── 1.1.6 — Express.js Use Cases and Limitations
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.2 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — JavaScript Essentials for Express
-│   │   ├── 1.2.1 — Variables, Values and Data Types
-│   │   ├── 1.2.2 — Functions and Callback Functions
-│   │   ├── 1.2.3 — Objects, Arrays and Destructuring
-│   │   ├── 1.2.4 — Conditional Statements and Collection Processing
-│   │   ├── 1.2.5 — Scope, Closures and Higher-Order Functions
-│   │   ├── 1.2.6 — Promises and Async/Await
-│   │   └── 1.2.7 — JavaScript Modules and Exception Handling
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.3 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Node.js Foundations for Express
-│   │   ├── 1.3.1 — Server-Side JavaScript Execution
-│   │   ├── 1.3.2 — Node.js Event Loop and Nonblocking I/O
-│   │   ├── 1.3.3 — CommonJS and ECMAScript Modules
-│   │   ├── 1.3.4 — npm and Package Dependencies
-│   │   ├── 1.3.5 — Environment Variables and Process Configuration
-│   │   └── 1.3.6 — Node.js HTTP Server Fundamentals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.4 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Express Installation and Project Setup
-│   │   ├── 1.4.1 — Selecting a Supported Node.js Release
-│   │   ├── 1.4.2 — Initializing an npm Project
-│   │   ├── 1.4.3 — Installing Express and Managing Versions
-│   │   ├── 1.4.4 — Creating the Application Entry Point
-│   │   ├── 1.4.5 — Development Scripts and Automatic Restart
-│   │   └── 1.4.6 — Organizing Configuration and Source Files
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 1.5 section:
-```
-01. Express.js Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Building the First Express Application
-│       ├── 1.5.1 — Creating an Application with express()
-│       ├── 1.5.2 — Defining the First HTTP Route
-│       ├── 1.5.3 — Starting the Server with app.listen()
-│       ├── 1.5.4 — Sending Text and JSON Responses
-│       ├── 1.5.5 — Testing Requests with Browser and HTTP Clients
-│       └── 1.5.6 — Debugging Application Startup and Connection Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.1 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Web Communication Fundamentals
-│   │   ├── 2.1.1 — Clients, Servers and Network Connections
-│   │   ├── 2.1.2 — IP Addresses, Ports and Domain Names
-│   │   ├── 2.1.3 — Uniform Resource Locators
-│   │   ├── 2.1.4 — HTTP Request and Response Messages
-│   │   ├── 2.1.5 — Stateless Communication and Persistent Connections
-│   │   └── 2.1.6 — HTTP versus HTTPS
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.2 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — HTTP Methods and Response Status Codes
-│   │   ├── 2.2.1 — Retrieving Resources with GET
-│   │   ├── 2.2.2 — Creating Resources with POST
-│   │   ├── 2.2.3 — Replacing and Updating Resources with PUT and PATCH
-│   │   ├── 2.2.4 — Removing Resources with DELETE
-│   │   ├── 2.2.5 — HEAD and OPTIONS Requests
-│   │   ├── 2.2.6 — HTTP Status Code Categories
-│   │   └── 2.2.7 — Safe and Idempotent HTTP Method Semantics
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.3 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — HTTP Headers, Message Bodies and Content Types
-│   │   ├── 2.3.1 — HTTP Header Names and Values
-│   │   ├── 2.3.2 — Content-Type and Accept Headers
-│   │   ├── 2.3.3 — JSON and URL-Encoded Message Bodies
-│   │   ├── 2.3.4 — Multipart and Binary Request Bodies
-│   │   ├── 2.3.5 — Authorization and Cookie Headers
-│   │   └── 2.3.6 — Cache-Control and Conditional Request Headers
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.4 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Express Application and Request Lifecycle
-│   │   ├── 2.4.1 — Incoming Network Connections
-│   │   ├── 2.4.2 — Node.js HTTP Request Parsing
-│   │   ├── 2.4.3 — Express Request and Response Object Extensions
-│   │   ├── 2.4.4 — Middleware Stack Traversal
-│   │   ├── 2.4.5 — Route Matching and Handler Execution
-│   │   ├── 2.4.6 — Response Serialization and Transmission
-│   │   └── 2.4.7 — Request Completion and Resource Cleanup
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Express.js
-
-create lesson 2.5 section:
-```
-02. HTTP Protocol and Express Request-Response Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Express Application Configuration
-│       ├── 2.5.1 — Application Settings with app.set()
-│       ├── 2.5.2 — Reading Settings with app.get()
-│       ├── 2.5.3 — Enabling and Disabling Application Options
-│       ├── 2.5.4 — Application-Level Data with app.locals
-│       ├── 2.5.5 — Development and Production Environments
-│       └── 2.5.6 — Configuration Boundaries and Application Initialization
+Lesson 2.5 — Using Existing Actions
+│       ├── 2.5.1 — Actions as Reusable Automation Components
+│       ├── 2.5.2 — GitHub Marketplace and Action Repositories
+│       ├── 2.5.3 — Referencing Actions with uses
+│       ├── 2.5.4 — Action Versions, Tags and Commit SHAs
+│       ├── 2.5.5 — Passing Action Inputs with with
+│       └── 2.5.6 — Reading Action Documentation and Metadata
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -480,220 +243,456 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 1.1 section:
 ```
-01. Programming and Flutter Foundations
+01. Introduction to Graph Databases
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Programming
-│   │   ├── 1.1.1 — Programs and Instructions
-│   │   ├── 1.1.2 — Input, Processing and Output
-│   │   ├── 1.1.3 — Algorithms and Problem Decomposition
-│   │   ├── 1.1.4 — Source Code and Program Execution
-│   │   └── 1.1.5 — Programming Languages and Application Development
+Lesson 1.1 — Graph Database Fundamentals
+│   │   ├── 1.1.1 — What Is a Graph Database?
+│   │   ├── 1.1.2 — Entities and Relationships
+│   │   ├── 1.1.3 — Nodes, Edges and Properties
+│   │   ├── 1.1.4 — Connected Data and Relationship-Based Queries
+│   │   └── 1.1.5 — Real-World Graph Database Use Cases
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 1.2 section:
 ```
-01. Programming and Flutter Foundations
+01. Introduction to Graph Databases
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Introduction to Application Development
-│   │   ├── 1.2.1 — User Interfaces and Application Logic
-│   │   ├── 1.2.2 — Native Application Development
-│   │   ├── 1.2.3 — Cross-Platform Application Development
-│   │   ├── 1.2.4 — Application State and User Events
-│   │   └── 1.2.5 — Frontend and Backend Responsibilities
+Lesson 1.2 — Graph Databases Versus Other Databases
+│   │   ├── 1.2.1 — Relational Data and Foreign Keys
+│   │   ├── 1.2.2 — Document-Oriented Data Models
+│   │   ├── 1.2.3 — Graph Relationships Versus SQL Joins
+│   │   ├── 1.2.4 — Graph Versus Vector Databases
+│   │   └── 1.2.5 — Selecting a Database for Connected Data
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 1.3 section:
 ```
-01. Programming and Flutter Foundations
+01. Introduction to Graph Databases
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Introduction to Flutter
-│   │   ├── 1.3.1 — What Is Flutter?
-│   │   ├── 1.3.2 — Flutter Framework and Dart Language
-│   │   ├── 1.3.3 — Declarative and Widget-Based UI Development
-│   │   ├── 1.3.4 — Flutter Rendering and Platform Independence
-│   │   └── 1.3.5 — Flutter Application Targets and Use Cases
+Lesson 1.3 — Graph Data Models
+│   │   ├── 1.3.1 — Labeled Property Graphs
+│   │   ├── 1.3.2 — Resource Description Framework Graphs
+│   │   ├── 1.3.3 — Triple Stores
+│   │   ├── 1.3.4 — Hypergraphs and Multi-Entity Relationships
+│   │   └── 1.3.5 — Comparing Graph Model Capabilities
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 1.4 section:
 ```
-01. Programming and Flutter Foundations
+01. Introduction to Graph Databases
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Flutter Development Environment
-│   │   ├── 1.4.1 — Flutter SDK and Dart SDK
-│   │   ├── 1.4.2 — Development Editors and Flutter Plugins
-│   │   ├── 1.4.3 — Android SDK, Xcode and Platform Toolchains
-│   │   ├── 1.4.4 — Emulators, Simulators and Physical Devices
-│   │   └── 1.4.5 — Environment Verification with flutter doctor
+Lesson 1.4 — Graph Database Architecture
+│   │   ├── 1.4.1 — Graph Storage Layer
+│   │   ├── 1.4.2 — Node and Relationship Indexes
+│   │   ├── 1.4.3 — Query Processing Layer
+│   │   ├── 1.4.4 — Traversal and Transaction Engines
+│   │   └── 1.4.5 — End-to-End Graph Query Execution
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 1.5 section:
 ```
-01. Programming and Flutter Foundations
+01. Introduction to Graph Databases
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Creating and Running Flutter Applications
-│   │   ├── 1.5.1 — Creating a Flutter Project
-│   │   ├── 1.5.2 — Flutter Project Directory Structure
-│   │   ├── 1.5.3 — The pubspec.yaml Configuration File
-│   │   ├── 1.5.4 — Debug Execution and Device Selection
-│   │   └── 1.5.5 — Hot Reload, Hot Restart and Full Restart
+Lesson 1.5 — Graph Database Ecosystem
+│       ├── 1.5.1 — Native Graph Database Engines
+│       ├── 1.5.2 — Graph Layers on General-Purpose Databases
+│       ├── 1.5.3 — Graph Query Languages
+│       ├── 1.5.4 — Graph Analytics Engines
+│       └── 1.5.5 — Local, Distributed and Managed Graph Systems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 2.1 section:
 ```
-02. Dart Syntax, Types and Control Flow
+02. Graph Theory and Mathematical Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Dart Program Structure
-│   │   ├── 2.1.1 — Dart Source Files and the main Function
-│   │   ├── 2.1.2 — Statements and Expressions
-│   │   ├── 2.1.3 — Identifiers, Keywords and Comments
-│   │   ├── 2.1.4 — Libraries and Import Declarations
-│   │   └── 2.1.5 — Dart Compilation and Execution
+Lesson 2.1 — Graph Components and Graph Types
+│   │   ├── 2.1.1 — Vertices and Edges
+│   │   ├── 2.1.2 — Directed and Undirected Graphs
+│   │   ├── 2.1.3 — Weighted and Unweighted Graphs
+│   │   ├── 2.1.4 — Simple Graphs and Multigraphs
+│   │   └── 2.1.5 — Self-Loops and Parallel Edges
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 2.2 section:
 ```
-02. Dart Syntax, Types and Control Flow
+02. Graph Theory and Mathematical Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Variables and Data Types
-│   │   ├── 2.2.1 — Variable Declarations and Type Inference
-│   │   ├── 2.2.2 — Integer and Floating-Point Types
-│   │   ├── 2.2.3 — Boolean and String Types
-│   │   ├── 2.2.4 — Object, dynamic, void and Never
-│   │   └── 2.2.5 — final, const and Runtime versus Compile-Time Values
+Lesson 2.2 — Graph Representations
+│   │   ├── 2.2.1 — Edge Lists
+│   │   ├── 2.2.2 — Adjacency Lists
+│   │   ├── 2.2.3 — Adjacency Matrices
+│   │   ├── 2.2.4 — Incidence Matrices
+│   │   └── 2.2.5 — Storage and Lookup Complexity
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 2.3 section:
 ```
-02. Dart Syntax, Types and Control Flow
+02. Graph Theory and Mathematical Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Operators and Expressions
-│   │   ├── 2.3.1 — Arithmetic and Assignment Operators
-│   │   ├── 2.3.2 — Equality and Relational Operators
-│   │   ├── 2.3.3 — Logical Operators and Short-Circuit Evaluation
-│   │   ├── 2.3.4 — Bitwise Operators and Type Tests
-│   │   └── 2.3.5 — Operator Precedence and Conditional Expressions
+Lesson 2.3 — Graph Connectivity
+│   │   ├── 2.3.1 — Adjacent Vertices and Neighborhoods
+│   │   ├── 2.3.2 — Node Degree, In-Degree and Out-Degree
+│   │   ├── 2.3.3 — Connected and Disconnected Graphs
+│   │   ├── 2.3.4 — Strong and Weak Connectivity
+│   │   └── 2.3.5 — Graph Density and Sparsity
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 2.4 section:
 ```
-02. Dart Syntax, Types and Control Flow
+02. Graph Theory and Mathematical Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Conditional Logic and Pattern Matching
-│   │   ├── 2.4.1 — If, Else and Nested Conditions
-│   │   ├── 2.4.2 — Switch Statements and Expressions
-│   │   ├── 2.4.3 — Variable and Destructuring Patterns
-│   │   ├── 2.4.4 — Conditional Pattern Matching and Guard Clauses
-│   │   └── 2.4.5 — Exhaustiveness and Branch Selection
+Lesson 2.4 — Walks, Paths and Cycles
+│   │   ├── 2.4.1 — Graph Walks
+│   │   ├── 2.4.2 — Trails and Simple Paths
+│   │   ├── 2.4.3 — Path Length and Path Weight
+│   │   ├── 2.4.4 — Cycles and Reachability
+│   │   └── 2.4.5 — Graph Distance and Diameter
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Flutter
+Subject Graph Databases
 
 create lesson 2.5 section:
 ```
-02. Dart Syntax, Types and Control Flow
+02. Graph Theory and Mathematical Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Loops and Iterative Programming
-│   │   ├── 2.5.1 — For and For-In Loops
-│   │   ├── 2.5.2 — While and Do-While Loops
-│   │   ├── 2.5.3 — Break, Continue and Labeled Statements
-│   │   ├── 2.5.4 — Counters, Accumulators and Nested Iteration
-│   │   └── 2.5.5 — Loop Tracing and Boundary Errors
+Lesson 2.5 — Specialized Graph Structures
+│       ├── 2.5.1 — Trees and Forests
+│       ├── 2.5.2 — Directed Acyclic Graphs
+│       ├── 2.5.3 — Bipartite Graphs
+│       ├── 2.5.4 — Complete Graphs and Cliques
+│       └── 2.5.5 — Small-World and Scale-Free Networks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject GraphQL
+
+create lesson 1.1 section:
+```
+01. GraphQL Foundations and API Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to GraphQL
+│   │   ├── 1.1.1 — What Is GraphQL?
+│   │   ├── 1.1.2 — GraphQL as a Query Language and Execution Runtime
+│   │   ├── 1.1.3 — Client-Defined Data Requirements
+│   │   ├── 1.1.4 — Strongly Typed API Contracts
+│   │   ├── 1.1.5 — GraphQL versus REST and RPC
+│   │   └── 1.1.6 — GraphQL Use Cases and Architectural Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 1.2 section:
+```
+01. GraphQL Foundations and API Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Web and API Communication Foundations
+│   │   ├── 1.2.1 — Clients, Servers and Network Communication
+│   │   ├── 1.2.2 — HTTP Requests and Responses
+│   │   ├── 1.2.3 — HTTP Methods, Headers and Status Codes
+│   │   ├── 1.2.4 — JSON Data Representation
+│   │   ├── 1.2.5 — API Endpoints and Service Interfaces
+│   │   └── 1.2.6 — Stateless Requests and Persistent Connections
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 1.3 section:
+```
+01. GraphQL Foundations and API Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Graph-Oriented Data Modeling
+│   │   ├── 1.3.1 — Entities, Attributes and Relationships
+│   │   ├── 1.3.2 — Nodes and Edges in Data Graphs
+│   │   ├── 1.3.3 — Traversing Related Data
+│   │   ├── 1.3.4 — Hierarchical Responses from Connected Data
+│   │   ├── 1.3.5 — GraphQL versus Graph Databases
+│   │   └── 1.3.6 — Modeling Application Domains as GraphQL Graphs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 1.4 section:
+```
+01. GraphQL Foundations and API Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — GraphQL System Architecture
+│   │   ├── 1.4.1 — GraphQL Clients and Servers
+│   │   ├── 1.4.2 — The GraphQL Schema
+│   │   ├── 1.4.3 — Operation Documents and Variables
+│   │   ├── 1.4.4 — Field Resolvers and Data Sources
+│   │   ├── 1.4.5 — Parsing, Validation and Execution
+│   │   ├── 1.4.6 — Response Assembly and Error Representation
+│   │   └── 1.4.7 — Tracing a Complete GraphQL Request
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 1.5 section:
+```
+01. GraphQL Foundations and API Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — GraphQL Development Environment
+│       ├── 1.5.1 — GraphQL Specifications and Reference Implementations
+│       ├── 1.5.2 — GraphiQL and GraphQL IDE Fundamentals
+│       ├── 1.5.3 — Connecting to a GraphQL Endpoint
+│       ├── 1.5.4 — Exploring an Example Schema
+│       ├── 1.5.5 — Executing the First GraphQL Query
+│       └── 1.5.6 — Inspecting Request Payloads and Response Data
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 2.1 section:
+```
+02. GraphQL Query Language and Operation Documents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — GraphQL Query Fundamentals
+│   │   ├── 2.1.1 — Operation Types and Operation Names
+│   │   ├── 2.1.2 — Selection Sets and Field Selection
+│   │   ├── 2.1.3 — Querying Scalar Fields
+│   │   ├── 2.1.4 — Querying Nested Object Fields
+│   │   ├── 2.1.5 — Querying Collections and Related Objects
+│   │   └── 2.1.6 — Understanding Query and Response Shape Relationships
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 2.2 section:
+```
+02. GraphQL Query Language and Operation Documents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Field Arguments and Operation Variables
+│   │   ├── 2.2.1 — Passing Arguments to Fields
+│   │   ├── 2.2.2 — Literal Argument Values
+│   │   ├── 2.2.3 — Declaring Operation Variables
+│   │   ├── 2.2.4 — Variable Types and Default Values
+│   │   ├── 2.2.5 — Supplying Runtime Variables through JSON
+│   │   ├── 2.2.6 — Variable Scope and Type Compatibility
+│   │   └── 2.2.7 — Distinguishing Omitted Values from Explicit Null
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 2.3 section:
+```
+02. GraphQL Query Language and Operation Documents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Aliases and Multiple Field Selections
+│   │   ├── 2.3.1 — Response Field Names and Aliases
+│   │   ├── 2.3.2 — Querying the Same Field with Different Arguments
+│   │   ├── 2.3.3 — Selecting Multiple Root Fields
+│   │   ├── 2.3.4 — Combining Nested Selection Sets
+│   │   ├── 2.3.5 — Field Selection Merging
+│   │   └── 2.3.6 — Avoiding Conflicting Response Field Names
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 2.4 section:
+```
+02. GraphQL Query Language and Operation Documents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — GraphQL Fragments and Reusable Selections
+│   │   ├── 2.4.1 — Named Fragment Definitions
+│   │   ├── 2.4.2 — Fragment Spreads and Selection Reuse
+│   │   ├── 2.4.3 — Fragment Type Conditions
+│   │   ├── 2.4.4 — Inline Fragments
+│   │   ├── 2.4.5 — Querying Interface and Union Types
+│   │   ├── 2.4.6 — Nested Fragments and Fragment Dependencies
+│   │   └── 2.4.7 — Fragment Validation and Circular Fragment Prevention
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject GraphQL
+
+create lesson 2.5 section:
+```
+02. GraphQL Query Language and Operation Documents
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Directives and Advanced Operation Composition
+│       ├── 2.5.1 — GraphQL Directive Syntax
+│       ├── 2.5.2 — Conditional Field Selection with @include
+│       ├── 2.5.3 — Conditional Field Exclusion with @skip
+│       ├── 2.5.4 — Combining Directives with Variables and Fragments
+│       ├── 2.5.5 — Documents Containing Multiple Operations
+│       ├── 2.5.6 — Operation Selection with operationName
+│       └── 2.5.7 — Building Reusable and Maintainable GraphQL Documents
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

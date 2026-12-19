@@ -2,472 +2,239 @@
 
 ## Subjects in this batch
 
-- Raspberry Pi
-- React
-- Redis
+- Sass
+- SciPy
+- Site Reliability Engineering (SRE)
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 1.1 section:
 ```
-01. Raspberry Pi and Single-Board Computing
+01. Sass Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Raspberry Pi
-│   │   ├── 1.1.1 — What Is Raspberry Pi?
-│   │   ├── 1.1.2 — Single-Board Computer Architecture
-│   │   ├── 1.1.3 — Raspberry Pi Versus Desktop Computers
-│   │   ├── 1.1.4 — Raspberry Pi Versus Microcontrollers
-│   │   ├── 1.1.5 — General-Purpose and Embedded Computing
-│   │   └── 1.1.6 — Raspberry Pi Applications and Use Cases
+Lesson 1.1 — Introduction to Sass
+│   │   ├── 1.1.1 — What Is Sass?
+│   │   ├── 1.1.2 — Limitations of Unstructured CSS
+│   │   ├── 1.1.3 — CSS Preprocessing Fundamentals
+│   │   ├── 1.1.4 — Sass versus Plain CSS
+│   │   ├── 1.1.5 — Compile-Time versus Browser Runtime Execution
+│   │   └── 1.1.6 — Sass Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 1.2 section:
 ```
-01. Raspberry Pi and Single-Board Computing
+01. Sass Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Raspberry Pi Hardware Families
-│   │   ├── 1.2.1 — Raspberry Pi Model B Family
-│   │   ├── 1.2.2 — Raspberry Pi Zero Family
-│   │   ├── 1.2.3 — Raspberry Pi Compute Modules
-│   │   ├── 1.2.4 — Raspberry Pi Keyboard Computers
-│   │   ├── 1.2.5 — Raspberry Pi Pico and Microcontroller Differences
-│   │   └── 1.2.6 — Selecting a Board Based on Project Requirements
+Lesson 1.2 — CSS Foundations for Sass
+│   │   ├── 1.2.1 — CSS Selectors and Declarations
+│   │   ├── 1.2.2 — Cascade, Specificity and Inheritance
+│   │   ├── 1.2.3 — CSS Box Model and Measurement Units
+│   │   ├── 1.2.4 — Colors and Typography
+│   │   ├── 1.2.5 — Responsive Layouts and Media Queries
+│   │   └── 1.2.6 — CSS Custom Properties and Native Nesting
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 1.3 section:
 ```
-01. Raspberry Pi and Single-Board Computing
+01. Sass Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Raspberry Pi Hardware Architecture
-│   │   ├── 1.3.1 — System-on-Chip Architecture
-│   │   ├── 1.3.2 — ARM Processor and CPU Cores
-│   │   ├── 1.3.3 — GPU and Multimedia Processing
-│   │   ├── 1.3.4 — RAM and Shared Memory Architecture
-│   │   ├── 1.3.5 — Storage and Peripheral Controllers
-│   │   └── 1.3.6 — Input, Output and Internal Data Flow
+Lesson 1.3 — Sass Implementations and Syntax Styles
+│   │   ├── 1.3.1 — Dart Sass Compiler Architecture
+│   │   ├── 1.3.2 — SCSS Syntax
+│   │   ├── 1.3.3 — Indented Sass Syntax
+│   │   ├── 1.3.4 — Comparing SCSS and Indented Sass
+│   │   ├── 1.3.5 — Legacy Ruby Sass and LibSass
+│   │   └── 1.3.6 — Selecting a Modern Sass Implementation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 1.4 section:
 ```
-01. Raspberry Pi and Single-Board Computing
+01. Sass Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Physical Ports and Connectors
-│   │   ├── 1.4.1 — Power Input Connectors
-│   │   ├── 1.4.2 — USB Interfaces and Peripheral Connections
-│   │   ├── 1.4.3 — HDMI and Display Interfaces
-│   │   ├── 1.4.4 — Ethernet and Wireless Connectivity
-│   │   ├── 1.4.5 — Camera and Display Ribbon Interfaces
-│   │   ├── 1.4.6 — GPIO Header and Expansion Boards
-│   │   └── 1.4.7 — Model-Specific PCIe and Expansion Interfaces
+Lesson 1.4 — Installing and Configuring Sass
+│   │   ├── 1.4.1 — Standalone Dart Sass Installation
+│   │   ├── 1.4.2 — Node.js and npm Fundamentals
+│   │   ├── 1.4.3 — Installing Sass through npm
+│   │   ├── 1.4.4 — Sass Command-Line Interface
+│   │   ├── 1.4.5 — Editor Support and Syntax Highlighting
+│   │   └── 1.4.6 — Compiler Version and Dependency Management
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 1.5 section:
 ```
-01. Raspberry Pi and Single-Board Computing
+01. Sass Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Power, Storage and Hardware Preparation
-│       ├── 1.5.1 — Power Supply Requirements and USB Power
-│       ├── 1.5.2 — Undervoltage and Power Stability
-│       ├── 1.5.3 — MicroSD Cards and Storage Performance
-│       ├── 1.5.4 — USB and NVMe Storage Options
-│       ├── 1.5.5 — Thermal Management and Cooling
-│       └── 1.5.6 — Safe Hardware Assembly and Handling
+Lesson 1.5 — Creating the First Sass Project
+│       ├── 1.5.1 — Creating SCSS Source Files
+│       ├── 1.5.2 — Compiling SCSS into CSS
+│       ├── 1.5.3 — Connecting Generated CSS to HTML
+│       ├── 1.5.4 — Automatic Compilation with Watch Mode
+│       ├── 1.5.5 — Source and Output Directory Organization
+│       └── 1.5.6 — Inspecting Compiled Styles in the Browser
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 2.1 section:
 ```
-02. Raspberry Pi Operating System and Initial Setup
+02. Sass Syntax, Variables and Selector Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Operating System Installation
-│   │   ├── 2.1.1 — Operating Systems for Raspberry Pi
-│   │   ├── 2.1.2 — Raspberry Pi OS and Debian Foundations
-│   │   ├── 2.1.3 — Desktop and Lite Operating System Editions
-│   │   ├── 2.1.4 — Operating System Images and Raspberry Pi Imager
-│   │   ├── 2.1.5 — Advanced Installation Configuration
-│   │   └── 2.1.6 — Writing and Verifying Boot Media
+Lesson 2.1 — Sass Stylesheet Structure
+│   │   ├── 2.1.1 — Style Rules and Property Declarations
+│   │   ├── 2.1.2 — Sass Statements and Expressions
+│   │   ├── 2.1.3 — Silent and Loud Comments
+│   │   ├── 2.1.4 — Sass At-Rules
+│   │   ├── 2.1.5 — Whitespace and Statement Boundaries
+│   │   └── 2.1.6 — Sass Parsing and Compilation Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 2.2 section:
 ```
-02. Raspberry Pi Operating System and Initial Setup
+02. Sass Syntax, Variables and Selector Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Raspberry Pi Boot Process
-│   │   ├── 2.2.1 — Boot Media and Firmware
-│   │   ├── 2.2.2 — Bootloader Responsibilities
-│   │   ├── 2.2.3 — Kernel and Device Tree Loading
-│   │   ├── 2.2.4 — Root Filesystem Initialization
-│   │   ├── 2.2.5 — Operating System Startup
-│   │   └── 2.2.6 — Boot Diagnostics and Recovery Media
+Lesson 2.2 — Sass Variables and Scope
+│   │   ├── 2.2.1 — Declaring Variables with the Dollar Prefix
+│   │   ├── 2.2.2 — Referencing Variable Values
+│   │   ├── 2.2.3 — Variable Reassignment and Evaluation Order
+│   │   ├── 2.2.4 — Global and Local Variable Scope
+│   │   ├── 2.2.5 — Default Variables with !default
+│   │   ├── 2.2.6 — Global Assignment with !global
+│   │   └── 2.2.7 — Sass Variables versus CSS Custom Properties
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 2.3 section:
 ```
-02. Raspberry Pi Operating System and Initial Setup
+02. Sass Syntax, Variables and Selector Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Initial System Configuration
-│   │   ├── 2.3.1 — First Boot and User Account Setup
-│   │   ├── 2.3.2 — Hostname and Localization
-│   │   ├── 2.3.3 — Keyboard, Time Zone and Regional Settings
-│   │   ├── 2.3.4 — Network Connectivity Configuration
-│   │   ├── 2.3.5 — System Configuration with raspi-config
-│   │   └── 2.3.6 — Software Updates and System Verification
+Lesson 2.3 — Nested Style Rules
+│   │   ├── 2.3.1 — Parent and Child Selector Relationships
+│   │   ├── 2.3.2 — Nested Descendant Selectors
+│   │   ├── 2.3.3 — Nesting Selector Lists and Combinators
+│   │   ├── 2.3.4 — Nested Property Declarations
+│   │   ├── 2.3.5 — Mixed Declarations and Nested Rule Ordering
+│   │   └── 2.3.6 — Avoiding Deep Nesting and Specificity Growth
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 2.4 section:
 ```
-02. Raspberry Pi Operating System and Initial Setup
+02. Sass Syntax, Variables and Selector Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Headless Raspberry Pi Setup
-│   │   ├── 2.4.1 — Desktop Versus Headless Operation
-│   │   ├── 2.4.2 — Preconfiguring Network and User Settings
-│   │   ├── 2.4.3 — Enabling SSH Access
-│   │   ├── 2.4.4 — Discovering the Raspberry Pi on a Network
-│   │   ├── 2.4.5 — Connecting from Another Computer
-│   │   └── 2.4.6 — Troubleshooting Headless Connectivity
+Lesson 2.4 — Parent Selectors and Dynamic Selector Construction
+│   │   ├── 2.4.1 — Parent Selector References with &
+│   │   ├── 2.4.2 — Pseudo-Class and Pseudo-Element Nesting
+│   │   ├── 2.4.3 — Parent Selector Prefixes and Suffixes
+│   │   ├── 2.4.4 — Contextual Selector Construction
+│   │   ├── 2.4.5 — Interpolation in Selectors
+│   │   └── 2.4.6 — Sass Nesting versus Native CSS Nesting
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Raspberry Pi
+Subject Sass (SCSS)
 
 create lesson 2.5 section:
 ```
-02. Raspberry Pi Operating System and Initial Setup
+02. Sass Syntax, Variables and Selector Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — System Configuration and Hardware Interfaces
-│       ├── 2.5.1 — Raspberry Pi Boot Configuration Files
-│       ├── 2.5.2 — Kernel Command-Line Parameters
-│       ├── 2.5.3 — Device Tree Overlays
-│       ├── 2.5.4 — Enabling I2C, SPI and UART Interfaces
-│       ├── 2.5.5 — Display and Peripheral Configuration
-│       └── 2.5.6 — Configuration Backup and Recovery
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject React
-
-create lesson 1.1 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding React
-│   │   ├── 1.1.1 — What Is React?
-│   │   ├── 1.1.2 — Traditional Web Page Development
-│   │   ├── 1.1.3 — Declarative versus Imperative Interfaces
-│   │   ├── 1.1.4 — Component-Based User Interfaces
-│   │   ├── 1.1.5 — React and React DOM
-│   │   └── 1.1.6 — React Application Architecture
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.2 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Web Development Foundations for React
-│   │   ├── 1.2.1 — HTML Elements and Document Structure
-│   │   ├── 1.2.2 — CSS Styling Fundamentals
-│   │   ├── 1.2.3 — JavaScript and Browser Execution
-│   │   ├── 1.2.4 — Document Object Model
-│   │   ├── 1.2.5 — Browser Events and User Interaction
-│   │   └── 1.2.6 — Dynamic User Interface Updates
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.3 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — JavaScript Essentials for React
-│   │   ├── 1.3.1 — Variables and Constants
-│   │   ├── 1.3.2 — Functions and Arrow Functions
-│   │   ├── 1.3.3 — Objects and Arrays
-│   │   ├── 1.3.4 — Destructuring and Spread Syntax
-│   │   ├── 1.3.5 — Array Mapping, Filtering and Reduction
-│   │   ├── 1.3.6 — JavaScript Modules and Imports
-│   │   └── 1.3.7 — Promises and Async/Await
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.4 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Setting Up a React Environment
-│   │   ├── 1.4.1 — Node.js and JavaScript Development Tooling
-│   │   ├── 1.4.2 — npm and Package Management
-│   │   ├── 1.4.3 — Creating React Projects with Vite
-│   │   ├── 1.4.4 — Project Files and Directory Structure
-│   │   ├── 1.4.5 — Development Server and Hot Updates
-│   │   └── 1.4.6 — React Developer Tools
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 1.5 section:
-```
-01. React Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Creating the First React Application
-│       ├── 1.5.1 — HTML Application Entry Point
-│       ├── 1.5.2 — JavaScript Application Entry Module
-│       ├── 1.5.3 — Creating a React Root with createRoot
-│       ├── 1.5.4 — Rendering the App Component
-│       ├── 1.5.5 — React Strict Mode
-│       └── 1.5.6 — Understanding Application Execution Flow
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.1 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Introduction to JSX
-│   │   ├── 2.1.1 — What Is JSX?
-│   │   ├── 2.1.2 — JSX versus HTML
-│   │   ├── 2.1.3 — JSX as JavaScript Syntax
-│   │   ├── 2.1.4 — JSX Compilation
-│   │   ├── 2.1.5 — React Elements and JSX Output
-│   │   └── 2.1.6 — JSX Syntax Rules
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.2 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Writing JSX Markup
-│   │   ├── 2.2.1 — JSX Element Nesting
-│   │   ├── 2.2.2 — Closing and Self-Closing Elements
-│   │   ├── 2.2.3 — Single Parent Expressions
-│   │   ├── 2.2.4 — React Fragments
-│   │   ├── 2.2.5 — JSX Comments
-│   │   └── 2.2.6 — Organizing Multiline JSX
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.3 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — JavaScript Expressions in JSX
-│   │   ├── 2.3.1 — Embedding Variables with Curly Braces
-│   │   ├── 2.3.2 — Arithmetic and String Expressions
-│   │   ├── 2.3.3 — Function Calls in JSX
-│   │   ├── 2.3.4 — Accessing Object Properties
-│   │   ├── 2.3.5 — Rendering Supported JavaScript Values
-│   │   └── 2.3.6 — Expressions versus Statements
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.4 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — JSX Attributes and Element Properties
-│   │   ├── 2.4.1 — String and Expression Attributes
-│   │   ├── 2.4.2 — className and htmlFor
-│   │   ├── 2.4.3 — Boolean Attributes
-│   │   ├── 2.4.4 — Inline Style Objects
-│   │   ├── 2.4.5 — Attribute Spreading
-│   │   └── 2.4.6 — Data and Accessibility Attributes
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject React
-
-create lesson 2.5 section:
-```
-02. JSX and React Element Fundamentals
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — React Element Trees
-│       ├── 2.5.1 — React Elements as UI Descriptions
-│       ├── 2.5.2 — Element Types and Properties
-│       ├── 2.5.3 — Child Element Relationships
-│       ├── 2.5.4 — React Element Immutability
-│       ├── 2.5.5 — Element Trees versus DOM Trees
-│       └── 2.5.6 — Inspecting JSX and Rendered Output
+Lesson 2.5 — Interpolation and CSS At-Rule Integration
+│       ├── 2.5.1 — Interpolation Syntax and Expression Substitution
+│       ├── 2.5.2 — Dynamic Property Names and Values
+│       ├── 2.5.3 — Interpolation in Strings and Custom Properties
+│       ├── 2.5.4 — Nested Media Queries and Feature Queries
+│       ├── 2.5.5 — Escaping Nested Rules with @at-root
+│       └── 2.5.6 — Predicting Generated CSS Rule Structures
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -476,220 +243,462 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 1.1 section:
 ```
-01. Redis Foundations and Working Environment
+01. SciPy and Scientific Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Redis
-│   │   ├── 1.1.1 — In-Memory Data Storage
-│   │   ├── 1.1.2 — Key-Value Database Fundamentals
-│   │   ├── 1.1.3 — What Is Redis?
-│   │   ├── 1.1.4 — Redis as a Data Structure Server
-│   │   └── 1.1.5 — Redis Use Cases and Limitations
+Lesson 1.1 — Introduction to Scientific Computing
+│   │   ├── 1.1.1 — What Is Scientific Computing?
+│   │   ├── 1.1.2 — Mathematical Models and Computational Problems
+│   │   ├── 1.1.3 — Analytical and Numerical Solutions
+│   │   ├── 1.1.4 — Numerical Approximation
+│   │   ├── 1.1.5 — Scientific Computing Workflows
+│   │   └── 1.1.6 — Applications of Scientific Computing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 1.2 section:
 ```
-01. Redis Foundations and Working Environment
+01. SciPy and Scientific Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Redis Architecture
-│   │   ├── 1.2.1 — Client-Server Architecture
-│   │   ├── 1.2.2 — In-Memory Dataset Organization
-│   │   ├── 1.2.3 — Redis Command Execution Model
-│   │   ├── 1.2.4 — Memory, Persistence and Network Interaction
-│   │   └── 1.2.5 — Standalone, Replicated and Clustered Deployments
+Lesson 1.2 — Introduction to SciPy
+│   │   ├── 1.2.1 — What Is SciPy?
+│   │   ├── 1.2.2 — SciPy and the Python Scientific Ecosystem
+│   │   ├── 1.2.3 — Relationship Between NumPy and SciPy
+│   │   ├── 1.2.4 — SciPy Subpackages and Responsibilities
+│   │   ├── 1.2.5 — Installing SciPy and Managing Environments
+│   │   └── 1.2.6 — Importing and Executing SciPy Functions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 1.3 section:
 ```
-01. Redis Foundations and Working Environment
+01. SciPy and Scientific Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Installing Redis
-│   │   ├── 1.3.1 — Redis Distributions and Release Families
-│   │   ├── 1.3.2 — Installing Redis on Linux
-│   │   ├── 1.3.3 — Installing Redis on macOS
-│   │   ├── 1.3.4 — Redis on Windows through WSL and Containers
-│   │   └── 1.3.5 — Installation Verification
+Lesson 1.3 — Python Essentials for SciPy
+│   │   ├── 1.3.1 — Numeric Data Types and Variables
+│   │   ├── 1.3.2 — Lists, Tuples and Dictionaries
+│   │   ├── 1.3.3 — Conditional Statements and Loops
+│   │   ├── 1.3.4 — Functions and Return Values
+│   │   ├── 1.3.5 — Lambda Functions and Function Arguments
+│   │   └── 1.3.6 — Exceptions and Numerical Error Handling
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 1.4 section:
 ```
-01. Redis Foundations and Working Environment
+01. SciPy and Scientific Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Redis Server and Client Environment
-│   │   ├── 1.4.1 — Starting and Stopping redis-server
-│   │   ├── 1.4.2 — Redis Configuration Files
-│   │   ├── 1.4.3 — Connecting with redis-cli
-│   │   ├── 1.4.4 — Hosts, Ports, Authentication and Connection URIs
-│   │   └── 1.4.5 — Connection Testing and Troubleshooting
+Lesson 1.4 — NumPy Essentials for SciPy
+│   │   ├── 1.4.1 — NumPy Arrays and Array Creation
+│   │   ├── 1.4.2 — Array Shape, Dimensions and Data Types
+│   │   ├── 1.4.3 — Indexing, Slicing and Boolean Masks
+│   │   ├── 1.4.4 — Vectorized Array Operations
+│   │   ├── 1.4.5 — Broadcasting and Axis-Based Operations
+│   │   ├── 1.4.6 — Reshaping, Transposing and Combining Arrays
+│   │   └── 1.4.7 — Matrix and Vector Operations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 1.5 section:
 ```
-01. Redis Foundations and Working Environment
+01. SciPy and Scientific Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Redis Development Tools
-│       ├── 1.5.1 — Redis CLI Interactive Commands
-│       ├── 1.5.2 — Command Documentation and HELP
-│       ├── 1.5.3 — Redis Insight and Graphical Data Inspection
-│       ├── 1.5.4 — Inspecting Server Information with INFO
-│       └── 1.5.5 — Creating an Isolated Redis Practice Environment
+Lesson 1.5 — Scientific Visualization and Documentation
+│       ├── 1.5.1 — Visualizing Numerical Data with Matplotlib
+│       ├── 1.5.2 — Line, Scatter and Histogram Plots
+│       ├── 1.5.3 — Visualizing Mathematical Functions
+│       ├── 1.5.4 — Comparing Computed and Expected Results
+│       ├── 1.5.5 — Reading SciPy Function Documentation
+│       └── 1.5.6 — Understanding Inputs, Outputs and Result Objects
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 2.1 section:
 ```
-02. Redis Keys, Namespaces and Data Lifecycle
+02. Numerical Accuracy, Constants and Special Functions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Redis Key and Value Fundamentals
-│   │   ├── 2.1.1 — Keys and Values
-│   │   ├── 2.1.2 — Binary-Safe Key Representation
-│   │   ├── 2.1.3 — Redis Value Data Types
-│   │   ├── 2.1.4 — Inspecting Existing Keys with EXISTS and TYPE
-│   │   └── 2.1.5 — Redis Logical Databases and SELECT
+Lesson 2.1 — Numerical Representation and Precision
+│   │   ├── 2.1.1 — Integer and Floating-Point Representation
+│   │   ├── 2.1.2 — Binary Floating-Point Arithmetic
+│   │   ├── 2.1.3 — Machine Epsilon
+│   │   ├── 2.1.4 — Rounding and Truncation Errors
+│   │   ├── 2.1.5 — Overflow and Underflow
+│   │   └── 2.1.6 — Infinity and NaN Values
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 2.2 section:
 ```
-02. Redis Keys, Namespaces and Data Lifecycle
+02. Numerical Accuracy, Constants and Special Functions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Key Naming and Organization
-│   │   ├── 2.2.1 — Key Naming Conventions
-│   │   ├── 2.2.2 — Prefix-Based Namespaces
-│   │   ├── 2.2.3 — Entity Identifiers and Composite Keys
-│   │   ├── 2.2.4 — Application and Tenant Namespacing
-│   │   └── 2.2.5 — Key Naming and Memory Trade-Offs
+Lesson 2.2 — Numerical Error and Stability
+│   │   ├── 2.2.1 — Absolute Error
+│   │   ├── 2.2.2 — Relative Error
+│   │   ├── 2.2.3 — Error Propagation
+│   │   ├── 2.2.4 — Catastrophic Cancellation
+│   │   ├── 2.2.5 — Numerical Conditioning and Stability
+│   │   └── 2.2.6 — Tolerances and Convergence Criteria
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 2.3 section:
 ```
-02. Redis Keys, Namespaces and Data Lifecycle
+02. Numerical Accuracy, Constants and Special Functions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Key Management Operations
-│   │   ├── 2.3.1 — Deleting Keys with DEL
-│   │   ├── 2.3.2 — Asynchronous Key Reclamation with UNLINK
-│   │   ├── 2.3.3 — RENAME and RENAMENX
-│   │   ├── 2.3.4 — COPY and MOVE
-│   │   └── 2.3.5 — Safe Key Deletion and Database Cleanup
+Lesson 2.3 — Scientific Constants with scipy.constants
+│   │   ├── 2.3.1 — Physical and Mathematical Constants
+│   │   ├── 2.3.2 — SI Units and Prefixes
+│   │   ├── 2.3.3 — Fundamental Physical Constants
+│   │   ├── 2.3.4 — Accessing the Physical Constants Database
+│   │   ├── 2.3.5 — Unit Conversion and Dimensional Consistency
+│   │   └── 2.3.6 — Scientific Calculations Using Constants
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 2.4 section:
 ```
-02. Redis Keys, Namespaces and Data Lifecycle
+02. Numerical Accuracy, Constants and Special Functions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Key Expiration and Time-to-Live
-│   │   ├── 2.4.1 — Temporary Keys and Expiration Semantics
-│   │   ├── 2.4.2 — EXPIRE, PEXPIRE and Absolute Expiration
-│   │   ├── 2.4.3 — Inspecting Expiration with TTL and PTTL
-│   │   ├── 2.4.4 — Removing Expiration with PERSIST
-│   │   └── 2.4.5 — Expiration Behavior During Key Modification
+Lesson 2.4 — Special Mathematical Functions
+│   │   ├── 2.4.1 — Introduction to scipy.special
+│   │   ├── 2.4.2 — Gamma and Log-Gamma Functions
+│   │   ├── 2.4.3 — Beta and Incomplete Beta Functions
+│   │   ├── 2.4.4 — Error and Complementary Error Functions
+│   │   ├── 2.4.5 — Factorials and Combinatorial Functions
+│   │   └── 2.4.6 — Stable Evaluation of Special Functions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Redis
+Subject SciPy
 
 create lesson 2.5 section:
 ```
-02. Redis Keys, Namespaces and Data Lifecycle
+02. Numerical Accuracy, Constants and Special Functions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Key Discovery and Iteration
-│       ├── 2.5.1 — Key Pattern Matching
-│       ├── 2.5.2 — KEYS and Its Operational Limitations
-│       ├── 2.5.3 — Incremental Iteration with SCAN
-│       ├── 2.5.4 — MATCH, COUNT and Cursor-Based Iteration
-│       └── 2.5.5 — Safe Iteration During Concurrent Key Changes
+Lesson 2.5 — Advanced Special Functions
+│       ├── 2.5.1 — Bessel Functions
+│       ├── 2.5.2 — Modified Bessel Functions
+│       ├── 2.5.3 — Orthogonal Polynomials
+│       ├── 2.5.4 — Legendre and Chebyshev Polynomials
+│       ├── 2.5.5 — Elliptic Integrals and Hypergeometric Functions
+│       └── 2.5.6 — Stable Exponential and Logarithmic Functions
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 1.1 section:
+```
+01. Site Reliability Engineering Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Site Reliability Engineering
+│   │   ├── 1.1.1 — What Is Site Reliability Engineering?
+│   │   ├── 1.1.2 — Production Software Systems
+│   │   ├── 1.1.3 — Software Engineering Applied to Operations
+│   │   ├── 1.1.4 — Balancing Reliability and Development Velocity
+│   │   ├── 1.1.5 — Origins and Evolution of SRE
+│   │   └── 1.1.6 — Responsibilities of a Site Reliability Engineer
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 1.2 section:
+```
+01. Site Reliability Engineering Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — SRE, DevOps and IT Operations
+│   │   ├── 1.2.1 — Traditional IT Operations
+│   │   ├── 1.2.2 — DevOps Principles and Practices
+│   │   ├── 1.2.3 — Development and Operations Collaboration
+│   │   ├── 1.2.4 — SRE Versus DevOps
+│   │   └── 1.2.5 — SRE Versus Platform Engineering
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 1.3 section:
+```
+01. Site Reliability Engineering Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Production Service Architecture
+│   │   ├── 1.3.1 — Clients, Servers and Service Endpoints
+│   │   ├── 1.3.2 — Frontend, Backend and Data Components
+│   │   ├── 1.3.3 — Service Dependencies
+│   │   ├── 1.3.4 — Control Plane and Data Plane
+│   │   ├── 1.3.5 — Production Request Lifecycle
+│   │   └── 1.3.6 — Service Ownership and Operational Boundaries
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 1.4 section:
+```
+01. Site Reliability Engineering Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Understanding Production Reliability
+│   │   ├── 1.4.1 — Reliability and Correct Service Behavior
+│   │   ├── 1.4.2 — Availability and Service Accessibility
+│   │   ├── 1.4.3 — Durability and Data Preservation
+│   │   ├── 1.4.4 — Maintainability and Recoverability
+│   │   ├── 1.4.5 — Resilience and Fault Tolerance
+│   │   └── 1.4.6 — Reliability Trade-Offs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 1.5 section:
+```
+01. Site Reliability Engineering Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Core SRE Principles
+│       ├── 1.5.1 — Measuring Reliability from the User Perspective
+│       ├── 1.5.2 — Accepting Controlled Risk
+│       ├── 1.5.3 — Service Objectives and Error Budgets
+│       ├── 1.5.4 — Eliminating Operational Toil
+│       ├── 1.5.5 — Automating Repetitive Operations
+│       └── 1.5.6 — Learning from Production Failures
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 2.1 section:
+```
+02. Computing, Networking and Distributed Systems Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Linux and System Resources
+│   │   ├── 2.1.1 — Operating Systems and Processes
+│   │   ├── 2.1.2 — CPU and Process Scheduling
+│   │   ├── 2.1.3 — Physical Memory and Virtual Memory
+│   │   ├── 2.1.4 — Disk Storage and Filesystems
+│   │   ├── 2.1.5 — System Services and Process Limits
+│   │   └── 2.1.6 — Basic Resource Inspection Commands
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 2.2 section:
+```
+02. Computing, Networking and Distributed Systems Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Networking Fundamentals for SRE
+│   │   ├── 2.2.1 — IP Addresses, Ports and Sockets
+│   │   ├── 2.2.2 — TCP and UDP Communication
+│   │   ├── 2.2.3 — DNS Resolution
+│   │   ├── 2.2.4 — HTTP Requests and Responses
+│   │   ├── 2.2.5 — TLS and Secure Communication
+│   │   └── 2.2.6 — Network Latency, Packet Loss and Timeouts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 2.3 section:
+```
+02. Computing, Networking and Distributed Systems Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Distributed Systems Fundamentals
+│   │   ├── 2.3.1 — Distributed Nodes and Communication
+│   │   ├── 2.3.2 — Remote Procedure Calls and Network APIs
+│   │   ├── 2.3.3 — Partial Failures
+│   │   ├── 2.3.4 — Network Partitions
+│   │   ├── 2.3.5 — Distributed Clocks and Event Ordering
+│   │   └── 2.3.6 — Consistency and Coordination Challenges
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 2.4 section:
+```
+02. Computing, Networking and Distributed Systems Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Storage and Data Reliability
+│   │   ├── 2.4.1 — Databases and Persistent Storage
+│   │   ├── 2.4.2 — Transactions and Atomic Operations
+│   │   ├── 2.4.3 — Replication and Replication Lag
+│   │   ├── 2.4.4 — Strong and Eventual Consistency
+│   │   ├── 2.4.5 — Data Partitioning and Sharding
+│   │   └── 2.4.6 — Caching and Data Freshness
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Site Reliability Engineering (SRE)
+
+create lesson 2.5 section:
+```
+02. Computing, Networking and Distributed Systems Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Cloud and Infrastructure Foundations
+│       ├── 2.5.1 — Physical Servers and Virtual Machines
+│       ├── 2.5.2 — Containers and Container Orchestration
+│       ├── 2.5.3 — Cloud Regions and Availability Zones
+│       ├── 2.5.4 — Load Balancers and Traffic Distribution
+│       ├── 2.5.5 — Managed Infrastructure and Shared Responsibility
+│       └── 2.5.6 — Infrastructure Dependencies and Failure Domains
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

@@ -2,460 +2,228 @@
 
 ## Subjects in this batch
 
-- Pandas
-- Playwright
-- Power BI
+- Redis
+- Ruby on Rails
+- SQLite
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 1.1 section:
 ```
-01. Pandas Foundations
+01. Redis Foundations and Working Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Pandas
-│   │   ├── 1.1.1 — What Is Pandas?
-│   │   ├── 1.1.2 — Tabular and Labeled Data
-│   │   ├── 1.1.3 — Pandas and the Python Data Ecosystem
-│   │   ├── 1.1.4 — Pandas vs. NumPy
-│   │   └── 1.1.5 — Common Data Analysis Workflows
+Lesson 1.1 — Introduction to Redis
+│   │   ├── 1.1.1 — In-Memory Data Storage
+│   │   ├── 1.1.2 — Key-Value Database Fundamentals
+│   │   ├── 1.1.3 — What Is Redis?
+│   │   ├── 1.1.4 — Redis as a Data Structure Server
+│   │   └── 1.1.5 — Redis Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 1.2 section:
 ```
-01. Pandas Foundations
+01. Redis Foundations and Working Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Installation and Working Environment
-│   │   ├── 1.2.1 — Installing Pandas
-│   │   ├── 1.2.2 — Importing pandas as pd
-│   │   ├── 1.2.3 — Working in Python Scripts
-│   │   ├── 1.2.4 — Working in Jupyter Notebooks
-│   │   └── 1.2.5 — Checking the Pandas Environment
+Lesson 1.2 — Redis Architecture
+│   │   ├── 1.2.1 — Client-Server Architecture
+│   │   ├── 1.2.2 — In-Memory Dataset Organization
+│   │   ├── 1.2.3 — Redis Command Execution Model
+│   │   ├── 1.2.4 — Memory, Persistence and Network Interaction
+│   │   └── 1.2.5 — Standalone, Replicated and Clustered Deployments
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 1.3 section:
 ```
-01. Pandas Foundations
+01. Redis Foundations and Working Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Understanding Series
-│   │   ├── 1.3.1 — One-Dimensional Labeled Data
-│   │   ├── 1.3.2 — Series Values and Index
-│   │   ├── 1.3.3 — Creating Series from Lists and Dictionaries
-│   │   ├── 1.3.4 — Accessing Series Elements
-│   │   └── 1.3.5 — Series Name and Data Type
+Lesson 1.3 — Installing Redis
+│   │   ├── 1.3.1 — Redis Distributions and Release Families
+│   │   ├── 1.3.2 — Installing Redis on Linux
+│   │   ├── 1.3.3 — Installing Redis on macOS
+│   │   ├── 1.3.4 — Redis on Windows through WSL and Containers
+│   │   └── 1.3.5 — Installation Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 1.4 section:
 ```
-01. Pandas Foundations
+01. Redis Foundations and Working Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Understanding DataFrames
-│   │   ├── 1.4.1 — Two-Dimensional Labeled Data
-│   │   ├── 1.4.2 — Rows, Columns and Axes
-│   │   ├── 1.4.3 — Creating a First DataFrame
-│   │   ├── 1.4.4 — Accessing Column Series
-│   │   └── 1.4.5 — Series and DataFrame Relationships
+Lesson 1.4 — Redis Server and Client Environment
+│   │   ├── 1.4.1 — Starting and Stopping redis-server
+│   │   ├── 1.4.2 — Redis Configuration Files
+│   │   ├── 1.4.3 — Connecting with redis-cli
+│   │   ├── 1.4.4 — Hosts, Ports, Authentication and Connection URIs
+│   │   └── 1.4.5 — Connection Testing and Troubleshooting
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 1.5 section:
 ```
-01. Pandas Foundations
+01. Redis Foundations and Working Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Inspecting Datasets
-│       ├── 1.5.1 — Viewing Rows with head and tail
-│       ├── 1.5.2 — Shape, Size and Column Names
-│       ├── 1.5.3 — Using info to Inspect Structure
-│       ├── 1.5.4 — Inspecting Data Types with dtypes
-│       └── 1.5.5 — Previewing Numerical and Categorical Summaries
+Lesson 1.5 — Redis Development Tools
+│       ├── 1.5.1 — Redis CLI Interactive Commands
+│       ├── 1.5.2 — Command Documentation and HELP
+│       ├── 1.5.3 — Redis Insight and Graphical Data Inspection
+│       ├── 1.5.4 — Inspecting Server Information with INFO
+│       └── 1.5.5 — Creating an Isolated Redis Practice Environment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 2.1 section:
 ```
-02. DataFrame Construction, Data Types and Indexes
+02. Redis Keys, Namespaces and Data Lifecycle
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Creating DataFrames
-│   │   ├── 2.1.1 — Creating from Dictionaries
-│   │   ├── 2.1.2 — Creating from Lists of Records
-│   │   ├── 2.1.3 — Creating from NumPy Arrays
-│   │   ├── 2.1.4 — Creating from Series and Existing DataFrames
-│   │   └── 2.1.5 — Matching Data with Column and Index Labels
+Lesson 2.1 — Redis Key and Value Fundamentals
+│   │   ├── 2.1.1 — Keys and Values
+│   │   ├── 2.1.2 — Binary-Safe Key Representation
+│   │   ├── 2.1.3 — Redis Value Data Types
+│   │   ├── 2.1.4 — Inspecting Existing Keys with EXISTS and TYPE
+│   │   └── 2.1.5 — Redis Logical Databases and SELECT
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 2.2 section:
 ```
-02. DataFrame Construction, Data Types and Indexes
+02. Redis Keys, Namespaces and Data Lifecycle
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Understanding Pandas Data Types
-│   │   ├── 2.2.1 — Integer and Floating-Point Columns
-│   │   ├── 2.2.2 — Boolean and String Columns
-│   │   ├── 2.2.3 — Object Data Type
-│   │   ├── 2.2.4 — Nullable Extension Data Types
-│   │   └── 2.2.5 — Datetime and Categorical Data Types
+Lesson 2.2 — Key Naming and Organization
+│   │   ├── 2.2.1 — Key Naming Conventions
+│   │   ├── 2.2.2 — Prefix-Based Namespaces
+│   │   ├── 2.2.3 — Entity Identifiers and Composite Keys
+│   │   ├── 2.2.4 — Application and Tenant Namespacing
+│   │   └── 2.2.5 — Key Naming and Memory Trade-Offs
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 2.3 section:
 ```
-02. DataFrame Construction, Data Types and Indexes
+02. Redis Keys, Namespaces and Data Lifecycle
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Type Conversion and Inference
-│   │   ├── 2.3.1 — Converting with astype
-│   │   ├── 2.3.2 — Parsing Numbers with to_numeric
-│   │   ├── 2.3.3 — Converting Dates with to_datetime
-│   │   ├── 2.3.4 — Using convert_dtypes and infer_objects
-│   │   └── 2.3.5 — Handling Invalid Conversions
+Lesson 2.3 — Key Management Operations
+│   │   ├── 2.3.1 — Deleting Keys with DEL
+│   │   ├── 2.3.2 — Asynchronous Key Reclamation with UNLINK
+│   │   ├── 2.3.3 — RENAME and RENAMENX
+│   │   ├── 2.3.4 — COPY and MOVE
+│   │   └── 2.3.5 — Safe Key Deletion and Database Cleanup
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 2.4 section:
 ```
-02. DataFrame Construction, Data Types and Indexes
+02. Redis Keys, Namespaces and Data Lifecycle
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Understanding Index Objects
-│   │   ├── 2.4.1 — RangeIndex and Explicit Indexes
-│   │   ├── 2.4.2 — Index Labels and Uniqueness
-│   │   ├── 2.4.3 — Index Names and Metadata
-│   │   ├── 2.4.4 — Duplicate Index Labels
-│   │   └── 2.4.5 — Setting and Resetting Indexes
+Lesson 2.4 — Key Expiration and Time-to-Live
+│   │   ├── 2.4.1 — Temporary Keys and Expiration Semantics
+│   │   ├── 2.4.2 — EXPIRE, PEXPIRE and Absolute Expiration
+│   │   ├── 2.4.3 — Inspecting Expiration with TTL and PTTL
+│   │   ├── 2.4.4 — Removing Expiration with PERSIST
+│   │   └── 2.4.5 — Expiration Behavior During Key Modification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Pandas
+Subject Redis
 
 create lesson 2.5 section:
 ```
-02. DataFrame Construction, Data Types and Indexes
+02. Redis Keys, Namespaces and Data Lifecycle
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Label Alignment and Arithmetic
-│       ├── 2.5.1 — Automatic Alignment of Series
-│       ├── 2.5.2 — DataFrame Alignment by Rows and Columns
-│       ├── 2.5.3 — Arithmetic with Scalars
-│       ├── 2.5.4 — Arithmetic Between Labeled Objects
-│       └── 2.5.5 — Handling Unmatched Labels and fill_value
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Playwright
-
-create lesson 1.1 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Browser Automation
-│   │   ├── 1.1.1 — What Is Browser Automation?
-│   │   ├── 1.1.2 — Manual and Automated Browser Testing
-│   │   ├── 1.1.3 — Functional and End-to-End Testing
-│   │   ├── 1.1.4 — Browser Automation Use Cases
-│   │   ├── 1.1.5 — Test Automation Benefits and Limitations
-│   │   └── 1.1.6 — Selecting Tests for Browser Automation
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.2 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Web Application Fundamentals
-│   │   ├── 1.2.1 — Web Clients and Servers
-│   │   ├── 1.2.2 — URLs and HTTP Communication
-│   │   ├── 1.2.3 — HTML Elements and Attributes
-│   │   ├── 1.2.4 — CSS Selectors and Styles
-│   │   ├── 1.2.5 — JavaScript and Dynamic Web Pages
-│   │   └── 1.2.6 — Document Object Model (DOM)
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.3 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Browser Behavior and Application State
-│   │   ├── 1.3.1 — Browser Rendering and Page Loading
-│   │   ├── 1.3.2 — Client-Side Routing and Single-Page Applications
-│   │   ├── 1.3.3 — Browser Events and User Interactions
-│   │   ├── 1.3.4 — Cookies and Sessions
-│   │   ├── 1.3.5 — Local Storage and Session Storage
-│   │   └── 1.3.6 — Asynchronous Network Requests
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.4 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Introduction to Playwright
-│   │   ├── 1.4.1 — What Is Playwright?
-│   │   ├── 1.4.2 — Playwright Browser Automation Library
-│   │   ├── 1.4.3 — Playwright Test Runner
-│   │   ├── 1.4.4 — Supported Browser Engines
-│   │   ├── 1.4.5 — Supported Programming Languages
-│   │   └── 1.4.6 — Playwright Versus Selenium and Cypress
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 1.5 section:
-```
-01. Web Testing and Playwright Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Software Testing Prerequisites
-│       ├── 1.5.1 — Test Scenarios and Test Cases
-│       ├── 1.5.2 — Expected Results and Assertions
-│       ├── 1.5.3 — Positive and Negative Test Cases
-│       ├── 1.5.4 — Test Preconditions and Test Data
-│       ├── 1.5.5 — Test Isolation and Repeatability
-│       └── 1.5.6 — Smoke and Regression Test Suites
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.1 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — JavaScript Programming Fundamentals
-│   │   ├── 2.1.1 — Variables with let and const
-│   │   ├── 2.1.2 — Primitive Data Types
-│   │   ├── 2.1.3 — Operators and Expressions
-│   │   ├── 2.1.4 — Conditional Statements
-│   │   ├── 2.1.5 — Loops and Iteration
-│   │   └── 2.1.6 — String Manipulation and Template Literals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.2 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Functions, Objects and Modules
-│   │   ├── 2.2.1 — Function Declarations and Return Values
-│   │   ├── 2.2.2 — Arrow Functions
-│   │   ├── 2.2.3 — Arrays and Array Operations
-│   │   ├── 2.2.4 — Objects and Property Access
-│   │   ├── 2.2.5 — Destructuring and Spread Syntax
-│   │   └── 2.2.6 — ES Modules, Imports and Exports
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.3 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Asynchronous JavaScript
-│   │   ├── 2.3.1 — Synchronous and Asynchronous Execution
-│   │   ├── 2.3.2 — JavaScript Event Loop Fundamentals
-│   │   ├── 2.3.3 — Promises and Promise States
-│   │   ├── 2.3.4 — Async Functions and await
-│   │   ├── 2.3.5 — Promise.all and Concurrent Operations
-│   │   └── 2.3.6 — Handling Asynchronous Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.4 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — TypeScript Fundamentals for Testing
-│   │   ├── 2.4.1 — Type Annotations and Type Inference
-│   │   ├── 2.4.2 — Interfaces and Type Aliases
-│   │   ├── 2.4.3 — Optional Properties and Union Types
-│   │   ├── 2.4.4 — Classes and Constructors
-│   │   ├── 2.4.5 — Generics and Typed Functions
-│   │   └── 2.4.6 — Working with Playwright Type Definitions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Playwright
-
-create lesson 2.5 section:
-```
-02. JavaScript and TypeScript for Playwright
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Node.js and Development Tooling
-│       ├── 2.5.1 — Node.js Runtime
-│       ├── 2.5.2 — npm and Package Management
-│       ├── 2.5.3 — package.json and Package Lock Files
-│       ├── 2.5.4 — Environment Variables
-│       ├── 2.5.5 — Reading Files and JSON Test Data
-│       └── 2.5.6 — Executing Scripts Through npm and the Command Line
+Lesson 2.5 — Key Discovery and Iteration
+│       ├── 2.5.1 — Key Pattern Matching
+│       ├── 2.5.2 — KEYS and Its Operational Limitations
+│       ├── 2.5.3 — Incremental Iteration with SCAN
+│       ├── 2.5.4 — MATCH, COUNT and Cursor-Based Iteration
+│       └── 2.5.5 — Safe Iteration During Concurrent Key Changes
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -464,220 +232,455 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 1.1 section:
 ```
-01. Power BI Foundations
+01. Ruby on Rails Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Power BI
-│   │   ├── 1.1.1 — What Is Power BI?
-│   │   ├── 1.1.2 — Business Intelligence and Analytical Reporting
-│   │   ├── 1.1.3 — Power BI Desktop and Power BI Service
-│   │   ├── 1.1.4 — Reports and Dashboards
-│   │   └── 1.1.5 — Real-World Power BI Use Cases
+Lesson 1.1 — Introduction to Ruby on Rails
+│   │   ├── 1.1.1 — What Is Ruby on Rails?
+│   │   ├── 1.1.2 — Ruby Language and Rails Framework Relationships
+│   │   ├── 1.1.3 — Convention over Configuration
+│   │   ├── 1.1.4 — Don't Repeat Yourself and Framework Conventions
+│   │   ├── 1.1.5 — Model–View–Controller Architecture
+│   │   └── 1.1.6 — Ruby on Rails Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 1.2 section:
 ```
-01. Power BI Foundations
+01. Ruby on Rails Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Power BI Ecosystem and Architecture
-│   │   ├── 1.2.1 — Data Sources and Connectors
-│   │   ├── 1.2.2 — Power Query and Data Preparation
-│   │   ├── 1.2.3 — Semantic Models and DAX
-│   │   ├── 1.2.4 — Report Visuals and Consumption
-│   │   └── 1.2.5 — Power BI and Microsoft Fabric
+Lesson 1.2 — Web Application Foundations
+│   │   ├── 1.2.1 — Clients, Servers and Network Communication
+│   │   ├── 1.2.2 — URLs, Domain Names and Network Ports
+│   │   ├── 1.2.3 — HTTP Requests and Responses
+│   │   ├── 1.2.4 — Static versus Dynamic Web Content
+│   │   ├── 1.2.5 — Server-Side Rendering and Web APIs
+│   │   └── 1.2.6 — Web Servers, Application Servers and Databases
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 1.3 section:
 ```
-01. Power BI Foundations
+01. Ruby on Rails Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Setting Up Power BI Desktop
-│   │   ├── 1.3.1 — Installing Power BI Desktop
-│   │   ├── 1.3.2 — Navigating the Ribbon and Views
-│   │   ├── 1.3.3 — Opening and Saving PBIX Files
-│   │   ├── 1.3.4 — Regional and Language Settings
-│   │   └── 1.3.5 — Creating a First Report
+Lesson 1.3 — Installing Ruby and Rails
+│   │   ├── 1.3.1 — Ruby Runtime and Version Compatibility
+│   │   ├── 1.3.2 — Ruby Version Managers
+│   │   ├── 1.3.3 — RubyGems and Package Installation
+│   │   ├── 1.3.4 — Bundler and Dependency Management
+│   │   ├── 1.3.5 — Installing Rails and Database Dependencies
+│   │   └── 1.3.6 — Development Environment Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 1.4 section:
 ```
-01. Power BI Foundations
+01. Ruby on Rails Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Power BI Development Workflow
-│   │   ├── 1.4.1 — Defining Business Questions
-│   │   ├── 1.4.2 — Connecting and Preparing Data
-│   │   ├── 1.4.3 — Building a Semantic Model
-│   │   ├── 1.4.4 — Creating Reports and Measures
-│   │   └── 1.4.5 — Publishing and Maintaining Reports
+Lesson 1.4 — Creating the First Rails Application
+│   │   ├── 1.4.1 — Generating Applications with rails new
+│   │   ├── 1.4.2 — Selecting Database and Frontend Options
+│   │   ├── 1.4.3 — Exploring the Generated Application
+│   │   ├── 1.4.4 — Installing Dependencies with Bundler
+│   │   ├── 1.4.5 — Starting the Rails Development Server
+│   │   └── 1.4.6 — Diagnosing Application Startup Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 1.5 section:
 ```
-01. Power BI Foundations
+01. Ruby on Rails Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Power BI Analytical Concepts
-│       ├── 1.5.1 — Dimensions and Measures
-│       ├── 1.5.2 — Data Granularity
-│       ├── 1.5.3 — Metrics and KPIs
-│       ├── 1.5.4 — Filter Context Overview
-│       └── 1.5.5 — Understanding Report Interactivity
+Lesson 1.5 — Rails Command-Line Development Workflow
+│       ├── 1.5.1 — The bin/rails Command-Line Interface
+│       ├── 1.5.2 — Interactive Exploration with Rails Console
+│       ├── 1.5.3 — Generating Models and Controllers
+│       ├── 1.5.4 — Generating Resource Scaffolds
+│       ├── 1.5.5 — Inspecting Application Routes and Logs
+│       └── 1.5.6 — Understanding Generated Code rather than Relying on Scaffolding
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 2.1 section:
 ```
-02. Data Connectivity and Loading
+02. Ruby Programming Essentials for Rails
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Power BI Data Sources
-│   │   ├── 2.1.1 — Excel and CSV Sources
-│   │   ├── 2.1.2 — Relational Databases
-│   │   ├── 2.1.3 — Web and API Sources
-│   │   ├── 2.1.4 — Cloud and SaaS Sources
-│   │   └── 2.1.5 — Choosing Connectors
+Lesson 2.1 — Ruby Language Syntax and Values
+│   │   ├── 2.1.1 — Ruby Program Execution
+│   │   ├── 2.1.2 — Variables, Constants and Dynamic Typing
+│   │   ├── 2.1.3 — Numbers, Strings, Symbols and Booleans
+│   │   ├── 2.1.4 — Nil Values and Truthiness
+│   │   ├── 2.1.5 — Operators and Expressions
+│   │   └── 2.1.6 — Conditional Statements and Iteration
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 2.2 section:
 ```
-02. Data Connectivity and Loading
+02. Ruby Programming Essentials for Rails
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Connecting and Importing Data
-│   │   ├── 2.2.1 — Get Data Workflow
-│   │   ├── 2.2.2 — Navigator and Data Preview
-│   │   ├── 2.2.3 — Selecting Tables and Queries
-│   │   ├── 2.2.4 — Loading vs. Transforming Data
-│   │   └── 2.2.5 — Managing Credentials
+Lesson 2.2 — Ruby Collections and Data Transformation
+│   │   ├── 2.2.1 — Arrays and Hashes
+│   │   ├── 2.2.2 — Ranges and Set Collections
+│   │   ├── 2.2.3 — Collection Indexing and Mutation
+│   │   ├── 2.2.4 — Enumerable and Collection Traversal
+│   │   ├── 2.2.5 — Mapping, Filtering and Reducing Collections
+│   │   └── 2.2.6 — JSON Serialization and Structured Data Processing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 2.3 section:
 ```
-02. Data Connectivity and Loading
+02. Ruby Programming Essentials for Rails
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Data Storage Modes
-│   │   ├── 2.3.1 — Import Mode
-│   │   ├── 2.3.2 — DirectQuery Mode
-│   │   ├── 2.3.3 — Dual Storage Mode
-│   │   ├── 2.3.4 — Direct Lake Concepts
-│   │   └── 2.3.5 — Choosing Storage Modes
+Lesson 2.3 — Ruby Methods, Blocks and Closures
+│   │   ├── 2.3.1 — Defining Methods and Return Values
+│   │   ├── 2.3.2 — Positional and Keyword Arguments
+│   │   ├── 2.3.3 — Optional Arguments and Splat Operators
+│   │   ├── 2.3.4 — Ruby Blocks and the yield Keyword
+│   │   ├── 2.3.5 — Proc Objects and Lambda Expressions
+│   │   ├── 2.3.6 — Closures and Variable Scope
+│   │   └── 2.3.7 — Callback-Based Framework Interfaces
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 2.4 section:
 ```
-02. Data Connectivity and Loading
+02. Ruby Programming Essentials for Rails
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Live Connections and Composite Models
-│   │   ├── 2.4.1 — Live Connections to Semantic Models
-│   │   ├── 2.4.2 — Analysis Services Connections
-│   │   ├── 2.4.3 — Composite Model Architecture
-│   │   ├── 2.4.4 — Local and Remote Model Tables
-│   │   └── 2.4.5 — Storage Mode Trade-Offs
+Lesson 2.4 — Object-Oriented Ruby
+│   │   ├── 2.4.1 — Classes, Objects and Instance Variables
+│   │   ├── 2.4.2 — Object Initialization and Attribute Accessors
+│   │   ├── 2.4.3 — Instance Methods and Class Methods
+│   │   ├── 2.4.4 — Inheritance and Method Overriding
+│   │   ├── 2.4.5 — Public, Protected and Private Methods
+│   │   ├── 2.4.6 — Modules, Mixins and Namespaces
+│   │   └── 2.4.7 — Method Lookup, include, extend and prepend
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Power BI
+Subject Ruby on Rails
 
 create lesson 2.5 section:
 ```
-02. Data Connectivity and Loading
+02. Ruby Programming Essentials for Rails
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Data Source Configuration and Refresh
-│       ├── 2.5.1 — Data Source Settings
-│       ├── 2.5.2 — Connection Parameters
-│       ├── 2.5.3 — Privacy Levels
-│       ├── 2.5.4 — Refresh Behavior and Source Changes
-│       └── 2.5.5 — Troubleshooting Connection Errors
+Lesson 2.5 — Advanced Ruby Features Used by Rails
+│       ├── 2.5.1 — Exception Handling with begin, rescue and ensure
+│       ├── 2.5.2 — Ruby Reflection and Dynamic Method Invocation
+│       ├── 2.5.3 — Metaprogramming and Dynamic Method Definitions
+│       ├── 2.5.4 — Domain-Specific Languages and Declarative Configuration
+│       ├── 2.5.5 — Ruby Threads, Fibers and Process Fundamentals
+│       ├── 2.5.6 — Active Support Core Extensions
+│       └── 2.5.7 — Applying Ruby Language Features in Rails Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject SQLite
+
+create lesson 1.1 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to SQLite
+│   │   ├── 1.1.1 — Databases and Persistent Storage
+│   │   ├── 1.1.2 — Relational Database Fundamentals
+│   │   ├── 1.1.3 — What Is SQLite?
+│   │   ├── 1.1.4 — Embedded and Serverless Database Architecture
+│   │   └── 1.1.5 — SQLite Use Cases and Limitations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.2 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — SQLite Architecture
+│   │   ├── 1.2.1 — SQLite as an Embedded Software Library
+│   │   ├── 1.2.2 — Application and Database File Interaction
+│   │   ├── 1.2.3 — SQL Compiler and Virtual Machine
+│   │   ├── 1.2.4 — B-Tree and Pager Layers
+│   │   └── 1.2.5 — Virtual File System and Operating System Interaction
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.3 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Installing SQLite
+│   │   ├── 1.3.1 — SQLite Library and Command-Line Executable
+│   │   ├── 1.3.2 — Installing SQLite on Windows
+│   │   ├── 1.3.3 — Installing SQLite on Linux and macOS
+│   │   ├── 1.3.4 — Version and Compile-Time Feature Inspection
+│   │   └── 1.3.5 — Creating a Practice Database
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.4 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — SQLite Command-Line Interface
+│   │   ├── 1.4.1 — Opening and Creating Database Files
+│   │   ├── 1.4.2 — Executing SQL Statements
+│   │   ├── 1.4.3 — Dot Commands and Schema Inspection
+│   │   ├── 1.4.4 — Output Modes and Result Formatting
+│   │   └── 1.4.5 — Executing SQL Scripts
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 1.5 section:
+```
+01. SQLite Foundations and Working Environment
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — SQLite Database Organization
+│       ├── 1.5.1 — Database Files and File Naming
+│       ├── 1.5.2 — Tables, Views, Indexes and Triggers
+│       ├── 1.5.3 — Main and Temporary Databases
+│       ├── 1.5.4 — In-Memory Databases
+│       └── 1.5.5 — Attaching and Detaching Database Files
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.1 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Creating and Managing Tables
+│   │   ├── 2.1.1 — CREATE TABLE Syntax
+│   │   ├── 2.1.2 — Column Definitions
+│   │   ├── 2.1.3 — DEFAULT Values and Expressions
+│   │   ├── 2.1.4 — ALTER TABLE Operations and Limitations
+│   │   └── 2.1.5 — DROP TABLE and Schema Dependencies
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.2 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — SQLite Storage Classes and Type Affinity
+│   │   ├── 2.2.1 — Dynamic Typing in SQLite
+│   │   ├── 2.2.2 — NULL, INTEGER, REAL, TEXT and BLOB
+│   │   ├── 2.2.3 — Declared Types and Column Type Affinity
+│   │   ├── 2.2.4 — Type Conversion and Comparison Rules
+│   │   └── 2.2.5 — STRICT Tables and Type Enforcement
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.3 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Primary Keys, ROWID and Identifiers
+│   │   ├── 2.3.1 — Primary Key and Unique Constraints
+│   │   ├── 2.3.2 — ROWID and Internal Row Identification
+│   │   ├── 2.3.3 — INTEGER PRIMARY KEY and ROWID Aliasing
+│   │   ├── 2.3.4 — Automatic ROWID Generation and AUTOINCREMENT
+│   │   └── 2.3.5 — WITHOUT ROWID Tables
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.4 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Foreign Keys and Referential Integrity
+│   │   ├── 2.4.1 — Parent and Child Table Relationships
+│   │   ├── 2.4.2 — FOREIGN KEY Constraint Definitions
+│   │   ├── 2.4.3 — Enabling Foreign Key Enforcement
+│   │   ├── 2.4.4 — Referential Update and Delete Actions
+│   │   └── 2.4.5 — Immediate and Deferred Foreign Key Constraints
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject SQLite
+
+create lesson 2.5 section:
+```
+02. SQLite Tables, Data Types and Constraints
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Data Validation and Generated Columns
+│       ├── 2.5.1 — NOT NULL Constraints
+│       ├── 2.5.2 — CHECK Constraints
+│       ├── 2.5.3 — Composite Keys and Constraint Evaluation
+│       ├── 2.5.4 — Virtual and Stored Generated Columns
+│       └── 2.5.5 — Constraint Violations and Validation Strategies
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

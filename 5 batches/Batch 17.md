@@ -2,228 +2,228 @@
 
 ## Subjects in this batch
 
-- Graph Databases
-- GraphQL
-- HTML
+- Kotlin
+- Laravel
+- Mathematics
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 1.1 section:
 ```
-01. Introduction to Graph Databases
+01. Kotlin and Programming Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Graph Database Fundamentals
-│   │   ├── 1.1.1 — What Is a Graph Database?
-│   │   ├── 1.1.2 — Entities and Relationships
-│   │   ├── 1.1.3 — Nodes, Edges and Properties
-│   │   ├── 1.1.4 — Connected Data and Relationship-Based Queries
-│   │   └── 1.1.5 — Real-World Graph Database Use Cases
+Lesson 1.1 — Introduction to Programming
+│   │   ├── 1.1.1 — Programs and Instructions
+│   │   ├── 1.1.2 — Input, Processing and Output
+│   │   ├── 1.1.3 — Algorithms and Problem Decomposition
+│   │   ├── 1.1.4 — Source Code and Program Execution
+│   │   └── 1.1.5 — Compiled and Interpreted Languages
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 1.2 section:
 ```
-01. Introduction to Graph Databases
+01. Kotlin and Programming Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Graph Databases Versus Other Databases
-│   │   ├── 1.2.1 — Relational Data and Foreign Keys
-│   │   ├── 1.2.2 — Document-Oriented Data Models
-│   │   ├── 1.2.3 — Graph Relationships Versus SQL Joins
-│   │   ├── 1.2.4 — Graph Versus Vector Databases
-│   │   └── 1.2.5 — Selecting a Database for Connected Data
+Lesson 1.2 — Introduction to Kotlin
+│   │   ├── 1.2.1 — What Is Kotlin?
+│   │   ├── 1.2.2 — Kotlin Language Characteristics
+│   │   ├── 1.2.3 — Static Typing and Type Inference
+│   │   ├── 1.2.4 — Kotlin JVM, Native, JavaScript and WebAssembly
+│   │   └── 1.2.5 — Kotlin Application Areas
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 1.3 section:
 ```
-01. Introduction to Graph Databases
+01. Kotlin and Programming Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Graph Data Models
-│   │   ├── 1.3.1 — Labeled Property Graphs
-│   │   ├── 1.3.2 — Resource Description Framework Graphs
-│   │   ├── 1.3.3 — Triple Stores
-│   │   ├── 1.3.4 — Hypergraphs and Multi-Entity Relationships
-│   │   └── 1.3.5 — Comparing Graph Model Capabilities
+Lesson 1.3 — Kotlin Development Environment
+│   │   ├── 1.3.1 — Kotlin Compiler and JDK
+│   │   ├── 1.3.2 — Installing IntelliJ IDEA
+│   │   ├── 1.3.3 — Creating a Kotlin Project
+│   │   ├── 1.3.4 — Gradle Project Configuration
+│   │   └── 1.3.5 — Compiling and Running Kotlin Code
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 1.4 section:
 ```
-01. Introduction to Graph Databases
+01. Kotlin and Programming Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Graph Database Architecture
-│   │   ├── 1.4.1 — Graph Storage Layer
-│   │   ├── 1.4.2 — Node and Relationship Indexes
-│   │   ├── 1.4.3 — Query Processing Layer
-│   │   ├── 1.4.4 — Traversal and Transaction Engines
-│   │   └── 1.4.5 — End-to-End Graph Query Execution
+Lesson 1.4 — Kotlin Program Structure
+│   │   ├── 1.4.1 — Kotlin Source Files
+│   │   ├── 1.4.2 — The main Function
+│   │   ├── 1.4.3 — Statements and Expressions
+│   │   ├── 1.4.4 — Packages and Imports
+│   │   └── 1.4.5 — Top-Level Declarations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 1.5 section:
 ```
-01. Introduction to Graph Databases
+01. Kotlin and Programming Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Graph Database Ecosystem
-│       ├── 1.5.1 — Native Graph Database Engines
-│       ├── 1.5.2 — Graph Layers on General-Purpose Databases
-│       ├── 1.5.3 — Graph Query Languages
-│       ├── 1.5.4 — Graph Analytics Engines
-│       └── 1.5.5 — Local, Distributed and Managed Graph Systems
+Lesson 1.5 — Kotlin Syntax and Coding Conventions
+│   │   ├── 1.5.1 — Keywords and Identifiers
+│   │   ├── 1.5.2 — Code Blocks and Semicolon Rules
+│   │   ├── 1.5.3 — Comments and KDoc
+│   │   ├── 1.5.4 — Naming and Formatting Conventions
+│   │   └── 1.5.5 — Compiler Diagnostics and Syntax Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 2.1 section:
 ```
-02. Graph Theory and Mathematical Foundations
+02. Variables, Data Types and Expressions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Graph Components and Graph Types
-│   │   ├── 2.1.1 — Vertices and Edges
-│   │   ├── 2.1.2 — Directed and Undirected Graphs
-│   │   ├── 2.1.3 — Weighted and Unweighted Graphs
-│   │   ├── 2.1.4 — Simple Graphs and Multigraphs
-│   │   └── 2.1.5 — Self-Loops and Parallel Edges
+Lesson 2.1 — Variables and Value Declarations
+│   │   ├── 2.1.1 — Declaring Variables with var
+│   │   ├── 2.1.2 — Read-Only References with val
+│   │   ├── 2.1.3 — Explicit Type Declarations
+│   │   ├── 2.1.4 — Type Inference and Initialization
+│   │   └── 2.1.5 — Reference Mutability versus Object Mutability
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 2.2 section:
 ```
-02. Graph Theory and Mathematical Foundations
+02. Variables, Data Types and Expressions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Graph Representations
-│   │   ├── 2.2.1 — Edge Lists
-│   │   ├── 2.2.2 — Adjacency Lists
-│   │   ├── 2.2.3 — Adjacency Matrices
-│   │   ├── 2.2.4 — Incidence Matrices
-│   │   └── 2.2.5 — Storage and Lookup Complexity
+Lesson 2.2 — Numeric Data Types
+│   │   ├── 2.2.1 — Byte, Short, Int and Long
+│   │   ├── 2.2.2 — Float and Double
+│   │   ├── 2.2.3 — Signed and Unsigned Integers
+│   │   ├── 2.2.4 — Numeric Literals and Type Suffixes
+│   │   └── 2.2.5 — Overflow and Floating-Point Precision
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 2.3 section:
 ```
-02. Graph Theory and Mathematical Foundations
+02. Variables, Data Types and Expressions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Graph Connectivity
-│   │   ├── 2.3.1 — Adjacent Vertices and Neighborhoods
-│   │   ├── 2.3.2 — Node Degree, In-Degree and Out-Degree
-│   │   ├── 2.3.3 — Connected and Disconnected Graphs
-│   │   ├── 2.3.4 — Strong and Weak Connectivity
-│   │   └── 2.3.5 — Graph Density and Sparsity
+Lesson 2.3 — Boolean, Character and Special Types
+│   │   ├── 2.3.1 — Boolean Values
+│   │   ├── 2.3.2 — Character Values and Unicode
+│   │   ├── 2.3.3 — The Any Type
+│   │   ├── 2.3.4 — The Unit Type
+│   │   └── 2.3.5 — The Nothing Type
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 2.4 section:
 ```
-02. Graph Theory and Mathematical Foundations
+02. Variables, Data Types and Expressions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Walks, Paths and Cycles
-│   │   ├── 2.4.1 — Graph Walks
-│   │   ├── 2.4.2 — Trails and Simple Paths
-│   │   ├── 2.4.3 — Path Length and Path Weight
-│   │   ├── 2.4.4 — Cycles and Reachability
-│   │   └── 2.4.5 — Graph Distance and Diameter
+Lesson 2.4 — Type Conversion and Type Checking
+│   │   ├── 2.4.1 — Explicit Numeric Conversions
+│   │   ├── 2.4.2 — String-to-Number Conversion
+│   │   ├── 2.4.3 — Type Checking with is and !is
+│   │   ├── 2.4.4 — Explicit and Safe Type Casting
+│   │   └── 2.4.5 — Smart Cast Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Graph Databases
+Subject Kotlin
 
 create lesson 2.5 section:
 ```
-02. Graph Theory and Mathematical Foundations
+02. Variables, Data Types and Expressions
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Specialized Graph Structures
-│       ├── 2.5.1 — Trees and Forests
-│       ├── 2.5.2 — Directed Acyclic Graphs
-│       ├── 2.5.3 — Bipartite Graphs
-│       ├── 2.5.4 — Complete Graphs and Cliques
-│       └── 2.5.5 — Small-World and Scale-Free Networks
+Lesson 2.5 — Constants and Variable Scope
+│   │   ├── 2.5.1 — Compile-Time Constants with const val
+│   │   ├── 2.5.2 — Local and Top-Level Variables
+│   │   ├── 2.5.3 — Block Scope and Name Visibility
+│   │   ├── 2.5.4 — Variable Shadowing
+│   │   └── 2.5.5 — Initialization and Definite Assignment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -232,234 +232,233 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 1.1 section:
 ```
-01. GraphQL Foundations and API Architecture
+01. Laravel Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to GraphQL
-│   │   ├── 1.1.1 — What Is GraphQL?
-│   │   ├── 1.1.2 — GraphQL as a Query Language and Execution Runtime
-│   │   ├── 1.1.3 — Client-Defined Data Requirements
-│   │   ├── 1.1.4 — Strongly Typed API Contracts
-│   │   ├── 1.1.5 — GraphQL versus REST and RPC
-│   │   └── 1.1.6 — GraphQL Use Cases and Architectural Limitations
+Lesson 1.1 — Introduction to Laravel
+│   │   ├── 1.1.1 — What Is Laravel?
+│   │   ├── 1.1.2 — PHP and Laravel Framework Relationships
+│   │   ├── 1.1.3 — Web Framework Responsibilities
+│   │   ├── 1.1.4 — Model–View–Controller Architecture
+│   │   ├── 1.1.5 — Convention-Based Application Development
+│   │   └── 1.1.6 — Laravel Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 1.2 section:
 ```
-01. GraphQL Foundations and API Architecture
+01. Laravel Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Web and API Communication Foundations
+Lesson 1.2 — Web Application Foundations
 │   │   ├── 1.2.1 — Clients, Servers and Network Communication
 │   │   ├── 1.2.2 — HTTP Requests and Responses
-│   │   ├── 1.2.3 — HTTP Methods, Headers and Status Codes
-│   │   ├── 1.2.4 — JSON Data Representation
-│   │   ├── 1.2.5 — API Endpoints and Service Interfaces
-│   │   └── 1.2.6 — Stateless Requests and Persistent Connections
+│   │   ├── 1.2.3 — Web Servers and PHP Execution
+│   │   ├── 1.2.4 — Static and Dynamic Web Content
+│   │   ├── 1.2.5 — Server-Side Rendering and Web APIs
+│   │   └── 1.2.6 — Application and Database Server Responsibilities
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 1.3 section:
 ```
-01. GraphQL Foundations and API Architecture
+01. Laravel Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Graph-Oriented Data Modeling
-│   │   ├── 1.3.1 — Entities, Attributes and Relationships
-│   │   ├── 1.3.2 — Nodes and Edges in Data Graphs
-│   │   ├── 1.3.3 — Traversing Related Data
-│   │   ├── 1.3.4 — Hierarchical Responses from Connected Data
-│   │   ├── 1.3.5 — GraphQL versus Graph Databases
-│   │   └── 1.3.6 — Modeling Application Domains as GraphQL Graphs
+Lesson 1.3 — Installing PHP, Composer and Laravel
+│   │   ├── 1.3.1 — PHP Runtime and Required Extensions
+│   │   ├── 1.3.2 — Composer Dependency Management
+│   │   ├── 1.3.3 — Laravel Installation Methods
+│   │   ├── 1.3.4 — Local Development with Laravel Herd or Sail
+│   │   ├── 1.3.5 — Node.js and Frontend Asset Tooling
+│   │   └── 1.3.6 — Runtime Compatibility and Installation Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 1.4 section:
 ```
-01. GraphQL Foundations and API Architecture
+01. Laravel Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — GraphQL System Architecture
-│   │   ├── 1.4.1 — GraphQL Clients and Servers
-│   │   ├── 1.4.2 — The GraphQL Schema
-│   │   ├── 1.4.3 — Operation Documents and Variables
-│   │   ├── 1.4.4 — Field Resolvers and Data Sources
-│   │   ├── 1.4.5 — Parsing, Validation and Execution
-│   │   ├── 1.4.6 — Response Assembly and Error Representation
-│   │   └── 1.4.7 — Tracing a Complete GraphQL Request
+Lesson 1.4 — Creating the First Laravel Project
+│   │   ├── 1.4.1 — Creating a Laravel Application
+│   │   ├── 1.4.2 — Exploring the Project Directory Structure
+│   │   ├── 1.4.3 — Environment File and Application Key Configuration
+│   │   ├── 1.4.4 — Configuring the Initial Database
+│   │   ├── 1.4.5 — Starting the Local Development Server
+│   │   └── 1.4.6 — Diagnosing Application Startup Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 1.5 section:
 ```
-01. GraphQL Foundations and API Architecture
+01. Laravel Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — GraphQL Development Environment
-│       ├── 1.5.1 — GraphQL Specifications and Reference Implementations
-│       ├── 1.5.2 — GraphiQL and GraphQL IDE Fundamentals
-│       ├── 1.5.3 — Connecting to a GraphQL Endpoint
-│       ├── 1.5.4 — Exploring an Example Schema
-│       ├── 1.5.5 — Executing the First GraphQL Query
-│       └── 1.5.6 — Inspecting Request Payloads and Response Data
+Lesson 1.5 — Laravel Artisan and Development Workflows
+│       ├── 1.5.1 — Purpose of the Artisan Command-Line Interface
+│       ├── 1.5.2 — Discovering Commands and Command Options
+│       ├── 1.5.3 — Generating Application Classes
+│       ├── 1.5.4 — Interactive Application Exploration with Tinker
+│       ├── 1.5.5 — Running Database and Maintenance Commands
+│       └── 1.5.6 — Establishing a Repeatable Development Workflow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 2.1 section:
 ```
-02. GraphQL Query Language and Operation Documents
+02. PHP Essentials for Laravel Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — GraphQL Query Fundamentals
-│   │   ├── 2.1.1 — Operation Types and Operation Names
-│   │   ├── 2.1.2 — Selection Sets and Field Selection
-│   │   ├── 2.1.3 — Querying Scalar Fields
-│   │   ├── 2.1.4 — Querying Nested Object Fields
-│   │   ├── 2.1.5 — Querying Collections and Related Objects
-│   │   └── 2.1.6 — Understanding Query and Response Shape Relationships
+Lesson 2.1 — PHP Language Syntax and Data Types
+│   │   ├── 2.1.1 — PHP Scripts and Runtime Execution
+│   │   ├── 2.1.2 — Variables, Constants and Scalar Types
+│   │   ├── 2.1.3 — Operators and Expressions
+│   │   ├── 2.1.4 — Conditional Statements and Match Expressions
+│   │   ├── 2.1.5 — Loops and Iteration
+│   │   └── 2.1.6 — Type Conversion and Strict Typing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 2.2 section:
 ```
-02. GraphQL Query Language and Operation Documents
+02. PHP Essentials for Laravel Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Field Arguments and Operation Variables
-│   │   ├── 2.2.1 — Passing Arguments to Fields
-│   │   ├── 2.2.2 — Literal Argument Values
-│   │   ├── 2.2.3 — Declaring Operation Variables
-│   │   ├── 2.2.4 — Variable Types and Default Values
-│   │   ├── 2.2.5 — Supplying Runtime Variables through JSON
-│   │   ├── 2.2.6 — Variable Scope and Type Compatibility
-│   │   └── 2.2.7 — Distinguishing Omitted Values from Explicit Null
+Lesson 2.2 — PHP Arrays and Data Processing
+│   │   ├── 2.2.1 — Indexed and Associative Arrays
+│   │   ├── 2.2.2 — Nested Arrays and Data Structures
+│   │   ├── 2.2.3 — Array Destructuring and Spread Syntax
+│   │   ├── 2.2.4 — Mapping, Filtering and Reducing Arrays
+│   │   ├── 2.2.5 — String Processing and Regular Expressions
+│   │   └── 2.2.6 — JSON Encoding and Decoding
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 2.3 section:
 ```
-02. GraphQL Query Language and Operation Documents
+02. PHP Essentials for Laravel Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Aliases and Multiple Field Selections
-│   │   ├── 2.3.1 — Response Field Names and Aliases
-│   │   ├── 2.3.2 — Querying the Same Field with Different Arguments
-│   │   ├── 2.3.3 — Selecting Multiple Root Fields
-│   │   ├── 2.3.4 — Combining Nested Selection Sets
-│   │   ├── 2.3.5 — Field Selection Merging
-│   │   └── 2.3.6 — Avoiding Conflicting Response Field Names
+Lesson 2.3 — PHP Functions and Error Handling
+│   │   ├── 2.3.1 — Function Definitions and Return Values
+│   │   ├── 2.3.2 — Typed Parameters and Return Types
+│   │   ├── 2.3.3 — Optional, Named and Variadic Arguments
+│   │   ├── 2.3.4 — Anonymous Functions and Closures
+│   │   ├── 2.3.5 — Arrow Functions and Callable Values
+│   │   ├── 2.3.6 — Exceptions and the Throwable Interface
+│   │   └── 2.3.7 — Exception Propagation and Resource Cleanup
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 2.4 section:
 ```
-02. GraphQL Query Language and Operation Documents
+02. PHP Essentials for Laravel Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — GraphQL Fragments and Reusable Selections
-│   │   ├── 2.4.1 — Named Fragment Definitions
-│   │   ├── 2.4.2 — Fragment Spreads and Selection Reuse
-│   │   ├── 2.4.3 — Fragment Type Conditions
-│   │   ├── 2.4.4 — Inline Fragments
-│   │   ├── 2.4.5 — Querying Interface and Union Types
-│   │   ├── 2.4.6 — Nested Fragments and Fragment Dependencies
-│   │   └── 2.4.7 — Fragment Validation and Circular Fragment Prevention
+Lesson 2.4 — Object-Oriented PHP
+│   │   ├── 2.4.1 — Classes, Objects and Constructors
+│   │   ├── 2.4.2 — Properties, Methods and Visibility
+│   │   ├── 2.4.3 — Inheritance and Method Overriding
+│   │   ├── 2.4.4 — Interfaces and Abstract Classes
+│   │   ├── 2.4.5 — Traits and Reusable Class Behavior
+│   │   ├── 2.4.6 — Static Members and Late Static Binding
+│   │   └── 2.4.7 — Composition and Dependency Injection
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GraphQL
+Subject Laravel
 
 create lesson 2.5 section:
 ```
-02. GraphQL Query Language and Operation Documents
+02. PHP Essentials for Laravel Development
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Directives and Advanced Operation Composition
-│       ├── 2.5.1 — GraphQL Directive Syntax
-│       ├── 2.5.2 — Conditional Field Selection with @include
-│       ├── 2.5.3 — Conditional Field Exclusion with @skip
-│       ├── 2.5.4 — Combining Directives with Variables and Fragments
-│       ├── 2.5.5 — Documents Containing Multiple Operations
-│       ├── 2.5.6 — Operation Selection with operationName
-│       └── 2.5.7 — Building Reusable and Maintainable GraphQL Documents
+Lesson 2.5 — Modern PHP Features and Package Architecture
+│       ├── 2.5.1 — Namespaces and Class Imports
+│       ├── 2.5.2 — PSR-4 Autoloading
+│       ├── 2.5.3 — Nullable, Union and Intersection Types
+│       ├── 2.5.4 — Enumerations and Read-Only Properties
+│       ├── 2.5.5 — PHP Attributes and Reflection
+│       ├── 2.5.6 — Iterators and Generators
+│       └── 2.5.7 — Applying Modern PHP Features in Laravel
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -468,233 +467,220 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 1.1 section:
 ```
-01. Web Foundations and HTML Introduction
+01. Mathematical Foundations and Number Systems
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding the World Wide Web
-│   │   ├── 1.1.1 — Internet and World Wide Web
-│   │   ├── 1.1.2 — Websites and Web Pages
-│   │   ├── 1.1.3 — Web Browsers and Web Servers
-│   │   ├── 1.1.4 — URLs and Web Resources
-│   │   ├── 1.1.5 — HTTP Request and Response
-│   │   └── 1.1.6 — How a Web Page Reaches the Browser
+Lesson 1.1 — Introduction to Mathematical Thinking
+│   │   ├── 1.1.1 — Mathematical Objects and Relationships
+│   │   ├── 1.1.2 — Symbols and Notation
+│   │   ├── 1.1.3 — Patterns and Generalization
+│   │   ├── 1.1.4 — Exact vs. Approximate Results
+│   │   └── 1.1.5 — Problem-Solving Strategies
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 1.2 section:
 ```
-01. Web Foundations and HTML Introduction
+01. Mathematical Foundations and Number Systems
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Introduction to HTML
-│   │   ├── 1.2.1 — What Is HTML?
-│   │   ├── 1.2.2 — Hypertext and Markup Languages
-│   │   ├── 1.2.3 — Structure versus Presentation
-│   │   ├── 1.2.4 — HTML, CSS and JavaScript Responsibilities
-│   │   ├── 1.2.5 — Evolution of HTML
-│   │   └── 1.2.6 — HTML Living Standard
+Lesson 1.2 — Natural Numbers and Integers
+│   │   ├── 1.2.1 — Counting and Place Value
+│   │   ├── 1.2.2 — Whole Numbers and Integers
+│   │   ├── 1.2.3 — Number Lines and Ordering
+│   │   ├── 1.2.4 — Positive and Negative Numbers
+│   │   └── 1.2.5 — Absolute Value
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 1.3 section:
 ```
-01. Web Foundations and HTML Introduction
+01. Mathematical Foundations and Number Systems
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — HTML Development Environment
-│   │   ├── 1.3.1 — Creating HTML Files
-│   │   ├── 1.3.2 — Text Editors and Code Editors
-│   │   ├── 1.3.3 — Opening HTML Files in Browsers
-│   │   ├── 1.3.4 — Organizing Website Files
-│   │   ├── 1.3.5 — Local Development Servers
-│   │   └── 1.3.6 — Browser Developer Tools
+Lesson 1.3 — Rational and Irrational Numbers
+│   │   ├── 1.3.1 — Fractions as Ratios
+│   │   ├── 1.3.2 — Equivalent Fractions
+│   │   ├── 1.3.3 — Terminating and Repeating Decimals
+│   │   ├── 1.3.4 — Irrational Numbers
+│   │   └── 1.3.5 — Real Number Classification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 1.4 section:
 ```
-01. Web Foundations and HTML Introduction
+01. Mathematical Foundations and Number Systems
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — HTML Elements and Syntax
-│   │   ├── 1.4.1 — Opening and Closing Tags
-│   │   ├── 1.4.2 — Elements and Text Content
-│   │   ├── 1.4.3 — HTML Attributes and Values
-│   │   ├── 1.4.4 — Boolean Attributes
-│   │   ├── 1.4.5 — Void Elements
-│   │   ├── 1.4.6 — Nested Elements
-│   │   └── 1.4.7 — Comments and Whitespace
+Lesson 1.4 — Factors, Multiples and Divisibility
+│   │   ├── 1.4.1 — Divisibility Rules
+│   │   ├── 1.4.2 — Prime and Composite Numbers
+│   │   ├── 1.4.3 — Prime Factorization
+│   │   ├── 1.4.4 — Greatest Common Divisor
+│   │   └── 1.4.5 — Least Common Multiple
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 1.5 section:
 ```
-01. Web Foundations and HTML Introduction
+01. Mathematical Foundations and Number Systems
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — HTML Document Anatomy
-│       ├── 1.5.1 — Document Type Declaration
-│       ├── 1.5.2 — Root html Element
-│       ├── 1.5.3 — Document head Element
-│       ├── 1.5.4 — Document body Element
-│       ├── 1.5.5 — Page Title and Character Encoding
-│       └── 1.5.6 — Creating a Complete HTML Document
+Lesson 1.5 — Number Bases and Scientific Notation
+│       ├── 1.5.1 — Positional Number Systems
+│       ├── 1.5.2 — Binary and Hexadecimal Numbers
+│       ├── 1.5.3 — Base Conversions
+│       ├── 1.5.4 — Powers of Ten
+│       └── 1.5.5 — Scientific Notation and Orders of Magnitude
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 2.1 section:
 ```
-02. Text Content and Semantic Formatting
+02. Arithmetic, Ratios and Measurement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Headings and Paragraphs
-│   │   ├── 2.1.1 — Heading Elements h1 to h6
-│   │   ├── 2.1.2 — Logical Heading Hierarchy
-│   │   ├── 2.1.3 — Paragraph Elements
-│   │   ├── 2.1.4 — Line Breaks with br
-│   │   ├── 2.1.5 — Thematic Breaks with hr
-│   │   └── 2.1.6 — Structuring Readable Documents
+Lesson 2.1 — Arithmetic Operations
+│   │   ├── 2.1.1 — Addition and Subtraction
+│   │   ├── 2.1.2 — Multiplication and Division
+│   │   ├── 2.1.3 — Properties of Arithmetic
+│   │   ├── 2.1.4 — Order of Operations
+│   │   └── 2.1.5 — Estimating and Checking Results
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 2.2 section:
 ```
-02. Text Content and Semantic Formatting
+02. Arithmetic, Ratios and Measurement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Semantic Text Formatting
-│   │   ├── 2.2.1 — Importance with strong
-│   │   ├── 2.2.2 — Emphasis with em
-│   │   ├── 2.2.3 — Attention and Alternate Voice with b and i
-│   │   ├── 2.2.4 — Highlighting with mark
-│   │   ├── 2.2.5 — Side Comments with small
-│   │   ├── 2.2.6 — Annotations and Inaccuracy with u and s
-│   │   └── 2.2.7 — Semantic Meaning versus Visual Appearance
+Lesson 2.2 — Fraction and Decimal Arithmetic
+│   │   ├── 2.2.1 — Adding and Subtracting Fractions
+│   │   ├── 2.2.2 — Multiplying Fractions
+│   │   ├── 2.2.3 — Dividing Fractions
+│   │   ├── 2.2.4 — Decimal Arithmetic
+│   │   └── 2.2.5 — Converting Fractions and Decimals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 2.3 section:
 ```
-02. Text Content and Semantic Formatting
+02. Arithmetic, Ratios and Measurement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Specialized Text Elements
-│   │   ├── 2.3.1 — Superscript and Subscript
-│   │   ├── 2.3.2 — Inserted and Deleted Content
-│   │   ├── 2.3.3 — Abbreviations with abbr
-│   │   ├── 2.3.4 — Definitions with dfn
-│   │   ├── 2.3.5 — Machine-Readable Dates with time
-│   │   └── 2.3.6 — Machine-Readable Values with data
+Lesson 2.3 — Ratios and Proportions
+│   │   ├── 2.3.1 — Writing and Simplifying Ratios
+│   │   ├── 2.3.2 — Unit Rates
+│   │   ├── 2.3.3 — Equivalent Ratios
+│   │   ├── 2.3.4 — Direct Proportion
+│   │   └── 2.3.5 — Inverse Proportion
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 2.4 section:
 ```
-02. Text Content and Semantic Formatting
+02. Arithmetic, Ratios and Measurement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Quotations and Technical Content
-│   │   ├── 2.4.1 — Inline Quotations with q
-│   │   ├── 2.4.2 — Block Quotations with blockquote
-│   │   ├── 2.4.3 — Work Titles and Citations
-│   │   ├── 2.4.4 — Preformatted Text with pre
-│   │   ├── 2.4.5 — Source Code with code
-│   │   ├── 2.4.6 — Keyboard Input with kbd
-│   │   └── 2.4.7 — Sample Output and Variables
+Lesson 2.4 — Percentages and Applied Arithmetic
+│   │   ├── 2.4.1 — Converting Percentages
+│   │   ├── 2.4.2 — Percentage of a Quantity
+│   │   ├── 2.4.3 — Percentage Change
+│   │   ├── 2.4.4 — Successive Percentage Changes
+│   │   └── 2.4.5 — Weighted Averages
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject HTML
+Subject Mathematics
 
 create lesson 2.5 section:
 ```
-02. Text Content and Semantic Formatting
+02. Arithmetic, Ratios and Measurement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Characters and Text Direction
-│       ├── 2.5.1 — Unicode and UTF-8 Encoding
-│       ├── 2.5.2 — Named Character References
-│       ├── 2.5.3 — Numeric Character References
-│       ├── 2.5.4 — Reserved Characters and Escaping
-│       ├── 2.5.5 — Nonbreaking Spaces and Word Breaks
-│       └── 2.5.6 — Text Direction, bdi and bdo
+Lesson 2.5 — Measurement and Approximation
+│       ├── 2.5.1 — Units and Dimensions
+│       ├── 2.5.2 — Unit Conversion
+│       ├── 2.5.3 — Significant Figures
+│       ├── 2.5.4 — Rounding and Absolute Error
+│       └── 2.5.5 — Relative and Percentage Error
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

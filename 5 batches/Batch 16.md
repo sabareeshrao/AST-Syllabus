@@ -2,228 +2,241 @@
 
 ## Subjects in this batch
 
-- Game Development
-- Git and GitHub
-- GitHub Actions
+- HTML
+- Internet of Things (IoT)
+- Jenkins
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 1.1 section:
 ```
-01. Game Development Foundations
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Video Games
-│   │   ├── 1.1.1 — What Is a Video Game?
-│   │   ├── 1.1.2 — Rules, Objectives and Player Interaction
-│   │   ├── 1.1.3 — Game Worlds and Simulation
-│   │   ├── 1.1.4 — Player Agency and Meaningful Choices
-│   │   └── 1.1.5 — Interactive versus Non-Interactive Experiences
+Lesson 1.1 — Understanding the World Wide Web
+│   │   ├── 1.1.1 — Internet and World Wide Web
+│   │   ├── 1.1.2 — Websites and Web Pages
+│   │   ├── 1.1.3 — Web Browsers and Web Servers
+│   │   ├── 1.1.4 — URLs and Web Resources
+│   │   ├── 1.1.5 — HTTP Request and Response
+│   │   └── 1.1.6 — How a Web Page Reaches the Browser
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 1.2 section:
 ```
-01. Game Development Foundations
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Game Genres and Platforms
-│   │   ├── 1.2.1 — Action, Adventure and Platform Games
-│   │   ├── 1.2.2 — Role-Playing and Strategy Games
-│   │   ├── 1.2.3 — Puzzle, Simulation and Sandbox Games
-│   │   ├── 1.2.4 — Desktop, Console, Mobile and Web Games
-│   │   └── 1.2.5 — Genre Conventions and Platform Constraints
+Lesson 1.2 — Introduction to HTML
+│   │   ├── 1.2.1 — What Is HTML?
+│   │   ├── 1.2.2 — Hypertext and Markup Languages
+│   │   ├── 1.2.3 — Structure versus Presentation
+│   │   ├── 1.2.4 — HTML, CSS and JavaScript Responsibilities
+│   │   ├── 1.2.5 — Evolution of HTML
+│   │   └── 1.2.6 — HTML Living Standard
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 1.3 section:
 ```
-01. Game Development Foundations
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Game Development Disciplines
-│   │   ├── 1.3.1 — Game Design and Gameplay Programming
-│   │   ├── 1.3.2 — Game Art and Technical Art
-│   │   ├── 1.3.3 — Animation and Audio Design
-│   │   ├── 1.3.4 — Level Design and Narrative Design
-│   │   └── 1.3.5 — Production, Testing and Team Collaboration
+Lesson 1.3 — HTML Development Environment
+│   │   ├── 1.3.1 — Creating HTML Files
+│   │   ├── 1.3.2 — Text Editors and Code Editors
+│   │   ├── 1.3.3 — Opening HTML Files in Browsers
+│   │   ├── 1.3.4 — Organizing Website Files
+│   │   ├── 1.3.5 — Local Development Servers
+│   │   └── 1.3.6 — Browser Developer Tools
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 1.4 section:
 ```
-01. Game Development Foundations
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Anatomy of a Game Application
-│   │   ├── 1.4.1 — Game State and Runtime Systems
-│   │   ├── 1.4.2 — Input Processing and Gameplay Logic
-│   │   ├── 1.4.3 — Physics and Collision Systems
-│   │   ├── 1.4.4 — Graphics, Animation and Audio Systems
-│   │   └── 1.4.5 — Game Assets and Platform Services
+Lesson 1.4 — HTML Elements and Syntax
+│   │   ├── 1.4.1 — Opening and Closing Tags
+│   │   ├── 1.4.2 — Elements and Text Content
+│   │   ├── 1.4.3 — HTML Attributes and Values
+│   │   ├── 1.4.4 — Boolean Attributes
+│   │   ├── 1.4.5 — Void Elements
+│   │   ├── 1.4.6 — Nested Elements
+│   │   └── 1.4.7 — Comments and Whitespace
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 1.5 section:
 ```
-01. Game Development Foundations
+01. Web Foundations and HTML Introduction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Game Development Lifecycle
-│   │   ├── 1.5.1 — Concept Development and Feasibility
-│   │   ├── 1.5.2 — Preproduction and Prototyping
-│   │   ├── 1.5.3 — Production and Content Development
-│   │   ├── 1.5.4 — Playtesting, Polishing and Release
-│   │   └── 1.5.5 — Post-Release Support and Iteration
+Lesson 1.5 — HTML Document Anatomy
+│       ├── 1.5.1 — Document Type Declaration
+│       ├── 1.5.2 — Root html Element
+│       ├── 1.5.3 — Document head Element
+│       ├── 1.5.4 — Document body Element
+│       ├── 1.5.5 — Page Title and Character Encoding
+│       └── 1.5.6 — Creating a Complete HTML Document
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 2.1 section:
 ```
-02. Programming Fundamentals for Game Developers
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Programming and Game Logic
-│   │   ├── 2.1.1 — Programs and Instructions
-│   │   ├── 2.1.2 — Source Code and Program Execution
-│   │   ├── 2.1.3 — Algorithms and Problem Decomposition
-│   │   ├── 2.1.4 — Input, Processing and Output
-│   │   └── 2.1.5 — Programming Languages Used in Games
+Lesson 2.1 — Headings and Paragraphs
+│   │   ├── 2.1.1 — Heading Elements h1 to h6
+│   │   ├── 2.1.2 — Logical Heading Hierarchy
+│   │   ├── 2.1.3 — Paragraph Elements
+│   │   ├── 2.1.4 — Line Breaks with br
+│   │   ├── 2.1.5 — Thematic Breaks with hr
+│   │   └── 2.1.6 — Structuring Readable Documents
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 2.2 section:
 ```
-02. Programming Fundamentals for Game Developers
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Variables, Types and Operators
-│   │   ├── 2.2.1 — Variables and Constants
-│   │   ├── 2.2.2 — Integer and Floating-Point Values
-│   │   ├── 2.2.3 — Boolean and String Values
-│   │   ├── 2.2.4 — Arithmetic, Comparison and Logical Operators
-│   │   └── 2.2.5 — Representing Player Statistics and Game State
+Lesson 2.2 — Semantic Text Formatting
+│   │   ├── 2.2.1 — Importance with strong
+│   │   ├── 2.2.2 — Emphasis with em
+│   │   ├── 2.2.3 — Attention and Alternate Voice with b and i
+│   │   ├── 2.2.4 — Highlighting with mark
+│   │   ├── 2.2.5 — Side Comments with small
+│   │   ├── 2.2.6 — Annotations and Inaccuracy with u and s
+│   │   └── 2.2.7 — Semantic Meaning versus Visual Appearance
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 2.3 section:
 ```
-02. Programming Fundamentals for Game Developers
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Conditional Logic and Iteration
-│   │   ├── 2.3.1 — If, Else and Conditional Branching
-│   │   ├── 2.3.2 — Switch-Based Decision-Making
-│   │   ├── 2.3.3 — For and While Loops
-│   │   ├── 2.3.4 — Counters, Accumulators and Nested Iteration
-│   │   └── 2.3.5 — Implementing Gameplay Rules with Control Flow
+Lesson 2.3 — Specialized Text Elements
+│   │   ├── 2.3.1 — Superscript and Subscript
+│   │   ├── 2.3.2 — Inserted and Deleted Content
+│   │   ├── 2.3.3 — Abbreviations with abbr
+│   │   ├── 2.3.4 — Definitions with dfn
+│   │   ├── 2.3.5 — Machine-Readable Dates with time
+│   │   └── 2.3.6 — Machine-Readable Values with data
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 2.4 section:
 ```
-02. Programming Fundamentals for Game Developers
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Functions and Modular Game Logic
-│   │   ├── 2.4.1 — Function Declarations and Invocation
-│   │   ├── 2.4.2 — Parameters, Arguments and Return Values
-│   │   ├── 2.4.3 — Variable Scope and Function Lifetime
-│   │   ├── 2.4.4 — Reusable Gameplay Functions
-│   │   └── 2.4.5 — Separating Gameplay Rules from Presentation
+Lesson 2.4 — Quotations and Technical Content
+│   │   ├── 2.4.1 — Inline Quotations with q
+│   │   ├── 2.4.2 — Block Quotations with blockquote
+│   │   ├── 2.4.3 — Work Titles and Citations
+│   │   ├── 2.4.4 — Preformatted Text with pre
+│   │   ├── 2.4.5 — Source Code with code
+│   │   ├── 2.4.6 — Keyboard Input with kbd
+│   │   └── 2.4.7 — Sample Output and Variables
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Game Development
+Subject HTML
 
 create lesson 2.5 section:
 ```
-02. Programming Fundamentals for Game Developers
+02. Text Content and Semantic Formatting
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Collections and Data Structures
-│   │   ├── 2.5.1 — Arrays and Dynamic Lists
-│   │   ├── 2.5.2 — Dictionaries and Hash Maps
-│   │   ├── 2.5.3 — Sets, Stacks and Queues
-│   │   ├── 2.5.4 — Trees, Graphs and Spatial Data Structures
-│   │   └── 2.5.5 — Selecting Data Structures for Game Systems
+Lesson 2.5 — Characters and Text Direction
+│       ├── 2.5.1 — Unicode and UTF-8 Encoding
+│       ├── 2.5.2 — Named Character References
+│       ├── 2.5.3 — Numeric Character References
+│       ├── 2.5.4 — Reserved Characters and Escaping
+│       ├── 2.5.5 — Nonbreaking Spaces and Word Breaks
+│       └── 2.5.6 — Text Direction, bdi and bdo
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -232,220 +245,230 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 1.1 section:
 ```
-01. Version Control and Software Collaboration Foundations
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Files, Projects and Software Development
-│   │   ├── 1.1.1 — Files, Directories and Project Structures
-│   │   ├── 1.1.2 — Source Code and Configuration Files
-│   │   ├── 1.1.3 — File Modification and Software Evolution
-│   │   ├── 1.1.4 — Working Copies and Project Versions
-│   │   └── 1.1.5 — Problems with Manual File Versioning
+Lesson 1.1 — Introduction to the Internet of Things
+│   │   ├── 1.1.1 — What Is the Internet of Things?
+│   │   ├── 1.1.2 — Physical Objects and Connected Devices
+│   │   ├── 1.1.3 — Sensing, Communication and Actuation
+│   │   ├── 1.1.4 — Traditional Computing Versus IoT
+│   │   ├── 1.1.5 — Machine-to-Machine Communication
+│   │   └── 1.1.6 — IoT Applications Across Industries
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 1.2 section:
 ```
-01. Version Control and Software Collaboration Foundations
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Version Control Fundamentals
-│   │   ├── 1.2.1 — What Is Version Control?
-│   │   ├── 1.2.2 — Recording and Tracking Changes
-│   │   ├── 1.2.3 — Snapshots and Change History
-│   │   ├── 1.2.4 — Restoring Previous Project Versions
-│   │   └── 1.2.5 — Collaboration and Change Traceability
+Lesson 1.2 — IoT System Architecture
+│   │   ├── 1.2.1 — Device, Network and Application Layers
+│   │   ├── 1.2.2 — Sensors and Actuators
+│   │   ├── 1.2.3 — Embedded Processing Units
+│   │   ├── 1.2.4 — Gateways and Edge Nodes
+│   │   ├── 1.2.5 — Cloud Platforms and Backend Services
+│   │   └── 1.2.6 — End-to-End IoT Data Flow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 1.3 section:
 ```
-01. Version Control and Software Collaboration Foundations
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Version Control System Architectures
-│   │   ├── 1.3.1 — Local Version Control Systems
-│   │   ├── 1.3.2 — Centralized Version Control Systems
-│   │   ├── 1.3.3 — Distributed Version Control Systems
-│   │   ├── 1.3.4 — Repository Copies and Offline Development
-│   │   └── 1.3.5 — Centralized versus Distributed Trade-offs
+Lesson 1.3 — IoT Communication and Interaction Models
+│   │   ├── 1.3.1 — Device-to-Device Communication
+│   │   ├── 1.3.2 — Device-to-Gateway Communication
+│   │   ├── 1.3.3 — Device-to-Cloud Communication
+│   │   ├── 1.3.4 — Request-Response Communication
+│   │   ├── 1.3.5 — Publish-Subscribe Communication
+│   │   └── 1.3.6 — Event-Driven IoT Systems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 1.4 section:
 ```
-01. Version Control and Software Collaboration Foundations
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Introduction to Git
-│   │   ├── 1.4.1 — What Is Git?
-│   │   ├── 1.4.2 — Git Repositories and Commit Snapshots
-│   │   ├── 1.4.3 — Local History and Distributed Collaboration
-│   │   ├── 1.4.4 — Branching and Merging Fundamentals
-│   │   └── 1.4.5 — Git Design Principles and Use Cases
+Lesson 1.4 — IoT Data and Device State
+│   │   ├── 1.4.1 — Sensor Measurements and Telemetry
+│   │   ├── 1.4.2 — Device Metadata and Unique Identity
+│   │   ├── 1.4.3 — Device Events and Notifications
+│   │   ├── 1.4.4 — Commands and Configuration Messages
+│   │   ├── 1.4.5 — Reported State and Desired State
+│   │   └── 1.4.6 — Device State Synchronization
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 1.5 section:
 ```
-01. Version Control and Software Collaboration Foundations
+01. Internet of Things Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Introduction to GitHub
-│   │   ├── 1.5.1 — What Is GitHub?
-│   │   ├── 1.5.2 — Git versus GitHub
-│   │   ├── 1.5.3 — Remote Repository Hosting
-│   │   ├── 1.5.4 — Pull Requests, Issues and Team Collaboration
-│   │   └── 1.5.5 — GitHub in the Software Development Lifecycle
+Lesson 1.5 — IoT System Design Requirements
+│       ├── 1.5.1 — Functional and Nonfunctional Requirements
+│       ├── 1.5.2 — Latency and Communication Bandwidth
+│       ├── 1.5.3 — Power Consumption and Battery Life
+│       ├── 1.5.4 — Reliability and Availability
+│       ├── 1.5.5 — Scalability and Interoperability
+│       └── 1.5.6 — Security, Privacy and Lifecycle Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 2.1 section:
 ```
-02. Git Installation and Development Environment
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Command-Line Fundamentals
-│   │   ├── 2.1.1 — Terminals, Shells and Command Execution
-│   │   ├── 2.1.2 — Absolute and Relative Paths
-│   │   ├── 2.1.3 — Directory Navigation and File Operations
-│   │   ├── 2.1.4 — Environment Variables and PATH
-│   │   └── 2.1.5 — Command Arguments, Options and Quoting
+Lesson 2.1 — Electrical and Circuit Foundations
+│   │   ├── 2.1.1 — Voltage, Current and Resistance
+│   │   ├── 2.1.2 — Ohm's Law
+│   │   ├── 2.1.3 — Electrical Power and Energy
+│   │   ├── 2.1.4 — Series and Parallel Circuits
+│   │   ├── 2.1.5 — Ground and Voltage References
+│   │   └── 2.1.6 — Basic Electrical Circuit Measurements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 2.2 section:
 ```
-02. Git Installation and Development Environment
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Installing Git
-│   │   ├── 2.2.1 — Git for Windows Installation
-│   │   ├── 2.2.2 — Installing Git on Linux
-│   │   ├── 2.2.3 — Installing Git on macOS
-│   │   ├── 2.2.4 — Git Bash, PowerShell and Terminal Integration
-│   │   └── 2.2.5 — Version Verification and Installation Diagnostics
+Lesson 2.2 — Electronic Components
+│   │   ├── 2.2.1 — Resistors and Capacitors
+│   │   ├── 2.2.2 — Diodes and LEDs
+│   │   ├── 2.2.3 — Transistors and MOSFETs
+│   │   ├── 2.2.4 — Switches and Push Buttons
+│   │   ├── 2.2.5 — Voltage Regulators and Power Conversion
+│   │   └── 2.2.6 — Protection Components and Safe Circuit Design
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 2.3 section:
 ```
-02. Git Installation and Development Environment
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Git Configuration
-│   │   ├── 2.3.1 — System, Global and Local Configuration
-│   │   ├── 2.3.2 — Configuring User Name and Email
-│   │   ├── 2.3.3 — Default Branch and Text Editor Configuration
-│   │   ├── 2.3.4 — Configuration Precedence and Conditional Includes
-│   │   └── 2.3.5 — Git Aliases and Command Customization
+Lesson 2.3 — Digital and Analog Signals
+│   │   ├── 2.3.1 — Continuous and Discrete Electrical Signals
+│   │   ├── 2.3.2 — Digital Logic States and Voltage Thresholds
+│   │   ├── 2.3.3 — Pull-Up and Pull-Down Resistors
+│   │   ├── 2.3.4 — Analog-to-Digital Conversion
+│   │   ├── 2.3.5 — Digital-to-Analog Conversion
+│   │   └── 2.3.6 — Pulse-Width Modulation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 2.4 section:
 ```
-02. Git Installation and Development Environment
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Git Development Tools
-│   │   ├── 2.4.1 — Git CLI and Git Help
-│   │   ├── 2.4.2 — Git Integration in Visual Studio Code
-│   │   ├── 2.4.3 — Git Integration in IntelliJ IDEA
-│   │   ├── 2.4.4 — GitHub Desktop and Graphical Git Clients
-│   │   └── 2.4.5 — Comparing Command-Line and Graphical Workflows
+Lesson 2.4 — GPIO and Peripheral Interfacing
+│   │   ├── 2.4.1 — General-Purpose Input/Output
+│   │   ├── 2.4.2 — Digital Input and Output Configuration
+│   │   ├── 2.4.3 — Pin Multiplexing and Alternate Functions
+│   │   ├── 2.4.4 — Logic-Level Conversion
+│   │   ├── 2.4.5 — Current Limits and Peripheral Drivers
+│   │   └── 2.4.6 — Safe Low-Voltage Hardware Interfacing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Git and GitHub
+Subject Internet of Things (IoT)
 
 create lesson 2.5 section:
 ```
-02. Git Installation and Development Environment
+02. Electronics and Hardware Interfacing
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Creating a First Git Repository
-│   │   ├── 2.5.1 — git init and Repository Initialization
-│   │   ├── 2.5.2 — The Hidden .git Directory
-│   │   ├── 2.5.3 — Creating and Inspecting Project Files
-│   │   ├── 2.5.4 — Recording an Initial Commit
-│   │   └── 2.5.5 — Inspecting Repository State and History
+Lesson 2.5 — Circuit Prototyping and Hardware Diagnostics
+│       ├── 2.5.1 — Circuit Schematics and Breadboards
+│       ├── 2.5.2 — Component Selection and Datasheet Interpretation
+│       ├── 2.5.3 — Multimeter-Based Circuit Inspection
+│       ├── 2.5.4 — Oscilloscopes and Logic Analyzers
+│       ├── 2.5.5 — Signal Integrity and Electrical Noise
+│       └── 2.5.6 — Diagnosing Wiring and Component Failures
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -454,22 +477,22 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 1.1 section:
 ```
-01. Software Automation and GitHub Actions Foundations
+01. Continuous Integration and Jenkins Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Software Automation
+Lesson 1.1 — Introduction to Software Delivery
 │   │   ├── 1.1.1 — Software Development Lifecycle
-│   │   ├── 1.1.2 — Source Code, Builds and Artifacts
-│   │   ├── 1.1.3 — Manual Build and Deployment Workflows
-│   │   ├── 1.1.4 — Repetitive Development Operations
-│   │   ├── 1.1.5 — Event-Driven Automation
+│   │   ├── 1.1.2 — Source Code, Builds and Executable Artifacts
+│   │   ├── 1.1.3 — Development, Testing and Production Environments
+│   │   ├── 1.1.4 — Manual Software Delivery Workflows
+│   │   ├── 1.1.5 — Challenges of Manual Integration
 │   │   └── 1.1.6 — Automated Software Delivery
 ```
 
@@ -477,11 +500,11 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 1.2 section:
 ```
-01. Software Automation and GitHub Actions Foundations
+01. Continuous Integration and Jenkins Foundations
 ```
 
 Level 1 Beginner friendly only
@@ -491,194 +514,192 @@ Lesson 1.2 — Continuous Integration and Continuous Delivery
 │   │   ├── 1.2.1 — Continuous Integration (CI)
 │   │   ├── 1.2.2 — Continuous Delivery
 │   │   ├── 1.2.3 — Continuous Deployment
-│   │   ├── 1.2.4 — Build, Test and Deployment Stages
-│   │   ├── 1.2.5 — Automated Feedback and Quality Gates
-│   │   └── 1.2.6 — CI/CD Workflow Design
+│   │   ├── 1.2.4 — CI/CD Pipeline Stages
+│   │   ├── 1.2.5 — Automated Feedback Loops
+│   │   └── 1.2.6 — Differences Between CI, Delivery and Deployment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 1.3 section:
 ```
-01. Software Automation and GitHub Actions Foundations
+01. Continuous Integration and Jenkins Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Introduction to GitHub Actions
-│   │   ├── 1.3.1 — What Is GitHub Actions?
-│   │   ├── 1.3.2 — Repository-Integrated Automation
-│   │   ├── 1.3.3 — Workflows and Workflow Runs
-│   │   ├── 1.3.4 — Events, Jobs and Steps
-│   │   ├── 1.3.5 — Actions and Runners
-│   │   └── 1.3.6 — GitHub Actions Use Cases and Limitations
+Lesson 1.3 — Introduction to Jenkins
+│   │   ├── 1.3.1 — What Is Jenkins?
+│   │   ├── 1.3.2 — Jenkins as an Automation Server
+│   │   ├── 1.3.3 — Jobs, Builds and Pipelines
+│   │   ├── 1.3.4 — Jenkins Plugin Architecture
+│   │   ├── 1.3.5 — Jenkins Integration Ecosystem
+│   │   └── 1.3.6 — Jenkins Software Delivery Workflows
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 1.4 section:
 ```
-01. Software Automation and GitHub Actions Foundations
+01. Continuous Integration and Jenkins Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Git and GitHub Prerequisites
-│   │   ├── 1.4.1 — Git Repository Fundamentals
-│   │   ├── 1.4.2 — Commits and Commit Identifiers
-│   │   ├── 1.4.3 — Branches, Tags and References
-│   │   ├── 1.4.4 — Remote Repositories and Push Operations
-│   │   ├── 1.4.5 — Pull Requests and Merge Operations
-│   │   └── 1.4.6 — GitHub Repository Settings and Permissions
+Lesson 1.4 — Jenkins System Architecture
+│   │   ├── 1.4.1 — Jenkins Controller
+│   │   ├── 1.4.2 — Jenkins Agents
+│   │   ├── 1.4.3 — Nodes and Executors
+│   │   ├── 1.4.4 — Build Queue and Scheduling
+│   │   ├── 1.4.5 — Job Configuration and Workspaces
+│   │   └── 1.4.6 — Controller-Agent Communication and Build Lifecycle
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 1.5 section:
 ```
-01. Software Automation and GitHub Actions Foundations
+01. Continuous Integration and Jenkins Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — GitHub Actions Execution Architecture
-│       ├── 1.5.1 — GitHub Event Processing
-│       ├── 1.5.2 — Workflow Definition and Job Scheduling
-│       ├── 1.5.3 — Runner Allocation
-│       ├── 1.5.4 — Execution Environment Preparation
-│       ├── 1.5.5 — Step Execution and Result Collection
-│       └── 1.5.6 — Workflow Completion and Status Reporting
+Lesson 1.5 — Software Delivery Prerequisites
+│       ├── 1.5.1 — Version Control and Source Repositories
+│       ├── 1.5.2 — Branches, Commits and Merge Requests
+│       ├── 1.5.3 — Command-Line and Shell Script Basics
+│       ├── 1.5.4 — Build Tools and Dependency Management
+│       ├── 1.5.5 — Automated Testing Fundamentals
+│       └── 1.5.6 — Build Artifacts and Deployment Targets
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 2.1 section:
 ```
-02. YAML and Workflow Configuration
+02. Jenkins Installation and Initial Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — YAML Fundamentals
-│   │   ├── 2.1.1 — What Is YAML?
-│   │   ├── 2.1.2 — Key-Value Pairs and Scalar Values
-│   │   ├── 2.1.3 — Lists and Sequences
-│   │   ├── 2.1.4 — Nested Mappings and Indentation
-│   │   ├── 2.1.5 — Quoted and Unquoted Values
-│   │   ├── 2.1.6 — Multi-Line Block Scalars
-│   │   └── 2.1.7 — YAML Parsing and Common Syntax Errors
+Lesson 2.1 — Preparing a Jenkins Environment
+│   │   ├── 2.1.1 — Hardware and Software Requirements
+│   │   ├── 2.1.2 — Java Runtime and Jenkins Compatibility
+│   │   ├── 2.1.3 — Long-Term Support and Weekly Releases
+│   │   ├── 2.1.4 — Local and Remote Jenkins Installations
+│   │   └── 2.1.5 — Network Ports and Storage Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 2.2 section:
 ```
-02. YAML and Workflow Configuration
+02. Jenkins Installation and Initial Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — GitHub Actions Workflow File Structure
-│   │   ├── 2.2.1 — The .github/workflows Directory
-│   │   ├── 2.2.2 — Workflow File Naming
-│   │   ├── 2.2.3 — Workflow Name and Run Name
-│   │   ├── 2.2.4 — Trigger Configuration with on
-│   │   ├── 2.2.5 — Job Configuration with jobs
-│   │   └── 2.2.6 — Workflow-Level Properties and Schema
+Lesson 2.2 — Installing Jenkins
+│   │   ├── 2.2.1 — Package-Based Installation on Linux
+│   │   ├── 2.2.2 — Windows-Based Installation
+│   │   ├── 2.2.3 — Running Jenkins with a WAR File
+│   │   ├── 2.2.4 — Running Jenkins in a Docker Container
+│   │   ├── 2.2.5 — Starting and Stopping Jenkins
+│   │   └── 2.2.6 — Verifying Installation and Service Health
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 2.3 section:
 ```
-02. YAML and Workflow Configuration
+02. Jenkins Installation and Initial Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Creating the First Workflow
-│   │   ├── 2.3.1 — Creating a Workflow YAML File
-│   │   ├── 2.3.2 — Selecting a Triggering Event
-│   │   ├── 2.3.3 — Defining a Job Identifier
-│   │   ├── 2.3.4 — Selecting a Runner with runs-on
-│   │   ├── 2.3.5 — Running Commands with steps and run
-│   │   └── 2.3.6 — Committing and Executing the Workflow
+Lesson 2.3 — Initial Jenkins Setup
+│   │   ├── 2.3.1 — Accessing the Jenkins Web Interface
+│   │   ├── 2.3.2 — Initial Administrator Password
+│   │   ├── 2.3.3 — Setup Wizard and Initial Plugins
+│   │   ├── 2.3.4 — Creating an Administrator Account
+│   │   ├── 2.3.5 — Configuring the Jenkins URL
+│   │   └── 2.3.6 — Completing Initial Security Configuration
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 2.4 section:
 ```
-02. YAML and Workflow Configuration
+02. Jenkins Installation and Initial Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Workflow Runs and GitHub Actions Interface
-│   │   ├── 2.4.1 — Navigating the Actions Tab
-│   │   ├── 2.4.2 — Workflow Run History
-│   │   ├── 2.4.3 — Job Graph and Step Status
-│   │   ├── 2.4.4 — Viewing Execution Logs
-│   │   ├── 2.4.5 — Cancelling and Re-Running Workflows
-│   │   └── 2.4.6 — Understanding Success, Failure and Skipped Statuses
+Lesson 2.4 — Navigating the Jenkins Dashboard
+│   │   ├── 2.4.1 — Dashboard and Job Overview
+│   │   ├── 2.4.2 — Build Status and Build History
+│   │   ├── 2.4.3 — Build Queue and Executor Status
+│   │   ├── 2.4.4 — Job Configuration Interface
+│   │   ├── 2.4.5 — Build Console Output
+│   │   └── 2.4.6 — Jenkins Management and System Information
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject GitHub Actions
+Subject Jenkins
 
 create lesson 2.5 section:
 ```
-02. YAML and Workflow Configuration
+02. Jenkins Installation and Initial Configuration
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Using Existing Actions
-│       ├── 2.5.1 — Actions as Reusable Automation Components
-│       ├── 2.5.2 — GitHub Marketplace and Action Repositories
-│       ├── 2.5.3 — Referencing Actions with uses
-│       ├── 2.5.4 — Action Versions, Tags and Commit SHAs
-│       ├── 2.5.5 — Passing Action Inputs with with
-│       └── 2.5.6 — Reading Action Documentation and Metadata
+Lesson 2.5 — Global Configuration and Tools
+│       ├── 2.5.1 — System Configuration
+│       ├── 2.5.2 — Global Environment Variables
+│       ├── 2.5.3 — JDK Tool Configuration
+│       ├── 2.5.4 — Git, Maven and Gradle Tool Configuration
+│       ├── 2.5.5 — Automatic and Manual Tool Installation
+│       └── 2.5.6 — JENKINS_HOME and Persistent Configuration
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

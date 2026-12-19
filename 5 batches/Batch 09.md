@@ -2,242 +2,228 @@
 
 ## Subjects in this batch
 
-- Retrieval-Augmented Generation (RAG)
-- Speech and Audio AI
-- TensorFlow
+- API Engineering
+- ASP.NET Core
+- Angular
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 1.1 section:
 ```
-01. Introduction to Retrieval-Augmented Generation
+01. API and Software Communication Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Retrieval-Augmented Generation
-│   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — What Is a Generative Language Model?
-│   │   ├── 1.1.3 — Knowledge Stored within Model Parameters
-│   │   ├── 1.1.4 — External Knowledge Sources
-│   │   ├── 1.1.5 — What Is Retrieval-Augmented Generation?
-│   │   └── 1.1.6 — Generating Answers from Retrieved Evidence
+Lesson 1.1 — Introduction to APIs
+│   │   ├── 1.1.1 — What Is an API?
+│   │   ├── 1.1.2 — Software Communication and Interfaces
+│   │   ├── 1.1.3 — API Consumers and Providers
+│   │   ├── 1.1.4 — Requests, Responses and Contracts
+│   │   └── 1.1.5 — Real-World API Applications
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 1.2 section:
 ```
-01. Introduction to Retrieval-Augmented Generation
+01. API and Software Communication Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Why Language Models Need Retrieval
-│   │   ├── 1.2.1 — Training Data and Knowledge Cutoffs
-│   │   ├── 1.2.2 — Hallucinations and Unsupported Claims
-│   │   ├── 1.2.3 — Private and Organization-Specific Knowledge
-│   │   ├── 1.2.4 — Frequently Changing Information
-│   │   ├── 1.2.5 — Limited Context Windows
-│   │   └── 1.2.6 — Evidence Traceability and Answer Verification
+Lesson 1.2 — Client-Server Architecture
+│   │   ├── 1.2.1 — Client and Server Responsibilities
+│   │   ├── 1.2.2 — Frontend and Backend Communication
+│   │   ├── 1.2.3 — Request Processing Lifecycle
+│   │   ├── 1.2.4 — Synchronous and Asynchronous Communication
+│   │   └── 1.2.5 — Stateless and Stateful Communication
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 1.3 section:
 ```
-01. Introduction to Retrieval-Augmented Generation
+01. API and Software Communication Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Fundamental RAG Architecture
-│   │   ├── 1.3.1 — Source Documents and Knowledge Collections
-│   │   ├── 1.3.2 — Document Processing and Indexing
-│   │   ├── 1.3.3 — User Queries and Retrieval
-│   │   ├── 1.3.4 — Selecting Relevant Information
-│   │   ├── 1.3.5 — Constructing Evidence-Augmented Prompts
-│   │   ├── 1.3.6 — Generating Grounded Answers
-│   │   └── 1.3.7 — Complete Offline Indexing and Online Answering Pipelines
+Lesson 1.3 — API Types and Architectural Styles
+│   │   ├── 1.3.1 — Internal and Public APIs
+│   │   ├── 1.3.2 — Partner APIs
+│   │   ├── 1.3.3 — Local and Remote APIs
+│   │   ├── 1.3.4 — REST, RPC and GraphQL
+│   │   └── 1.3.5 — Event-Based and Streaming APIs
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 1.4 section:
 ```
-01. Introduction to Retrieval-Augmented Generation
+01. API and Software Communication Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — RAG versus Alternative Knowledge Integration Methods
-│   │   ├── 1.4.1 — Direct Prompting with Existing Knowledge
-│   │   ├── 1.4.2 — Long-Context Document Processing
-│   │   ├── 1.4.3 — Continued Model Pretraining
-│   │   ├── 1.4.4 — Supervised Fine-Tuning
-│   │   ├── 1.4.5 — External Database and Tool-Based Question Answering
-│   │   └── 1.4.6 — Selecting RAG, Fine-Tuning or Direct Context according to Requirements
+Lesson 1.4 — API Contracts and Abstraction
+│   │   ├── 1.4.1 — Interface and Implementation Separation
+│   │   ├── 1.4.2 — Input and Output Definitions
+│   │   ├── 1.4.3 — Contract-Based Communication
+│   │   ├── 1.4.4 — Encapsulation and Loose Coupling
+│   │   └── 1.4.5 — Contract Violations and Compatibility
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 1.5 section:
 ```
-01. Introduction to Retrieval-Augmented Generation
+01. API and Software Communication Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — RAG Applications and Architectural Evolution
-│       ├── 1.5.1 — Document Question Answering
-│       ├── 1.5.2 — Enterprise Knowledge Assistants
-│       ├── 1.5.3 — Technical Documentation and Code Search
-│       ├── 1.5.4 — Research and Multi-Document Knowledge Discovery
-│       ├── 1.5.5 — Naive, Advanced and Modular RAG
-│       ├── 1.5.6 — Graph-Based, Multimodal and Agentic RAG
-│       └── 1.5.7 — Understanding the Capabilities and Limitations of RAG Systems
+Lesson 1.5 — API Development Environment
+│   │   ├── 1.5.1 — API Development Tools
+│   │   ├── 1.5.2 — Sending Requests with curl
+│   │   ├── 1.5.3 — Graphical API Clients
+│   │   ├── 1.5.4 — Local API Servers and Mock Endpoints
+│   │   └── 1.5.5 — Inspecting Requests and Responses
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 2.1 section:
 ```
-02. Mathematical Foundations for Retrieval and Similarity
+02. Networking and Web Communication
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Algebra and Mathematical Functions
-│   │   ├── 2.1.1 — Variables, Constants and Parameters
-│   │   ├── 2.1.2 — Mathematical Functions and Domains
-│   │   ├── 2.1.3 — Linear and Nonlinear Functions
-│   │   ├── 2.1.4 — Exponential and Logarithmic Functions
-│   │   ├── 2.1.5 — Summation and Product Notation
-│   │   └── 2.1.6 — Numerical Evaluation of Retrieval Scoring Functions
+Lesson 2.1 — Network Communication Fundamentals
+│   │   ├── 2.1.1 — Network Hosts and Connections
+│   │   ├── 2.1.2 — IP Addresses
+│   │   ├── 2.1.3 — Ports and Network Sockets
+│   │   ├── 2.1.4 — TCP and UDP Communication
+│   │   └── 2.1.5 — Network Latency and Packet Loss
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 2.2 section:
 ```
-02. Mathematical Foundations for Retrieval and Similarity
+02. Networking and Web Communication
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Vectors and Feature Representation
-│   │   ├── 2.2.1 — Scalars, Vectors and Feature Dimensions
-│   │   ├── 2.2.2 — Vector Addition and Scalar Multiplication
-│   │   ├── 2.2.3 — Dot Products and Vector Magnitudes
-│   │   ├── 2.2.4 — Sparse and Dense Vector Representations
-│   │   ├── 2.2.5 — Vector Normalization
-│   │   └── 2.2.6 — Representing Documents and Queries as Vectors
+Lesson 2.2 — DNS, URLs and Resource Identification
+│   │   ├── 2.2.1 — Domain Names and DNS Resolution
+│   │   ├── 2.2.2 — URI and URL Concepts
+│   │   ├── 2.2.3 — Schemes, Hosts and Ports
+│   │   ├── 2.2.4 — Paths and Query Parameters
+│   │   └── 2.2.5 — URL Encoding and Reserved Characters
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 2.3 section:
 ```
-02. Mathematical Foundations for Retrieval and Similarity
+02. Networking and Web Communication
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Distance and Similarity Measures
-│   │   ├── 2.3.1 — Euclidean Distance
-│   │   ├── 2.3.2 — Manhattan Distance
-│   │   ├── 2.3.3 — Cosine Similarity and Cosine Distance
-│   │   ├── 2.3.4 — Inner Product Similarity
-│   │   ├── 2.3.5 — Jaccard Similarity and Set Overlap
-│   │   ├── 2.3.6 — Relationships between Normalized Dot Products and Euclidean Distance
-│   │   └── 2.3.7 — Numerical Similarity Calculation and Candidate Ranking
+Lesson 2.3 — Transport and Connection Management
+│   │   ├── 2.3.1 — TCP Connection Establishment
+│   │   ├── 2.3.2 — Reliable Byte-Stream Communication
+│   │   ├── 2.3.3 — Persistent Connections
+│   │   ├── 2.3.4 — Connection Reuse and Pooling
+│   │   └── 2.3.5 — Connection Timeouts and Failures
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 2.4 section:
 ```
-02. Mathematical Foundations for Retrieval and Similarity
+02. Networking and Web Communication
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Matrices, Tensors and Dimensionality
-│   │   ├── 2.4.1 — Matrix Dimensions and Tensor Axes
-│   │   ├── 2.4.2 — Matrix Multiplication and Transposition
-│   │   ├── 2.4.3 — Batched Query-Document Similarity Computation
-│   │   ├── 2.4.4 — Linear Transformations and Feature Projection
-│   │   ├── 2.4.5 — Principal Component Analysis and Singular Value Decomposition
-│   │   └── 2.4.6 — High-Dimensional Geometry and the Curse of Dimensionality
+Lesson 2.4 — HTTPS and Secure Communication
+│   │   ├── 2.4.1 — Plaintext and Encrypted Communication
+│   │   ├── 2.4.2 — TLS Fundamentals
+│   │   ├── 2.4.3 — Digital Certificates and Trust Chains
+│   │   ├── 2.4.4 — TLS Handshake and Certificate Verification
+│   │   └── 2.4.5 — Secure API Connection Lifecycle
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Retrieval-Augmented Generation (RAG)
+Subject API Engineering
 
 create lesson 2.5 section:
 ```
-02. Mathematical Foundations for Retrieval and Similarity
+02. Networking and Web Communication
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Probability, Statistics and Information Theory
-│       ├── 2.5.1 — Random Variables and Probability Distributions
-│       ├── 2.5.2 — Joint and Conditional Probability
-│       ├── 2.5.3 — Bayes' Theorem and Probabilistic Relevance
-│       ├── 2.5.4 — Mean, Variance and Sampling Variability
-│       ├── 2.5.5 — Entropy and Information Content
-│       ├── 2.5.6 — Cross-Entropy and KL Divergence
-│       └── 2.5.7 — Statistical Comparison of Retrieval and Generation Results
+Lesson 2.5 — Web Infrastructure Components
+│   │   ├── 2.5.1 — Web Servers and Application Servers
+│   │   ├── 2.5.2 — Forward and Reverse Proxies
+│   │   ├── 2.5.3 — Load Balancers
+│   │   ├── 2.5.4 — API Gateways
+│   │   └── 2.5.5 — End-to-End Network Request Flow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -246,459 +232,467 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 1.1 section:
 ```
-01. Introduction to Speech and Audio Artificial Intelligence
+01. ASP.NET Core Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Speech and Audio AI
-│   │   ├── 1.1.1 — What Is Sound?
-│   │   ├── 1.1.2 — What Is Audio?
-│   │   ├── 1.1.3 — Speech versus General Environmental Audio
-│   │   ├── 1.1.4 — What Is Speech and Audio Artificial Intelligence?
-│   │   ├── 1.1.5 — Representing Acoustic Information Computationally
-│   │   └── 1.1.6 — Transforming Audio into Predictions and Generated Outputs
+Lesson 1.1 — Introduction to ASP.NET Core
+│   │   ├── 1.1.1 — What Is ASP.NET Core?
+│   │   ├── 1.1.2 — C#, .NET and ASP.NET Core Relationships
+│   │   ├── 1.1.3 — Cross-Platform Web Application Development
+│   │   ├── 1.1.4 — ASP.NET Core versus ASP.NET Framework
+│   │   ├── 1.1.5 — Web Applications, APIs and Real-Time Services
+│   │   └── 1.1.6 — ASP.NET Core Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 1.2 section:
 ```
-01. Introduction to Speech and Audio Artificial Intelligence
+01. ASP.NET Core Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Fundamental Speech and Audio AI Tasks
-│   │   ├── 1.2.1 — Automatic Speech Recognition
-│   │   ├── 1.2.2 — Text-to-Speech Synthesis
-│   │   ├── 1.2.3 — Speaker Recognition and Diarization
-│   │   ├── 1.2.4 — Audio Classification and Sound Event Detection
-│   │   ├── 1.2.5 — Speech Enhancement and Source Separation
-│   │   ├── 1.2.6 — Music Information Retrieval
-│   │   └── 1.2.7 — Audio Generation and Spoken Language Understanding
+Lesson 1.2 — Web Application Foundations
+│   │   ├── 1.2.1 — Clients, Servers and Network Communication
+│   │   ├── 1.2.2 — IP Addresses, Domain Names and Ports
+│   │   ├── 1.2.3 — HTTP Requests and Responses
+│   │   ├── 1.2.4 — HTTP Methods, Headers and Status Codes
+│   │   ├── 1.2.5 — Static and Dynamic Web Content
+│   │   └── 1.2.6 — Server-Side Rendering and Web API Architecture
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 1.3 section:
 ```
-01. Introduction to Speech and Audio Artificial Intelligence
+01. ASP.NET Core Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Evolution of Speech and Audio AI
-│   │   ├── 1.3.1 — Classical Acoustic Signal Processing
-│   │   ├── 1.3.2 — Template-Based Speech Recognition
-│   │   ├── 1.3.3 — Statistical Acoustic Modeling
-│   │   ├── 1.3.4 — Deep Neural Acoustic Models
-│   │   ├── 1.3.5 — End-to-End Speech Learning
-│   │   └── 1.3.6 — Audio Foundation Models and Neural Audio Generation
+Lesson 1.3 — Installing and Configuring .NET
+│   │   ├── 1.3.1 — .NET SDK and Runtime Differences
+│   │   ├── 1.3.2 — .NET Release and Support Lifecycles
+│   │   ├── 1.3.3 — Installing the .NET SDK
+│   │   ├── 1.3.4 — Configuring Visual Studio or Alternative Editors
+│   │   ├── 1.3.5 — Verifying SDK and Runtime Installations
+│   │   └── 1.3.6 — Managing Multiple SDK Versions with global.json
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 1.4 section:
 ```
-01. Introduction to Speech and Audio Artificial Intelligence
+01. ASP.NET Core Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Challenges of Computational Audio Understanding
-│   │   ├── 1.4.1 — Background Noise and Acoustic Interference
-│   │   ├── 1.4.2 — Speaker, Accent and Pronunciation Variation
-│   │   ├── 1.4.3 — Reverberation and Recording Environment
-│   │   ├── 1.4.4 — Overlapping Speech and Multiple Sound Sources
-│   │   ├── 1.4.5 — Temporal Dependencies and Variable-Length Signals
-│   │   ├── 1.4.6 — Ambiguity in Spoken Language
-│   │   └── 1.4.7 — Generalization across Devices, Languages and Environments
+Lesson 1.4 — Creating the First ASP.NET Core Application
+│   │   ├── 1.4.1 — ASP.NET Core Project Templates
+│   │   ├── 1.4.2 — Creating Projects with dotnet new
+│   │   ├── 1.4.3 — Understanding Project Files and Dependencies
+│   │   ├── 1.4.4 — Exploring the Program.cs Entry Point
+│   │   ├── 1.4.5 — Running the Development Server
+│   │   └── 1.4.6 — Executing and Inspecting the First HTTP Endpoint
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 1.5 section:
 ```
-01. Introduction to Speech and Audio Artificial Intelligence
+01. ASP.NET Core Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — End-to-End Audio AI Workflow
-│       ├── 1.5.1 — Defining an Acoustic or Spoken Language Problem
-│       ├── 1.5.2 — Acquiring and Annotating Audio Recordings
-│       ├── 1.5.3 — Preparing Waveforms and Acoustic Features
-│       ├── 1.5.4 — Selecting and Training Audio Models
-│       ├── 1.5.5 — Evaluating Acoustic Predictions and Generated Audio
-│       ├── 1.5.6 — Deploying Audio Processing Applications
-│       └── 1.5.7 — Monitoring Real-World Audio System Performance
+Lesson 1.5 — .NET Development Workflow
+│       ├── 1.5.1 — Solutions and Project Organization
+│       ├── 1.5.2 — Restoring Dependencies with dotnet restore
+│       ├── 1.5.3 — Compiling Applications with dotnet build
+│       ├── 1.5.4 — Running Applications with dotnet run
+│       ├── 1.5.5 — Automatic Development Reloading with dotnet watch
+│       └── 1.5.6 — Diagnosing Build and Application Startup Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 2.1 section:
 ```
-02. Physics of Sound and Human Speech Production
+02. C# and .NET Essentials for ASP.NET Core
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Sound Wave Fundamentals
-│   │   ├── 2.1.1 — Mechanical Vibrations and Pressure Waves
-│   │   ├── 2.1.2 — Wave Amplitude and Period
-│   │   ├── 2.1.3 — Frequency and Wavelength
-│   │   ├── 2.1.4 — Phase and Wave Propagation
-│   │   ├── 2.1.5 — Speed of Sound in Different Media
-│   │   └── 2.1.6 — Superposition and Interference of Sound Waves
+Lesson 2.1 — C# Language Syntax and Data Types
+│   │   ├── 2.1.1 — Variables, Constants and Type Declarations
+│   │   ├── 2.1.2 — Numeric, Boolean and String Types
+│   │   ├── 2.1.3 — Value Types and Reference Types
+│   │   ├── 2.1.4 — Nullable Types and Null Safety
+│   │   ├── 2.1.5 — Operators and Conditional Expressions
+│   │   └── 2.1.6 — Control Flow and Iteration
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 2.2 section:
 ```
-02. Physics of Sound and Human Speech Production
+02. C# and .NET Essentials for ASP.NET Core
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Acoustic Energy and Human Hearing
-│   │   ├── 2.2.1 — Sound Pressure and Acoustic Intensity
-│   │   ├── 2.2.2 — Decibel Scale and Logarithmic Measurements
-│   │   ├── 2.2.3 — Sound Pressure Level versus Digital Signal Level
-│   │   ├── 2.2.4 — Human Auditory Frequency Range
-│   │   ├── 2.2.5 — Pitch, Loudness and Timbre
-│   │   ├── 2.2.6 — Frequency Masking and Auditory Perception
-│   │   └── 2.2.7 — Psychoacoustic Foundations of Audio Representations
+Lesson 2.2 — Methods, Collections and LINQ
+│   │   ├── 2.2.1 — Method Definitions and Return Values
+│   │   ├── 2.2.2 — Parameters and Method Overloading
+│   │   ├── 2.2.3 — Arrays, Lists and Dictionaries
+│   │   ├── 2.2.4 — Generic Types and Generic Methods
+│   │   ├── 2.2.5 — Lambda Expressions and Delegates
+│   │   ├── 2.2.6 — LINQ Filtering, Projection and Aggregation
+│   │   └── 2.2.7 — Deferred Execution and Collection Materialization
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Speech and Audio AI
+Subject ASP.NET Core
 
 create lesson 2.3 section:
 ```
-02. Physics of Sound and Human Speech Production
+02. C# and .NET Essentials for ASP.NET Core
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Human Speech Production Mechanisms
-│   │   ├── 2.3.1 — Respiratory System and Airflow
-│   │   ├── 2.3.2 — Vocal Folds and Phonation
-│   │   ├── 2.3.3 — Vocal Tract Resonance
-│   │   ├── 2.3.4 — Tongue, Lips and Articulatory Structures
-│   │   ├── 2.3.5 — Voiced and Unvoiced Speech
-│   │   ├── 2.3.6 — Fundamental Frequency and Harmonics
-│   │   └── 2.3.7 — Source-Filter Model of Speech Production
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Speech and Audio AI
-
-create lesson 2.4 section:
-```
-02. Physics of Sound and Human Speech Production
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Phonetics and Linguistic Speech Units
-│   │   ├── 2.4.1 — Phones, Phonemes and Allophones
-│   │   ├── 2.4.2 — Vowels and Consonants
-│   │   ├── 2.4.3 — Place and Manner of Articulation
-│   │   ├── 2.4.4 — International Phonetic Alphabet
-│   │   ├── 2.4.5 — Syllables and Phonotactic Constraints
-│   │   ├── 2.4.6 — Graphemes and Phoneme Correspondence
-│   │   └── 2.4.7 — Coarticulation and Context-Dependent Pronunciation
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Speech and Audio AI
-
-create lesson 2.5 section:
-```
-02. Physics of Sound and Human Speech Production
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Prosody, Rhythm and Acoustic Environments
-│       ├── 2.5.1 — Stress and Intonation
-│       ├── 2.5.2 — Speech Rhythm, Pauses and Speaking Rate
-│       ├── 2.5.3 — Tonal Languages and Pitch-Dependent Meaning
-│       ├── 2.5.4 — Acoustic Reflection and Absorption
-│       ├── 2.5.5 — Echo, Reverberation and Room Impulse Responses
-│       ├── 2.5.6 — Distance, Directivity and Spatial Sound
-│       └── 2.5.7 — Recording Environment Effects on Speech Characteristics
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject TensorFlow
-
-create lesson 1.1 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding Artificial Intelligence and Deep Learning
-│   │   ├── 1.1.1 — Artificial Intelligence and Machine Learning
-│   │   ├── 1.1.2 — Learning Mathematical Patterns from Data
-│   │   ├── 1.1.3 — Model Parameters and Predictions
-│   │   ├── 1.1.4 — Neural Networks and Deep Learning
-│   │   └── 1.1.5 — Practical Applications of Deep Learning
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.2 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Understanding TensorFlow
-│   │   ├── 1.2.1 — What Is TensorFlow?
-│   │   ├── 1.2.2 — Tensors and Numerical Computation
-│   │   ├── 1.2.3 — Dataflow and Computational Graphs
-│   │   ├── 1.2.4 — Automatic Differentiation and Model Training
-│   │   └── 1.2.5 — TensorFlow Framework Architecture
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.3 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — TensorFlow Development Environment
-│   │   ├── 1.3.1 — Python Installation and Virtual Environments
-│   │   ├── 1.3.2 — Installing TensorFlow and Managing Dependencies
-│   │   ├── 1.3.3 — Notebook and Local Development Environments
-│   │   ├── 1.3.4 — CPU and Accelerator Availability Verification
-│   │   └── 1.3.5 — Executing the First TensorFlow Program
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.4 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — TensorFlow and Keras Ecosystem
-│   │   ├── 1.4.1 — TensorFlow Core Operations
-│   │   ├── 1.4.2 — Keras and TensorFlow Backend Integration
-│   │   ├── 1.4.3 — TensorFlow Data and Dataset Tools
-│   │   ├── 1.4.4 — TensorBoard and Model Development Utilities
-│   │   └── 1.4.5 — TensorFlow Training and Deployment Ecosystem
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 1.5 section:
-```
-01. Introduction to TensorFlow and Deep Learning
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — TensorFlow Model Development Lifecycle
-│       ├── 1.5.1 — Defining a Machine Learning Problem
-│       ├── 1.5.2 — Preparing Data and Designing Models
-│       ├── 1.5.3 — Training and Optimizing Model Parameters
-│       ├── 1.5.4 — Evaluating and Exporting Trained Models
-│       └── 1.5.5 — Deploying and Monitoring Prediction Systems
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.1 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Python Language Fundamentals
-│   │   ├── 2.1.1 — Variables and Primitive Data Types
-│   │   ├── 2.1.2 — Arithmetic and Logical Operators
-│   │   ├── 2.1.3 — Conditional Statements and Branching
-│   │   ├── 2.1.4 — Loops and Iteration
-│   │   └── 2.1.5 — Functions, Arguments and Return Values
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.2 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Python Collections and Data Processing
-│   │   ├── 2.2.1 — Lists, Tuples and Dictionaries
-│   │   ├── 2.2.2 — Indexing, Slicing and Comprehensions
-│   │   ├── 2.2.3 — Iterators and Generators
-│   │   ├── 2.2.4 — Reading CSV, JSON and Text Files
-│   │   └── 2.2.5 — Processing Structured and Unstructured Data
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject TensorFlow
-
-create lesson 2.3 section:
-```
-02. Python Programming for TensorFlow
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Object-Oriented Programming for TensorFlow
+Lesson 2.3 — Object-Oriented C# Programming
 │   │   ├── 2.3.1 — Classes, Objects and Constructors
-│   │   ├── 2.3.2 — Instance Attributes and Methods
-│   │   ├── 2.3.3 — Inheritance and Method Overriding
-│   │   ├── 2.3.4 — Callable Objects and Special Methods
-│   │   └── 2.3.5 — Composition and Reusable Model Components
+│   │   ├── 2.3.2 — Properties, Fields and Access Modifiers
+│   │   ├── 2.3.3 — Encapsulation and Immutable Data
+│   │   ├── 2.3.4 — Inheritance and Method Overriding
+│   │   ├── 2.3.5 — Interfaces and Abstract Classes
+│   │   ├── 2.3.6 — Records and Data-Oriented Types
+│   │   └── 2.3.7 — Composition and Dependency Injection Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject TensorFlow
+Subject ASP.NET Core
 
 create lesson 2.4 section:
 ```
-02. Python Programming for TensorFlow
+02. C# and .NET Essentials for ASP.NET Core
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Numerical Python with NumPy
-│   │   ├── 2.4.1 — NumPy Arrays and Numerical Data Types
-│   │   ├── 2.4.2 — Array Dimensions, Shapes and Indexing
-│   │   ├── 2.4.3 — Vectorized Mathematical Operations
-│   │   ├── 2.4.4 — Broadcasting and Statistical Aggregation
-│   │   └── 2.4.5 — NumPy and TensorFlow Interoperability
+Lesson 2.4 — Exception Handling and Asynchronous Programming
+│   │   ├── 2.4.1 — Exceptions and Error Propagation
+│   │   ├── 2.4.2 — Resource Disposal with using and IDisposable
+│   │   ├── 2.4.3 — Synchronous versus Asynchronous Execution
+│   │   ├── 2.4.4 — Task and Task<T> Return Types
+│   │   ├── 2.4.5 — Async and Await Execution Semantics
+│   │   ├── 2.4.6 — Concurrent Task Composition
+│   │   └── 2.4.7 — CancellationToken and Cooperative Cancellation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject TensorFlow
+Subject ASP.NET Core
 
 create lesson 2.5 section:
 ```
-02. Python Programming for TensorFlow
+02. C# and .NET Essentials for ASP.NET Core
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Reliable Python Development Practices
-│       ├── 2.5.1 — Modules and Package Organization
-│       ├── 2.5.2 — Exception Handling and Input Validation
-│       ├── 2.5.3 — Decorators and Context Managers
-│       ├── 2.5.4 — Logging, Debugging and Unit Testing
-│       └── 2.5.5 — Reproducible Python Project Environments
+Lesson 2.5 — .NET Runtime and Framework Integration
+│       ├── 2.5.1 — Common Language Runtime and Managed Execution
+│       ├── 2.5.2 — Assemblies, Namespaces and Intermediate Language
+│       ├── 2.5.3 — Just-in-Time Compilation and Native AOT
+│       ├── 2.5.4 — Managed Memory and Garbage Collection
+│       ├── 2.5.5 — Attributes and Reflection
+│       ├── 2.5.6 — NuGet Package Management
+│       └── 2.5.7 — Applying C# and .NET Features in Web Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Angular
+
+create lesson 1.1 section:
+```
+01. Angular Foundations and Web Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Angular
+│   │   ├── 1.1.1 — What Is Angular?
+│   │   ├── 1.1.2 — Libraries versus Application Frameworks
+│   │   ├── 1.1.3 — Single-Page Web Applications
+│   │   ├── 1.1.4 — Declarative User Interface Development
+│   │   ├── 1.1.5 — Component-Based Application Architecture
+│   │   └── 1.1.6 — Angular Framework and Ecosystem
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 1.2 section:
+```
+01. Angular Foundations and Web Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Web Development Foundations
+│   │   ├── 1.2.1 — HTML Elements and Document Structure
+│   │   ├── 1.2.2 — CSS Styling and Layout
+│   │   ├── 1.2.3 — JavaScript and Browser Execution
+│   │   ├── 1.2.4 — Document Object Model
+│   │   ├── 1.2.5 — Browser Events and User Interaction
+│   │   └── 1.2.6 — Client and Server Communication
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 1.3 section:
+```
+01. Angular Foundations and Web Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — JavaScript Essentials for Angular
+│   │   ├── 1.3.1 — Variables, Constants and Data Types
+│   │   ├── 1.3.2 — Functions and Arrow Functions
+│   │   ├── 1.3.3 — Objects and Arrays
+│   │   ├── 1.3.4 — Destructuring and Spread Syntax
+│   │   ├── 1.3.5 — Classes and Object Instances
+│   │   ├── 1.3.6 — JavaScript Modules
+│   │   └── 1.3.7 — Promises and Async/Await
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 1.4 section:
+```
+01. Angular Foundations and Web Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Angular Application Architecture
+│   │   ├── 1.4.1 — Application Entry Point
+│   │   ├── 1.4.2 — Root and Feature Components
+│   │   ├── 1.4.3 — Templates and Data Binding
+│   │   ├── 1.4.4 — Services and Dependency Injection
+│   │   ├── 1.4.5 — Routing and Application Navigation
+│   │   └── 1.4.6 — Compilation and Application Rendering
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 1.5 section:
+```
+01. Angular Foundations and Web Application Architecture
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Angular Development Environment
+│       ├── 1.5.1 — Node.js and npm
+│       ├── 1.5.2 — Angular CLI Installation
+│       ├── 1.5.3 — Creating an Angular Project
+│       ├── 1.5.4 — Starting the Development Server
+│       ├── 1.5.5 — Code Editor and Angular Language Service
+│       └── 1.5.6 — Browser Developer Tools and Angular DevTools
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 2.1 section:
+```
+02. TypeScript Foundations for Angular
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — TypeScript Language Fundamentals
+│   │   ├── 2.1.1 — JavaScript versus TypeScript
+│   │   ├── 2.1.2 — Primitive and Object Types
+│   │   ├── 2.1.3 — Type Annotations and Type Inference
+│   │   ├── 2.1.4 — Arrays and Tuples
+│   │   ├── 2.1.5 — Union and Literal Types
+│   │   └── 2.1.6 — Null, Undefined and Strict Type Checking
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 2.2 section:
+```
+02. TypeScript Foundations for Angular
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Functions and Type-Safe Data Models
+│   │   ├── 2.2.1 — Function Parameter Types
+│   │   ├── 2.2.2 — Return Types
+│   │   ├── 2.2.3 — Optional and Default Parameters
+│   │   ├── 2.2.4 — Interfaces and Type Aliases
+│   │   ├── 2.2.5 — Optional and Read-Only Properties
+│   │   └── 2.2.6 — Type Narrowing and Type Guards
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 2.3 section:
+```
+02. TypeScript Foundations for Angular
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Object-Oriented TypeScript
+│   │   ├── 2.3.1 — Classes and Constructors
+│   │   ├── 2.3.2 — Instance Properties and Methods
+│   │   ├── 2.3.3 — Access Modifiers
+│   │   ├── 2.3.4 — Inheritance and Abstract Classes
+│   │   ├── 2.3.5 — Interfaces and Class Implementation
+│   │   └── 2.3.6 — Composition and Dependency Boundaries
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 2.4 section:
+```
+02. TypeScript Foundations for Angular
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Generics and Advanced Type Systems
+│   │   ├── 2.4.1 — Generic Functions
+│   │   ├── 2.4.2 — Generic Classes and Interfaces
+│   │   ├── 2.4.3 — Generic Type Constraints
+│   │   ├── 2.4.4 — keyof and Indexed Access Types
+│   │   ├── 2.4.5 — Utility and Mapped Types
+│   │   └── 2.4.6 — Discriminated Unions and Safe Application Models
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Angular
+
+create lesson 2.5 section:
+```
+02. TypeScript Foundations for Angular
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — TypeScript Integration with Angular
+│       ├── 2.5.1 — TypeScript Compilation
+│       ├── 2.5.2 — Imports, Exports and Module Resolution
+│       ├── 2.5.3 — Decorators and Angular Metadata
+│       ├── 2.5.4 — TypeScript Configuration Files
+│       ├── 2.5.5 — Strict Template Type Checking
+│       └── 2.5.6 — Diagnosing TypeScript Compilation Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

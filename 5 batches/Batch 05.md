@@ -2,227 +2,219 @@
 
 ## Subjects in this batch
 
-- Evolutionary Computing
-- Expert Systems
-- Explainable AI (XAI)
+- Knowledge Representation and Reasoning
+- LLMOps
+- LangChain
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 1.1 section:
 ```
-01. Introduction to Evolutionary Computing
+01. Introduction to Knowledge Representation and Reasoning
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Evolutionary Computing
+Lesson 1.1 — Understanding Knowledge and Intelligent Reasoning
 │   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — Computational Search and Optimization
-│   │   ├── 1.1.3 — What Is Evolutionary Computing?
-│   │   ├── 1.1.4 — Population-Based Problem Solving
-│   │   ├── 1.1.5 — Iterative Improvement through Evolution
-│   │   └── 1.1.6 — Evolutionary versus Conventional Optimization
+│   │   ├── 1.1.2 — Data, Information and Knowledge
+│   │   ├── 1.1.3 — What Is Knowledge Representation?
+│   │   ├── 1.1.4 — What Is Automated Reasoning?
+│   │   ├── 1.1.5 — Explicit and Implicit Knowledge
+│   │   └── 1.1.6 — Deriving New Knowledge from Existing Information
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 1.2 section:
 ```
-01. Introduction to Evolutionary Computing
+01. Introduction to Knowledge Representation and Reasoning
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Biological Evolution and Computational Abstraction
-│   │   ├── 1.2.1 — Individuals and Populations
-│   │   ├── 1.2.2 — Genes, Chromosomes and Heredity
-│   │   ├── 1.2.3 — Biological Variation
-│   │   ├── 1.2.4 — Natural Selection and Reproductive Success
-│   │   ├── 1.2.5 — Adaptation across Generations
-│   │   ├── 1.2.6 — Genetic Drift and Population Diversity
-│   │   └── 1.2.7 — Translating Biological Principles into Algorithms
+Lesson 1.2 — Forms and Characteristics of Knowledge
+│   │   ├── 1.2.1 — Declarative and Procedural Knowledge
+│   │   ├── 1.2.2 — Factual and Conceptual Knowledge
+│   │   ├── 1.2.3 — Structural and Relational Knowledge
+│   │   ├── 1.2.4 — Heuristic Knowledge and Metaknowledge
+│   │   ├── 1.2.5 — Commonsense and Domain-Specific Knowledge
+│   │   └── 1.2.6 — Selecting Representations according to Knowledge Characteristics
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 1.3 section:
 ```
-01. Introduction to Evolutionary Computing
+01. Introduction to Knowledge Representation and Reasoning
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Fundamental Evolutionary Algorithm Workflow
-│   │   ├── 1.3.1 — Defining an Optimization Problem
-│   │   ├── 1.3.2 — Representing Candidate Solutions
-│   │   ├── 1.3.3 — Initializing a Population
-│   │   ├── 1.3.4 — Evaluating Candidate Fitness
-│   │   ├── 1.3.5 — Selecting Parents
-│   │   ├── 1.3.6 — Generating Offspring through Variation
-│   │   ├── 1.3.7 — Selecting Survivors
-│   │   └── 1.3.8 — Repeating Evolution until Termination
+Lesson 1.3 — Knowledge-Based System Architecture
+│   │   ├── 1.3.1 — Knowledge Bases and Knowledge Assertions
+│   │   ├── 1.3.2 — Knowledge Representation Languages
+│   │   ├── 1.3.3 — Inference Engines and Reasoning Procedures
+│   │   ├── 1.3.4 — Queries, Goals and Derived Conclusions
+│   │   ├── 1.3.5 — Knowledge Acquisition and Knowledge Maintenance
+│   │   ├── 1.3.6 — Representational Adequacy and Inferential Efficiency
+│   │   └── 1.3.7 — Tracing Knowledge through a Complete Reasoning System
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 1.4 section:
 ```
-01. Introduction to Evolutionary Computing
+01. Introduction to Knowledge Representation and Reasoning
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Evolutionary Computing Paradigms and Applications
-│       ├── 1.4.1 — Genetic Algorithms
-│       ├── 1.4.2 — Evolution Strategies
-│       ├── 1.4.3 — Evolutionary Programming
-│       ├── 1.4.4 — Genetic Programming
-│       ├── 1.4.5 — Differential Evolution
-│       ├── 1.4.6 — Evolutionary Machine Learning
-│       ├── 1.4.7 — Engineering Design and Combinatorial Optimization
-│       └── 1.4.8 — Evolutionary Computing versus Swarm Intelligence
+Lesson 1.4 — Major Knowledge Representation and Reasoning Paradigms
+│       ├── 1.4.1 — Logic-Based Knowledge Representation
+│       ├── 1.4.2 — Rules, Semantic Networks and Frames
+│       ├── 1.4.3 — Ontologies and Knowledge Graphs
+│       ├── 1.4.4 — Probabilistic and Fuzzy Representations
+│       ├── 1.4.5 — Neural and Neuro-Symbolic Representations
+│       ├── 1.4.6 — Deductive, Inductive and Abductive Reasoning
+│       └── 1.4.7 — Comparing Representational Expressiveness and Computational Cost
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 2.1 section:
 ```
-02. Mathematical Foundations for Evolutionary Optimization
+02. Mathematical and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Mathematical Functions and Numerical Representations
-│   │   ├── 2.1.1 — Variables, Constants and Parameters
-│   │   ├── 2.1.2 — Mathematical Functions and Function Domains
-│   │   ├── 2.1.3 — Scalars, Vectors and Matrices
-│   │   ├── 2.1.4 — Vector Arithmetic and Dot Products
-│   │   ├── 2.1.5 — Vector Magnitudes and Distance Measures
-│   │   ├── 2.1.6 — Binary and Integer Number Representations
-│   │   └── 2.1.7 — Representing Candidate Solutions Mathematically
+Lesson 2.1 — Set Theory from First Principles
+│   │   ├── 2.1.1 — Elements, Sets and Membership
+│   │   ├── 2.1.2 — Subsets, Supersets and Power Sets
+│   │   ├── 2.1.3 — Union, Intersection, Difference and Complement
+│   │   ├── 2.1.4 — Cartesian Products
+│   │   ├── 2.1.5 — Finite and Infinite Sets
+│   │   └── 2.1.6 — Representing Concepts and Categories using Sets
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 2.2 section:
 ```
-02. Mathematical Foundations for Evolutionary Optimization
+02. Mathematical and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Probability and Randomness
-│   │   ├── 2.2.1 — Random Experiments and Events
-│   │   ├── 2.2.2 — Probability Rules
-│   │   ├── 2.2.3 — Independent and Conditional Events
-│   │   ├── 2.2.4 — Discrete and Continuous Random Variables
-│   │   ├── 2.2.5 — Bernoulli and Categorical Distributions
-│   │   ├── 2.2.6 — Uniform and Gaussian Distributions
-│   │   └── 2.2.7 — Random Sampling in Evolutionary Algorithms
+Lesson 2.2 — Relations, Functions and Mathematical Structures
+│   │   ├── 2.2.1 — Ordered Pairs and Relations
+│   │   ├── 2.2.2 — Reflexive, Symmetric and Transitive Relations
+│   │   ├── 2.2.3 — Equivalence Relations and Equivalence Classes
+│   │   ├── 2.2.4 — Partial Orders and Hierarchical Structures
+│   │   ├── 2.2.5 — Functions, Domains and Ranges
+│   │   └── 2.2.6 — Modeling Entities and Relationships Mathematically
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 2.3 section:
 ```
-02. Mathematical Foundations for Evolutionary Optimization
+02. Mathematical and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Statistics and Population Measurements
-│   │   ├── 2.3.1 — Populations and Samples
-│   │   ├── 2.3.2 — Mean, Median and Quantiles
-│   │   ├── 2.3.3 — Expected Value
-│   │   ├── 2.3.4 — Variance and Standard Deviation
-│   │   ├── 2.3.5 — Covariance and Correlation
-│   │   ├── 2.3.6 — Covariance Matrices
-│   │   ├── 2.3.7 — Sampling Variability and Law of Large Numbers
-│   │   └── 2.3.8 — Measuring Population Fitness and Diversity
+Lesson 2.3 — Boolean Algebra and Combinatorial Mathematics
+│   │   ├── 2.3.1 — Binary Values and Boolean Variables
+│   │   ├── 2.3.2 — Boolean Operations and Algebraic Identities
+│   │   ├── 2.3.3 — De Morgan's Laws
+│   │   ├── 2.3.4 — Permutations and Combinations
+│   │   ├── 2.3.5 — Counting Possible Truth Assignments
+│   │   └── 2.3.6 — Understanding Combinatorial Growth in Reasoning Problems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 2.4 section:
 ```
-02. Mathematical Foundations for Evolutionary Optimization
+02. Mathematical and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Combinatorics and Search Space Complexity
-│   │   ├── 2.4.1 — Sets and Cartesian Products
-│   │   ├── 2.4.2 — Factorials
-│   │   ├── 2.4.3 — Permutations and Combinations
-│   │   ├── 2.4.4 — Binary Search Space Size
-│   │   ├── 2.4.5 — Discrete and Continuous Search Spaces
-│   │   ├── 2.4.6 — Exponential and Factorial Search Space Growth
-│   │   └── 2.4.7 — Computational Limitations of Exhaustive Search
+Lesson 2.4 — Graph Theory and Algorithmic Foundations
+│   │   ├── 2.4.1 — Nodes, Edges and Directed Graphs
+│   │   ├── 2.4.2 — Paths, Cycles and Connected Components
+│   │   ├── 2.4.3 — Trees and Directed Acyclic Graphs
+│   │   ├── 2.4.4 — Breadth-First and Depth-First Search
+│   │   ├── 2.4.5 — Recursion and Recursive Graph Traversal
+│   │   ├── 2.4.6 — Time and Space Complexity
+│   │   └── 2.4.7 — Representing Inference Dependencies as Graph Structures
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Evolutionary Computing
+Subject Knowledge Representation and Reasoning
 
 create lesson 2.5 section:
 ```
-02. Mathematical Foundations for Evolutionary Optimization
+02. Mathematical and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Mathematical Optimization Foundations
-│       ├── 2.5.1 — Decision Variables and Objective Functions
-│       ├── 2.5.2 — Minimization and Maximization
-│       ├── 2.5.3 — Feasible and Infeasible Solutions
-│       ├── 2.5.4 — Equality and Inequality Constraints
-│       ├── 2.5.5 — Local and Global Optima
-│       ├── 2.5.6 — Derivatives, Gradients and Gradient Descent
-│       ├── 2.5.7 — Convex and Nonconvex Optimization
-│       └── 2.5.8 — Derivative-Free and Black-Box Optimization
+Lesson 2.5 — Python Programming for Knowledge-Based Systems
+│       ├── 2.5.1 — Python Execution Environments and Packages
+│       ├── 2.5.2 — Variables, Data Types and Boolean Expressions
+│       ├── 2.5.3 — Lists, Dictionaries, Tuples and Sets
+│       ├── 2.5.4 — Conditional Statements, Loops and Functions
+│       ├── 2.5.5 — Classes, Objects and Structured Knowledge Records
+│       ├── 2.5.6 — Recursive Functions and Graph Processing
+│       └── 2.5.7 — Implementing and Testing a Simple Symbolic Knowledge Base
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -231,454 +223,442 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Expert Systems
+Subject LLMOps
 
 create lesson 1.1 section:
 ```
-01. Introduction to Expert Systems
+01. Introduction to LLMOps
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Expert Systems
-│   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — What Is Expert Knowledge?
-│   │   ├── 1.1.3 — What Is an Expert System?
-│   │   ├── 1.1.4 — Simulating Domain-Specific Expert Reasoning
-│   │   ├── 1.1.5 — Expert Systems versus Conventional Software
-│   │   └── 1.1.6 — Expert Systems versus Machine Learning
+Lesson 1.1 — Understanding Large Language Model Operations
+│   │   ├── 1.1.1 — What Is a Large Language Model?
+│   │   ├── 1.1.2 — What Is LLMOps?
+│   │   ├── 1.1.3 — Experimental versus Production LLM Applications
+│   │   ├── 1.1.4 — Why LLM Applications Require Specialized Operations
+│   │   └── 1.1.5 — Responsibilities of an LLMOps Engineer
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Expert Systems
+Subject LLMOps
 
 create lesson 1.2 section:
 ```
-01. Introduction to Expert Systems
+01. Introduction to LLMOps
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Evolution of Knowledge-Based Artificial Intelligence
-│   │   ├── 1.2.1 — Symbolic Artificial Intelligence
-│   │   ├── 1.2.2 — General Problem Solvers and Domain Knowledge
-│   │   ├── 1.2.3 — DENDRAL and Scientific Hypothesis Formation
-│   │   ├── 1.2.4 — MYCIN and Rule-Based Diagnostic Reasoning
-│   │   ├── 1.2.5 — XCON and Configuration Expert Systems
-│   │   └── 1.2.6 — Evolution toward Modern Rule Engines and Hybrid Intelligence
+Lesson 1.2 — LLM Application Architecture
+│   │   ├── 1.2.1 — User Interfaces and Application Backends
+│   │   ├── 1.2.2 — Model Endpoints and Inference Engines
+│   │   ├── 1.2.3 — Prompts, Context and Knowledge Sources
+│   │   ├── 1.2.4 — External Tools and Application Integrations
+│   │   └── 1.2.5 — Evaluation, Monitoring and Feedback Components
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Expert Systems
+Subject LLMOps
 
 create lesson 1.3 section:
 ```
-01. Introduction to Expert Systems
+01. Introduction to LLMOps
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Expert System Architecture
-│   │   ├── 1.3.1 — Knowledge Base
-│   │   ├── 1.3.2 — Working Memory and Case-Specific Facts
-│   │   ├── 1.3.3 — Inference Engine
-│   │   ├── 1.3.4 — Knowledge Acquisition Component
-│   │   ├── 1.3.5 — Explanation Facility
-│   │   ├── 1.3.6 — Consultation and User Interface
-│   │   └── 1.3.7 — Tracing Information through a Complete Expert System
+Lesson 1.3 — LLM Application Lifecycle
+│   │   ├── 1.3.1 — Problem Definition and Requirements
+│   │   ├── 1.3.2 — Model Selection and Prototyping
+│   │   ├── 1.3.3 — Prompt Development and Application Evaluation
+│   │   ├── 1.3.4 — Deployment and Production Monitoring
+│   │   └── 1.3.5 — Continuous Improvement and Model Retirement
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Expert Systems
+Subject LLMOps
 
 create lesson 1.4 section:
 ```
-01. Introduction to Expert Systems
+01. Introduction to LLMOps
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Expert System Types and Problem-Solving Tasks
-│   │   ├── 1.4.1 — Rule-Based Expert Systems
-│   │   ├── 1.4.2 — Frame-Based and Knowledge Graph-Based Systems
-│   │   ├── 1.4.3 — Case-Based and Model-Based Systems
-│   │   ├── 1.4.4 — Classification, Diagnosis and Interpretation
-│   │   ├── 1.4.5 — Configuration, Planning and Recommendation
-│   │   └── 1.4.6 — Monitoring and Decision Support
+Lesson 1.4 — DevOps, MLOps and LLMOps
+│   │   ├── 1.4.1 — Traditional Software Operations
+│   │   ├── 1.4.2 — Machine Learning Model Operations
+│   │   ├── 1.4.3 — Generative AI Application Operations
+│   │   ├── 1.4.4 — Managing Probabilistic Application Behavior
+│   │   └── 1.4.5 — Differences in Testing and Release Strategies
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Expert Systems
+Subject LLMOps
 
 create lesson 1.5 section:
 ```
-01. Introduction to Expert Systems
+01. Introduction to LLMOps
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Expert System Development Lifecycle
-│       ├── 1.5.1 — Identifying Suitable Problem Domains
-│       ├── 1.5.2 — Defining System Scope and Competency Requirements
-│       ├── 1.5.3 — Acquiring and Formalizing Expert Knowledge
-│       ├── 1.5.4 — Selecting Knowledge Representation and Inference Methods
-│       ├── 1.5.5 — Implementing and Validating Expert Decisions
-│       ├── 1.5.6 — Maintaining Knowledge and Handling Domain Changes
-│       └── 1.5.7 — Understanding Expert System Advantages and Limitations
+Lesson 1.5 — LLMOps Maturity and Organizational Practices
+│       ├── 1.5.1 — Manual LLM Application Development
+│       ├── 1.5.2 — Automated Evaluation and Prompt Management
+│       ├── 1.5.3 — Automated Deployment and Monitoring
+│       ├── 1.5.4 — Platform Ownership and Team Responsibilities
+│       └── 1.5.5 — Measuring LLMOps Operational Maturity
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Expert Systems
+Subject LLMOps
 
 create lesson 2.1 section:
 ```
-02. Mathematical Foundations and Computational Logic
+02. Programming and Development Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Sets, Relations and Mathematical Functions
-│   │   ├── 2.1.1 — Elements, Sets and Subsets
-│   │   ├── 2.1.2 — Union, Intersection and Complement
-│   │   ├── 2.1.3 — Cartesian Products and Relations
-│   │   ├── 2.1.4 — Functions, Domains and Ranges
-│   │   ├── 2.1.5 — Equivalence Relations and Partial Orders
-│   │   └── 2.1.6 — Representing Domain Categories and Relationships Mathematically
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Expert Systems
-
-create lesson 2.2 section:
-```
-02. Mathematical Foundations and Computational Logic
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Boolean Algebra and Propositional Logic
-│   │   ├── 2.2.1 — Propositions and Truth Values
-│   │   ├── 2.2.2 — AND, OR, NOT and Exclusive OR
-│   │   ├── 2.2.3 — Implication and Logical Equivalence
-│   │   ├── 2.2.4 — Truth Tables and Compound Expressions
-│   │   ├── 2.2.5 — De Morgan's Laws and Boolean Simplification
-│   │   └── 2.2.6 — Evaluating Complex Rule Conditions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Expert Systems
-
-create lesson 2.3 section:
-```
-02. Mathematical Foundations and Computational Logic
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Predicate Logic and Formal Knowledge
-│   │   ├── 2.3.1 — Constants, Variables and Predicates
-│   │   ├── 2.3.2 — Terms, Functions and Atomic Formulas
-│   │   ├── 2.3.3 — Universal and Existential Quantifiers
-│   │   ├── 2.3.4 — Variable Scope and Quantifier Relationships
-│   │   ├── 2.3.5 — First-Order Logic Interpretation and Satisfaction
-│   │   └── 2.3.6 — Representing Domain Knowledge using Predicate Logic
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Expert Systems
-
-create lesson 2.4 section:
-```
-02. Mathematical Foundations and Computational Logic
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Logical Arguments and Formal Inference
-│   │   ├── 2.4.1 — Premises, Conclusions and Logical Entailment
-│   │   ├── 2.4.2 — Modus Ponens and Modus Tollens
-│   │   ├── 2.4.3 — Hypothetical and Disjunctive Syllogisms
-│   │   ├── 2.4.4 — Validity, Satisfiability and Logical Consistency
-│   │   ├── 2.4.5 — Soundness and Completeness
-│   │   └── 2.4.6 — Identifying Invalid Inferences and Logical Fallacies
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Expert Systems
-
-create lesson 2.5 section:
-```
-02. Mathematical Foundations and Computational Logic
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Probability and Numerical Reasoning Foundations
-│       ├── 2.5.1 — Events, Sample Spaces and Probability
-│       ├── 2.5.2 — Random Variables and Probability Distributions
-│       ├── 2.5.3 — Joint, Marginal and Conditional Probability
-│       ├── 2.5.4 — Independence and Conditional Independence
-│       ├── 2.5.5 — Bayes' Theorem and Evidence-Based Belief Updating
-│       └── 2.5.6 — Distinguishing Logical Truth from Degrees of Belief
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.1 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Understanding Explainable AI
-│   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — How AI Models Produce Predictions
-│   │   ├── 1.1.3 — What Is Explainable AI?
-│   │   ├── 1.1.4 — Why AI Predictions Require Explanations
-│   │   └── 1.1.5 — Real-World Applications of Explainable AI
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.2 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Understanding the Black-Box Problem
-│   │   ├── 1.2.1 — Transparent and Opaque Decision Systems
-│   │   ├── 1.2.2 — Model Complexity and Human Understanding
-│   │   ├── 1.2.3 — Hidden Representations and Nonlinear Relationships
-│   │   ├── 1.2.4 — Unexpected Predictions and Shortcut Learning
-│   │   └── 1.2.5 — Risks of Unexplained Automated Decisions
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.3 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Interpretability, Explainability and Transparency
-│   │   ├── 1.3.1 — Understanding Model Interpretability
-│   │   ├── 1.3.2 — Understanding Model Explainability
-│   │   ├── 1.3.3 — Model Transparency and Simulatability
-│   │   ├── 1.3.4 — Decomposability and Algorithmic Transparency
-│   │   └── 1.3.5 — Relationships between Explanation, Trust and Accountability
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.4 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Taxonomy of Explainable AI Methods
-│   │   ├── 1.4.1 — Intrinsic and Post-Hoc Explainability
-│   │   ├── 1.4.2 — Local and Global Explanations
-│   │   ├── 1.4.3 — Model-Specific and Model-Agnostic Methods
-│   │   ├── 1.4.4 — Attribution, Example-Based and Concept-Based Explanations
-│   │   └── 1.4.5 — Selecting an Appropriate Explanation Method
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 1.5 section:
-```
-01. Introduction to Explainable Artificial Intelligence
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Human-Centered Explanation Requirements
-│       ├── 1.5.1 — Explanations for Developers and Data Scientists
-│       ├── 1.5.2 — Explanations for End Users
-│       ├── 1.5.3 — Explanations for Domain Experts and Auditors
-│       ├── 1.5.4 — Explanation Fidelity and Human Comprehension
-│       └── 1.5.5 — Explanation Objectives and Stakeholder Requirements
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Explainable AI (XAI)
-
-create lesson 2.1 section:
-```
-02. Programming and Mathematical Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Python Foundations for Explainable AI
+Lesson 2.1 — Python Essentials for LLMOps
 │   │   ├── 2.1.1 — Variables, Data Types and Collections
 │   │   ├── 2.1.2 — Conditions, Loops and Functions
-│   │   ├── 2.1.3 — Python Modules and Package Management
-│   │   ├── 2.1.4 — NumPy Arrays and Numerical Operations
-│   │   └── 2.1.5 — Pandas and Dataset Exploration
+│   │   ├── 2.1.3 — Modules, Packages and Classes
+│   │   ├── 2.1.4 — JSON Processing and File Operations
+│   │   └── 2.1.5 — Exceptions and Application Logging
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Explainable AI (XAI)
+Subject LLMOps
 
 create lesson 2.2 section:
 ```
-02. Programming and Mathematical Foundations
+02. Programming and Development Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Linear Algebra for Model Explanations
-│   │   ├── 2.2.1 — Scalars, Vectors and Matrices
-│   │   ├── 2.2.2 — Feature Vectors and Model Parameters
-│   │   ├── 2.2.3 — Dot Products and Linear Transformations
-│   │   ├── 2.2.4 — Vector Norms and Distance Metrics
-│   │   └── 2.2.5 — Geometric Interpretation of Model Predictions
+Lesson 2.2 — Development Environment and Configuration
+│   │   ├── 2.2.1 — Python Runtime and Virtual Environments
+│   │   ├── 2.2.2 — Dependency Management and Lockfiles
+│   │   ├── 2.2.3 — Linux and Command-Line Essentials
+│   │   ├── 2.2.4 — Environment Variables and Configuration Files
+│   │   └── 2.2.5 — API Keys and Secure Local Development
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Explainable AI (XAI)
+Subject LLMOps
 
 create lesson 2.3 section:
 ```
-02. Programming and Mathematical Foundations
+02. Programming and Development Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Probability and Statistical Foundations
-│   │   ├── 2.3.1 — Random Variables and Probability Distributions
-│   │   ├── 2.3.2 — Joint and Conditional Probability
-│   │   ├── 2.3.3 — Expected Value, Variance and Covariance
-│   │   ├── 2.3.4 — Sampling and Statistical Estimation
-│   │   └── 2.3.5 — Confidence Intervals and Statistical Uncertainty
+Lesson 2.3 — Version Control for LLM Applications
+│   │   ├── 2.3.1 — Git Repositories and Commits
+│   │   ├── 2.3.2 — Branching, Merging and Pull Requests
+│   │   ├── 2.3.3 — Versioning Application and Prompt Code
+│   │   ├── 2.3.4 — Managing Large Datasets and Model Artifacts
+│   │   └── 2.3.5 — Collaborative Development and Code Review
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Explainable AI (XAI)
+Subject LLMOps
 
 create lesson 2.4 section:
 ```
-02. Programming and Mathematical Foundations
+02. Programming and Development Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Calculus and Optimization for Explanations
-│   │   ├── 2.4.1 — Functions and Rates of Change
-│   │   ├── 2.4.2 — Derivatives and Partial Derivatives
-│   │   ├── 2.4.3 — Gradients and the Chain Rule
-│   │   ├── 2.4.4 — Objective Functions and Constrained Optimization
-│   │   └── 2.4.5 — Using Gradients to Measure Model Sensitivity
+Lesson 2.4 — API Integration and Asynchronous Programming
+│   │   ├── 2.4.1 — HTTP Requests and Responses
+│   │   ├── 2.4.2 — REST APIs and Authentication
+│   │   ├── 2.4.3 — Synchronous and Asynchronous Execution
+│   │   ├── 2.4.4 — Concurrent Requests and Streaming Responses
+│   │   └── 2.4.5 — Timeouts, Exceptions and Request Cancellation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Explainable AI (XAI)
+Subject LLMOps
 
 create lesson 2.5 section:
 ```
-02. Programming and Mathematical Foundations
+02. Programming and Development Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Data Visualization for Explainability
-│       ├── 2.5.1 — Visualizing Feature Distributions
-│       ├── 2.5.2 — Scatter Plots and Feature Relationships
-│       ├── 2.5.3 — Heatmaps and Signed Color Scales
-│       ├── 2.5.4 — Plotting Prediction and Attribution Values
-│       └── 2.5.5 — Communicating Uncertainty without Misleading Visuals
+Lesson 2.5 — Maintainable LLM Application Development
+│       ├── 2.5.1 — Application Directory Structure
+│       ├── 2.5.2 — Separating Models, Prompts and Business Logic
+│       ├── 2.5.3 — Typed Interfaces and Schema Validation
+│       ├── 2.5.4 — Unit Testing and Mocking Model Responses
+│       └── 2.5.5 — Reproducible Application Builds
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject LangChain
+
+create lesson 1.1 section:
+```
+01. Introduction to LangChain and Language Model Applications
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Artificial Intelligence and Language Model Foundations
+│   │   ├── 1.1.1 — Artificial Intelligence and Machine Learning
+│   │   ├── 1.1.2 — Understanding Generative Artificial Intelligence
+│   │   ├── 1.1.3 — Language Models and Text Generation
+│   │   ├── 1.1.4 — Language Model Capabilities and Limitations
+│   │   └── 1.1.5 — Language Models as Application Components
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 1.2 section:
+```
+01. Introduction to LangChain and Language Model Applications
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Understanding LangChain
+│   │   ├── 1.2.1 — What Is LangChain?
+│   │   ├── 1.2.2 — Problems LangChain Helps Solve
+│   │   ├── 1.2.3 — Model, Prompt, Tool and Retrieval Abstractions
+│   │   ├── 1.2.4 — Composing Language Model Application Workflows
+│   │   └── 1.2.5 — LangChain versus Direct Model API Integration
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 1.3 section:
+```
+01. Introduction to LangChain and Language Model Applications
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — LangChain Ecosystem and Package Architecture
+│   │   ├── 1.3.1 — LangChain and LangChain Core
+│   │   ├── 1.3.2 — Provider-Specific Integration Packages
+│   │   ├── 1.3.3 — Community Integrations and Classic Components
+│   │   ├── 1.3.4 — LangGraph and Stateful Agent Orchestration
+│   │   └── 1.3.5 — LangSmith and Deep Agents
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 1.4 section:
+```
+01. Introduction to LangChain and Language Model Applications
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — LangChain Development Environment
+│   │   ├── 1.4.1 — Python Installation and Virtual Environments
+│   │   ├── 1.4.2 — Installing LangChain and Provider Packages
+│   │   ├── 1.4.3 — Configuring API Credentials Securely
+│   │   ├── 1.4.4 — Dependency Compatibility and Version Pinning
+│   │   └── 1.4.5 — Executing the First LangChain Application
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 1.5 section:
+```
+01. Introduction to LangChain and Language Model Applications
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Language Model Application Development Lifecycle
+│       ├── 1.5.1 — Defining Application Requirements and Model Tasks
+│       ├── 1.5.2 — Selecting Models and Designing Application Workflows
+│       ├── 1.5.3 — Integrating External Data and Tools
+│       ├── 1.5.4 — Evaluating Application Quality and Safety
+│       └── 1.5.5 — Deploying and Monitoring Language Model Applications
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 2.1 section:
+```
+02. Python and API Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Python Language Fundamentals
+│   │   ├── 2.1.1 — Variables, Data Types and Collections
+│   │   ├── 2.1.2 — Conditional Statements and Loops
+│   │   ├── 2.1.3 — Functions, Arguments and Return Values
+│   │   ├── 2.1.4 — Classes, Objects and Method Definitions
+│   │   └── 2.1.5 — Modules, Packages and Exception Handling
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 2.2 section:
+```
+02. Python and API Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Structured Data and Python Type Systems
+│   │   ├── 2.2.1 — Dictionaries and Nested Data Structures
+│   │   ├── 2.2.2 — JSON Serialization and Deserialization
+│   │   ├── 2.2.3 — Python Type Annotations and TypedDict
+│   │   ├── 2.2.4 — Pydantic Models and Schema Validation
+│   │   └── 2.2.5 — Data Contracts and Validation Errors
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 2.3 section:
+```
+02. Python and API Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — HTTP and Model API Fundamentals
+│   │   ├── 2.3.1 — HTTP Requests and Responses
+│   │   ├── 2.3.2 — REST APIs and JSON Payloads
+│   │   ├── 2.3.3 — API Authentication and Authorization
+│   │   ├── 2.3.4 — HTTP Status Codes and Rate Limits
+│   │   └── 2.3.5 — Timeouts, Retries and Network Failure Handling
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 2.4 section:
+```
+02. Python and API Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Asynchronous Python Programming
+│   │   ├── 2.4.1 — Synchronous and Asynchronous Execution
+│   │   ├── 2.4.2 — Coroutines and async-await
+│   │   ├── 2.4.3 — Event Loops and Concurrent Tasks
+│   │   ├── 2.4.4 — Generators and Asynchronous Streaming
+│   │   └── 2.4.5 — Concurrency Limits and Task Cancellation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject LangChain
+
+create lesson 2.5 section:
+```
+02. Python and API Development Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Python Engineering for Reliable AI Applications
+│       ├── 2.5.1 — Configuration and Environment Variables
+│       ├── 2.5.2 — Decorators and Context Managers
+│       ├── 2.5.3 — Logging and Error Classification
+│       ├── 2.5.4 — Unit Testing and Mocking External APIs
+│       └── 2.5.5 — Maintainable Application and Dependency Structure
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

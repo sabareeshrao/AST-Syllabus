@@ -2,238 +2,228 @@
 
 ## Subjects in this batch
 
-- CSS
-- Computer Hardware
-- Computer Networking
+- Elasticsearch
+- Embedded Systems
+- Express.js
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 1.1 section:
 ```
-01. CSS Foundations and Development Environment
+01. Elasticsearch and Search Engine Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to CSS
-│   │   ├── 1.1.1 — What Is CSS?
-│   │   ├── 1.1.2 — Structure versus Presentation
-│   │   ├── 1.1.3 — HTML Elements and Document Structure
-│   │   ├── 1.1.4 — How CSS Changes Web Page Appearance
-│   │   ├── 1.1.5 — Browser Styles and Custom Styles
-│   │   └── 1.1.6 — CSS Standards and Evolution
+Lesson 1.1 — Introduction to Elasticsearch
+│   │   ├── 1.1.1 — What Is Elasticsearch?
+│   │   ├── 1.1.2 — Search Engines and Databases
+│   │   ├── 1.1.3 — Document-Oriented Storage
+│   │   ├── 1.1.4 — Search and Analytics Capabilities
+│   │   └── 1.1.5 — Real-World Elasticsearch Use Cases
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 1.2 section:
 ```
-01. CSS Foundations and Development Environment
+01. Elasticsearch and Search Engine Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — CSS Development Environment
-│   │   ├── 1.2.1 — Creating HTML and CSS Files
-│   │   ├── 1.2.2 — Organizing Stylesheet Files
-│   │   ├── 1.2.3 — Connecting Stylesheets to Documents
-│   │   ├── 1.2.4 — Inspecting Elements with Developer Tools
-│   │   └── 1.2.5 — Editing and Debugging Styles in the Browser
+Lesson 1.2 — Full-Text Search Fundamentals
+│   │   ├── 1.2.1 — Structured and Unstructured Data
+│   │   ├── 1.2.2 — Exact Matching and Text Search
+│   │   ├── 1.2.3 — Words, Terms and Tokens
+│   │   ├── 1.2.4 — Matching Documents to Queries
+│   │   └── 1.2.5 — Introduction to Search Relevance
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 1.3 section:
 ```
-01. CSS Foundations and Development Environment
+01. Elasticsearch and Search Engine Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — CSS Syntax and Declaration Structure
-│   │   ├── 1.3.1 — Selectors and Declaration Blocks
-│   │   ├── 1.3.2 — CSS Properties and Values
-│   │   ├── 1.3.3 — Declaration Separators
-│   │   ├── 1.3.4 — CSS Comments and Whitespace
-│   │   ├── 1.3.5 — Shorthand and Longhand Properties
-│   │   └── 1.3.6 — Invalid Declarations and Browser Error Recovery
+Lesson 1.3 — Apache Lucene and Inverted Indexes
+│   │   ├── 1.3.1 — What Is Apache Lucene?
+│   │   ├── 1.3.2 — Forward and Inverted Indexes
+│   │   ├── 1.3.3 — Term Dictionaries
+│   │   ├── 1.3.4 — Posting Lists and Document References
+│   │   └── 1.3.5 — Retrieving Documents Using an Inverted Index
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 1.4 section:
 ```
-01. CSS Foundations and Development Environment
+01. Elasticsearch and Search Engine Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Applying CSS to HTML
-│   │   ├── 1.4.1 — Inline Styles
-│   │   ├── 1.4.2 — Internal Stylesheets
-│   │   ├── 1.4.3 — External Stylesheets
-│   │   ├── 1.4.4 — Importing Stylesheets with @import
-│   │   └── 1.4.5 — Choosing a Stylesheet Organization Strategy
+Lesson 1.4 — Elasticsearch Core Building Blocks
+│   │   ├── 1.4.1 — Clusters and Nodes
+│   │   ├── 1.4.2 — Indexes and Documents
+│   │   ├── 1.4.3 — Fields and Document Identifiers
+│   │   ├── 1.4.4 — Primary and Replica Shards
+│   │   └── 1.4.5 — Relationships Between Core Components
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 1.5 section:
 ```
-01. CSS Foundations and Development Environment
+01. Elasticsearch and Search Engine Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — CSS Values and Measurement Units
-│       ├── 1.5.1 — Keywords, Numbers and Strings
-│       ├── 1.5.2 — Absolute Length Units
-│       ├── 1.5.3 — Relative Units with em and rem
-│       ├── 1.5.4 — Percentage-Based Values
-│       ├── 1.5.5 — Viewport Units
-│       ├── 1.5.6 — Angles, Time and Resolution Units
-│       └── 1.5.7 — CSS Pixels and Physical Device Pixels
+Lesson 1.5 — Elasticsearch Ecosystem
+│       ├── 1.5.1 — Elasticsearch as the Search Engine
+│       ├── 1.5.2 — Kibana and Data Exploration
+│       ├── 1.5.3 — Logstash and Data Processing
+│       ├── 1.5.4 — Elastic Agent and Data Collection
+│       └── 1.5.5 — End-to-End Elastic Stack Data Flow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 2.1 section:
 ```
-02. CSS Selectors and Element Matching
+02. Installation, Configuration and Developer Tools
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Basic CSS Selectors
-│   │   ├── 2.1.1 — Universal Selectors
-│   │   ├── 2.1.2 — Type Selectors
-│   │   ├── 2.1.3 — Class Selectors
-│   │   ├── 2.1.4 — ID Selectors
-│   │   └── 2.1.5 — Selector Lists and Compound Selectors
+Lesson 2.1 — Setting Up Elasticsearch
+│   │   ├── 2.1.1 — Local and Cloud Deployment Options
+│   │   ├── 2.1.2 — Operating System and Resource Requirements
+│   │   ├── 2.1.3 — Running Elasticsearch Locally
+│   │   ├── 2.1.4 — Running Elasticsearch Using Docker
+│   │   └── 2.1.5 — Verifying a Running Instance
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 2.2 section:
 ```
-02. CSS Selectors and Element Matching
+02. Installation, Configuration and Developer Tools
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Combinators and Element Relationships
-│   │   ├── 2.2.1 — Document Tree Relationships
-│   │   ├── 2.2.2 — Descendant Combinators
-│   │   ├── 2.2.3 — Child Combinators
-│   │   ├── 2.2.4 — Next-Sibling Combinators
-│   │   ├── 2.2.5 — Subsequent-Sibling Combinators
-│   │   └── 2.2.6 — Complex Selector Matching
+Lesson 2.2 — Elasticsearch Configuration
+│   │   ├── 2.2.1 — Configuration Files and Settings
+│   │   ├── 2.2.2 — Cluster and Node Names
+│   │   ├── 2.2.3 — Network Interfaces and Ports
+│   │   ├── 2.2.4 — Data and Log Directories
+│   │   └── 2.2.5 — Static and Dynamic Settings
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 2.3 section:
 ```
-02. CSS Selectors and Element Matching
+02. Installation, Configuration and Developer Tools
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Attribute Selectors
-│   │   ├── 2.3.1 — Attribute Presence Selectors
-│   │   ├── 2.3.2 — Exact Attribute Value Matching
-│   │   ├── 2.3.3 — Word and Hyphen-Separated Matching
-│   │   ├── 2.3.4 — Prefix, Suffix and Substring Matching
-│   │   ├── 2.3.5 — Case-Sensitive and Case-Insensitive Matching
-│   │   └── 2.3.6 — Styling Custom Data Attributes
+Lesson 2.3 — Elasticsearch REST API
+│   │   ├── 2.3.1 — HTTP Requests and Responses
+│   │   ├── 2.3.2 — REST API Endpoints
+│   │   ├── 2.3.3 — JSON Request Bodies
+│   │   ├── 2.3.4 — Authentication and HTTPS Requests
+│   │   └── 2.3.5 — Understanding API Response Codes
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 2.4 section:
 ```
-02. CSS Selectors and Element Matching
+02. Installation, Configuration and Developer Tools
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Pseudo-Classes
-│   │   ├── 2.4.1 — Element States and Pseudo-Classes
-│   │   ├── 2.4.2 — Hover and Active States
-│   │   ├── 2.4.3 — Link and Visited States
-│   │   ├── 2.4.4 — Focus, Focus-Visible and Focus-Within
-│   │   ├── 2.4.5 — Structural Child and Type Selectors
-│   │   ├── 2.4.6 — nth-child and nth-of-type Expressions
-│   │   └── 2.4.7 — Form Control State Selectors
+Lesson 2.4 — Kibana and Developer Tools
+│   │   ├── 2.4.1 — Connecting Kibana to Elasticsearch
+│   │   ├── 2.4.2 — Navigating the Kibana Interface
+│   │   ├── 2.4.3 — Using the Dev Tools Console
+│   │   ├── 2.4.4 — Executing and Inspecting API Requests
+│   │   └── 2.4.5 — Exploring Sample Data
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject CSS
+Subject Elasticsearch
 
 create lesson 2.5 section:
 ```
-02. CSS Selectors and Element Matching
+02. Installation, Configuration and Developer Tools
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Pseudo-Elements and Advanced Selectors
-│       ├── 2.5.1 — Generated Content with ::before and ::after
-│       ├── 2.5.2 — First-Line and First-Letter Pseudo-Elements
-│       ├── 2.5.3 — Selection, Marker and Placeholder Styling
-│       ├── 2.5.4 — Selector Grouping with :is()
-│       ├── 2.5.5 — Zero-Specificity Matching with :where()
-│       ├── 2.5.6 — Negation with :not()
-│       └── 2.5.7 — Relational Matching with :has()
+Lesson 2.5 — Inspecting Cluster Information
+│       ├── 2.5.1 — Elasticsearch Info API
+│       ├── 2.5.2 — Cluster Health API
+│       ├── 2.5.3 — CAT APIs
+│       ├── 2.5.4 — Node and Index Statistics
+│       └── 2.5.5 — Diagnosing Basic Connection Problems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -242,220 +232,233 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 1.1 section:
 ```
-01. Computer Hardware Fundamentals
+01. Embedded Systems Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Computer Hardware
-│   │   ├── 1.1.1 — What Is Computer Hardware?
-│   │   ├── 1.1.2 — Hardware, Software and Firmware
-│   │   ├── 1.1.3 — Internal and External Components
-│   │   ├── 1.1.4 — Input, Processing, Storage and Output
-│   │   └── 1.1.5 — How Computer Components Work Together
+Lesson 1.1 — Introduction to Embedded Systems
+│   │   ├── 1.1.1 — What Is an Embedded System?
+│   │   ├── 1.1.2 — Dedicated Computing and Application-Specific Functions
+│   │   ├── 1.1.3 — Embedded Systems Versus General-Purpose Computers
+│   │   ├── 1.1.4 — Hardware, Firmware and Software Integration
+│   │   ├── 1.1.5 — Input, Processing and Output Architecture
+│   │   └── 1.1.6 — Embedded System Applications Across Industries
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 1.2 section:
 ```
-01. Computer Hardware Fundamentals
+01. Embedded Systems Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Types of Computing Hardware
-│   │   ├── 1.2.1 — Desktop Computers and Workstations
-│   │   ├── 1.2.2 — Laptops and Mobile Devices
-│   │   ├── 1.2.3 — Servers and Data Center Systems
-│   │   ├── 1.2.4 — Embedded Systems and Single-Board Computers
-│   │   └── 1.2.5 — Supercomputers and Specialized Systems
+Lesson 1.2 — Embedded System Classification
+│   │   ├── 1.2.1 — Standalone Embedded Systems
+│   │   ├── 1.2.2 — Networked Embedded Systems
+│   │   ├── 1.2.3 — Portable and Battery-Powered Systems
+│   │   ├── 1.2.4 — Real-Time Embedded Systems
+│   │   ├── 1.2.5 — Safety-Critical and Mission-Critical Systems
+│   │   └── 1.2.6 — Cyber-Physical Systems and IoT Devices
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 1.3 section:
 ```
-01. Computer Hardware Fundamentals
+01. Embedded Systems Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Digital Information Representation
-│   │   ├── 1.3.1 — Bits and Bytes
-│   │   ├── 1.3.2 — Binary, Decimal and Hexadecimal Numbers
-│   │   ├── 1.3.3 — Data Representation Using Electrical Signals
-│   │   ├── 1.3.4 — Storage Capacity and Measurement Units
-│   │   └── 1.3.5 — Frequency, Bandwidth and Latency
+Lesson 1.3 — Embedded Hardware and Software Architecture
+│   │   ├── 1.3.1 — Processing Units and Memory
+│   │   ├── 1.3.2 — Sensors, Actuators and Communication Interfaces
+│   │   ├── 1.3.3 — Firmware and Device Drivers
+│   │   ├── 1.3.4 — Hardware Abstraction Layers
+│   │   ├── 1.3.5 — Bare-Metal and Operating System-Based Architecture
+│   │   └── 1.3.6 — End-to-End Embedded Data and Control Flow
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 1.4 section:
 ```
-01. Computer Hardware Fundamentals
+01. Embedded Systems Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Functional Computer Organization
-│   │   ├── 1.4.1 — Central Processing Unit
-│   │   ├── 1.4.2 — Primary and Secondary Memory
-│   │   ├── 1.4.3 — Input and Output Controllers
-│   │   ├── 1.4.4 — Data, Address and Control Signals
-│   │   └── 1.4.5 — Data Flow During Program Execution
+Lesson 1.4 — Embedded System Design Constraints
+│   │   ├── 1.4.1 — Processing and Memory Limitations
+│   │   ├── 1.4.2 — Real-Time Deadlines and Determinism
+│   │   ├── 1.4.3 — Energy and Thermal Constraints
+│   │   ├── 1.4.4 — Physical Size and Hardware Cost
+│   │   ├── 1.4.5 — Reliability and Environmental Requirements
+│   │   └── 1.4.6 — Hardware-Software Design Trade-Offs
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 1.5 section:
 ```
-01. Computer Hardware Fundamentals
+01. Embedded Systems Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Hardware Specifications and Compatibility
-│       ├── 1.5.1 — Component Model Numbers and Specifications
-│       ├── 1.5.2 — Hardware Generations and Standards
-│       ├── 1.5.3 — Physical and Electrical Compatibility
-│       ├── 1.5.4 — Firmware and Operating System Compatibility
-│       └── 1.5.5 — Identifying Hardware Bottlenecks
+Lesson 1.5 — Embedded System Development Lifecycle
+│       ├── 1.5.1 — Functional and Nonfunctional Requirements
+│       ├── 1.5.2 — System Architecture and Component Selection
+│       ├── 1.5.3 — Hardware and Firmware Prototyping
+│       ├── 1.5.4 — System Integration and Verification
+│       ├── 1.5.5 — Manufacturing and Device Deployment
+│       └── 1.5.6 — Maintenance and Product Lifecycle Management
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 2.1 section:
 ```
-02. Electronics and Digital Hardware Foundations
+02. Electrical and Electronic Engineering Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Electrical Fundamentals
+Lesson 2.1 — Basic Electrical Quantities
 │   │   ├── 2.1.1 — Electric Charge and Current
-│   │   ├── 2.1.2 — Voltage and Resistance
-│   │   ├── 2.1.3 — Ohm's Law
-│   │   ├── 2.1.4 — Direct and Alternating Current
-│   │   └── 2.1.5 — Electrical Power and Energy Consumption
+│   │   ├── 2.1.2 — Voltage and Potential Difference
+│   │   ├── 2.1.3 — Resistance and Conductance
+│   │   ├── 2.1.4 — Ohm's Law
+│   │   ├── 2.1.5 — Electrical Power and Energy
+│   │   └── 2.1.6 — Ground and Voltage References
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 2.2 section:
 ```
-02. Electronics and Digital Hardware Foundations
+02. Electrical and Electronic Engineering Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Electronic Components
-│   │   ├── 2.2.1 — Resistors and Capacitors
-│   │   ├── 2.2.2 — Inductors and Diodes
-│   │   ├── 2.2.3 — Transistors as Electronic Switches
-│   │   ├── 2.2.4 — MOSFETs and Voltage Regulation
-│   │   └── 2.2.5 — Integrated Circuits and Semiconductor Chips
+Lesson 2.2 — Electrical Circuit Analysis
+│   │   ├── 2.2.1 — Open and Closed Electrical Circuits
+│   │   ├── 2.2.2 — Series and Parallel Connections
+│   │   ├── 2.2.3 — Kirchhoff's Current Law
+│   │   ├── 2.2.4 — Kirchhoff's Voltage Law
+│   │   ├── 2.2.5 — Voltage Dividers and Current Dividers
+│   │   └── 2.2.6 — Circuit Loading and Source Impedance
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 2.3 section:
 ```
-02. Electronics and Digital Hardware Foundations
+02. Electrical and Electronic Engineering Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Digital Logic Circuits
-│   │   ├── 2.3.1 — Logic Levels and Binary Signals
-│   │   ├── 2.3.2 — AND, OR and NOT Gates
-│   │   ├── 2.3.3 — NAND, NOR and XOR Gates
-│   │   ├── 2.3.4 — Combinational Logic Circuits
-│   │   └── 2.3.5 — Sequential Logic and Flip-Flops
+Lesson 2.3 — Passive and Semiconductor Components
+│   │   ├── 2.3.1 — Resistors and Tolerance
+│   │   ├── 2.3.2 — Capacitors and Charge Storage
+│   │   ├── 2.3.3 — Inductors and Magnetic Energy
+│   │   ├── 2.3.4 — Diodes and Rectification
+│   │   ├── 2.3.5 — Bipolar Junction Transistors
+│   │   ├── 2.3.6 — MOSFETs and Electronic Switching
+│   │   └── 2.3.7 — Operational Amplifiers and Signal Conditioning
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 2.4 section:
 ```
-02. Electronics and Digital Hardware Foundations
+02. Electrical and Electronic Engineering Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Semiconductor Chip Construction
-│   │   ├── 2.4.1 — Silicon and Semiconductor Materials
-│   │   ├── 2.4.2 — Wafer Fabrication and Photolithography
-│   │   ├── 2.4.3 — Transistor Integration and Interconnect Layers
-│   │   ├── 2.4.4 — Chip Dies, Packaging and Socket Connections
-│   │   └── 2.4.5 — Process Nodes, Yield and Chip Binning
+Lesson 2.4 — Power Supply and Circuit Protection
+│   │   ├── 2.4.1 — DC Power Sources and Regulated Supplies
+│   │   ├── 2.4.2 — Linear and Switching Voltage Regulators
+│   │   ├── 2.4.3 — Buck and Boost Converter Fundamentals
+│   │   ├── 2.4.4 — Decoupling and Bypass Capacitors
+│   │   ├── 2.4.5 — Overcurrent and Reverse-Polarity Protection
+│   │   ├── 2.4.6 — Transient Suppression and Flyback Protection
+│   │   └── 2.4.7 — Power Supply Noise and Voltage Stability
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Hardware
+Subject Embedded Systems
 
 create lesson 2.5 section:
 ```
-02. Electronics and Digital Hardware Foundations
+02. Electrical and Electronic Engineering Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Printed Circuit Boards and Signals
-│       ├── 2.5.1 — PCB Layers and Copper Traces
-│       ├── 2.5.2 — Through-Hole and Surface-Mount Components
-│       ├── 2.5.3 — Clock Signals and Synchronization
-│       ├── 2.5.4 — Electrical Noise and Signal Integrity
-│       └── 2.5.5 — Grounding and Electromagnetic Interference
+Lesson 2.5 — Circuit Prototyping and Safe Measurement
+│       ├── 2.5.1 — Circuit Symbols and Schematic Reading
+│       ├── 2.5.2 — Breadboards and Prototype Connections
+│       ├── 2.5.3 — Multimeter Measurements
+│       ├── 2.5.4 — Oscilloscopes and Waveform Interpretation
+│       ├── 2.5.5 — Logic Analyzers and Digital Signal Inspection
+│       ├── 2.5.6 — Electrostatic Discharge and Component Handling
+│       └── 2.5.7 — Safe Low-Voltage Circuit Testing and Troubleshooting
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -464,221 +467,233 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 1.1 section:
 ```
-01. Computer Networking Fundamentals
+01. Express.js Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Computer Networks
-│   │   ├── 1.1.1 — What Is a Computer Network?
-│   │   ├── 1.1.2 — Hosts, Nodes and Network Links
-│   │   ├── 1.1.3 — Data Communication and Resource Sharing
-│   │   ├── 1.1.4 — Network Interfaces and Communication Channels
-│   │   └── 1.1.5 — Local Networks and Global Connectivity
+Lesson 1.1 — Introduction to Express.js
+│   │   ├── 1.1.1 — What Is Express.js?
+│   │   ├── 1.1.2 — Web Frameworks and Their Responsibilities
+│   │   ├── 1.1.3 — Node.js Runtime and Express Framework Relationships
+│   │   ├── 1.1.4 — Routing and Middleware Architecture
+│   │   ├── 1.1.5 — Express versus Native HTTP Servers
+│   │   └── 1.1.6 — Express.js Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 1.2 section:
 ```
-01. Computer Networking Fundamentals
+01. Express.js Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Network Types and Architectures
-│   │   ├── 1.2.1 — Personal Area Networks
-│   │   ├── 1.2.2 — Local and Wireless Local Area Networks
-│   │   ├── 1.2.3 — Metropolitan and Wide Area Networks
-│   │   ├── 1.2.4 — Client-Server Networks
-│   │   └── 1.2.5 — Peer-to-Peer and Distributed Networks
+Lesson 1.2 — JavaScript Essentials for Express
+│   │   ├── 1.2.1 — Variables, Values and Data Types
+│   │   ├── 1.2.2 — Functions and Callback Functions
+│   │   ├── 1.2.3 — Objects, Arrays and Destructuring
+│   │   ├── 1.2.4 — Conditional Statements and Collection Processing
+│   │   ├── 1.2.5 — Scope, Closures and Higher-Order Functions
+│   │   ├── 1.2.6 — Promises and Async/Await
+│   │   └── 1.2.7 — JavaScript Modules and Exception Handling
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 1.3 section:
 ```
-01. Computer Networking Fundamentals
+01. Express.js Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Network Topologies
-│   │   ├── 1.3.1 — Point-to-Point and Bus Topologies
-│   │   ├── 1.3.2 — Star and Ring Topologies
-│   │   ├── 1.3.3 — Mesh and Tree Topologies
-│   │   ├── 1.3.4 — Physical Versus Logical Topologies
-│   │   └── 1.3.5 — Fault Tolerance and Topology Trade-Offs
+Lesson 1.3 — Node.js Foundations for Express
+│   │   ├── 1.3.1 — Server-Side JavaScript Execution
+│   │   ├── 1.3.2 — Node.js Event Loop and Nonblocking I/O
+│   │   ├── 1.3.3 — CommonJS and ECMAScript Modules
+│   │   ├── 1.3.4 — npm and Package Dependencies
+│   │   ├── 1.3.5 — Environment Variables and Process Configuration
+│   │   └── 1.3.6 — Node.js HTTP Server Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 1.4 section:
 ```
-01. Computer Networking Fundamentals
+01. Express.js Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Network Devices and Their Responsibilities
-│   │   ├── 1.4.1 — Network Interface Cards
-│   │   ├── 1.4.2 — Repeaters, Hubs and Bridges
-│   │   ├── 1.4.3 — Ethernet Switches
-│   │   ├── 1.4.4 — Routers and Gateways
-│   │   └── 1.4.5 — Access Points, Modems and Firewalls
+Lesson 1.4 — Express Installation and Project Setup
+│   │   ├── 1.4.1 — Selecting a Supported Node.js Release
+│   │   ├── 1.4.2 — Initializing an npm Project
+│   │   ├── 1.4.3 — Installing Express and Managing Versions
+│   │   ├── 1.4.4 — Creating the Application Entry Point
+│   │   ├── 1.4.5 — Development Scripts and Automatic Restart
+│   │   └── 1.4.6 — Organizing Configuration and Source Files
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 1.5 section:
 ```
-01. Computer Networking Fundamentals
+01. Express.js Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Network Communication and Performance
-│       ├── 1.5.1 — Simplex, Half-Duplex and Full-Duplex
-│       ├── 1.5.2 — Unicast, Broadcast, Multicast and Anycast
-│       ├── 1.5.3 — Bandwidth, Throughput and Goodput
-│       ├── 1.5.4 — Latency, Jitter and Packet Loss
-│       └── 1.5.5 — Transmission, Propagation, Processing and Queueing Delay
+Lesson 1.5 — Building the First Express Application
+│       ├── 1.5.1 — Creating an Application with express()
+│       ├── 1.5.2 — Defining the First HTTP Route
+│       ├── 1.5.3 — Starting the Server with app.listen()
+│       ├── 1.5.4 — Sending Text and JSON Responses
+│       ├── 1.5.5 — Testing Requests with Browser and HTTP Clients
+│       └── 1.5.6 — Debugging Application Startup and Connection Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 2.1 section:
 ```
-02. Networking Models and Protocol Architecture
+02. HTTP Protocol and Express Request-Response Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Network Protocol Fundamentals
-│   │   ├── 2.1.1 — Communication Rules and Standards
-│   │   ├── 2.1.2 — Protocol Messages and Message Formats
-│   │   ├── 2.1.3 — Protocol State and Handshakes
-│   │   ├── 2.1.4 — Layering and Separation of Responsibilities
-│   │   └── 2.1.5 — IETF, IEEE and Network Standards
+Lesson 2.1 — Web Communication Fundamentals
+│   │   ├── 2.1.1 — Clients, Servers and Network Connections
+│   │   ├── 2.1.2 — IP Addresses, Ports and Domain Names
+│   │   ├── 2.1.3 — Uniform Resource Locators
+│   │   ├── 2.1.4 — HTTP Request and Response Messages
+│   │   ├── 2.1.5 — Stateless Communication and Persistent Connections
+│   │   └── 2.1.6 — HTTP versus HTTPS
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 2.2 section:
 ```
-02. Networking Models and Protocol Architecture
+02. HTTP Protocol and Express Request-Response Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — OSI Reference Model
-│   │   ├── 2.2.1 — Physical Layer
-│   │   ├── 2.2.2 — Data Link Layer
-│   │   ├── 2.2.3 — Network Layer
-│   │   ├── 2.2.4 — Transport Layer
-│   │   ├── 2.2.5 — Session and Presentation Layers
-│   │   └── 2.2.6 — Application Layer
+Lesson 2.2 — HTTP Methods and Response Status Codes
+│   │   ├── 2.2.1 — Retrieving Resources with GET
+│   │   ├── 2.2.2 — Creating Resources with POST
+│   │   ├── 2.2.3 — Replacing and Updating Resources with PUT and PATCH
+│   │   ├── 2.2.4 — Removing Resources with DELETE
+│   │   ├── 2.2.5 — HEAD and OPTIONS Requests
+│   │   ├── 2.2.6 — HTTP Status Code Categories
+│   │   └── 2.2.7 — Safe and Idempotent HTTP Method Semantics
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 2.3 section:
 ```
-02. Networking Models and Protocol Architecture
+02. HTTP Protocol and Express Request-Response Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — TCP/IP Protocol Suite
-│   │   ├── 2.3.1 — Network Access Layer
-│   │   ├── 2.3.2 — Internet Layer
-│   │   ├── 2.3.3 — Transport Layer
-│   │   ├── 2.3.4 — Application Layer
-│   │   └── 2.3.5 — TCP/IP Versus OSI Models
+Lesson 2.3 — HTTP Headers, Message Bodies and Content Types
+│   │   ├── 2.3.1 — HTTP Header Names and Values
+│   │   ├── 2.3.2 — Content-Type and Accept Headers
+│   │   ├── 2.3.3 — JSON and URL-Encoded Message Bodies
+│   │   ├── 2.3.4 — Multipart and Binary Request Bodies
+│   │   ├── 2.3.5 — Authorization and Cookie Headers
+│   │   └── 2.3.6 — Cache-Control and Conditional Request Headers
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 2.4 section:
 ```
-02. Networking Models and Protocol Architecture
+02. HTTP Protocol and Express Request-Response Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Encapsulation and Decapsulation
-│   │   ├── 2.4.1 — Application Messages and Payloads
-│   │   ├── 2.4.2 — Transport Segments and Datagrams
-│   │   ├── 2.4.3 — Network Packets
-│   │   ├── 2.4.4 — Data Link Frames and Physical Bits
-│   │   └── 2.4.5 — Header Processing Across Network Layers
+Lesson 2.4 — Express Application and Request Lifecycle
+│   │   ├── 2.4.1 — Incoming Network Connections
+│   │   ├── 2.4.2 — Node.js HTTP Request Parsing
+│   │   ├── 2.4.3 — Express Request and Response Object Extensions
+│   │   ├── 2.4.4 — Middleware Stack Traversal
+│   │   ├── 2.4.5 — Route Matching and Handler Execution
+│   │   ├── 2.4.6 — Response Serialization and Transmission
+│   │   └── 2.4.7 — Request Completion and Resource Cleanup
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Computer Networking
+Subject Express.js
 
 create lesson 2.5 section:
 ```
-02. Networking Models and Protocol Architecture
+02. HTTP Protocol and Express Request-Response Architecture
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Packet Switching and End-to-End Communication
-│       ├── 2.5.1 — Circuit Switching Versus Packet Switching
-│       ├── 2.5.2 — Store-and-Forward Packet Processing
-│       ├── 2.5.3 — Hop-by-Hop and End-to-End Delivery
-│       ├── 2.5.4 — MAC Addresses, IP Addresses and Ports
-│       └── 2.5.5 — Complete Host-to-Host Packet Journey
+Lesson 2.5 — Express Application Configuration
+│       ├── 2.5.1 — Application Settings with app.set()
+│       ├── 2.5.2 — Reading Settings with app.get()
+│       ├── 2.5.3 — Enabling and Disabling Application Options
+│       ├── 2.5.4 — Application-Level Data with app.locals
+│       ├── 2.5.5 — Development and Production Environments
+│       └── 2.5.6 — Configuration Boundaries and Application Initialization
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

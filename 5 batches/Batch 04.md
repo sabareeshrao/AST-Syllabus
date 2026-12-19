@@ -3,8 +3,8 @@
 ## Subjects in this batch
 
 - Codex
-- Edge AI
-- Embodied AI
+- Hugging Face
+- Inference Engineering
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
@@ -232,220 +232,220 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 1.1 section:
 ```
-01. Introduction to Edge Artificial Intelligence
+01. Introduction to Hugging Face and Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Edge AI
+Lesson 1.1 — Artificial Intelligence and Machine Learning Foundations
 │   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — What Is Edge Computing?
-│   │   ├── 1.1.3 — What Is Edge AI?
-│   │   ├── 1.1.4 — Local versus Remote Model Execution
-│   │   └── 1.1.5 — Real-World Applications of Edge AI
+│   │   ├── 1.1.2 — Learning Patterns from Data
+│   │   ├── 1.1.3 — Neural Networks and Deep Learning
+│   │   ├── 1.1.4 — Generative AI and Foundation Models
+│   │   └── 1.1.5 — Training, Fine-Tuning and Inference
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 1.2 section:
 ```
-01. Introduction to Edge Artificial Intelligence
+01. Introduction to Hugging Face and Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Cloud, Edge and Device Computing
-│   │   ├── 1.2.1 — Centralized Cloud Computing
-│   │   ├── 1.2.2 — Distributed Edge Computing
-│   │   ├── 1.2.3 — Fog Computing and Edge Gateways
-│   │   ├── 1.2.4 — On-Device Intelligence
-│   │   └── 1.2.5 — Hybrid Cloud-Edge Architectures
+Lesson 1.2 — Understanding Hugging Face
+│   │   ├── 1.2.1 — What Is Hugging Face?
+│   │   ├── 1.2.2 — Open-Weight Models and Open-Source AI
+│   │   ├── 1.2.3 — Models, Datasets and Spaces
+│   │   ├── 1.2.4 — Collaborative AI Model Development
+│   │   └── 1.2.5 — Hugging Face in the AI Development Lifecycle
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 1.3 section:
 ```
-01. Introduction to Edge Artificial Intelligence
+01. Introduction to Hugging Face and Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Benefits and Limitations of Edge AI
-│   │   ├── 1.3.1 — Latency and Real-Time Responsiveness
-│   │   ├── 1.3.2 — Network Bandwidth and Connectivity
-│   │   ├── 1.3.3 — Local Data Processing and Privacy
-│   │   ├── 1.3.4 — Power, Memory and Computing Constraints
-│   │   └── 1.3.5 — Accuracy, Performance and Resource Trade-Offs
+Lesson 1.3 — Hugging Face Library Ecosystem
+│   │   ├── 1.3.1 — Transformers and Tokenizers
+│   │   ├── 1.3.2 — Datasets and Evaluation Libraries
+│   │   ├── 1.3.3 — PEFT, TRL and Accelerate
+│   │   ├── 1.3.4 — Diffusers and Sentence Transformers
+│   │   └── 1.3.5 — Hub Libraries, Optimization and Deployment Tools
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 1.4 section:
 ```
-01. Introduction to Edge Artificial Intelligence
+01. Introduction to Hugging Face and Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Anatomy of an Edge AI System
-│   │   ├── 1.4.1 — Sensors and Input Acquisition
-│   │   ├── 1.4.2 — Signal and Data Preprocessing
-│   │   ├── 1.4.3 — Model Inference and Hardware Acceleration
-│   │   ├── 1.4.4 — Decision Logic and Actuation
-│   │   └── 1.4.5 — Communication and System Monitoring
+Lesson 1.4 — Development Environment Setup
+│   │   ├── 1.4.1 — Python Installation and Virtual Environments
+│   │   ├── 1.4.2 — Installing PyTorch and Hugging Face Libraries
+│   │   ├── 1.4.3 — Local Development and Cloud Notebooks
+│   │   ├── 1.4.4 — Verifying CPU and GPU Availability
+│   │   └── 1.4.5 — Running the First Pretrained Model
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 1.5 section:
 ```
-01. Introduction to Edge Artificial Intelligence
+01. Introduction to Hugging Face and Artificial Intelligence
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Edge AI Development Lifecycle
-│       ├── 1.5.1 — Problem Definition and Device Requirements
-│       ├── 1.5.2 — Data Collection and Model Development
-│       ├── 1.5.3 — Model Optimization and Conversion
-│       ├── 1.5.4 — Device Deployment and Performance Validation
-│       └── 1.5.5 — Monitoring, Maintenance and Model Updates
+Lesson 1.5 — Hugging Face Model Development Workflow
+│       ├── 1.5.1 — Defining an AI Task and Its Requirements
+│       ├── 1.5.2 — Discovering Suitable Pretrained Models
+│       ├── 1.5.3 — Preparing Data and Adapting Models
+│       ├── 1.5.4 — Evaluating and Publishing Model Artifacts
+│       └── 1.5.5 — Deploying and Monitoring AI Applications
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 2.1 section:
 ```
-02. Edge Computing Hardware Architecture
+02. Python and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Computer Hardware Foundations
-│   │   ├── 2.1.1 — Processors and Instruction Execution
-│   │   ├── 2.1.2 — Registers, Cache and Main Memory
-│   │   ├── 2.1.3 — Persistent Storage and Flash Memory
-│   │   ├── 2.1.4 — Input and Output Interfaces
-│   │   └── 2.1.5 — Hardware Resource Constraints
+Lesson 2.1 — Python Programming Fundamentals
+│   │   ├── 2.1.1 — Variables, Data Types and Operators
+│   │   ├── 2.1.2 — Conditional Statements and Loops
+│   │   ├── 2.1.3 — Functions and Return Values
+│   │   ├── 2.1.4 — Lists, Dictionaries and Nested Structures
+│   │   └── 2.1.5 — Classes, Objects and Python Modules
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 2.2 section:
 ```
-02. Edge Computing Hardware Architecture
+02. Python and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Microcontrollers and Microprocessors
-│   │   ├── 2.2.1 — Microcontroller Architecture
-│   │   ├── 2.2.2 — Microprocessor Architecture
-│   │   ├── 2.2.3 — System-on-Chip Architecture
-│   │   ├── 2.2.4 — ARM and RISC-V Processor Architectures
-│   │   └── 2.2.5 — Selecting Embedded Processing Platforms
+Lesson 2.2 — Python Data Processing and API Integration
+│   │   ├── 2.2.1 — Reading CSV, JSON and Text Files
+│   │   ├── 2.2.2 — NumPy Arrays and Pandas DataFrames
+│   │   ├── 2.2.3 — HTTP Requests and API Responses
+│   │   ├── 2.2.4 — Authentication and Environment Variables
+│   │   └── 2.2.5 — Exception Handling and Reproducible Environments
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 2.3 section:
 ```
-02. Edge Computing Hardware Architecture
+02. Python and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — AI Hardware Accelerators
-│   │   ├── 2.3.1 — CPU-Based AI Computation
-│   │   ├── 2.3.2 — GPU Parallel Computing
-│   │   ├── 2.3.3 — Digital Signal Processors
-│   │   ├── 2.3.4 — Neural Processing Units and Tensor Accelerators
-│   │   └── 2.3.5 — FPGA and Application-Specific AI Accelerators
+Lesson 2.3 — Linear Algebra and Probability Foundations
+│   │   ├── 2.3.1 — Scalars, Vectors, Matrices and Tensors
+│   │   ├── 2.3.2 — Dot Products and Matrix Multiplication
+│   │   ├── 2.3.3 — Vector Norms and Similarity Measures
+│   │   ├── 2.3.4 — Probability Distributions and Conditional Probability
+│   │   └── 2.3.5 — Logarithms, Exponentials and Softmax
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 2.4 section:
 ```
-02. Edge Computing Hardware Architecture
+02. Python and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Memory Architecture for Edge Inference
-│   │   ├── 2.4.1 — SRAM, DRAM and Nonvolatile Memory
-│   │   ├── 2.4.2 — On-Chip and External Memory
-│   │   ├── 2.4.3 — Memory Bandwidth and Access Latency
-│   │   ├── 2.4.4 — Direct Memory Access and Buffer Management
-│   │   └── 2.4.5 — Model Weight and Activation Memory Requirements
+Lesson 2.4 — Neural Network Training Foundations
+│   │   ├── 2.4.1 — Model Parameters and Activation Functions
+│   │   ├── 2.4.2 — Forward Propagation and Loss Computation
+│   │   ├── 2.4.3 — Derivatives, Gradients and Backpropagation
+│   │   ├── 2.4.4 — Gradient Descent and Optimizers
+│   │   └── 2.4.5 — Generalization, Regularization and Validation
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Edge AI
+Subject Hugging Face
 
 create lesson 2.5 section:
 ```
-02. Edge Computing Hardware Architecture
+02. Python and Computational Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Edge AI Hardware Selection
-│       ├── 2.5.1 — Computing Capability and Accelerator Support
-│       ├── 2.5.2 — Memory and Storage Capacity
-│       ├── 2.5.3 — Sensor and Peripheral Compatibility
-│       ├── 2.5.4 — Power Consumption and Thermal Constraints
-│       └── 2.5.5 — Hardware Cost and Application Requirements
+Lesson 2.5 — PyTorch Foundations for Hugging Face
+│       ├── 2.5.1 — Tensor Creation and Numerical Operations
+│       ├── 2.5.2 — Tensor Shapes, Data Types and Devices
+│       ├── 2.5.3 — Automatic Differentiation and Autograd
+│       ├── 2.5.4 — Neural Network Modules and Training Loops
+│       └── 2.5.5 — Saving Model Weights and Executing Inference
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -454,211 +454,220 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 1.1 section:
 ```
-01. Introduction to Embodied Artificial Intelligence
+01. Introduction to Inference Engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Embodied Intelligence
-│   │   ├── 1.1.1 — What Is Artificial Intelligence?
-│   │   ├── 1.1.2 — What Is an Embodied Agent?
-│   │   ├── 1.1.3 — Intelligence through Environment Interaction
-│   │   ├── 1.1.4 — Physical and Virtual Embodiment
-│   │   ├── 1.1.5 — Embodied AI versus Disembodied Artificial Intelligence
-│   │   └── 1.1.6 — Relationships between Embodied AI, Robotics and Agentic Intelligence
+Lesson 1.1 — Artificial Intelligence and Model Execution Foundations
+│   │   ├── 1.1.1 — Artificial Intelligence and Machine Learning
+│   │   ├── 1.1.2 — Learning Patterns from Training Data
+│   │   ├── 1.1.3 — Model Parameters and Learned Representations
+│   │   ├── 1.1.4 — Generating Predictions from New Inputs
+│   │   └── 1.1.5 — Training versus Inference
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 1.2 section:
 ```
-01. Introduction to Embodied Artificial Intelligence
+01. Introduction to Inference Engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Perception-Action and Sensorimotor Intelligence
-│   │   ├── 1.2.1 — Environment States and Sensory Observations
-│   │   ├── 1.2.2 — Sensors and Actuators
-│   │   ├── 1.2.3 — Perception, Cognition and Action
-│   │   ├── 1.2.4 — Sensorimotor Feedback Loops
-│   │   ├── 1.2.5 — Learning through Physical Interaction
-│   │   └── 1.2.6 — Tracing Information through an Embodied Agent
+Lesson 1.2 — Understanding Inference Engineering
+│   │   ├── 1.2.1 — What Is Inference Engineering?
+│   │   ├── 1.2.2 — Model Execution versus Model Serving
+│   │   ├── 1.2.3 — Inference Optimization Objectives
+│   │   ├── 1.2.4 — Latency, Throughput, Accuracy and Resource Costs
+│   │   └── 1.2.5 — Responsibilities of an Inference Engineer
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 1.3 section:
 ```
-01. Introduction to Embodied Artificial Intelligence
+01. Introduction to Inference Engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Situated Cognition and Physical Intelligence
-│   │   ├── 1.3.1 — Situated Intelligence and Environmental Context
-│   │   ├── 1.3.2 — Affordances and Environment-Dependent Action Possibilities
-│   │   ├── 1.3.3 — Morphology and Body-Environment Interaction
-│   │   ├── 1.3.4 — Morphological Computation
-│   │   ├── 1.3.5 — Developmental and Social Embodied Intelligence
-│   │   └── 1.3.6 — Evaluating the Role of Embodiment in Intelligent Behavior
+Lesson 1.3 — Inference Workload Categories
+│   │   ├── 1.3.1 — Classification and Regression Inference
+│   │   ├── 1.3.2 — Computer Vision and Audio Inference
+│   │   ├── 1.3.3 — Embedding and Ranking Model Inference
+│   │   ├── 1.3.4 — Autoregressive Language Model Inference
+│   │   └── 1.3.5 — Diffusion and Multimodal Model Inference
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 1.4 section:
 ```
-01. Introduction to Embodied Artificial Intelligence
+01. Introduction to Inference Engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Embodied AI Systems and Development Lifecycle
-│       ├── 1.4.1 — Mobile Robots, Manipulators and Humanoid Systems
-│       ├── 1.4.2 — Virtual Embodied Agents and Interactive Simulators
-│       ├── 1.4.3 — Task Goals, Environment Constraints and Success Criteria
-│       ├── 1.4.4 — Perception, Planning, Learning and Control Components
-│       ├── 1.4.5 — Simulation-Based Development and Physical Validation
-│       └── 1.4.6 — Understanding the Capabilities and Limitations of Embodied AI
+Lesson 1.4 — Inference Execution Environments
+│   │   ├── 1.4.1 — Local and Embedded Model Execution
+│   │   ├── 1.4.2 — Offline Batch Inference
+│   │   ├── 1.4.3 — Online and Real-Time Model Serving
+│   │   ├── 1.4.4 — Cloud and Distributed Inference
+│   │   └── 1.4.5 — Selecting Environments Based on Workload Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
+
+create lesson 1.5 section:
+```
+01. Introduction to Inference Engineering
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — The Inference Engineering Lifecycle
+│       ├── 1.5.1 — Defining Model and Application Requirements
+│       ├── 1.5.2 — Establishing a Correctness and Performance Baseline
+│       ├── 1.5.3 — Identifying Computational and Memory Bottlenecks
+│       ├── 1.5.4 — Optimizing and Deploying Model Execution
+│       └── 1.5.5 — Monitoring and Continuously Improving Inference Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Inference Engineering
 
 create lesson 2.1 section:
 ```
-02. Mathematical Foundations for Embodied Intelligence
+02. Mathematical and Numerical Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Algebra, Trigonometry and Mathematical Functions
-│   │   ├── 2.1.1 — Variables, Constants and Parameters
-│   │   ├── 2.1.2 — Mathematical Functions and Function Composition
-│   │   ├── 2.1.3 — Linear and Nonlinear Relationships
-│   │   ├── 2.1.4 — Angles, Radians and Trigonometric Functions
-│   │   ├── 2.1.5 — Exponential and Logarithmic Functions
-│   │   └── 2.1.6 — Representing Physical and Computational Relationships Mathematically
+Lesson 2.1 — Linear Algebra for Model Inference
+│   │   ├── 2.1.1 — Scalars, Vectors, Matrices and Tensors
+│   │   ├── 2.1.2 — Tensor Dimensions and Shape Compatibility
+│   │   ├── 2.1.3 — Vector Dot Products and Matrix Multiplication
+│   │   ├── 2.1.4 — Transposition, Broadcasting and Tensor Reshaping
+│   │   └── 2.1.5 — Mapping Neural Network Operations to Linear Algebra
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 2.2 section:
 ```
-02. Mathematical Foundations for Embodied Intelligence
+02. Mathematical and Numerical Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Linear Algebra and Spatial Geometry
-│   │   ├── 2.2.1 — Scalars, Vectors, Matrices and Tensors
-│   │   ├── 2.2.2 — Vector Addition, Dot Products and Cross Products
-│   │   ├── 2.2.3 — Vector Norms, Distance and Direction
-│   │   ├── 2.2.4 — Matrix Multiplication and Linear Transformations
-│   │   ├── 2.2.5 — Matrix Inverses, Rank and Pseudoinverses
-│   │   ├── 2.2.6 — Eigenvalues and Singular Value Decomposition
-│   │   └── 2.2.7 — Representing Spatial Positions, Directions and Physical Relationships
+Lesson 2.2 — Probability and Statistical Foundations
+│   │   ├── 2.2.1 — Random Variables and Probability Distributions
+│   │   ├── 2.2.2 — Conditional Probability and Expected Values
+│   │   ├── 2.2.3 — Mean, Variance and Standard Deviation
+│   │   ├── 2.2.4 — Percentiles and Empirical Distributions
+│   │   └── 2.2.5 — Applying Statistical Measurements to Inference Workloads
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 2.3 section:
 ```
-02. Mathematical Foundations for Embodied Intelligence
+02. Mathematical and Numerical Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Coordinate Systems and Rigid-Body Transformations
-│   │   ├── 2.3.1 — Cartesian Coordinate Systems and Reference Frames
-│   │   ├── 2.3.2 — Translation and Rotation in Two and Three Dimensions
-│   │   ├── 2.3.3 — Rotation Matrices and Euler Angles
-│   │   ├── 2.3.4 — Quaternions and Orientation Representation
-│   │   ├── 2.3.5 — Homogeneous Transformation Matrices
-│   │   ├── 2.3.6 — SO(3), SE(3) and Transformation Composition
-│   │   └── 2.3.7 — Converting Spatial Observations between Robot and World Frames
+Lesson 2.3 — Floating-Point and Integer Number Representation
+│   │   ├── 2.3.1 — Binary Numbers and Integer Representation
+│   │   ├── 2.3.2 — Floating-Point Sign, Exponent and Significand
+│   │   ├── 2.3.3 — FP32, FP16 and BF16 Representations
+│   │   ├── 2.3.4 — FP8, INT8 and Lower-Precision Formats
+│   │   └── 2.3.5 — Dynamic Range, Precision and Rounding Errors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 2.4 section:
 ```
-02. Mathematical Foundations for Embodied Intelligence
+02. Mathematical and Numerical Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Calculus, Differential Equations and Optimization
-│   │   ├── 2.4.1 — Derivatives, Rates of Change and Integration
-│   │   ├── 2.4.2 — Partial Derivatives and Gradients
-│   │   ├── 2.4.3 — Chain Rule and Jacobian Matrices
-│   │   ├── 2.4.4 — Ordinary Differential Equations and Dynamical Systems
-│   │   ├── 2.4.5 — Numerical Integration and Discretization
-│   │   ├── 2.4.6 — Gradient-Based and Constrained Optimization
-│   │   └── 2.4.7 — Applying Optimization to Physical Motion and Learned Policies
+Lesson 2.4 — Numerical Stability in Model Execution
+│   │   ├── 2.4.1 — Overflow, Underflow and Numerical Cancellation
+│   │   ├── 2.4.2 — Exponential Functions and Stable Softmax
+│   │   ├── 2.4.3 — Accumulation Precision and Floating-Point Error
+│   │   ├── 2.4.4 — Normalization and Numerical Stabilization
+│   │   └── 2.4.5 — Numerical Tolerance and Output Equivalence Testing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Embodied AI
+Subject Inference Engineering
 
 create lesson 2.5 section:
 ```
-02. Mathematical Foundations for Embodied Intelligence
+02. Mathematical and Numerical Computing Foundations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Probability, Statistics and Uncertain Observations
-│       ├── 2.5.1 — Random Variables and Probability Distributions
-│       ├── 2.5.2 — Joint, Marginal and Conditional Probability
-│       ├── 2.5.3 — Bayes' Theorem and Posterior Beliefs
-│       ├── 2.5.4 — Gaussian Distributions and Multivariate Covariance
-│       ├── 2.5.5 — Expectation, Variance and Statistical Estimation
-│       ├── 2.5.6 — Sampling, Entropy and Information Gain
-│       └── 2.5.7 — Modeling Sensor Noise and Uncertain Environment States
+Lesson 2.5 — Computational Complexity and Resource Estimation
+│       ├── 2.5.1 — Time Complexity and Space Complexity
+│       ├── 2.5.2 — Counting Arithmetic Operations and FLOPs
+│       ├── 2.5.3 — Estimating Tensor and Model Memory Requirements
+│       ├── 2.5.4 — Arithmetic Intensity and Data Movement
+│       └── 2.5.5 — Comparing Theoretical and Measured Execution Costs
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

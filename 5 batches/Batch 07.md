@@ -2,450 +2,238 @@
 
 ## Subjects in this batch
 
-- LLMOps
-- LangChain
-- MLOps
+- Python for Data Analysis
+- Retrieval-Augmented Generation (RAG)
+- Speech and Audio AI
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 1.1 section:
 ```
-01. Introduction to LLMOps
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Large Language Model Operations
-│   │   ├── 1.1.1 — What Is a Large Language Model?
-│   │   ├── 1.1.2 — What Is LLMOps?
-│   │   ├── 1.1.3 — Experimental versus Production LLM Applications
-│   │   ├── 1.1.4 — Why LLM Applications Require Specialized Operations
-│   │   └── 1.1.5 — Responsibilities of an LLMOps Engineer
+Lesson 1.1 — Introduction to Data Analysis
+│   │   ├── 1.1.1 — What Is Data?
+│   │   ├── 1.1.2 — What Is Data Analysis?
+│   │   ├── 1.1.3 — Raw Data, Information and Insights
+│   │   ├── 1.1.4 — Descriptive, Diagnostic, Predictive and Prescriptive Analysis
+│   │   ├── 1.1.5 — Data Analysis Lifecycle
+│   │   └── 1.1.6 — Role of Python in Data Analysis
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 1.2 section:
 ```
-01. Introduction to LLMOps
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — LLM Application Architecture
-│   │   ├── 1.2.1 — User Interfaces and Application Backends
-│   │   ├── 1.2.2 — Model Endpoints and Inference Engines
-│   │   ├── 1.2.3 — Prompts, Context and Knowledge Sources
-│   │   ├── 1.2.4 — External Tools and Application Integrations
-│   │   └── 1.2.5 — Evaluation, Monitoring and Feedback Components
+Lesson 1.2 — Understanding Data Structures and Types
+│   │   ├── 1.2.1 — Structured, Semi-Structured and Unstructured Data
+│   │   ├── 1.2.2 — Observations, Variables and Datasets
+│   │   ├── 1.2.3 — Numerical and Categorical Variables
+│   │   ├── 1.2.4 — Discrete and Continuous Variables
+│   │   ├── 1.2.5 — Nominal, Ordinal, Interval and Ratio Scales
+│   │   └── 1.2.6 — Tabular, Time-Series and Hierarchical Data
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 1.3 section:
 ```
-01. Introduction to LLMOps
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — LLM Application Lifecycle
-│   │   ├── 1.3.1 — Problem Definition and Requirements
-│   │   ├── 1.3.2 — Model Selection and Prototyping
-│   │   ├── 1.3.3 — Prompt Development and Application Evaluation
-│   │   ├── 1.3.4 — Deployment and Production Monitoring
-│   │   └── 1.3.5 — Continuous Improvement and Model Retirement
+Lesson 1.3 — Python Data Analysis Ecosystem
+│   │   ├── 1.3.1 — Python Interpreter and Package Ecosystem
+│   │   ├── 1.3.2 — NumPy and Numerical Computing
+│   │   ├── 1.3.3 — pandas and Tabular Data Analysis
+│   │   ├── 1.3.4 — Matplotlib and Data Visualization
+│   │   ├── 1.3.5 — Seaborn and Statistical Visualization
+│   │   └── 1.3.6 — SciPy and Statistical Computing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 1.4 section:
 ```
-01. Introduction to LLMOps
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — DevOps, MLOps and LLMOps
-│   │   ├── 1.4.1 — Traditional Software Operations
-│   │   ├── 1.4.2 — Machine Learning Model Operations
-│   │   ├── 1.4.3 — Generative AI Application Operations
-│   │   ├── 1.4.4 — Managing Probabilistic Application Behavior
-│   │   └── 1.4.5 — Differences in Testing and Release Strategies
+Lesson 1.4 — Setting Up an Analysis Environment
+│   │   ├── 1.4.1 — Installing Python
+│   │   ├── 1.4.2 — Package Management with pip
+│   │   ├── 1.4.3 — Virtual Environments
+│   │   ├── 1.4.4 — Conda Environment Management
+│   │   ├── 1.4.5 — JupyterLab and Notebook Setup
+│   │   └── 1.4.6 — Dependency Management and Environment Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 1.5 section:
 ```
-01. Introduction to LLMOps
+01. Data Analysis Foundations and Python Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — LLMOps Maturity and Organizational Practices
-│       ├── 1.5.1 — Manual LLM Application Development
-│       ├── 1.5.2 — Automated Evaluation and Prompt Management
-│       ├── 1.5.3 — Automated Deployment and Monitoring
-│       ├── 1.5.4 — Platform Ownership and Team Responsibilities
-│       └── 1.5.5 — Measuring LLMOps Operational Maturity
+Lesson 1.5 — Jupyter Notebook Workflows
+│       ├── 1.5.1 — Code and Markdown Cells
+│       ├── 1.5.2 — Notebook Kernels and Execution State
+│       ├── 1.5.3 — Cell Execution Order and Variable Persistence
+│       ├── 1.5.4 — Displaying Tables, Expressions and Charts
+│       ├── 1.5.5 — Magic Commands and Notebook Utilities
+│       └── 1.5.6 — Reproducible Notebook Execution
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 2.1 section:
 ```
-02. Programming and Development Foundations
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Python Essentials for LLMOps
-│   │   ├── 2.1.1 — Variables, Data Types and Collections
-│   │   ├── 2.1.2 — Conditions, Loops and Functions
-│   │   ├── 2.1.3 — Modules, Packages and Classes
-│   │   ├── 2.1.4 — JSON Processing and File Operations
-│   │   └── 2.1.5 — Exceptions and Application Logging
+Lesson 2.1 — Variables and Fundamental Data Types
+│   │   ├── 2.1.1 — Variables and Value Assignment
+│   │   ├── 2.1.2 — Integers and Floating-Point Numbers
+│   │   ├── 2.1.3 — Strings and Boolean Values
+│   │   ├── 2.1.4 — None and Missing Information
+│   │   ├── 2.1.5 — Type Inspection and Conversion
+│   │   └── 2.1.6 — Dynamic Typing and Object References
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 2.2 section:
 ```
-02. Programming and Development Foundations
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Development Environment and Configuration
-│   │   ├── 2.2.1 — Python Runtime and Virtual Environments
-│   │   ├── 2.2.2 — Dependency Management and Lockfiles
-│   │   ├── 2.2.3 — Linux and Command-Line Essentials
-│   │   ├── 2.2.4 — Environment Variables and Configuration Files
-│   │   └── 2.2.5 — API Keys and Secure Local Development
+Lesson 2.2 — Python Operators and Expressions
+│   │   ├── 2.2.1 — Arithmetic Operators
+│   │   ├── 2.2.2 — Comparison Operators
+│   │   ├── 2.2.3 — Boolean and Logical Operators
+│   │   ├── 2.2.4 — Membership and Identity Operators
+│   │   ├── 2.2.5 — Operator Precedence
+│   │   └── 2.2.6 — Building Analytical Expressions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 2.3 section:
 ```
-02. Programming and Development Foundations
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Version Control for LLM Applications
-│   │   ├── 2.3.1 — Git Repositories and Commits
-│   │   ├── 2.3.2 — Branching, Merging and Pull Requests
-│   │   ├── 2.3.3 — Versioning Application and Prompt Code
-│   │   ├── 2.3.4 — Managing Large Datasets and Model Artifacts
-│   │   └── 2.3.5 — Collaborative Development and Code Review
+Lesson 2.3 — Conditional Logic and Iteration
+│   │   ├── 2.3.1 — if, elif and else Statements
+│   │   ├── 2.3.2 — Boolean Conditions and Compound Expressions
+│   │   ├── 2.3.3 — for Loops and Iteration
+│   │   ├── 2.3.4 — while Loops
+│   │   ├── 2.3.5 — range, break and continue
+│   │   └── 2.3.6 — Conditional Data Processing
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 2.4 section:
 ```
-02. Programming and Development Foundations
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — API Integration and Asynchronous Programming
-│   │   ├── 2.4.1 — HTTP Requests and Responses
-│   │   ├── 2.4.2 — REST APIs and Authentication
-│   │   ├── 2.4.3 — Synchronous and Asynchronous Execution
-│   │   ├── 2.4.4 — Concurrent Requests and Streaming Responses
-│   │   └── 2.4.5 — Timeouts, Exceptions and Request Cancellation
+Lesson 2.4 — Python Functions and Reusable Calculations
+│   │   ├── 2.4.1 — Function Definition and Invocation
+│   │   ├── 2.4.2 — Parameters and Arguments
+│   │   ├── 2.4.3 — Return Values
+│   │   ├── 2.4.4 — Default and Keyword Arguments
+│   │   ├── 2.4.5 — Variable Scope
+│   │   └── 2.4.6 — Lambda Functions and Analytical Transformations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject LLMOps
+Subject Python for Data Analysis
 
 create lesson 2.5 section:
 ```
-02. Programming and Development Foundations
+02. Python Programming Fundamentals for Analysts
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Maintainable LLM Application Development
-│       ├── 2.5.1 — Application Directory Structure
-│       ├── 2.5.2 — Separating Models, Prompts and Business Logic
-│       ├── 2.5.3 — Typed Interfaces and Schema Validation
-│       ├── 2.5.4 — Unit Testing and Mocking Model Responses
-│       └── 2.5.5 — Reproducible Application Builds
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject LangChain
-
-create lesson 1.1 section:
-```
-01. Introduction to LangChain and Language Model Applications
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Artificial Intelligence and Language Model Foundations
-│   │   ├── 1.1.1 — Artificial Intelligence and Machine Learning
-│   │   ├── 1.1.2 — Understanding Generative Artificial Intelligence
-│   │   ├── 1.1.3 — Language Models and Text Generation
-│   │   ├── 1.1.4 — Language Model Capabilities and Limitations
-│   │   └── 1.1.5 — Language Models as Application Components
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 1.2 section:
-```
-01. Introduction to LangChain and Language Model Applications
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Understanding LangChain
-│   │   ├── 1.2.1 — What Is LangChain?
-│   │   ├── 1.2.2 — Problems LangChain Helps Solve
-│   │   ├── 1.2.3 — Model, Prompt, Tool and Retrieval Abstractions
-│   │   ├── 1.2.4 — Composing Language Model Application Workflows
-│   │   └── 1.2.5 — LangChain versus Direct Model API Integration
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 1.3 section:
-```
-01. Introduction to LangChain and Language Model Applications
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — LangChain Ecosystem and Package Architecture
-│   │   ├── 1.3.1 — LangChain and LangChain Core
-│   │   ├── 1.3.2 — Provider-Specific Integration Packages
-│   │   ├── 1.3.3 — Community Integrations and Classic Components
-│   │   ├── 1.3.4 — LangGraph and Stateful Agent Orchestration
-│   │   └── 1.3.5 — LangSmith and Deep Agents
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 1.4 section:
-```
-01. Introduction to LangChain and Language Model Applications
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — LangChain Development Environment
-│   │   ├── 1.4.1 — Python Installation and Virtual Environments
-│   │   ├── 1.4.2 — Installing LangChain and Provider Packages
-│   │   ├── 1.4.3 — Configuring API Credentials Securely
-│   │   ├── 1.4.4 — Dependency Compatibility and Version Pinning
-│   │   └── 1.4.5 — Executing the First LangChain Application
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 1.5 section:
-```
-01. Introduction to LangChain and Language Model Applications
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — Language Model Application Development Lifecycle
-│       ├── 1.5.1 — Defining Application Requirements and Model Tasks
-│       ├── 1.5.2 — Selecting Models and Designing Application Workflows
-│       ├── 1.5.3 — Integrating External Data and Tools
-│       ├── 1.5.4 — Evaluating Application Quality and Safety
-│       └── 1.5.5 — Deploying and Monitoring Language Model Applications
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 2.1 section:
-```
-02. Python and API Development Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — Python Language Fundamentals
-│   │   ├── 2.1.1 — Variables, Data Types and Collections
-│   │   ├── 2.1.2 — Conditional Statements and Loops
-│   │   ├── 2.1.3 — Functions, Arguments and Return Values
-│   │   ├── 2.1.4 — Classes, Objects and Method Definitions
-│   │   └── 2.1.5 — Modules, Packages and Exception Handling
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 2.2 section:
-```
-02. Python and API Development Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Structured Data and Python Type Systems
-│   │   ├── 2.2.1 — Dictionaries and Nested Data Structures
-│   │   ├── 2.2.2 — JSON Serialization and Deserialization
-│   │   ├── 2.2.3 — Python Type Annotations and TypedDict
-│   │   ├── 2.2.4 — Pydantic Models and Schema Validation
-│   │   └── 2.2.5 — Data Contracts and Validation Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 2.3 section:
-```
-02. Python and API Development Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — HTTP and Model API Fundamentals
-│   │   ├── 2.3.1 — HTTP Requests and Responses
-│   │   ├── 2.3.2 — REST APIs and JSON Payloads
-│   │   ├── 2.3.3 — API Authentication and Authorization
-│   │   ├── 2.3.4 — HTTP Status Codes and Rate Limits
-│   │   └── 2.3.5 — Timeouts, Retries and Network Failure Handling
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 2.4 section:
-```
-02. Python and API Development Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Asynchronous Python Programming
-│   │   ├── 2.4.1 — Synchronous and Asynchronous Execution
-│   │   ├── 2.4.2 — Coroutines and async-await
-│   │   ├── 2.4.3 — Event Loops and Concurrent Tasks
-│   │   ├── 2.4.4 — Generators and Asynchronous Streaming
-│   │   └── 2.4.5 — Concurrency Limits and Task Cancellation
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject LangChain
-
-create lesson 2.5 section:
-```
-02. Python and API Development Foundations
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — Python Engineering for Reliable AI Applications
-│       ├── 2.5.1 — Configuration and Environment Variables
-│       ├── 2.5.2 — Decorators and Context Managers
-│       ├── 2.5.3 — Logging and Error Classification
-│       ├── 2.5.4 — Unit Testing and Mocking External APIs
-│       └── 2.5.5 — Maintainable Application and Dependency Structure
+Lesson 2.5 — Errors, Modules and Python Code Organization
+│       ├── 2.5.1 — Syntax and Runtime Errors
+│       ├── 2.5.2 — Exceptions and Tracebacks
+│       ├── 2.5.3 — try, except, else and finally
+│       ├── 2.5.4 — Importing Modules and Packages
+│       ├── 2.5.5 — Creating Reusable Analysis Modules
+│       └── 2.5.6 — Debugging and Validating Python Calculations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -454,220 +242,473 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.1 section:
 ```
-01. Introduction to MLOps
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Understanding Machine Learning Operations
-│   │   ├── 1.1.1 — What Is MLOps?
-│   │   ├── 1.1.2 — Why Machine Learning Systems Need Operations
-│   │   ├── 1.1.3 — Experimental Models versus Production Models
-│   │   ├── 1.1.4 — Challenges of Production Machine Learning
-│   │   └── 1.1.5 — Objectives and Responsibilities of MLOps
+Lesson 1.1 — Understanding Retrieval-Augmented Generation
+│   │   ├── 1.1.1 — What Is Artificial Intelligence?
+│   │   ├── 1.1.2 — What Is a Generative Language Model?
+│   │   ├── 1.1.3 — Knowledge Stored within Model Parameters
+│   │   ├── 1.1.4 — External Knowledge Sources
+│   │   ├── 1.1.5 — What Is Retrieval-Augmented Generation?
+│   │   └── 1.1.6 — Generating Answers from Retrieved Evidence
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.2 section:
 ```
-01. Introduction to MLOps
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Machine Learning System Architecture
-│   │   ├── 1.2.1 — Data Collection and Processing Components
-│   │   ├── 1.2.2 — Model Training Components
-│   │   ├── 1.2.3 — Model Evaluation and Validation Components
-│   │   ├── 1.2.4 — Model Serving Infrastructure
-│   │   └── 1.2.5 — Monitoring and Feedback Components
+Lesson 1.2 — Why Language Models Need Retrieval
+│   │   ├── 1.2.1 — Training Data and Knowledge Cutoffs
+│   │   ├── 1.2.2 — Hallucinations and Unsupported Claims
+│   │   ├── 1.2.3 — Private and Organization-Specific Knowledge
+│   │   ├── 1.2.4 — Frequently Changing Information
+│   │   ├── 1.2.5 — Limited Context Windows
+│   │   └── 1.2.6 — Evidence Traceability and Answer Verification
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.3 section:
 ```
-01. Introduction to MLOps
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Machine Learning Development Lifecycle
-│   │   ├── 1.3.1 — Problem Definition and Data Acquisition
-│   │   ├── 1.3.2 — Experimentation and Model Development
-│   │   ├── 1.3.3 — Model Validation and Packaging
-│   │   ├── 1.3.4 — Deployment and Operational Monitoring
-│   │   └── 1.3.5 — Feedback, Retraining and Model Retirement
+Lesson 1.3 — Fundamental RAG Architecture
+│   │   ├── 1.3.1 — Source Documents and Knowledge Collections
+│   │   ├── 1.3.2 — Document Processing and Indexing
+│   │   ├── 1.3.3 — User Queries and Retrieval
+│   │   ├── 1.3.4 — Selecting Relevant Information
+│   │   ├── 1.3.5 — Constructing Evidence-Augmented Prompts
+│   │   ├── 1.3.6 — Generating Grounded Answers
+│   │   └── 1.3.7 — Complete Offline Indexing and Online Answering Pipelines
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.4 section:
 ```
-01. Introduction to MLOps
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — DevOps, DataOps and MLOps
-│   │   ├── 1.4.1 — Traditional Software Development Operations
-│   │   ├── 1.4.2 — Continuous Integration and Delivery
-│   │   ├── 1.4.3 — Data Operations and Pipeline Reliability
-│   │   ├── 1.4.4 — Continuous Training and Model Validation
-│   │   └── 1.4.5 — Differences between Software and ML Releases
+Lesson 1.4 — RAG versus Alternative Knowledge Integration Methods
+│   │   ├── 1.4.1 — Direct Prompting with Existing Knowledge
+│   │   ├── 1.4.2 — Long-Context Document Processing
+│   │   ├── 1.4.3 — Continued Model Pretraining
+│   │   ├── 1.4.4 — Supervised Fine-Tuning
+│   │   ├── 1.4.5 — External Database and Tool-Based Question Answering
+│   │   └── 1.4.6 — Selecting RAG, Fine-Tuning or Direct Context according to Requirements
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 1.5 section:
 ```
-01. Introduction to MLOps
+01. Introduction to Retrieval-Augmented Generation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — MLOps Maturity and Organizational Practices
-│       ├── 1.5.1 — Manual Machine Learning Workflows
-│       ├── 1.5.2 — Automated Training Pipelines
-│       ├── 1.5.3 — Automated Model Delivery Pipelines
-│       ├── 1.5.4 — Data Scientist, ML Engineer and Platform Engineer Roles
-│       └── 1.5.5 — Production Ownership and Maturity Assessment
+Lesson 1.5 — RAG Applications and Architectural Evolution
+│       ├── 1.5.1 — Document Question Answering
+│       ├── 1.5.2 — Enterprise Knowledge Assistants
+│       ├── 1.5.3 — Technical Documentation and Code Search
+│       ├── 1.5.4 — Research and Multi-Document Knowledge Discovery
+│       ├── 1.5.5 — Naive, Advanced and Modular RAG
+│       ├── 1.5.6 — Graph-Based, Multimodal and Agentic RAG
+│       └── 1.5.7 — Understanding the Capabilities and Limitations of RAG Systems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.1 section:
 ```
-02. Programming and Development Foundations
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Python Essentials for MLOps
-│   │   ├── 2.1.1 — Variables and Data Types
-│   │   ├── 2.1.2 — Collections and Control Flow
-│   │   ├── 2.1.3 — Functions and Modular Programming
-│   │   ├── 2.1.4 — File Handling and Data Serialization
-│   │   └── 2.1.5 — Exceptions, Logging and Error Handling
+Lesson 2.1 — Algebra and Mathematical Functions
+│   │   ├── 2.1.1 — Variables, Constants and Parameters
+│   │   ├── 2.1.2 — Mathematical Functions and Domains
+│   │   ├── 2.1.3 — Linear and Nonlinear Functions
+│   │   ├── 2.1.4 — Exponential and Logarithmic Functions
+│   │   ├── 2.1.5 — Summation and Product Notation
+│   │   └── 2.1.6 — Numerical Evaluation of Retrieval Scoring Functions
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.2 section:
 ```
-02. Programming and Development Foundations
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Linux and Command-Line Foundations
-│   │   ├── 2.2.1 — Linux Filesystem and Directory Navigation
-│   │   ├── 2.2.2 — File Operations and Permissions
-│   │   ├── 2.2.3 — Environment Variables and Shell Commands
-│   │   ├── 2.2.4 — Process and Resource Management
-│   │   └── 2.2.5 — Automating Tasks with Shell Scripts
+Lesson 2.2 — Vectors and Feature Representation
+│   │   ├── 2.2.1 — Scalars, Vectors and Feature Dimensions
+│   │   ├── 2.2.2 — Vector Addition and Scalar Multiplication
+│   │   ├── 2.2.3 — Dot Products and Vector Magnitudes
+│   │   ├── 2.2.4 — Sparse and Dense Vector Representations
+│   │   ├── 2.2.5 — Vector Normalization
+│   │   └── 2.2.6 — Representing Documents and Queries as Vectors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.3 section:
 ```
-02. Programming and Development Foundations
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Git and Source Code Management
-│   │   ├── 2.3.1 — Repositories and Commit History
-│   │   ├── 2.3.2 — Branching and Merging
-│   │   ├── 2.3.3 — Remote Repositories and Pull Requests
-│   │   ├── 2.3.4 — Git Ignore Rules and Large Artifacts
-│   │   └── 2.3.5 — Collaborative ML Development Workflows
+Lesson 2.3 — Distance and Similarity Measures
+│   │   ├── 2.3.1 — Euclidean Distance
+│   │   ├── 2.3.2 — Manhattan Distance
+│   │   ├── 2.3.3 — Cosine Similarity and Cosine Distance
+│   │   ├── 2.3.4 — Inner Product Similarity
+│   │   ├── 2.3.5 — Jaccard Similarity and Set Overlap
+│   │   ├── 2.3.6 — Relationships between Normalized Dot Products and Euclidean Distance
+│   │   └── 2.3.7 — Numerical Similarity Calculation and Candidate Ranking
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.4 section:
 ```
-02. Programming and Development Foundations
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Reproducible Development Environments
-│   │   ├── 2.4.1 — Python Virtual Environments
-│   │   ├── 2.4.2 — Package and Dependency Management
-│   │   ├── 2.4.3 — Dependency Lockfiles
-│   │   ├── 2.4.4 — Environment Configuration and Isolation
-│   │   └── 2.4.5 — Reproducing Development Environments
+Lesson 2.4 — Matrices, Tensors and Dimensionality
+│   │   ├── 2.4.1 — Matrix Dimensions and Tensor Axes
+│   │   ├── 2.4.2 — Matrix Multiplication and Transposition
+│   │   ├── 2.4.3 — Batched Query-Document Similarity Computation
+│   │   ├── 2.4.4 — Linear Transformations and Feature Projection
+│   │   ├── 2.4.5 — Principal Component Analysis and Singular Value Decomposition
+│   │   └── 2.4.6 — High-Dimensional Geometry and the Curse of Dimensionality
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject MLOps
+Subject Retrieval-Augmented Generation (RAG)
 
 create lesson 2.5 section:
 ```
-02. Programming and Development Foundations
+02. Mathematical Foundations for Retrieval and Similarity
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Production-Oriented ML Project Structure
-│       ├── 2.5.1 — Notebooks versus Executable Modules
-│       ├── 2.5.2 — Separating Data, Training and Serving Code
-│       ├── 2.5.3 — Configuration-Driven Development
-│       ├── 2.5.4 — Unit Testing and Code Quality
-│       └── 2.5.5 — Packaging Reusable ML Components
+Lesson 2.5 — Probability, Statistics and Information Theory
+│       ├── 2.5.1 — Random Variables and Probability Distributions
+│       ├── 2.5.2 — Joint and Conditional Probability
+│       ├── 2.5.3 — Bayes' Theorem and Probabilistic Relevance
+│       ├── 2.5.4 — Mean, Variance and Sampling Variability
+│       ├── 2.5.5 — Entropy and Information Content
+│       ├── 2.5.6 — Cross-Entropy and KL Divergence
+│       └── 2.5.7 — Statistical Comparison of Retrieval and Generation Results
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 1.1 section:
+```
+01. Introduction to Speech and Audio Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Understanding Speech and Audio AI
+│   │   ├── 1.1.1 — What Is Sound?
+│   │   ├── 1.1.2 — What Is Audio?
+│   │   ├── 1.1.3 — Speech versus General Environmental Audio
+│   │   ├── 1.1.4 — What Is Speech and Audio Artificial Intelligence?
+│   │   ├── 1.1.5 — Representing Acoustic Information Computationally
+│   │   └── 1.1.6 — Transforming Audio into Predictions and Generated Outputs
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 1.2 section:
+```
+01. Introduction to Speech and Audio Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Fundamental Speech and Audio AI Tasks
+│   │   ├── 1.2.1 — Automatic Speech Recognition
+│   │   ├── 1.2.2 — Text-to-Speech Synthesis
+│   │   ├── 1.2.3 — Speaker Recognition and Diarization
+│   │   ├── 1.2.4 — Audio Classification and Sound Event Detection
+│   │   ├── 1.2.5 — Speech Enhancement and Source Separation
+│   │   ├── 1.2.6 — Music Information Retrieval
+│   │   └── 1.2.7 — Audio Generation and Spoken Language Understanding
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 1.3 section:
+```
+01. Introduction to Speech and Audio Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Evolution of Speech and Audio AI
+│   │   ├── 1.3.1 — Classical Acoustic Signal Processing
+│   │   ├── 1.3.2 — Template-Based Speech Recognition
+│   │   ├── 1.3.3 — Statistical Acoustic Modeling
+│   │   ├── 1.3.4 — Deep Neural Acoustic Models
+│   │   ├── 1.3.5 — End-to-End Speech Learning
+│   │   └── 1.3.6 — Audio Foundation Models and Neural Audio Generation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 1.4 section:
+```
+01. Introduction to Speech and Audio Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Challenges of Computational Audio Understanding
+│   │   ├── 1.4.1 — Background Noise and Acoustic Interference
+│   │   ├── 1.4.2 — Speaker, Accent and Pronunciation Variation
+│   │   ├── 1.4.3 — Reverberation and Recording Environment
+│   │   ├── 1.4.4 — Overlapping Speech and Multiple Sound Sources
+│   │   ├── 1.4.5 — Temporal Dependencies and Variable-Length Signals
+│   │   ├── 1.4.6 — Ambiguity in Spoken Language
+│   │   └── 1.4.7 — Generalization across Devices, Languages and Environments
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 1.5 section:
+```
+01. Introduction to Speech and Audio Artificial Intelligence
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — End-to-End Audio AI Workflow
+│       ├── 1.5.1 — Defining an Acoustic or Spoken Language Problem
+│       ├── 1.5.2 — Acquiring and Annotating Audio Recordings
+│       ├── 1.5.3 — Preparing Waveforms and Acoustic Features
+│       ├── 1.5.4 — Selecting and Training Audio Models
+│       ├── 1.5.5 — Evaluating Acoustic Predictions and Generated Audio
+│       ├── 1.5.6 — Deploying Audio Processing Applications
+│       └── 1.5.7 — Monitoring Real-World Audio System Performance
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 2.1 section:
+```
+02. Physics of Sound and Human Speech Production
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Sound Wave Fundamentals
+│   │   ├── 2.1.1 — Mechanical Vibrations and Pressure Waves
+│   │   ├── 2.1.2 — Wave Amplitude and Period
+│   │   ├── 2.1.3 — Frequency and Wavelength
+│   │   ├── 2.1.4 — Phase and Wave Propagation
+│   │   ├── 2.1.5 — Speed of Sound in Different Media
+│   │   └── 2.1.6 — Superposition and Interference of Sound Waves
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 2.2 section:
+```
+02. Physics of Sound and Human Speech Production
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Acoustic Energy and Human Hearing
+│   │   ├── 2.2.1 — Sound Pressure and Acoustic Intensity
+│   │   ├── 2.2.2 — Decibel Scale and Logarithmic Measurements
+│   │   ├── 2.2.3 — Sound Pressure Level versus Digital Signal Level
+│   │   ├── 2.2.4 — Human Auditory Frequency Range
+│   │   ├── 2.2.5 — Pitch, Loudness and Timbre
+│   │   ├── 2.2.6 — Frequency Masking and Auditory Perception
+│   │   └── 2.2.7 — Psychoacoustic Foundations of Audio Representations
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 2.3 section:
+```
+02. Physics of Sound and Human Speech Production
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Human Speech Production Mechanisms
+│   │   ├── 2.3.1 — Respiratory System and Airflow
+│   │   ├── 2.3.2 — Vocal Folds and Phonation
+│   │   ├── 2.3.3 — Vocal Tract Resonance
+│   │   ├── 2.3.4 — Tongue, Lips and Articulatory Structures
+│   │   ├── 2.3.5 — Voiced and Unvoiced Speech
+│   │   ├── 2.3.6 — Fundamental Frequency and Harmonics
+│   │   └── 2.3.7 — Source-Filter Model of Speech Production
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 2.4 section:
+```
+02. Physics of Sound and Human Speech Production
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Phonetics and Linguistic Speech Units
+│   │   ├── 2.4.1 — Phones, Phonemes and Allophones
+│   │   ├── 2.4.2 — Vowels and Consonants
+│   │   ├── 2.4.3 — Place and Manner of Articulation
+│   │   ├── 2.4.4 — International Phonetic Alphabet
+│   │   ├── 2.4.5 — Syllables and Phonotactic Constraints
+│   │   ├── 2.4.6 — Graphemes and Phoneme Correspondence
+│   │   └── 2.4.7 — Coarticulation and Context-Dependent Pronunciation
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Speech and Audio AI
+
+create lesson 2.5 section:
+```
+02. Physics of Sound and Human Speech Production
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Prosody, Rhythm and Acoustic Environments
+│       ├── 2.5.1 — Stress and Intonation
+│       ├── 2.5.2 — Speech Rhythm, Pauses and Speaking Rate
+│       ├── 2.5.3 — Tonal Languages and Pitch-Dependent Meaning
+│       ├── 2.5.4 — Acoustic Reflection and Absorption
+│       ├── 2.5.5 — Echo, Reverberation and Room Impulse Responses
+│       ├── 2.5.6 — Distance, Directivity and Spatial Sound
+│       └── 2.5.7 — Recording Environment Effects on Speech Characteristics
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.

@@ -2,475 +2,240 @@
 
 ## Subjects in this batch
 
-- ASP.NET Core
-- Angular
-- Apache Kafka
+- Bootstrap
+- CSS
+- Computer Hardware
 
 ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
 
 ===
 
-Subject ASP.NET Core
+Subject Bootstrap
 
 create lesson 1.1 section:
 ```
-01. ASP.NET Core Foundations and Development Environment
+01. Bootstrap Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to ASP.NET Core
-│   │   ├── 1.1.1 — What Is ASP.NET Core?
-│   │   ├── 1.1.2 — C#, .NET and ASP.NET Core Relationships
-│   │   ├── 1.1.3 — Cross-Platform Web Application Development
-│   │   ├── 1.1.4 — ASP.NET Core versus ASP.NET Framework
-│   │   ├── 1.1.5 — Web Applications, APIs and Real-Time Services
-│   │   └── 1.1.6 — ASP.NET Core Use Cases and Limitations
+Lesson 1.1 — Introduction to Bootstrap
+│   │   ├── 1.1.1 — What Is Bootstrap?
+│   │   ├── 1.1.2 — CSS Frameworks and Their Responsibilities
+│   │   ├── 1.1.3 — Prebuilt Components and Utility Classes
+│   │   ├── 1.1.4 — Responsive and Mobile-First Development
+│   │   ├── 1.1.5 — Bootstrap CSS and JavaScript Architecture
+│   │   └── 1.1.6 — Bootstrap Use Cases and Limitations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject ASP.NET Core
+Subject Bootstrap
 
 create lesson 1.2 section:
 ```
-01. ASP.NET Core Foundations and Development Environment
+01. Bootstrap Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Web Application Foundations
-│   │   ├── 1.2.1 — Clients, Servers and Network Communication
-│   │   ├── 1.2.2 — IP Addresses, Domain Names and Ports
-│   │   ├── 1.2.3 — HTTP Requests and Responses
-│   │   ├── 1.2.4 — HTTP Methods, Headers and Status Codes
-│   │   ├── 1.2.5 — Static and Dynamic Web Content
-│   │   └── 1.2.6 — Server-Side Rendering and Web API Architecture
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 1.3 section:
-```
-01. ASP.NET Core Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.3 — Installing and Configuring .NET
-│   │   ├── 1.3.1 — .NET SDK and Runtime Differences
-│   │   ├── 1.3.2 — .NET Release and Support Lifecycles
-│   │   ├── 1.3.3 — Installing the .NET SDK
-│   │   ├── 1.3.4 — Configuring Visual Studio or Alternative Editors
-│   │   ├── 1.3.5 — Verifying SDK and Runtime Installations
-│   │   └── 1.3.6 — Managing Multiple SDK Versions with global.json
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 1.4 section:
-```
-01. ASP.NET Core Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.4 — Creating the First ASP.NET Core Application
-│   │   ├── 1.4.1 — ASP.NET Core Project Templates
-│   │   ├── 1.4.2 — Creating Projects with dotnet new
-│   │   ├── 1.4.3 — Understanding Project Files and Dependencies
-│   │   ├── 1.4.4 — Exploring the Program.cs Entry Point
-│   │   ├── 1.4.5 — Running the Development Server
-│   │   └── 1.4.6 — Executing and Inspecting the First HTTP Endpoint
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 1.5 section:
-```
-01. ASP.NET Core Foundations and Development Environment
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.5 — .NET Development Workflow
-│       ├── 1.5.1 — Solutions and Project Organization
-│       ├── 1.5.2 — Restoring Dependencies with dotnet restore
-│       ├── 1.5.3 — Compiling Applications with dotnet build
-│       ├── 1.5.4 — Running Applications with dotnet run
-│       ├── 1.5.5 — Automatic Development Reloading with dotnet watch
-│       └── 1.5.6 — Diagnosing Build and Application Startup Errors
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 2.1 section:
-```
-02. C# and .NET Essentials for ASP.NET Core
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.1 — C# Language Syntax and Data Types
-│   │   ├── 2.1.1 — Variables, Constants and Type Declarations
-│   │   ├── 2.1.2 — Numeric, Boolean and String Types
-│   │   ├── 2.1.3 — Value Types and Reference Types
-│   │   ├── 2.1.4 — Nullable Types and Null Safety
-│   │   ├── 2.1.5 — Operators and Conditional Expressions
-│   │   └── 2.1.6 — Control Flow and Iteration
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 2.2 section:
-```
-02. C# and .NET Essentials for ASP.NET Core
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.2 — Methods, Collections and LINQ
-│   │   ├── 2.2.1 — Method Definitions and Return Values
-│   │   ├── 2.2.2 — Parameters and Method Overloading
-│   │   ├── 2.2.3 — Arrays, Lists and Dictionaries
-│   │   ├── 2.2.4 — Generic Types and Generic Methods
-│   │   ├── 2.2.5 — Lambda Expressions and Delegates
-│   │   ├── 2.2.6 — LINQ Filtering, Projection and Aggregation
-│   │   └── 2.2.7 — Deferred Execution and Collection Materialization
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 2.3 section:
-```
-02. C# and .NET Essentials for ASP.NET Core
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.3 — Object-Oriented C# Programming
-│   │   ├── 2.3.1 — Classes, Objects and Constructors
-│   │   ├── 2.3.2 — Properties, Fields and Access Modifiers
-│   │   ├── 2.3.3 — Encapsulation and Immutable Data
-│   │   ├── 2.3.4 — Inheritance and Method Overriding
-│   │   ├── 2.3.5 — Interfaces and Abstract Classes
-│   │   ├── 2.3.6 — Records and Data-Oriented Types
-│   │   └── 2.3.7 — Composition and Dependency Injection Fundamentals
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 2.4 section:
-```
-02. C# and .NET Essentials for ASP.NET Core
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.4 — Exception Handling and Asynchronous Programming
-│   │   ├── 2.4.1 — Exceptions and Error Propagation
-│   │   ├── 2.4.2 — Resource Disposal with using and IDisposable
-│   │   ├── 2.4.3 — Synchronous versus Asynchronous Execution
-│   │   ├── 2.4.4 — Task and Task<T> Return Types
-│   │   ├── 2.4.5 — Async and Await Execution Semantics
-│   │   ├── 2.4.6 — Concurrent Task Composition
-│   │   └── 2.4.7 — CancellationToken and Cooperative Cancellation
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject ASP.NET Core
-
-create lesson 2.5 section:
-```
-02. C# and .NET Essentials for ASP.NET Core
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 2.5 — .NET Runtime and Framework Integration
-│       ├── 2.5.1 — Common Language Runtime and Managed Execution
-│       ├── 2.5.2 — Assemblies, Namespaces and Intermediate Language
-│       ├── 2.5.3 — Just-in-Time Compilation and Native AOT
-│       ├── 2.5.4 — Managed Memory and Garbage Collection
-│       ├── 2.5.5 — Attributes and Reflection
-│       ├── 2.5.6 — NuGet Package Management
-│       └── 2.5.7 — Applying C# and .NET Features in Web Applications
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
-
-===
-
-Subject Angular
-
-create lesson 1.1 section:
-```
-01. Angular Foundations and Web Application Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.1 — Introduction to Angular
-│   │   ├── 1.1.1 — What Is Angular?
-│   │   ├── 1.1.2 — Libraries versus Application Frameworks
-│   │   ├── 1.1.3 — Single-Page Web Applications
-│   │   ├── 1.1.4 — Declarative User Interface Development
-│   │   ├── 1.1.5 — Component-Based Application Architecture
-│   │   └── 1.1.6 — Angular Framework and Ecosystem
-```
-
-Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-===
-
-Subject Angular
-
-create lesson 1.2 section:
-```
-01. Angular Foundations and Web Application Architecture
-```
-
-Level 1 Beginner friendly only
-
-```
-Lesson 1.2 — Web Development Foundations
+Lesson 1.2 — Web Development Foundations for Bootstrap
 │   │   ├── 1.2.1 — HTML Elements and Document Structure
-│   │   ├── 1.2.2 — CSS Styling and Layout
-│   │   ├── 1.2.3 — JavaScript and Browser Execution
-│   │   ├── 1.2.4 — Document Object Model
-│   │   ├── 1.2.5 — Browser Events and User Interaction
-│   │   └── 1.2.6 — Client and Server Communication
+│   │   ├── 1.2.2 — CSS Selectors and Class Attributes
+│   │   ├── 1.2.3 — CSS Cascade and Specificity
+│   │   ├── 1.2.4 — CSS Box Model and Element Dimensions
+│   │   ├── 1.2.5 — Flexbox and Responsive Layout Fundamentals
+│   │   └── 1.2.6 — JavaScript and DOM Event Fundamentals
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 1.3 section:
 ```
-01. Angular Foundations and Web Application Architecture
+01. Bootstrap Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — JavaScript Essentials for Angular
-│   │   ├── 1.3.1 — Variables, Constants and Data Types
-│   │   ├── 1.3.2 — Functions and Arrow Functions
-│   │   ├── 1.3.3 — Objects and Arrays
-│   │   ├── 1.3.4 — Destructuring and Spread Syntax
-│   │   ├── 1.3.5 — Classes and Object Instances
-│   │   ├── 1.3.6 — JavaScript Modules
-│   │   └── 1.3.7 — Promises and Async/Await
+Lesson 1.3 — Installing and Configuring Bootstrap
+│   │   ├── 1.3.1 — Bootstrap Distribution Files
+│   │   ├── 1.3.2 — Loading Bootstrap through a CDN
+│   │   ├── 1.3.3 — Downloading and Hosting Bootstrap Locally
+│   │   ├── 1.3.4 — Installing Bootstrap with npm
+│   │   ├── 1.3.5 — Bootstrap JavaScript and Popper Dependencies
+│   │   └── 1.3.6 — Version Compatibility and Dependency Management
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 1.4 section:
 ```
-01. Angular Foundations and Web Application Architecture
+01. Bootstrap Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Angular Application Architecture
-│   │   ├── 1.4.1 — Application Entry Point
-│   │   ├── 1.4.2 — Root and Feature Components
-│   │   ├── 1.4.3 — Templates and Data Binding
-│   │   ├── 1.4.4 — Services and Dependency Injection
-│   │   ├── 1.4.5 — Routing and Application Navigation
-│   │   └── 1.4.6 — Compilation and Application Rendering
+Lesson 1.4 — Bootstrap Project Structure
+│   │   ├── 1.4.1 — HTML Entry Documents
+│   │   ├── 1.4.2 — Viewport Metadata and Responsive Rendering
+│   │   ├── 1.4.3 — Stylesheet Loading Order
+│   │   ├── 1.4.4 — JavaScript Bundle Integration
+│   │   ├── 1.4.5 — Custom Stylesheets and Application Scripts
+│   │   └── 1.4.6 — Organizing Assets and Reusable Page Sections
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 1.5 section:
 ```
-01. Angular Foundations and Web Application Architecture
+01. Bootstrap Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Angular Development Environment
-│       ├── 1.5.1 — Node.js and npm
-│       ├── 1.5.2 — Angular CLI Installation
-│       ├── 1.5.3 — Creating an Angular Project
-│       ├── 1.5.4 — Starting the Development Server
-│       ├── 1.5.5 — Code Editor and Angular Language Service
-│       └── 1.5.6 — Browser Developer Tools and Angular DevTools
+Lesson 1.5 — Building the First Bootstrap Website
+│       ├── 1.5.1 — Creating a Basic Responsive Page
+│       ├── 1.5.2 — Applying Bootstrap Classes
+│       ├── 1.5.3 — Adding Navigation and Content Regions
+│       ├── 1.5.4 — Adding an Interactive Bootstrap Component
+│       ├── 1.5.5 — Inspecting Styles with Browser Developer Tools
+│       └── 1.5.6 — Testing the Page across Screen Sizes
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 2.1 section:
 ```
-02. TypeScript Foundations for Angular
+02. Responsive Design and Bootstrap Grid System
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — TypeScript Language Fundamentals
-│   │   ├── 2.1.1 — JavaScript versus TypeScript
-│   │   ├── 2.1.2 — Primitive and Object Types
-│   │   ├── 2.1.3 — Type Annotations and Type Inference
-│   │   ├── 2.1.4 — Arrays and Tuples
-│   │   ├── 2.1.5 — Union and Literal Types
-│   │   └── 2.1.6 — Null, Undefined and Strict Type Checking
+Lesson 2.1 — Bootstrap Responsive Breakpoints
+│   │   ├── 2.1.1 — Viewport Width and Device Independence
+│   │   ├── 2.1.2 — Mobile-First Media Queries
+│   │   ├── 2.1.3 — Extra-Small and Small Breakpoints
+│   │   ├── 2.1.4 — Medium and Large Breakpoints
+│   │   ├── 2.1.5 — Extra-Large and Extra-Extra-Large Breakpoints
+│   │   └── 2.1.6 — Responsive Class Naming and Breakpoint Inheritance
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 2.2 section:
 ```
-02. TypeScript Foundations for Angular
+02. Responsive Design and Bootstrap Grid System
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Functions and Type-Safe Data Models
-│   │   ├── 2.2.1 — Function Parameter Types
-│   │   ├── 2.2.2 — Return Types
-│   │   ├── 2.2.3 — Optional and Default Parameters
-│   │   ├── 2.2.4 — Interfaces and Type Aliases
-│   │   ├── 2.2.5 — Optional and Read-Only Properties
-│   │   └── 2.2.6 — Type Narrowing and Type Guards
+Lesson 2.2 — Bootstrap Containers and Layout Boundaries
+│   │   ├── 2.2.1 — Container Responsibilities
+│   │   ├── 2.2.2 — Responsive Fixed-Maximum-Width Containers
+│   │   ├── 2.2.3 — Full-Width Layouts with container-fluid
+│   │   ├── 2.2.4 — Breakpoint-Specific Containers
+│   │   ├── 2.2.5 — Container Padding and Horizontal Alignment
+│   │   └── 2.2.6 — Choosing Container Types for Page Layouts
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 2.3 section:
 ```
-02. TypeScript Foundations for Angular
+02. Responsive Design and Bootstrap Grid System
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Object-Oriented TypeScript
-│   │   ├── 2.3.1 — Classes and Constructors
-│   │   ├── 2.3.2 — Instance Properties and Methods
-│   │   ├── 2.3.3 — Access Modifiers
-│   │   ├── 2.3.4 — Inheritance and Abstract Classes
-│   │   ├── 2.3.5 — Interfaces and Class Implementation
-│   │   └── 2.3.6 — Composition and Dependency Boundaries
+Lesson 2.3 — Twelve-Column Grid Architecture
+│   │   ├── 2.3.1 — Containers, Rows and Columns
+│   │   ├── 2.3.2 — Flexbox-Based Grid Behavior
+│   │   ├── 2.3.3 — Automatic Equal-Width Columns
+│   │   ├── 2.3.4 — Explicit Column Span Classes
+│   │   ├── 2.3.5 — Calculating Column Width Percentages
+│   │   ├── 2.3.6 — Responsive Column Sizes
+│   │   └── 2.3.7 — Column Wrapping beyond Twelve Units
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 2.4 section:
 ```
-02. TypeScript Foundations for Angular
+02. Responsive Design and Bootstrap Grid System
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Generics and Advanced Type Systems
-│   │   ├── 2.4.1 — Generic Functions
-│   │   ├── 2.4.2 — Generic Classes and Interfaces
-│   │   ├── 2.4.3 — Generic Type Constraints
-│   │   ├── 2.4.4 — keyof and Indexed Access Types
-│   │   ├── 2.4.5 — Utility and Mapped Types
-│   │   └── 2.4.6 — Discriminated Unions and Safe Application Models
+Lesson 2.4 — Advanced Grid Arrangement
+│   │   ├── 2.4.1 — Horizontal and Vertical Gutters
+│   │   ├── 2.4.2 — Responsive Gutter Classes
+│   │   ├── 2.4.3 — Nested Rows and Columns
+│   │   ├── 2.4.4 — Column Offsets
+│   │   ├── 2.4.5 — Responsive Column Ordering
+│   │   ├── 2.4.6 — Automatic Row Column Counts
+│   │   └── 2.4.7 — Grid Alignment and Accessible Reading Order
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Angular
+Subject Bootstrap
 
 create lesson 2.5 section:
 ```
-02. TypeScript Foundations for Angular
+02. Responsive Design and Bootstrap Grid System
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — TypeScript Integration with Angular
-│       ├── 2.5.1 — TypeScript Compilation
-│       ├── 2.5.2 — Imports, Exports and Module Resolution
-│       ├── 2.5.3 — Decorators and Angular Metadata
-│       ├── 2.5.4 — TypeScript Configuration Files
-│       ├── 2.5.5 — Strict Template Type Checking
-│       └── 2.5.6 — Diagnosing TypeScript Compilation Errors
+Lesson 2.5 — Practical Responsive Layout Patterns
+│       ├── 2.5.1 — Multi-Column Content Layouts
+│       ├── 2.5.2 — Responsive Sidebar and Main Content Layouts
+│       ├── 2.5.3 — Responsive Card Galleries
+│       ├── 2.5.4 — Dashboard Grid Layouts
+│       ├── 2.5.5 — Optional Bootstrap CSS Grid Architecture
+│       └── 2.5.6 — Diagnosing Grid Overflow and Alignment Problems
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
@@ -479,220 +244,452 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 1.1 section:
 ```
-01. Apache Kafka Foundations
+01. CSS Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Introduction to Apache Kafka
-│   │   ├── 1.1.1 — What Is Apache Kafka?
-│   │   ├── 1.1.2 — Why Event Streaming Exists
-│   │   ├── 1.1.3 — Kafka vs. Traditional Message Queues
-│   │   ├── 1.1.4 — Kafka as a Distributed Event Log
-│   │   └── 1.1.5 — Real-World Kafka Use Cases
+Lesson 1.1 — Introduction to CSS
+│   │   ├── 1.1.1 — What Is CSS?
+│   │   ├── 1.1.2 — Structure versus Presentation
+│   │   ├── 1.1.3 — HTML Elements and Document Structure
+│   │   ├── 1.1.4 — How CSS Changes Web Page Appearance
+│   │   ├── 1.1.5 — Browser Styles and Custom Styles
+│   │   └── 1.1.6 — CSS Standards and Evolution
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 1.2 section:
 ```
-01. Apache Kafka Foundations
+01. CSS Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Event-Driven Architecture
-│   │   ├── 1.2.1 — Events and Event Producers
-│   │   ├── 1.2.2 — Event Consumers and Subscribers
-│   │   ├── 1.2.3 — Publish-Subscribe Communication
-│   │   ├── 1.2.4 — Asynchronous Processing and Decoupling
-│   │   └── 1.2.5 — Event-Driven Data Flow
+Lesson 1.2 — CSS Development Environment
+│   │   ├── 1.2.1 — Creating HTML and CSS Files
+│   │   ├── 1.2.2 — Organizing Stylesheet Files
+│   │   ├── 1.2.3 — Connecting Stylesheets to Documents
+│   │   ├── 1.2.4 — Inspecting Elements with Developer Tools
+│   │   └── 1.2.5 — Editing and Debugging Styles in the Browser
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 1.3 section:
 ```
-01. Apache Kafka Foundations
+01. CSS Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Core Kafka Concepts
-│   │   ├── 1.3.1 — Kafka Clusters and Brokers
-│   │   ├── 1.3.2 — Topics and Partitions
-│   │   ├── 1.3.3 — Records and Record Keys
-│   │   ├── 1.3.4 — Offsets and Ordering
-│   │   └── 1.3.5 — Producers and Consumers
+Lesson 1.3 — CSS Syntax and Declaration Structure
+│   │   ├── 1.3.1 — Selectors and Declaration Blocks
+│   │   ├── 1.3.2 — CSS Properties and Values
+│   │   ├── 1.3.3 — Declaration Separators
+│   │   ├── 1.3.4 — CSS Comments and Whitespace
+│   │   ├── 1.3.5 — Shorthand and Longhand Properties
+│   │   └── 1.3.6 — Invalid Declarations and Browser Error Recovery
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 1.4 section:
 ```
-01. Apache Kafka Foundations
+01. CSS Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Kafka Ecosystem Overview
-│   │   ├── 1.4.1 — Kafka Broker and Client APIs
-│   │   ├── 1.4.2 — Kafka Connect
-│   │   ├── 1.4.3 — Kafka Streams
-│   │   ├── 1.4.4 — Schema Registries
-│   │   └── 1.4.5 — Kafka and External Stream Processors
+Lesson 1.4 — Applying CSS to HTML
+│   │   ├── 1.4.1 — Inline Styles
+│   │   ├── 1.4.2 — Internal Stylesheets
+│   │   ├── 1.4.3 — External Stylesheets
+│   │   ├── 1.4.4 — Importing Stylesheets with @import
+│   │   └── 1.4.5 — Choosing a Stylesheet Organization Strategy
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 1.5 section:
 ```
-01. Apache Kafka Foundations
+01. CSS Foundations and Development Environment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Local Kafka Setup
-│       ├── 1.5.1 — Java and Runtime Prerequisites
-│       ├── 1.5.2 — Running Kafka in KRaft Mode
-│       ├── 1.5.3 — Creating a Local Topic
-│       ├── 1.5.4 — Producing and Consuming Test Messages
-│       └── 1.5.5 — Inspecting Logs and Stopping Kafka
+Lesson 1.5 — CSS Values and Measurement Units
+│       ├── 1.5.1 — Keywords, Numbers and Strings
+│       ├── 1.5.2 — Absolute Length Units
+│       ├── 1.5.3 — Relative Units with em and rem
+│       ├── 1.5.4 — Percentage-Based Values
+│       ├── 1.5.5 — Viewport Units
+│       ├── 1.5.6 — Angles, Time and Resolution Units
+│       └── 1.5.7 — CSS Pixels and Physical Device Pixels
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 2.1 section:
 ```
-02. Kafka Architecture and Cluster Internals
+02. CSS Selectors and Element Matching
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Kafka Broker Architecture
-│   │   ├── 2.1.1 — Broker Responsibilities
-│   │   ├── 2.1.2 — Network Request Handling
-│   │   ├── 2.1.3 — Partition Hosting
-│   │   ├── 2.1.4 — Broker Storage Directories
-│   │   └── 2.1.5 — Broker Configuration and Identity
+Lesson 2.1 — Basic CSS Selectors
+│   │   ├── 2.1.1 — Universal Selectors
+│   │   ├── 2.1.2 — Type Selectors
+│   │   ├── 2.1.3 — Class Selectors
+│   │   ├── 2.1.4 — ID Selectors
+│   │   └── 2.1.5 — Selector Lists and Compound Selectors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 2.2 section:
 ```
-02. Kafka Architecture and Cluster Internals
+02. CSS Selectors and Element Matching
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Kafka Topics and Partitions
-│   │   ├── 2.2.1 — Topic Organization
-│   │   ├── 2.2.2 — Partition Assignment to Brokers
-│   │   ├── 2.2.3 — Partition Leaders and Followers
-│   │   ├── 2.2.4 — Partition-Level Parallelism
-│   │   └── 2.2.5 — Ordering Within Partitions
+Lesson 2.2 — Combinators and Element Relationships
+│   │   ├── 2.2.1 — Document Tree Relationships
+│   │   ├── 2.2.2 — Descendant Combinators
+│   │   ├── 2.2.3 — Child Combinators
+│   │   ├── 2.2.4 — Next-Sibling Combinators
+│   │   ├── 2.2.5 — Subsequent-Sibling Combinators
+│   │   └── 2.2.6 — Complex Selector Matching
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 2.3 section:
 ```
-02. Kafka Architecture and Cluster Internals
+02. CSS Selectors and Element Matching
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Kafka Metadata Management
-│   │   ├── 2.3.1 — Cluster Metadata
-│   │   ├── 2.3.2 — KRaft Controllers
-│   │   ├── 2.3.3 — Controller Quorum
-│   │   ├── 2.3.4 — Metadata Log and Snapshots
-│   │   └── 2.3.5 — Broker Registration and Metadata Updates
+Lesson 2.3 — Attribute Selectors
+│   │   ├── 2.3.1 — Attribute Presence Selectors
+│   │   ├── 2.3.2 — Exact Attribute Value Matching
+│   │   ├── 2.3.3 — Word and Hyphen-Separated Matching
+│   │   ├── 2.3.4 — Prefix, Suffix and Substring Matching
+│   │   ├── 2.3.5 — Case-Sensitive and Case-Insensitive Matching
+│   │   └── 2.3.6 — Styling Custom Data Attributes
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 2.4 section:
 ```
-02. Kafka Architecture and Cluster Internals
+02. CSS Selectors and Element Matching
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Replication Fundamentals
-│   │   ├── 2.4.1 — Partition Replicas
-│   │   ├── 2.4.2 — Replication Factor
-│   │   ├── 2.4.3 — In-Sync Replicas (ISR)
-│   │   ├── 2.4.4 — Leader and Follower Synchronization
-│   │   └── 2.4.5 — High Watermark and Committed Records
+Lesson 2.4 — Pseudo-Classes
+│   │   ├── 2.4.1 — Element States and Pseudo-Classes
+│   │   ├── 2.4.2 — Hover and Active States
+│   │   ├── 2.4.3 — Link and Visited States
+│   │   ├── 2.4.4 — Focus, Focus-Visible and Focus-Within
+│   │   ├── 2.4.5 — Structural Child and Type Selectors
+│   │   ├── 2.4.6 — nth-child and nth-of-type Expressions
+│   │   └── 2.4.7 — Form Control State Selectors
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
 ===
 
-Subject Apache Kafka
+Subject CSS
 
 create lesson 2.5 section:
 ```
-02. Kafka Architecture and Cluster Internals
+02. CSS Selectors and Element Matching
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Kafka Cluster Coordination
-│       ├── 2.5.1 — Controller Leader Election
-│       ├── 2.5.2 — Partition Leader Election
-│       ├── 2.5.3 — Broker Failure Detection
-│       ├── 2.5.4 — Replica Reassignment
-│       └── 2.5.5 — Cluster Recovery and Availability
+Lesson 2.5 — Pseudo-Elements and Advanced Selectors
+│       ├── 2.5.1 — Generated Content with ::before and ::after
+│       ├── 2.5.2 — First-Line and First-Letter Pseudo-Elements
+│       ├── 2.5.3 — Selection, Marker and Placeholder Styling
+│       ├── 2.5.4 — Selector Grouping with :is()
+│       ├── 2.5.5 — Zero-Specificity Matching with :where()
+│       ├── 2.5.6 — Negation with :not()
+│       └── 2.5.7 — Relational Matching with :has()
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐
+
+===
+
+Subject Computer Hardware
+
+create lesson 1.1 section:
+```
+01. Computer Hardware Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.1 — Introduction to Computer Hardware
+│   │   ├── 1.1.1 — What Is Computer Hardware?
+│   │   ├── 1.1.2 — Hardware, Software and Firmware
+│   │   ├── 1.1.3 — Internal and External Components
+│   │   ├── 1.1.4 — Input, Processing, Storage and Output
+│   │   └── 1.1.5 — How Computer Components Work Together
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 1.2 section:
+```
+01. Computer Hardware Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.2 — Types of Computing Hardware
+│   │   ├── 1.2.1 — Desktop Computers and Workstations
+│   │   ├── 1.2.2 — Laptops and Mobile Devices
+│   │   ├── 1.2.3 — Servers and Data Center Systems
+│   │   ├── 1.2.4 — Embedded Systems and Single-Board Computers
+│   │   └── 1.2.5 — Supercomputers and Specialized Systems
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 1.3 section:
+```
+01. Computer Hardware Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.3 — Digital Information Representation
+│   │   ├── 1.3.1 — Bits and Bytes
+│   │   ├── 1.3.2 — Binary, Decimal and Hexadecimal Numbers
+│   │   ├── 1.3.3 — Data Representation Using Electrical Signals
+│   │   ├── 1.3.4 — Storage Capacity and Measurement Units
+│   │   └── 1.3.5 — Frequency, Bandwidth and Latency
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 1.4 section:
+```
+01. Computer Hardware Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.4 — Functional Computer Organization
+│   │   ├── 1.4.1 — Central Processing Unit
+│   │   ├── 1.4.2 — Primary and Secondary Memory
+│   │   ├── 1.4.3 — Input and Output Controllers
+│   │   ├── 1.4.4 — Data, Address and Control Signals
+│   │   └── 1.4.5 — Data Flow During Program Execution
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 1.5 section:
+```
+01. Computer Hardware Fundamentals
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 1.5 — Hardware Specifications and Compatibility
+│       ├── 1.5.1 — Component Model Numbers and Specifications
+│       ├── 1.5.2 — Hardware Generations and Standards
+│       ├── 1.5.3 — Physical and Electrical Compatibility
+│       ├── 1.5.4 — Firmware and Operating System Compatibility
+│       └── 1.5.5 — Identifying Hardware Bottlenecks
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 2.1 section:
+```
+02. Electronics and Digital Hardware Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.1 — Electrical Fundamentals
+│   │   ├── 2.1.1 — Electric Charge and Current
+│   │   ├── 2.1.2 — Voltage and Resistance
+│   │   ├── 2.1.3 — Ohm's Law
+│   │   ├── 2.1.4 — Direct and Alternating Current
+│   │   └── 2.1.5 — Electrical Power and Energy Consumption
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 2.2 section:
+```
+02. Electronics and Digital Hardware Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.2 — Electronic Components
+│   │   ├── 2.2.1 — Resistors and Capacitors
+│   │   ├── 2.2.2 — Inductors and Diodes
+│   │   ├── 2.2.3 — Transistors as Electronic Switches
+│   │   ├── 2.2.4 — MOSFETs and Voltage Regulation
+│   │   └── 2.2.5 — Integrated Circuits and Semiconductor Chips
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 2.3 section:
+```
+02. Electronics and Digital Hardware Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.3 — Digital Logic Circuits
+│   │   ├── 2.3.1 — Logic Levels and Binary Signals
+│   │   ├── 2.3.2 — AND, OR and NOT Gates
+│   │   ├── 2.3.3 — NAND, NOR and XOR Gates
+│   │   ├── 2.3.4 — Combinational Logic Circuits
+│   │   └── 2.3.5 — Sequential Logic and Flip-Flops
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 2.4 section:
+```
+02. Electronics and Digital Hardware Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.4 — Semiconductor Chip Construction
+│   │   ├── 2.4.1 — Silicon and Semiconductor Materials
+│   │   ├── 2.4.2 — Wafer Fabrication and Photolithography
+│   │   ├── 2.4.3 — Transistor Integration and Interconnect Layers
+│   │   ├── 2.4.4 — Chip Dies, Packaging and Socket Connections
+│   │   └── 2.4.5 — Process Nodes, Yield and Chip Binning
+```
+
+Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
+
+===
+
+Subject Computer Hardware
+
+create lesson 2.5 section:
+```
+02. Electronics and Digital Hardware Foundations
+```
+
+Level 1 Beginner friendly only
+
+```
+Lesson 2.5 — Printed Circuit Boards and Signals
+│       ├── 2.5.1 — PCB Layers and Copper Traces
+│       ├── 2.5.2 — Through-Hole and Surface-Mount Components
+│       ├── 2.5.3 — Clock Signals and Synchronization
+│       ├── 2.5.4 — Electrical Noise and Signal Integrity
+│       └── 2.5.5 — Grounding and Electromagnetic Interference
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
