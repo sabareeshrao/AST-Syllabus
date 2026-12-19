@@ -8,12 +8,6 @@
 - Docker
 - PostgreSQL
 
-## AI
-
-### Reinforcement Learning
-
-#### 01. Introduction to Reinforcement Learning
-
 ===
 
 Subject Reinforcement Learning
@@ -129,8 +123,6 @@ Lesson 1.5 — Reinforcement Learning Taxonomy
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-#### 02. Mathematical Foundations for Reinforcement Learning
 
 ===
 
@@ -279,8 +271,6 @@ Lesson 2.6 — Calculus and Optimization Foundations
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-#### 03. Programming and Reinforcement Learning Environments
-
 ===
 
 Subject Reinforcement Learning
@@ -395,10 +385,6 @@ Lesson 3.5 — Recording and Visualizing Experience
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-### Computer Vision
-
-#### 01. Introduction to Computer Vision
 
 ===
 
@@ -518,8 +504,6 @@ Lesson 1.5 — End-to-End Computer Vision Workflow
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-#### 02. Image Formation and Digital Image Representation
-
 ===
 
 Subject Computer Vision
@@ -638,8 +622,6 @@ Lesson 2.5 — Image Formats and Computational Storage
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-#### 03. Mathematical Foundations for Computer Vision
 
 ===
 
@@ -762,10 +744,6 @@ Lesson 3.5 — Signal Processing and Frequency Foundations
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-### Multimodal AI
-
-#### 01. Introduction to Multimodal Artificial Intelligence
-
 ===
 
 Subject Multimodal AI
@@ -884,8 +862,6 @@ Lesson 1.5 — End-to-End Multimodal AI Workflow
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-#### 02. Mathematical Foundations for Multimodal Learning
-
 ===
 
 Subject Multimodal AI
@@ -1001,8 +977,6 @@ Lesson 2.5 — Spatial and Temporal Mathematical Representations
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-#### 03. Probability, Statistics and Information Theory
 
 ===
 
@@ -1121,12 +1095,6 @@ Lesson 3.5 — Statistical Uncertainty and Experimental Design
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-## Non-AI
-
-### Docker
-
-#### 01. Computing, Operating Systems and Container Foundations
-
 ===
 
 Subject Docker
@@ -1237,8 +1205,6 @@ Lesson 1.5 — Introduction to Docker
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-#### 02. Docker Installation and Development Environment
-
 ===
 
 Subject Docker
@@ -1348,8 +1314,6 @@ Lesson 2.5 — Docker Configuration and Contexts
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-#### 03. Docker Architecture and Container Runtime
 
 ===
 
@@ -1463,10 +1427,6 @@ Lesson 3.5 — Container Lifecycle Fundamentals
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-### PostgreSQL
-
-#### 01. PostgreSQL and Relational Database Foundations
-
 ===
 
 Subject PostgreSQL
@@ -1577,8 +1537,6 @@ Lesson 1.5 — SQL and PostgreSQL Fundamentals
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
 
-#### 02. PostgreSQL Installation and Working Environment
-
 ===
 
 Subject PostgreSQL
@@ -1688,8 +1646,6 @@ Lesson 2.5 — Graphical Tools and Practice Environment
 ```
 
 Maintain high-quality SVG diagrams that visually explain actual mechanisms, calculations, data flows and transformations. Do not substitute text inside boxes for meaningful visual explanations. Keep all cards static, non-interactive, readable and reasonably short. Avoid repetition, filler and unnecessary card splitting.
-
-#### 03. Databases, Schemas, Tables and Constraints
 
 ===
 
