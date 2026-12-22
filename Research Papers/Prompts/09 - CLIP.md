@@ -1,6 +1,6 @@
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020
@@ -182,7 +182,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject CLIP
+Subject Multimodal AI
 
 Research paper: Learning Transferable Visual Models From Natural Language Supervision (2021)
 Original paper: https://arxiv.org/abs/2103.00020

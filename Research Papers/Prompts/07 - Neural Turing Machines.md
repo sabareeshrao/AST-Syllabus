@@ -1,6 +1,6 @@
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401
@@ -182,7 +182,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Neural Turing Machines
+Subject Memory-Augmented Neural Networks
 
 Research paper: Neural Turing Machines (2014)
 Original paper: https://arxiv.org/abs/1410.5401

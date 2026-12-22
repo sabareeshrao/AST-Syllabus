@@ -1,6 +1,6 @@
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805
@@ -182,7 +182,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject BERT
+Subject Pretrained Language Models
 
 Research paper: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (2018)
 Original paper: https://arxiv.org/abs/1810.04805

@@ -1,6 +1,6 @@
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762
@@ -182,7 +182,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Attention Is All You Need
+Subject Transformer Architecture
 
 Research paper: Attention Is All You Need (2017)
 Original paper: https://arxiv.org/abs/1706.03762

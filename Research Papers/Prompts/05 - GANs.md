@@ -1,6 +1,6 @@
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661
@@ -182,7 +182,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject GANs
+Subject Generative Adversarial Networks
 
 Research paper: Generative Adversarial Nets (2014)
 Original paper: https://arxiv.org/abs/1406.2661

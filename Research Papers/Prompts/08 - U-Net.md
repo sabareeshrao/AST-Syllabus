@@ -1,6 +1,6 @@
 ===
 
-Subject U-Net
+Subject Biomedical Image Segmentation
 
 Research paper: U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)
 Original paper: https://arxiv.org/abs/1505.04597
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject U-Net
+Subject Biomedical Image Segmentation
 
 Research paper: U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)
 Original paper: https://arxiv.org/abs/1505.04597
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject U-Net
+Subject Biomedical Image Segmentation
 
 Research paper: U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)
 Original paper: https://arxiv.org/abs/1505.04597
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject U-Net
+Subject Biomedical Image Segmentation
 
 Research paper: U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)
 Original paper: https://arxiv.org/abs/1505.04597
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject U-Net
+Subject Biomedical Image Segmentation
 
 Research paper: U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)
 Original paper: https://arxiv.org/abs/1505.04597
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject U-Net
+Subject Biomedical Image Segmentation
 
 Research paper: U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)
 Original paper: https://arxiv.org/abs/1505.04597
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject U-Net
+Subject Biomedical Image Segmentation
 
 Research paper: U-Net: Convolutional Networks for Biomedical Image Segmentation (2015)
 Original paper: https://arxiv.org/abs/1505.04597

@@ -1,6 +1,6 @@
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236
@@ -182,7 +182,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject DQN
+Subject Deep Reinforcement Learning
 
 Research paper: Human-level control through deep reinforcement learning (2015)
 Original paper: https://www.nature.com/articles/nature14236

@@ -1,6 +1,6 @@
 ===
 
-Subject Word2Vec
+Subject Word Embeddings
 
 Research paper: Efficient Estimation of Word Representations in Vector Space (2013)
 Original paper: https://arxiv.org/abs/1301.3781
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Word2Vec
+Subject Word Embeddings
 
 Research paper: Efficient Estimation of Word Representations in Vector Space (2013)
 Original paper: https://arxiv.org/abs/1301.3781
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Word2Vec
+Subject Word Embeddings
 
 Research paper: Efficient Estimation of Word Representations in Vector Space (2013)
 Original paper: https://arxiv.org/abs/1301.3781
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Word2Vec
+Subject Word Embeddings
 
 Research paper: Efficient Estimation of Word Representations in Vector Space (2013)
 Original paper: https://arxiv.org/abs/1301.3781
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Word2Vec
+Subject Word Embeddings
 
 Research paper: Efficient Estimation of Word Representations in Vector Space (2013)
 Original paper: https://arxiv.org/abs/1301.3781
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Word2Vec
+Subject Word Embeddings
 
 Research paper: Efficient Estimation of Word Representations in Vector Space (2013)
 Original paper: https://arxiv.org/abs/1301.3781
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject Word2Vec
+Subject Word Embeddings
 
 Research paper: Efficient Estimation of Word Representations in Vector Space (2013)
 Original paper: https://arxiv.org/abs/1301.3781

@@ -1,6 +1,6 @@
 ===
 
-Subject ResNet
+Subject Deep Residual Networks
 
 Research paper: Deep Residual Learning for Image Recognition (2015)
 Original paper: https://arxiv.org/abs/1512.03385
@@ -26,7 +26,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject ResNet
+Subject Deep Residual Networks
 
 Research paper: Deep Residual Learning for Image Recognition (2015)
 Original paper: https://arxiv.org/abs/1512.03385
@@ -52,7 +52,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject ResNet
+Subject Deep Residual Networks
 
 Research paper: Deep Residual Learning for Image Recognition (2015)
 Original paper: https://arxiv.org/abs/1512.03385
@@ -78,7 +78,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject ResNet
+Subject Deep Residual Networks
 
 Research paper: Deep Residual Learning for Image Recognition (2015)
 Original paper: https://arxiv.org/abs/1512.03385
@@ -104,7 +104,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject ResNet
+Subject Deep Residual Networks
 
 Research paper: Deep Residual Learning for Image Recognition (2015)
 Original paper: https://arxiv.org/abs/1512.03385
@@ -130,7 +130,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject ResNet
+Subject Deep Residual Networks
 
 Research paper: Deep Residual Learning for Image Recognition (2015)
 Original paper: https://arxiv.org/abs/1512.03385
@@ -156,7 +156,7 @@ Maintain high-quality SVG diagrams that visually explain actual mechanisms, calc
 
 ===
 
-Subject ResNet
+Subject Deep Residual Networks
 
 Research paper: Deep Residual Learning for Image Recognition (2015)
 Original paper: https://arxiv.org/abs/1512.03385
