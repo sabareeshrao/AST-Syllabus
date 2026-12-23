@@ -4,24 +4,24 @@ Subject Seaborn
 
 create lesson 1.1 section:
 ```
-01. Getting started
+01. Understanding Seaborn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Library setup
-│   │   ├── 1.1.1 — Install seaborn
-│   │   ├── 1.1.2 — pandas input
-│   │   ├── 1.1.3 — Matplotlib backend
-│   │   ├── 1.1.4 — set_theme
-│   │   ├── 1.1.5 — dataset sample
-│   │   └── 1.1.6 — figure render
+Lesson 1.1 — What Is Seaborn?
+│   │   ├── 1.1.1 — Statistical visualization in plain English
+│   │   ├── 1.1.2 — Seaborn as a Python plotting library
+│   │   ├── 1.1.3 — Data-driven chart creation
+│   │   ├── 1.1.4 — Grouping and distribution views
+│   │   ├── 1.1.5 — Common plot families
+│   │   └── 1.1.6 — Example exploratory analysis
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Begin with the meaning of the tool in ordinary English, what goes in and what comes out, and a concrete use case. No installation or API syntax. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -29,24 +29,24 @@ Subject Seaborn
 
 create lesson 1.2 section:
 ```
-01. Getting started
+01. Understanding Seaborn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Data organization
-│   │   ├── 1.2.1 — Long-form data
-│   │   ├── 1.2.2 — wide-form data
-│   │   ├── 1.2.3 — variable mapping
-│   │   ├── 1.2.4 — hue grouping
-│   │   ├── 1.2.5 — missing values
-│   │   └── 1.2.6 — reshape example
+Lesson 1.2 — Why Use Seaborn?
+│   │   ├── 1.2.1 — Manual formatting and grouping code
+│   │   ├── 1.2.2 — Consistent visual styles
+│   │   ├── 1.2.3 — Statistical summaries
+│   │   ├── 1.2.4 — Comparing categories
+│   │   ├── 1.2.5 — Multivariable mapping
+│   │   └── 1.2.6 — When another plotting tool is preferable
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Begin with the problem before the tool. Explain why a manual or previous approach is difficult, how the tool changes the workflow, and when not to use it. No installation or code tutorial. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -54,24 +54,24 @@ Subject Seaborn
 
 create lesson 1.3 section:
 ```
-01. Getting started
+01. Understanding Seaborn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Axes and figures
-│   │   ├── 1.3.1 — Axes-level functions
-│   │   ├── 1.3.2 — figure-level functions
-│   │   ├── 1.3.3 — shared axes
-│   │   ├── 1.3.4 — figure size
-│   │   ├── 1.3.5 — layout
-│   │   └── 1.3.6 — save output
+Lesson 1.3 — Seaborn in the Python Ecosystem
+│   │   ├── 1.3.1 — Pandas tables
+│   │   ├── 1.3.2 — NumPy data
+│   │   ├── 1.3.3 — Matplotlib figure and axes
+│   │   ├── 1.3.4 — Seaborn higher-level interface
+│   │   ├── 1.3.5 — Plotly comparison
+│   │   └── 1.3.6 — Place in analysis workflow
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain how each neighboring technology relates to this tool; avoid implying they are interchangeable. Use a layered architecture or direct comparison. No installation or API tutorial. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -79,24 +79,24 @@ Subject Seaborn
 
 create lesson 1.4 section:
 ```
-01. Getting started
+01. Understanding Seaborn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Color and styling
-│   │   ├── 1.4.1 — Color palettes
-│   │   ├── 1.4.2 — categorical versus sequential
-│   │   ├── 1.4.3 — theme context
-│   │   ├── 1.4.4 — axes labels
-│   │   ├── 1.4.5 — accessible contrasts
-│   │   └── 1.4.6 — compare styles
+Lesson 1.4 — How Seaborn Builds a Plot
+│   │   ├── 1.4.1 — Data frame columns
+│   │   ├── 1.4.2 — Mapping variables to visual marks
+│   │   ├── 1.4.3 — Hue and style
+│   │   ├── 1.4.4 — Statistical aggregation
+│   │   ├── 1.4.5 — Matplotlib rendering
+│   │   └── 1.4.6 — Trace a grouped plot
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Trace one small realistic example through the architecture component by component. Explain its mechanism without inventing internals. No API syntax before concepts. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -104,24 +104,24 @@ Subject Seaborn
 
 create lesson 1.5 section:
 ```
-01. Getting started
+01. Understanding Seaborn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Relational plots
-│   │   ├── 1.5.1 — scatterplot
-│   │   ├── 1.5.2 — lineplot
-│   │   ├── 1.5.3 — x and y mapping
-│   │   ├── 1.5.4 — hue size style
-│   │   ├── 1.5.5 — aggregation behavior
-│   │   └── 1.5.6 — inspect plot
+Lesson 1.5 — Choosing a Statistical Visualization
+│   │   ├── 1.5.1 — Question to answer
+│   │   ├── 1.5.2 — Variable types
+│   │   ├── 1.5.3 — Distribution versus relationship
+│   │   ├── 1.5.4 — Group comparison
+│   │   ├── 1.5.5 — Uncertainty and sample size
+│   │   └── 1.5.6 — Select meaningful chart
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Start with a concrete requirement and derive design decisions, inputs, outputs and success checks. Explain the workflow without premature coding. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -129,24 +129,24 @@ Subject Seaborn
 
 create lesson 2.1 section:
 ```
-02. Distributions and categories
+02. First statistical visuals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Histogram and ECDF
-│   │   ├── 2.1.1 — histplot
-│   │   ├── 2.1.2 — bins
-│   │   ├── 2.1.3 — normalization
-│   │   ├── 2.1.4 — ecdfplot
-│   │   ├── 2.1.5 — group comparison
-│   │   └── 2.1.6 — inspect distribution
+Lesson 2.1 — Set Up and Create a Plot
+│   │   ├── 2.1.1 — Install dependencies
+│   │   ├── 2.1.2 — Import conventions
+│   │   ├── 2.1.3 — Load dataset
+│   │   ├── 2.1.4 — set_theme
+│   │   ├── 2.1.5 — Make first scatterplot
+│   │   └── 2.1.6 — Inspect and save figure
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain the role of set up and create a plot in the Seaborn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -154,24 +154,24 @@ Subject Seaborn
 
 create lesson 2.2 section:
 ```
-02. Distributions and categories
+02. First statistical visuals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Density plots
-│   │   ├── 2.2.1 — kdeplot
-│   │   ├── 2.2.2 — bandwidth
-│   │   ├── 2.2.3 — common normalization
-│   │   ├── 2.2.4 — filled densities
-│   │   ├── 2.2.5 — bounded-variable caveat
-│   │   └── 2.2.6 — compare shapes
+Lesson 2.2 — Organizing Data for Seaborn
+│   │   ├── 2.2.1 — Long and wide formats
+│   │   ├── 2.2.2 — Tidy table
+│   │   ├── 2.2.3 — Melt or pivot
+│   │   ├── 2.2.4 — Missing data
+│   │   ├── 2.2.5 — Category ordering
+│   │   └── 2.2.6 — Verify mapped rows
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain the role of organizing data for seaborn in the Seaborn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -179,24 +179,24 @@ Subject Seaborn
 
 create lesson 2.3 section:
 ```
-02. Distributions and categories
+02. First statistical visuals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Categorical scatter
-│   │   ├── 2.3.1 — stripplot
-│   │   ├── 2.3.2 — swarmplot
-│   │   ├── 2.3.3 — jitter
-│   │   ├── 2.3.4 — dodge
-│   │   ├── 2.3.5 — overcrowding
-│   │   └── 2.3.6 — compare groups
+Lesson 2.3 — Relationship Plots
+│   │   ├── 2.3.1 — Scatterplot
+│   │   ├── 2.3.2 — Lineplot
+│   │   ├── 2.3.3 — X and y mappings
+│   │   ├── 2.3.4 — Hue and size
+│   │   ├── 2.3.5 — Line aggregation
+│   │   └── 2.3.6 — Interpret relationships
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain the role of relationship plots in the Seaborn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -204,24 +204,24 @@ Subject Seaborn
 
 create lesson 2.4 section:
 ```
-02. Distributions and categories
+02. First statistical visuals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Box and violin plots
-│   │   ├── 2.4.1 — boxplot
-│   │   ├── 2.4.2 — quartiles
-│   │   ├── 2.4.3 — whiskers
-│   │   ├── 2.4.4 — violin density
-│   │   ├── 2.4.5 — inner marks
-│   │   └── 2.4.6 — inspect outliers
+Lesson 2.4 — Distribution Plots
+│   │   ├── 2.4.1 — Histograms and binning
+│   │   ├── 2.4.2 — Density estimation
+│   │   ├── 2.4.3 — ECDF
+│   │   ├── 2.4.4 — Group distributions
+│   │   ├── 2.4.5 — Normalization
+│   │   └── 2.4.6 — Compare shapes and limitations
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain the role of distribution plots in the Seaborn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -229,24 +229,24 @@ Subject Seaborn
 
 create lesson 2.5 section:
 ```
-02. Distributions and categories
+02. First statistical visuals
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Estimate plots
-│   │   ├── 2.5.1 — barplot
-│   │   ├── 2.5.2 — pointplot
-│   │   ├── 2.5.3 — estimator
-│   │   ├── 2.5.4 — errorbar options
-│   │   ├── 2.5.5 — sample counts
-│   │   └── 2.5.6 — interpretation check
+Lesson 2.5 — Comparing Categories
+│   │   ├── 2.5.1 — Strip and swarm marks
+│   │   ├── 2.5.2 — Box plot
+│   │   ├── 2.5.3 — Violin plot
+│   │   ├── 2.5.4 — Outliers
+│   │   ├── 2.5.5 — Category order
+│   │   └── 2.5.6 — Compare sample distributions
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain the role of comparing categories in the Seaborn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -254,24 +254,24 @@ Subject Seaborn
 
 create lesson 3.1 section:
 ```
-03. Multivariable visualization
+03. Statistical and multivariable plots
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.1 — Faceting
-│   │   ├── 3.1.1 — relplot
-│   │   ├── 3.1.2 — catplot
-│   │   ├── 3.1.3 — displot
-│   │   ├── 3.1.4 — row and col
-│   │   ├── 3.1.5 — shared scales
-│   │   └── 3.1.6 — facet labels
+Lesson 3.1 — Visualizing Estimates
+│   │   ├── 3.1.1 — Barplot and pointplot
+│   │   ├── 3.1.2 — Estimator choice
+│   │   ├── 3.1.3 — Error bars
+│   │   ├── 3.1.4 — Unequal sample sizes
+│   │   ├── 3.1.5 — Uncertainty meaning
+│   │   └── 3.1.6 — Avoid misleading comparisons
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -279,24 +279,24 @@ Subject Seaborn
 
 create lesson 3.2 section:
 ```
-03. Multivariable visualization
+03. Statistical and multivariable plots
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.2 — Pair plots
-│   │   ├── 3.2.1 — pairplot
-│   │   ├── 3.2.2 — numerical selection
-│   │   ├── 3.2.3 — hue
-│   │   ├── 3.2.4 — diagonal kind
-│   │   ├── 3.2.5 — corner layout
-│   │   └── 3.2.6 — inspect relationships
+Lesson 3.2 — Facet Grids
+│   │   ├── 3.2.1 — Rows and columns
+│   │   ├── 3.2.2 — Figure-level plots
+│   │   ├── 3.2.3 — Shared scales
+│   │   ├── 3.2.4 — Facet labels
+│   │   ├── 3.2.5 — Group comparison
+│   │   └── 3.2.6 — Inspect readability
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -304,24 +304,24 @@ Subject Seaborn
 
 create lesson 3.3 section:
 ```
-03. Multivariable visualization
+03. Statistical and multivariable plots
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.3 — Joint plots
-│   │   ├── 3.3.1 — jointplot
-│   │   ├── 3.3.2 — marginal distributions
-│   │   ├── 3.3.3 — kind selection
-│   │   ├── 3.3.4 — group limitations
-│   │   ├── 3.3.5 — annotate axes
-│   │   └── 3.3.6 — inspect dependence
+Lesson 3.3 — Pair and Joint Relationships
+│   │   ├── 3.3.1 — Pairplot variable pairs
+│   │   ├── 3.3.2 — Diagonal distribution
+│   │   ├── 3.3.3 — Jointplot
+│   │   ├── 3.3.4 — Marginal distributions
+│   │   ├── 3.3.5 — Group mapping
+│   │   └── 3.3.6 — Interpret dependence
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -329,24 +329,24 @@ Subject Seaborn
 
 create lesson 3.4 section:
 ```
-03. Multivariable visualization
+03. Statistical and multivariable plots
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.4 — Regression plots
-│   │   ├── 3.4.1 — regplot
-│   │   ├── 3.4.2 — lmplot
-│   │   ├── 3.4.3 — fitted line
-│   │   ├── 3.4.4 — confidence interval
-│   │   ├── 3.4.5 — residual inspection
-│   │   └── 3.4.6 — avoid causal inference
+Lesson 3.4 — Regression and Heatmaps
+│   │   ├── 3.4.1 — Fitted line
+│   │   ├── 3.4.2 — Confidence interval
+│   │   ├── 3.4.3 — Regression caveats
+│   │   ├── 3.4.4 — Pivot matrix
+│   │   ├── 3.4.5 — Heatmap colors and values
+│   │   └── 3.4.6 — Interpret correlation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -354,24 +354,24 @@ Subject Seaborn
 
 create lesson 3.5 section:
 ```
-03. Multivariable visualization
+03. Statistical and multivariable plots
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.5 — Heatmaps and clustering
-│   │   ├── 3.5.1 — heatmap
-│   │   ├── 3.5.2 — pivoted matrix
-│   │   ├── 3.5.3 — colorbar
-│   │   ├── 3.5.4 — annotations
-│   │   ├── 3.5.5 — clustermap
-│   │   └── 3.5.6 — interpret ordering
+Lesson 3.5 — Seaborn Objects Interface
+│   │   ├── 3.5.1 — Plot specification
+│   │   ├── 3.5.2 — Marks
+│   │   ├── 3.5.3 — Variable mappings
+│   │   ├── 3.5.4 — Statistics and transforms
+│   │   ├── 3.5.5 — Scales
+│   │   └── 3.5.6 — Compose a chart
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -379,24 +379,24 @@ Subject Seaborn
 
 create lesson 4.1 section:
 ```
-04. Applied visualization
+04. Polishing and applied workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.1 — Objects interface
-│   │   ├── 4.1.1 — Plot object
-│   │   ├── 4.1.2 — mark selection
-│   │   ├── 4.1.3 — variable mapping
-│   │   ├── 4.1.4 — stat and move transforms
-│   │   ├── 4.1.5 — scales
-│   │   └── 4.1.6 — render composition
+Lesson 4.1 — Color and Theme Design
+│   │   ├── 4.1.1 — Categorical palettes
+│   │   ├── 4.1.2 — Sequential palettes
+│   │   ├── 4.1.3 — Diverging scales
+│   │   ├── 4.1.4 — Accessibility
+│   │   ├── 4.1.5 — Theme settings
+│   │   └── 4.1.6 — Compare readable variants
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -404,24 +404,24 @@ Subject Seaborn
 
 create lesson 4.2 section:
 ```
-04. Applied visualization
+04. Polishing and applied workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.2 — Matplotlib customization
-│   │   ├── 4.2.1 — Access Axes
-│   │   ├── 4.2.2 — titles
-│   │   ├── 4.2.3 — ticks
-│   │   ├── 4.2.4 — legend placement
-│   │   ├── 4.2.5 — layout adjustment
-│   │   └── 4.2.6 — export
+Lesson 4.2 — Customizing Matplotlib Output
+│   │   ├── 4.2.1 — Axes and Figure objects
+│   │   ├── 4.2.2 — Titles and captions
+│   │   ├── 4.2.3 — Tick marks
+│   │   ├── 4.2.4 — Legends
+│   │   ├── 4.2.5 — Layout
+│   │   └── 4.2.6 — Export
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -429,24 +429,24 @@ Subject Seaborn
 
 create lesson 4.3 section:
 ```
-04. Applied visualization
+04. Polishing and applied workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.3 — Statistical uncertainty
-│   │   ├── 4.3.1 — Sample variability
-│   │   ├── 4.3.2 — confidence intervals
-│   │   ├── 4.3.3 — bootstrap settings
-│   │   ├── 4.3.4 — unequal groups
-│   │   ├── 4.3.5 — transparent labels
-│   │   └── 4.3.6 — compare estimates
+Lesson 4.3 — Uncertainty and Statistical Honesty
+│   │   ├── 4.3.1 — Sample size
+│   │   ├── 4.3.2 — Variability
+│   │   ├── 4.3.3 — Confidence intervals
+│   │   ├── 4.3.4 — Bootstrap estimates
+│   │   ├── 4.3.5 — Label uncertainty
+│   │   └── 4.3.6 — Avoid causal claims
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -454,24 +454,24 @@ Subject Seaborn
 
 create lesson 4.4 section:
 ```
-04. Applied visualization
+04. Polishing and applied workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.4 — Exploratory dashboard
+Lesson 4.4 — Exploratory Analysis Project
 │   │   ├── 4.4.1 — Prepare tidy data
-│   │   ├── 4.4.2 — distribution view
-│   │   ├── 4.4.3 — group comparison
-│   │   ├── 4.4.4 — correlation matrix
-│   │   ├── 4.4.5 — consistent palette
-│   │   └── 4.4.6 — export figures
+│   │   ├── 4.4.2 — Select distribution view
+│   │   ├── 4.4.3 — Compare groups
+│   │   ├── 4.4.4 — Examine relationships
+│   │   ├── 4.4.5 — Report limitations
+│   │   └── 4.4.6 — Export figure set
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -479,23 +479,23 @@ Subject Seaborn
 
 create lesson 4.5 section:
 ```
-04. Applied visualization
+04. Polishing and applied workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.5 — Publication-quality report
-│   │   ├── 4.5.1 — Choose plot types
-│   │   ├── 4.5.2 — validate axis units
-│   │   ├── 4.5.3 — readable annotations
-│   │   ├── 4.5.4 — accessible colors
-│   │   ├── 4.5.5 — image format
-│   │   └── 4.5.6 — final inspection
+Lesson 4.5 — Visual Report Capstone
+│   │   ├── 4.5.1 — Choose analysis question
+│   │   ├── 4.5.2 — Build matching plots
+│   │   ├── 4.5.3 — Consistent scales
+│   │   ├── 4.5.4 — Units and labels
+│   │   ├── 4.5.5 — Accessible theme
+│   │   └── 4.5.6 — Inspect final report
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Seaborn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tidy synthetic datasets, show exactly how columns map to plot marks, label units and explain the statistic or aggregation. Include the actual generated plot when illustrating the result, not misleading precision or causal claims. Verify the current release, supported APIs and imports against https://seaborn.pydata.org/tutorial.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Seaborn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain the data and statistical summaries before plotting. Map columns to marks; label variables, units and uncertainty; avoid unsupported causal conclusions. Verify version-sensitive features, imports and APIs against https://seaborn.pydata.org/tutorial.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===

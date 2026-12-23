@@ -4,24 +4,24 @@ Subject Keras
 
 create lesson 1.1 section:
 ```
-01. Setup and model building
+01. Understanding Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Keras environment
-│   │   ├── 1.1.1 — Keras installation
-│   │   ├── 1.1.2 — supported backend selection
-│   │   ├── 1.1.3 — backend configuration
-│   │   ├── 1.1.4 — import check
-│   │   ├── 1.1.5 — device visibility
-│   │   └── 1.1.6 — smoke test
+Lesson 1.1 — What Is Keras?
+│   │   ├── 1.1.1 — Deep learning and neural networks in context
+│   │   ├── 1.1.2 — Keras as a high-level Python API
+│   │   ├── 1.1.3 — Models as compositions of layers
+│   │   ├── 1.1.4 — What Keras abstracts
+│   │   ├── 1.1.5 — Things Keras does not do by itself
+│   │   └── 1.1.6 — Real application examples
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Begin with the meaning of the tool in ordinary English, what goes in and what comes out, and a concrete use case. No installation or API syntax. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -29,24 +29,24 @@ Subject Keras
 
 create lesson 1.2 section:
 ```
-01. Setup and model building
+01. Understanding Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Tensor inputs
-│   │   ├── 1.2.1 — Batch axis
-│   │   ├── 1.2.2 — feature shape
-│   │   ├── 1.2.3 — dtype
-│   │   ├── 1.2.4 — Input layer
-│   │   ├── 1.2.5 — tensor inspection
-│   │   └── 1.2.6 — shape mismatch
+Lesson 1.2 — Why Was Keras Created?
+│   │   ├── 1.2.1 — Complex manual neural network code
+│   │   ├── 1.2.2 — Reusable layer building blocks
+│   │   ├── 1.2.3 — Standard training workflow
+│   │   ├── 1.2.4 — Faster experimentation
+│   │   ├── 1.2.5 — Progressive control for advanced users
+│   │   └── 1.2.6 — When low-level APIs are preferable
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Begin with the problem before the tool. Explain why a manual or previous approach is difficult, how the tool changes the workflow, and when not to use it. No installation or code tutorial. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -54,24 +54,24 @@ Subject Keras
 
 create lesson 1.3 section:
 ```
-01. Setup and model building
+01. Understanding Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Sequential model
-│   │   ├── 1.3.1 — Dense layers
-│   │   ├── 1.3.2 — input shape
-│   │   ├── 1.3.3 — activations
-│   │   ├── 1.3.4 — model summary
-│   │   ├── 1.3.5 — output width
-│   │   └── 1.3.6 — forward pass
+Lesson 1.3 — Keras and the Deep Learning Ecosystem
+│   │   ├── 1.3.1 — Keras 3 multi-backend architecture
+│   │   ├── 1.3.2 — Relationship to TensorFlow
+│   │   ├── 1.3.3 — Relationship to PyTorch
+│   │   ├── 1.3.4 — Relationship to JAX
+│   │   ├── 1.3.5 — Backend-specific boundaries
+│   │   └── 1.3.6 — Comparing with hand-written training loops
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain how each neighboring technology relates to this tool; avoid implying they are interchangeable. Use a layered architecture or direct comparison. No installation or API tutorial. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -79,24 +79,24 @@ Subject Keras
 
 create lesson 1.4 section:
 ```
-01. Setup and model building
+01. Understanding Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Functional model
-│   │   ├── 1.4.1 — Input tensors
-│   │   ├── 1.4.2 — layer calls
-│   │   ├── 1.4.3 — connected outputs
-│   │   ├── 1.4.4 — branching
-│   │   ├── 1.4.5 — model construction
-│   │   └── 1.4.6 — summary
+Lesson 1.4 — How Keras Works Internally
+│   │   ├── 1.4.1 — Tensors and computation
+│   │   ├── 1.4.2 — Layers with weights
+│   │   ├── 1.4.3 — Forward propagation
+│   │   ├── 1.4.4 — Loss and gradients
+│   │   ├── 1.4.5 — Optimizer updates
+│   │   └── 1.4.6 — Role of the selected backend
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Trace one small realistic example through the architecture component by component. Explain its mechanism without inventing internals. No API syntax before concepts. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -104,24 +104,24 @@ Subject Keras
 
 create lesson 1.5 section:
 ```
-01. Setup and model building
+01. Understanding Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Subclassed models
-│   │   ├── 1.5.1 — Model subclass
-│   │   ├── 1.5.2 — __init__
-│   │   ├── 1.5.3 — call method
-│   │   ├── 1.5.4 — tracked layers
-│   │   ├── 1.5.5 — build on sample input
-│   │   └── 1.5.6 — inspect variables
+Lesson 1.5 — Anatomy of a Keras Project
+│   │   ├── 1.5.1 — Problem formulation
+│   │   ├── 1.5.2 — Input and label contract
+│   │   ├── 1.5.3 — Model architecture
+│   │   ├── 1.5.4 — Compile and training
+│   │   ├── 1.5.5 — Evaluation
+│   │   └── 1.5.6 — Inference and deployment
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Start with a concrete requirement and derive design decisions, inputs, outputs and success checks. Explain the workflow without premature coding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -129,24 +129,24 @@ Subject Keras
 
 create lesson 2.1 section:
 ```
-02. Training workflow
+02. First neural network
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Compile configuration
-│   │   ├── 2.1.1 — Optimizer choice
-│   │   ├── 2.1.2 — loss matching output
-│   │   ├── 2.1.3 — metric selection
-│   │   ├── 2.1.4 — compile
-│   │   ├── 2.1.5 — logits setting
-│   │   └── 2.1.6 — sanity check
+Lesson 2.1 — Setting Up Keras
+│   │   ├── 2.1.1 — Python environment
+│   │   ├── 2.1.2 — Backend installation
+│   │   ├── 2.1.3 — Backend selection before import
+│   │   ├── 2.1.4 — Device compatibility
+│   │   ├── 2.1.5 — Version checks
+│   │   └── 2.1.6 — Run a smoke test
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain the role of setting up keras in the Keras workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -154,24 +154,24 @@ Subject Keras
 
 create lesson 2.2 section:
 ```
-02. Training workflow
+02. First neural network
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Training with fit
-│   │   ├── 2.2.1 — Epochs
-│   │   ├── 2.2.2 — batch size
-│   │   ├── 2.2.3 — validation_data
-│   │   ├── 2.2.4 — callbacks argument
-│   │   ├── 2.2.5 — History object
-│   │   └── 2.2.6 — plot curves
+Lesson 2.2 — Understanding Tensor Shapes
+│   │   ├── 2.2.1 — Scalar and array
+│   │   ├── 2.2.2 — Batch dimension
+│   │   ├── 2.2.3 — Feature dimensions
+│   │   ├── 2.2.4 — Dtypes
+│   │   ├── 2.2.5 — Keras Input
+│   │   └── 2.2.6 — Inspect shape mismatches
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain the role of understanding tensor shapes in the Keras workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -179,24 +179,24 @@ Subject Keras
 
 create lesson 2.3 section:
 ```
-02. Training workflow
+02. First neural network
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Prediction and evaluation
-│   │   ├── 2.3.1 — evaluate method
-│   │   ├── 2.3.2 — predict method
-│   │   ├── 2.3.3 — batch outputs
-│   │   ├── 2.3.4 — label decoding
-│   │   ├── 2.3.5 — held-out metrics
-│   │   └── 2.3.6 — error cases
+Lesson 2.3 — Layers and Activations
+│   │   ├── 2.3.1 — Dense layer input
+│   │   ├── 2.3.2 — Weights and bias
+│   │   ├── 2.3.3 — Activation function
+│   │   ├── 2.3.4 — Output shape
+│   │   ├── 2.3.5 — Trainable parameters
+│   │   └── 2.3.6 — Inspect layer output
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain the role of layers and activations in the Keras workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -204,24 +204,24 @@ Subject Keras
 
 create lesson 2.4 section:
 ```
-02. Training workflow
+02. First neural network
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Data adapters
-│   │   ├── 2.4.1 — NumPy arrays
-│   │   ├── 2.4.2 — backend-compatible datasets
-│   │   ├── 2.4.3 — batches
-│   │   ├── 2.4.4 — shuffling
-│   │   ├── 2.4.5 — prefetch support
-│   │   └── 2.4.6 — input validation
+Lesson 2.4 — The Sequential API
+│   │   ├── 2.4.1 — Ordered layer stack
+│   │   ├── 2.4.2 — Model construction
+│   │   ├── 2.4.3 — Input declaration
+│   │   ├── 2.4.4 — Model summary
+│   │   ├── 2.4.5 — Forward call
+│   │   └── 2.4.6 — Trace sample tensor
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain the role of the sequential api in the Keras workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -229,24 +229,24 @@ Subject Keras
 
 create lesson 2.5 section:
 ```
-02. Training workflow
+02. First neural network
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Callbacks
-│   │   ├── 2.5.1 — EarlyStopping
-│   │   ├── 2.5.2 — ModelCheckpoint
-│   │   ├── 2.5.3 — ReduceLROnPlateau
-│   │   ├── 2.5.4 — CSVLogger
-│   │   ├── 2.5.5 — monitor direction
-│   │   └── 2.5.6 — restore best weights
+Lesson 2.5 — Training a First Model
+│   │   ├── 2.5.1 — Loss choice
+│   │   ├── 2.5.2 — Optimizer
+│   │   ├── 2.5.3 — compile
+│   │   ├── 2.5.4 — fit batches and epochs
+│   │   ├── 2.5.5 — Validation data
+│   │   └── 2.5.6 — Inspect training history
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain the role of training a first model in the Keras workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -254,24 +254,24 @@ Subject Keras
 
 create lesson 3.1 section:
 ```
-03. Dense and regularized networks
+03. Model architecture and training
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.1 — Binary classifier
-│   │   ├── 3.1.1 — Sigmoid output
-│   │   ├── 3.1.2 — binary crossentropy
-│   │   ├── 3.1.3 — labels
-│   │   ├── 3.1.4 — probability threshold
-│   │   ├── 3.1.5 — training
-│   │   └── 3.1.6 — confusion matrix
+Lesson 3.1 — The Functional API
+│   │   ├── 3.1.1 — Symbolic inputs
+│   │   ├── 3.1.2 — Calling layers on tensors
+│   │   ├── 3.1.3 — Connecting branches
+│   │   ├── 3.1.4 — Creating Model
+│   │   ├── 3.1.5 — Shared layer concept
+│   │   └── 3.1.6 — Inspect model graph
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -279,24 +279,24 @@ Subject Keras
 
 create lesson 3.2 section:
 ```
-03. Dense and regularized networks
+03. Model architecture and training
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.2 — Multiclass classifier
-│   │   ├── 3.2.1 — Softmax
-│   │   ├── 3.2.2 — categorical targets
-│   │   ├── 3.2.3 — sparse categorical loss
-│   │   ├── 3.2.4 — class mapping
-│   │   ├── 3.2.5 — top prediction
-│   │   └── 3.2.6 — accuracy check
+Lesson 3.2 — Model Subclassing
+│   │   ├── 3.2.1 — When graph APIs are insufficient
+│   │   ├── 3.2.2 — Model class
+│   │   ├── 3.2.3 — __init__ and call
+│   │   ├── 3.2.4 — Tracked weights
+│   │   ├── 3.2.5 — Build with sample tensor
+│   │   └── 3.2.6 — Test forward behavior
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -304,24 +304,24 @@ Subject Keras
 
 create lesson 3.3 section:
 ```
-03. Dense and regularized networks
+03. Model architecture and training
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.3 — Regression model
-│   │   ├── 3.3.1 — Linear output
-│   │   ├── 3.3.2 — MAE loss
-│   │   ├── 3.3.3 — target scaling
-│   │   ├── 3.3.4 — validation
-│   │   ├── 3.3.5 — residuals
-│   │   └── 3.3.6 — bad predictions
+Lesson 3.3 — Losses and Metrics
+│   │   ├── 3.3.1 — Task and output correspondence
+│   │   ├── 3.3.2 — Logits versus probabilities
+│   │   ├── 3.3.3 — Binary versus categorical loss
+│   │   ├── 3.3.4 — Regression losses
+│   │   ├── 3.3.5 — Metric computation
+│   │   └── 3.3.6 — Verify on examples
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -329,24 +329,24 @@ Subject Keras
 
 create lesson 3.4 section:
 ```
-03. Dense and regularized networks
+03. Model architecture and training
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.4 — Regularization layers
-│   │   ├── 3.4.1 — Dropout
-│   │   ├── 3.4.2 — training inference difference
-│   │   ├── 3.4.3 — L2 penalty
-│   │   ├── 3.4.4 — weight regularizer
-│   │   ├── 3.4.5 — compare curves
-│   │   └── 3.4.6 — overfit check
+Lesson 3.4 — Optimizers and Learning Rates
+│   │   ├── 3.4.1 — Gradient and parameter update
+│   │   ├── 3.4.2 — SGD
+│   │   ├── 3.4.3 — Adam
+│   │   ├── 3.4.4 — Learning rate
+│   │   ├── 3.4.5 — Learning rate schedules
+│   │   └── 3.4.6 — Compare convergence
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -354,24 +354,24 @@ Subject Keras
 
 create lesson 3.5 section:
 ```
-03. Dense and regularized networks
+03. Model architecture and training
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.5 — Normalization layers
-│   │   ├── 3.5.1 — BatchNormalization
-│   │   ├── 3.5.2 — LayerNormalization
-│   │   ├── 3.5.3 — axes
-│   │   ├── 3.5.4 — training statistics
-│   │   ├── 3.5.5 — placement
-│   │   └── 3.5.6 — compare output
+Lesson 3.5 — Callbacks and Checkpoints
+│   │   ├── 3.5.1 — Training lifecycle events
+│   │   ├── 3.5.2 — EarlyStopping
+│   │   ├── 3.5.3 — ModelCheckpoint
+│   │   ├── 3.5.4 — ReduceLROnPlateau
+│   │   ├── 3.5.5 — History logging
+│   │   └── 3.5.6 — Restore selected weights
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -379,24 +379,24 @@ Subject Keras
 
 create lesson 4.1 section:
 ```
-04. Image models
+04. Building reliable dense models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.1 — Convolution layers
-│   │   ├── 4.1.1 — Conv2D filters
-│   │   ├── 4.1.2 — kernel size
-│   │   ├── 4.1.3 — strides
-│   │   ├── 4.1.4 — padding
-│   │   ├── 4.1.5 — output shape
-│   │   └── 4.1.6 — inspect activation maps
+Lesson 4.1 — Binary Classification
+│   │   ├── 4.1.1 — Two-class targets
+│   │   ├── 4.1.2 — Final sigmoid or logits
+│   │   ├── 4.1.3 — Binary crossentropy
+│   │   ├── 4.1.4 — Probability threshold
+│   │   ├── 4.1.5 — Evaluation
+│   │   └── 4.1.6 — Inspect false positives
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -404,24 +404,24 @@ Subject Keras
 
 create lesson 4.2 section:
 ```
-04. Image models
+04. Building reliable dense models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.2 — Pooling and image heads
-│   │   ├── 4.2.1 — MaxPooling2D
-│   │   ├── 4.2.2 — GlobalAveragePooling2D
-│   │   ├── 4.2.3 — Flatten
-│   │   ├── 4.2.4 — spatial dimensions
-│   │   ├── 4.2.5 — classifier head
-│   │   └── 4.2.6 — summary
+Lesson 4.2 — Multiclass Classification
+│   │   ├── 4.2.1 — Class indices
+│   │   ├── 4.2.2 — Softmax or logits
+│   │   ├── 4.2.3 — Sparse versus one-hot labels
+│   │   ├── 4.2.4 — Categorical loss
+│   │   ├── 4.2.5 — Score vector
+│   │   └── 4.2.6 — Confusion matrix
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -429,24 +429,24 @@ Subject Keras
 
 create lesson 4.3 section:
 ```
-04. Image models
+04. Building reliable dense models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.3 — Image input pipeline
-│   │   ├── 4.3.1 — Directory labels
-│   │   ├── 4.3.2 — image resizing
-│   │   ├── 4.3.3 — color channels
-│   │   ├── 4.3.4 — normalization
-│   │   ├── 4.3.5 — batches
-│   │   └── 4.3.6 — split verification
+Lesson 4.3 — Regression with Neural Networks
+│   │   ├── 4.3.1 — Numeric target
+│   │   ├── 4.3.2 — Linear output
+│   │   ├── 4.3.3 — Target scales
+│   │   ├── 4.3.4 — MAE or MSE
+│   │   ├── 4.3.5 — Validation
+│   │   └── 4.3.6 — Residual plot
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -454,24 +454,24 @@ Subject Keras
 
 create lesson 4.4 section:
 ```
-04. Image models
+04. Building reliable dense models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.4 — Data augmentation
-│   │   ├── 4.4.1 — RandomFlip
-│   │   ├── 4.4.2 — RandomRotation
-│   │   ├── 4.4.3 — RandomZoom
-│   │   ├── 4.4.4 — training-only behavior
-│   │   ├── 4.4.5 — inspect examples
-│   │   └── 4.4.6 — validate labels
+Lesson 4.4 — Controlling Overfitting
+│   │   ├── 4.4.1 — Training and validation gaps
+│   │   ├── 4.4.2 — Dropout
+│   │   ├── 4.4.3 — Weight regularization
+│   │   ├── 4.4.4 — Early stopping
+│   │   ├── 4.4.5 — Compare learning curves
+│   │   └── 4.4.6 — Choose configuration
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -479,24 +479,24 @@ Subject Keras
 
 create lesson 4.5 section:
 ```
-04. Image models
+04. Building reliable dense models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.5 — Transfer learning
-│   │   ├── 4.5.1 — Pretrained backbone
-│   │   ├── 4.5.2 — preprocessing
-│   │   ├── 4.5.3 — freeze layers
-│   │   ├── 4.5.4 — new head
-│   │   ├── 4.5.5 — fine-tuning learning rate
-│   │   └── 4.5.6 — compare results
+Lesson 4.5 — Normalization in Networks
+│   │   ├── 4.5.1 — Batch statistics
+│   │   ├── 4.5.2 — BatchNormalization
+│   │   ├── 4.5.3 — LayerNormalization
+│   │   ├── 4.5.4 — Train versus inference
+│   │   ├── 4.5.5 — Placement
+│   │   └── 4.5.6 — Check outputs
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -504,24 +504,24 @@ Subject Keras
 
 create lesson 5.1 section:
 ```
-05. Sequence and text models
+05. Computer vision in Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.1 — Embedding layer
-│   │   ├── 5.1.1 — Vocabulary size
-│   │   ├── 5.1.2 — integer indices
-│   │   ├── 5.1.3 — embedding dimensions
-│   │   ├── 5.1.4 — padding
-│   │   ├── 5.1.5 — mask_zero
-│   │   └── 5.1.6 — output inspection
+Lesson 5.1 — Image Tensors and Datasets
+│   │   ├── 5.1.1 — Pixels and channels
+│   │   ├── 5.1.2 — Image shape
+│   │   ├── 5.1.3 — Resize and normalize
+│   │   ├── 5.1.4 — Train validation split
+│   │   ├── 5.1.5 — Batch loading
+│   │   └── 5.1.6 — Verify label mapping
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -529,24 +529,24 @@ Subject Keras
 
 create lesson 5.2 section:
 ```
-05. Sequence and text models
+05. Computer vision in Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.2 — Text preprocessing
-│   │   ├── 5.2.1 — TextVectorization
-│   │   ├── 5.2.2 — adapt on training
-│   │   ├── 5.2.3 — vocabulary
-│   │   ├── 5.2.4 — sequence length
-│   │   ├── 5.2.5 — unknown tokens
-│   │   └── 5.2.6 — transform example
+Lesson 5.2 — Convolutional Layers
+│   │   ├── 5.2.1 — Local receptive field
+│   │   ├── 5.2.2 — Convolution filters
+│   │   ├── 5.2.3 — Stride and padding
+│   │   ├── 5.2.4 — Feature maps
+│   │   ├── 5.2.5 — Output dimensions
+│   │   └── 5.2.6 — Inspect activations
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -554,24 +554,24 @@ Subject Keras
 
 create lesson 5.3 section:
 ```
-05. Sequence and text models
+05. Computer vision in Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.3 — Recurrent networks
-│   │   ├── 5.3.1 — SimpleRNN
-│   │   ├── 5.3.2 — LSTM
-│   │   ├── 5.3.3 — GRU
-│   │   ├── 5.3.4 — return_sequences
-│   │   ├── 5.3.5 — initial states
-│   │   └── 5.3.6 — sequence classifier
+Lesson 5.3 — Pooling and Classification Heads
+│   │   ├── 5.3.1 — Spatial reduction
+│   │   ├── 5.3.2 — Max pooling
+│   │   ├── 5.3.3 — Global average pooling
+│   │   ├── 5.3.4 — Flatten
+│   │   ├── 5.3.5 — Output head
+│   │   └── 5.3.6 — Compare parameter counts
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -579,24 +579,24 @@ Subject Keras
 
 create lesson 5.4 section:
 ```
-05. Sequence and text models
+05. Computer vision in Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.4 — Attention layers
-│   │   ├── 5.4.1 — MultiHeadAttention
-│   │   ├── 5.4.2 — query and value
-│   │   ├── 5.4.3 — attention mask
-│   │   ├── 5.4.4 — output dimensions
-│   │   ├── 5.4.5 — residual path
-│   │   └── 5.4.6 — inspect shapes
+Lesson 5.4 — Image Augmentation
+│   │   ├── 5.4.1 — Meaning-preserving transforms
+│   │   ├── 5.4.2 — RandomFlip and rotation
+│   │   ├── 5.4.3 — Training-only application
+│   │   ├── 5.4.4 — Inspect generated samples
+│   │   ├── 5.4.5 — Avoid leakage
+│   │   └── 5.4.6 — Validate performance
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -604,24 +604,24 @@ Subject Keras
 
 create lesson 5.5 section:
 ```
-05. Sequence and text models
+05. Computer vision in Keras
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.5 — Time series forecasting
-│   │   ├── 5.5.1 — Sliding windows
-│   │   ├── 5.5.2 — time split
-│   │   ├── 5.5.3 — forecast horizon
-│   │   ├── 5.5.4 — sequence input
-│   │   ├── 5.5.5 — regression head
-│   │   └── 5.5.6 — walk-forward check
+Lesson 5.5 — Transfer Learning
+│   │   ├── 5.5.1 — Pretrained backbone
+│   │   ├── 5.5.2 — Expected preprocessing
+│   │   ├── 5.5.3 — Freeze layers
+│   │   ├── 5.5.4 — Train new head
+│   │   ├── 5.5.5 — Fine-tune carefully
+│   │   └── 5.5.6 — Compare validation accuracy
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -629,24 +629,24 @@ Subject Keras
 
 create lesson 6.1 section:
 ```
-06. Custom Keras components
+06. Sequence and language models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.1 — Custom layers
-│   │   ├── 6.1.1 — Layer subclass
-│   │   ├── 6.1.2 — add_weight
-│   │   ├── 6.1.3 — build
-│   │   ├── 6.1.4 — call
-│   │   ├── 6.1.5 — get_config
-│   │   └── 6.1.6 — shape test
+Lesson 6.1 — Representing Text
+│   │   ├── 6.1.1 — Tokens and vocabulary
+│   │   ├── 6.1.2 — Integer IDs
+│   │   ├── 6.1.3 — TextVectorization
+│   │   ├── 6.1.4 — Sequence length
+│   │   ├── 6.1.5 — Fit vocabulary on training
+│   │   └── 6.1.6 — Inspect encoded text
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -654,24 +654,24 @@ Subject Keras
 
 create lesson 6.2 section:
 ```
-06. Custom Keras components
+06. Sequence and language models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.2 — Custom losses
-│   │   ├── 6.2.1 — Loss function signature
-│   │   ├── 6.2.2 — y_true and y_pred
-│   │   ├── 6.2.3 — reduction
-│   │   ├── 6.2.4 — numerical stability
-│   │   ├── 6.2.5 — serialization
-│   │   └── 6.2.6 — test values
+Lesson 6.2 — Embeddings and Masks
+│   │   ├── 6.2.1 — Embedding lookup
+│   │   ├── 6.2.2 — Vocabulary size
+│   │   ├── 6.2.3 — Embedding dimension
+│   │   ├── 6.2.4 — Padding tokens
+│   │   ├── 6.2.5 — Masking behavior
+│   │   └── 6.2.6 — Inspect embeddings
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -679,24 +679,24 @@ Subject Keras
 
 create lesson 6.3 section:
 ```
-06. Custom Keras components
+06. Sequence and language models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.3 — Custom metrics
-│   │   ├── 6.3.1 — Metric subclass
-│   │   ├── 6.3.2 — state variables
-│   │   ├── 6.3.3 — update_state
-│   │   ├── 6.3.4 — result
-│   │   ├── 6.3.5 — reset_state
-│   │   └── 6.3.6 — batch comparison
+Lesson 6.3 — Recurrent Layers
+│   │   ├── 6.3.1 — Ordered inputs
+│   │   ├── 6.3.2 — Hidden state
+│   │   ├── 6.3.3 — SimpleRNN
+│   │   ├── 6.3.4 — LSTM and GRU
+│   │   ├── 6.3.5 — return_sequences
+│   │   └── 6.3.6 — Sequence prediction
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -704,24 +704,24 @@ Subject Keras
 
 create lesson 6.4 section:
 ```
-06. Custom Keras components
+06. Sequence and language models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.4 — Custom training step
-│   │   ├── 6.4.1 — train_step override
-│   │   ├── 6.4.2 — backend-specific gradients
-│   │   ├── 6.4.3 — optimizer update
-│   │   ├── 6.4.4 — metric state
-│   │   ├── 6.4.5 — fit integration
-│   │   └── 6.4.6 — compare default
+Lesson 6.4 — Attention Layers
+│   │   ├── 6.4.1 — Queries keys and values
+│   │   ├── 6.4.2 — Attention scores
+│   │   ├── 6.4.3 — MultiHeadAttention
+│   │   ├── 6.4.4 — Masks
+│   │   ├── 6.4.5 — Shape tracing
+│   │   └── 6.4.6 — Residual connection
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -729,24 +729,24 @@ Subject Keras
 
 create lesson 6.5 section:
 ```
-06. Custom Keras components
+06. Sequence and language models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.5 — Multi-input multi-output models
-│   │   ├── 6.5.1 — Named inputs
-│   │   ├── 6.5.2 — separate branches
-│   │   ├── 6.5.3 — Concatenate
-│   │   ├── 6.5.4 — output heads
-│   │   ├── 6.5.5 — loss weights
-│   │   └── 6.5.6 — dictionary batches
+Lesson 6.5 — Time Series Modeling
+│   │   ├── 6.5.1 — Chronological data
+│   │   ├── 6.5.2 — Window construction
+│   │   ├── 6.5.3 — Forecast target
+│   │   ├── 6.5.4 — Time-respecting split
+│   │   ├── 6.5.5 — Sequence model
+│   │   └── 6.5.6 — Forecast error evaluation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -754,24 +754,24 @@ Subject Keras
 
 create lesson 7.1 section:
 ```
-07. Performance and portability
+07. Custom components and performance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.1 — Mixed precision
-│   │   ├── 7.1.1 — Supported hardware
-│   │   ├── 7.1.2 — dtype policy
-│   │   ├── 7.1.3 — variable precision
-│   │   ├── 7.1.4 — loss scaling support
-│   │   ├── 7.1.5 — output dtype
-│   │   └── 7.1.6 — benchmark
+Lesson 7.1 — Custom Layers
+│   │   ├── 7.1.1 — Why build a layer
+│   │   ├── 7.1.2 — Layer subclass
+│   │   ├── 7.1.3 — add_weight
+│   │   ├── 7.1.4 — build and call
+│   │   ├── 7.1.5 — Configuration
+│   │   └── 7.1.6 — Test shapes
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -779,24 +779,24 @@ Subject Keras
 
 create lesson 7.2 section:
 ```
-07. Performance and portability
+07. Custom components and performance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.2 — Device and distribution
-│   │   ├── 7.2.1 — Backend device placement
-│   │   ├── 7.2.2 — distribution support
-│   │   ├── 7.2.3 — batch splitting
-│   │   ├── 7.2.4 — replica semantics
-│   │   ├── 7.2.5 — supported strategies
-│   │   └── 7.2.6 — throughput test
+Lesson 7.2 — Custom Objectives
+│   │   ├── 7.2.1 — Loss callable
+│   │   ├── 7.2.2 — Elementwise values
+│   │   ├── 7.2.3 — Reduction
+│   │   ├── 7.2.4 — Stable computation
+│   │   ├── 7.2.5 — Custom metric state
+│   │   └── 7.2.6 — Test numeric results
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -804,24 +804,24 @@ Subject Keras
 
 create lesson 7.3 section:
 ```
-07. Performance and portability
+07. Custom components and performance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.3 — Hyperparameter tuning
-│   │   ├── 7.3.1 — KerasTuner integration
-│   │   ├── 7.3.2 — search space
-│   │   ├── 7.3.3 — objective
-│   │   ├── 7.3.4 — validation split
-│   │   ├── 7.3.5 — trials
-│   │   └── 7.3.6 — best model
+Lesson 7.3 — Custom Training Behavior
+│   │   ├── 7.3.1 — Default training step
+│   │   ├── 7.3.2 — Backend-specific automatic differentiation
+│   │   ├── 7.3.3 — Gradient updates
+│   │   ├── 7.3.4 — Metric reporting
+│   │   ├── 7.3.5 — Overriding training step
+│   │   └── 7.3.6 — Compare outputs
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -829,24 +829,24 @@ Subject Keras
 
 create lesson 7.4 section:
 ```
-07. Performance and portability
+07. Custom components and performance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.4 — Model serialization
-│   │   ├── 7.4.1 — Keras model format
-│   │   ├── 7.4.2 — save and load
-│   │   ├── 7.4.3 — registered custom objects
-│   │   ├── 7.4.4 — weights-only files
-│   │   ├── 7.4.5 — optimizer state
-│   │   └── 7.4.6 — reload comparison
+Lesson 7.4 — Multi-Input and Multi-Output Models
+│   │   ├── 7.4.1 — Separate input branches
+│   │   ├── 7.4.2 — Merge operations
+│   │   ├── 7.4.3 — Named output heads
+│   │   ├── 7.4.4 — Multiple loss values
+│   │   ├── 7.4.5 — Loss weights
+│   │   └── 7.4.6 — Dictionary data
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -854,24 +854,24 @@ Subject Keras
 
 create lesson 7.5 section:
 ```
-07. Performance and portability
+07. Custom components and performance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.5 — Export and interoperability
-│   │   ├── 7.5.1 — Backend export support
-│   │   ├── 7.5.2 — serving signatures
-│   │   ├── 7.5.3 — input shapes
-│   │   ├── 7.5.4 — inference artifact
-│   │   ├── 7.5.5 — consumer runtime
-│   │   └── 7.5.6 — parity test
+Lesson 7.5 — Performance Across Backends
+│   │   ├── 7.5.1 — Device placement
+│   │   ├── 7.5.2 — Mixed precision
+│   │   ├── 7.5.3 — Batch size effects
+│   │   ├── 7.5.4 — Distribution options
+│   │   ├── 7.5.5 — Benchmark method
+│   │   └── 7.5.6 — Backend-specific limitations
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -879,24 +879,24 @@ Subject Keras
 
 create lesson 8.1 section:
 ```
-08. Applied projects
+08. Delivery and applied projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.1 — Image classifier project
-│   │   ├── 8.1.1 — Dataset split
-│   │   ├── 8.1.2 — augmentation
-│   │   ├── 8.1.3 — CNN or backbone
-│   │   ├── 8.1.4 — callbacks
-│   │   ├── 8.1.5 — evaluation
-│   │   └── 8.1.6 — export
+Lesson 8.1 — Model Experimentation
+│   │   ├── 8.1.1 — Configuration choices
+│   │   ├── 8.1.2 — Reproducible seeds
+│   │   ├── 8.1.3 — Validation objective
+│   │   ├── 8.1.4 — KerasTuner where supported
+│   │   ├── 8.1.5 — Compare trials
+│   │   └── 8.1.6 — Record result
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -904,24 +904,24 @@ Subject Keras
 
 create lesson 8.2 section:
 ```
-08. Applied projects
+08. Delivery and applied projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.2 — Text classification project
-│   │   ├── 8.2.1 — Vocabulary fitting
-│   │   ├── 8.2.2 — embedding model
-│   │   ├── 8.2.3 — training
-│   │   ├── 8.2.4 — threshold choice
-│   │   ├── 8.2.5 — sample errors
-│   │   └── 8.2.6 — package
+Lesson 8.2 — Saving and Loading Keras Models
+│   │   ├── 8.2.1 — Architecture and weights
+│   │   ├── 8.2.2 — .keras format
+│   │   ├── 8.2.3 — Custom object registration
+│   │   ├── 8.2.4 — Weights-only save
+│   │   ├── 8.2.5 — Reload prediction
+│   │   └── 8.2.6 — Verify equivalence
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -929,24 +929,24 @@ Subject Keras
 
 create lesson 8.3 section:
 ```
-08. Applied projects
+08. Delivery and applied projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.3 — Forecast project
-│   │   ├── 8.3.1 — Time order
-│   │   ├── 8.3.2 — sliding windows
-│   │   ├── 8.3.3 — recurrent or dense model
-│   │   ├── 8.3.4 — forecast metrics
-│   │   ├── 8.3.5 — error plot
-│   │   └── 8.3.6 — repeatable inference
+Lesson 8.3 — Exporting for Inference
+│   │   ├── 8.3.1 — Training artifact versus serving artifact
+│   │   ├── 8.3.2 — Supported exports
+│   │   ├── 8.3.3 — Input signature
+│   │   ├── 8.3.4 — Runtime compatibility
+│   │   ├── 8.3.5 — Inference benchmark
+│   │   └── 8.3.6 — Verify parity
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -954,24 +954,24 @@ Subject Keras
 
 create lesson 8.4 section:
 ```
-08. Applied projects
+08. Delivery and applied projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.4 — Autoencoder project
-│   │   ├── 8.4.1 — Encoder
-│   │   ├── 8.4.2 — bottleneck
-│   │   ├── 8.4.3 — decoder
-│   │   ├── 8.4.4 — reconstruction objective
-│   │   ├── 8.4.5 — sample reconstruction
-│   │   └── 8.4.6 — anomaly limitations
+Lesson 8.4 — Image Recognition Project
+│   │   ├── 8.4.1 — Task and dataset
+│   │   ├── 8.4.2 — Baseline CNN
+│   │   ├── 8.4.3 — Augmentation
+│   │   ├── 8.4.4 — Transfer learning comparison
+│   │   ├── 8.4.5 — Error analysis
+│   │   └── 8.4.6 — Export model
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -979,23 +979,23 @@ Subject Keras
 
 create lesson 8.5 section:
 ```
-08. Applied projects
+08. Delivery and applied projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.5 — Production inference
-│   │   ├── 8.5.1 — Model contract
-│   │   ├── 8.5.2 — preprocessing bundle
-│   │   ├── 8.5.3 — batching
-│   │   ├── 8.5.4 — latency measurement
-│   │   ├── 8.5.5 — versioned artifact
-│   │   └── 8.5.6 — health test
+Lesson 8.5 — End-to-End Deployment Project
+│   │   ├── 8.5.1 — Define prediction contract
+│   │   ├── 8.5.2 — Build preprocessing
+│   │   ├── 8.5.3 — Train model
+│   │   ├── 8.5.4 — Validate generalization
+│   │   ├── 8.5.5 — Serve predictions
+│   │   └── 8.5.6 — Monitor runtime errors
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Keras example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Show tensor shapes and batch axes at each stage; identify the Keras backend and backend-specific APIs; explain compile, fit and inference behavior without assuming TensorFlow-only functionality. Verify the current release, supported APIs and imports against https://keras.io/guides/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Keras. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tensor shapes, weights, layers and training with real traces; distinguish the Keras 3 API from its computational backend. Verify version-sensitive features, imports and APIs against https://keras.io/guides/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===

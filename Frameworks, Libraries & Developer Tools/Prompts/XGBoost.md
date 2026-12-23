@@ -4,24 +4,24 @@ Subject XGBoost
 
 create lesson 1.1 section:
 ```
-01. Getting started and data
+01. Understanding XGBoost
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — XGBoost environment
-│   │   ├── 1.1.1 — Install package
-│   │   ├── 1.1.2 — version inspection
-│   │   ├── 1.1.3 — imports
-│   │   ├── 1.1.4 — CPU device
-│   │   ├── 1.1.5 — small dataset
-│   │   └── 1.1.6 — smoke test
+Lesson 1.1 — What Is XGBoost?
+│   │   ├── 1.1.1 — Machine learning with decision trees
+│   │   ├── 1.1.2 — Meaning of gradient boosting
+│   │   ├── 1.1.3 — XGBoost as an optimized boosting library
+│   │   ├── 1.1.4 — Regression and classification
+│   │   ├── 1.1.5 — Input and prediction examples
+│   │   └── 1.1.6 — Common applications
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Begin with the meaning of the tool in ordinary English, what goes in and what comes out, and a concrete use case. No installation or API syntax. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -29,24 +29,24 @@ Subject XGBoost
 
 create lesson 1.2 section:
 ```
-01. Getting started and data
+01. Understanding XGBoost
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Data interface
-│   │   ├── 1.2.1 — Feature matrix
-│   │   ├── 1.2.2 — labels
-│   │   ├── 1.2.3 — DMatrix
-│   │   ├── 1.2.4 — feature names
-│   │   ├── 1.2.5 — missing values
-│   │   └── 1.2.6 — inspect shape
+Lesson 1.2 — Why Use XGBoost?
+│   │   ├── 1.2.1 — Weak single-tree predictions
+│   │   ├── 1.2.2 — Sequentially correcting mistakes
+│   │   ├── 1.2.3 — Regularization and generalization
+│   │   ├── 1.2.4 — Efficient training on tabular data
+│   │   ├── 1.2.5 — Handling practical feature patterns
+│   │   └── 1.2.6 — Limitations and alternatives
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Begin with the problem before the tool. Explain why a manual or previous approach is difficult, how the tool changes the workflow, and when not to use it. No installation or code tutorial. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -54,24 +54,24 @@ Subject XGBoost
 
 create lesson 1.3 section:
 ```
-01. Getting started and data
+01. Understanding XGBoost
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Scikit-learn wrappers
-│   │   ├── 1.3.1 — XGBClassifier
-│   │   ├── 1.3.2 — XGBRegressor
-│   │   ├── 1.3.3 — fit
-│   │   ├── 1.3.4 — predict
-│   │   ├── 1.3.5 — predict_proba
-│   │   └── 1.3.6 — learned booster
+Lesson 1.3 — XGBoost in the ML Ecosystem
+│   │   ├── 1.3.1 — NumPy and pandas input
+│   │   ├── 1.3.2 — Scikit-learn wrappers
+│   │   ├── 1.3.3 — Native Booster API
+│   │   ├── 1.3.4 — Comparison with random forests
+│   │   ├── 1.3.5 — Other boosting libraries
+│   │   └── 1.3.6 — When deep learning is appropriate
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain how each neighboring technology relates to this tool; avoid implying they are interchangeable. Use a layered architecture or direct comparison. No installation or API tutorial. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -79,24 +79,24 @@ Subject XGBoost
 
 create lesson 1.4 section:
 ```
-01. Getting started and data
+01. Understanding XGBoost
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Training API
-│   │   ├── 1.4.1 — xgboost.train
-│   │   ├── 1.4.2 — parameter dictionary
-│   │   ├── 1.4.3 — num_boost_round
-│   │   ├── 1.4.4 — evaluation list
-│   │   ├── 1.4.5 — Booster object
-│   │   └── 1.4.6 — predict DMatrix
+Lesson 1.4 — How XGBoost Learns
+│   │   ├── 1.4.1 — Initial prediction
+│   │   ├── 1.4.2 — Objective and error derivatives
+│   │   ├── 1.4.3 — Build next decision tree
+│   │   ├── 1.4.4 — Add tree contribution
+│   │   ├── 1.4.5 — Learning rate and regularization
+│   │   └── 1.4.6 — Trace prediction updates
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Trace one small realistic example through the architecture component by component. Explain its mechanism without inventing internals. No API syntax before concepts. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -104,24 +104,24 @@ Subject XGBoost
 
 create lesson 1.5 section:
 ```
-01. Getting started and data
+01. Understanding XGBoost
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Train validation test splits
-│   │   ├── 1.5.1 — Random split
-│   │   ├── 1.5.2 — stratification
-│   │   ├── 1.5.3 — time or group split
-│   │   ├── 1.5.4 — leakage checks
-│   │   ├── 1.5.5 — evaluation set
-│   │   └── 1.5.6 — held-out preservation
+Lesson 1.5 — Designing a Boosting Experiment
+│   │   ├── 1.5.1 — Target definition
+│   │   ├── 1.5.2 — Feature types
+│   │   ├── 1.5.3 — Baseline choice
+│   │   ├── 1.5.4 — Training validation test split
+│   │   ├── 1.5.5 — Objective and metric
+│   │   └── 1.5.6 — Final model selection criteria
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Start with a concrete requirement and derive design decisions, inputs, outputs and success checks. Explain the workflow without premature coding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -129,24 +129,24 @@ Subject XGBoost
 
 create lesson 2.1 section:
 ```
-02. Objectives and tree configuration
+02. First models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Regression objectives
-│   │   ├── 2.1.1 — Squared error objective
-│   │   ├── 2.1.2 — absolute-error support
-│   │   ├── 2.1.3 — target units
-│   │   ├── 2.1.4 — eval metric
-│   │   ├── 2.1.5 — residual inspection
-│   │   └── 2.1.6 — baseline comparison
+Lesson 2.1 — Install and Prepare XGBoost
+│   │   ├── 2.1.1 — Python environment
+│   │   ├── 2.1.2 — Package install
+│   │   ├── 2.1.3 — Version check
+│   │   ├── 2.1.4 — Import library
+│   │   ├── 2.1.5 — Sample tabular dataset
+│   │   └── 2.1.6 — Check device
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain the role of install and prepare xgboost in the XGBoost workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -154,24 +154,24 @@ Subject XGBoost
 
 create lesson 2.2 section:
 ```
-02. Objectives and tree configuration
+02. First models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Binary classification
-│   │   ├── 2.2.1 — Logistic objective
-│   │   ├── 2.2.2 — probability predictions
-│   │   ├── 2.2.3 — class labels
-│   │   ├── 2.2.4 — logloss metric
-│   │   ├── 2.2.5 — decision threshold
-│   │   └── 2.2.6 — confusion matrix
+Lesson 2.2 — Data Representation
+│   │   ├── 2.2.1 — Feature matrix
+│   │   ├── 2.2.2 — Label vector
+│   │   ├── 2.2.3 — DMatrix
+│   │   ├── 2.2.4 — Feature names
+│   │   ├── 2.2.5 — Missing-value encoding
+│   │   └── 2.2.6 — Inspect inputs
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain the role of data representation in the XGBoost workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -179,24 +179,24 @@ Subject XGBoost
 
 create lesson 2.3 section:
 ```
-02. Objectives and tree configuration
+02. First models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Multiclass classification
-│   │   ├── 2.3.1 — Class encoding
-│   │   ├── 2.3.2 — multiclass objective
-│   │   ├── 2.3.3 — class count
-│   │   ├── 2.3.4 — probability matrix
-│   │   ├── 2.3.5 — argmax
-│   │   └── 2.3.6 — confusion matrix
+Lesson 2.3 — Train with Scikit-learn Interface
+│   │   ├── 2.3.1 — XGBClassifier or XGBRegressor
+│   │   ├── 2.3.2 — Constructor parameters
+│   │   ├── 2.3.3 — fit
+│   │   ├── 2.3.4 — predict
+│   │   ├── 2.3.5 — Probability output
+│   │   └── 2.3.6 — Compare baseline
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain the role of train with scikit-learn interface in the XGBoost workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -204,24 +204,24 @@ Subject XGBoost
 
 create lesson 2.4 section:
 ```
-02. Objectives and tree configuration
+02. First models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Tree construction
-│   │   ├── 2.4.1 — Tree booster
-│   │   ├── 2.4.2 — max_depth
-│   │   ├── 2.4.3 — min_child_weight
-│   │   ├── 2.4.4 — tree_method
-│   │   ├── 2.4.5 — split parameters
-│   │   └── 2.4.6 — inspect tree
+Lesson 2.4 — Train with Native API
+│   │   ├── 2.4.1 — DMatrix datasets
+│   │   ├── 2.4.2 — Parameter dictionary
+│   │   ├── 2.4.3 — xgboost.train
+│   │   ├── 2.4.4 — Boosting rounds
+│   │   ├── 2.4.5 — Evaluation watches
+│   │   └── 2.4.6 — Booster prediction
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain the role of train with native api in the XGBoost workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -229,24 +229,24 @@ Subject XGBoost
 
 create lesson 2.5 section:
 ```
-02. Objectives and tree configuration
+02. First models
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Boosting controls
-│   │   ├── 2.5.1 — Learning rate
-│   │   ├── 2.5.2 — boosting rounds
-│   │   ├── 2.5.3 — subsample
-│   │   ├── 2.5.4 — column sampling
-│   │   ├── 2.5.5 — regularization
-│   │   └── 2.5.6 — compare validation curves
+Lesson 2.5 — Understand Objectives
+│   │   ├── 2.5.1 — Regression loss
+│   │   ├── 2.5.2 — Binary logistic output
+│   │   ├── 2.5.3 — Multiclass scores
+│   │   ├── 2.5.4 — Evaluation metric
+│   │   ├── 2.5.5 — Label requirements
+│   │   └── 2.5.6 — Choose compatible objective
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain the role of understand objectives in the XGBoost workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -254,24 +254,24 @@ Subject XGBoost
 
 create lesson 3.1 section:
 ```
-03. Evaluation and optimization
+03. Model architecture and controls
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.1 — Evaluation monitoring
-│   │   ├── 3.1.1 — eval_set or evals
-│   │   ├── 3.1.2 — training metric
-│   │   ├── 3.1.3 — validation metric
-│   │   ├── 3.1.4 — eval history
-│   │   ├── 3.1.5 — plot curves
-│   │   └── 3.1.6 — detect overfit
+Lesson 3.1 — Tree Growth
+│   │   ├── 3.1.1 — Candidate feature splits
+│   │   ├── 3.1.2 — Leaf predictions
+│   │   ├── 3.1.3 — max_depth
+│   │   ├── 3.1.4 — min_child_weight
+│   │   ├── 3.1.5 — Tree method
+│   │   └── 3.1.6 — Inspect resulting tree
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -279,24 +279,24 @@ Subject XGBoost
 
 create lesson 3.2 section:
 ```
-03. Evaluation and optimization
+03. Model architecture and controls
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.2 — Early stopping
-│   │   ├── 3.2.1 — Validation set
-│   │   ├── 3.2.2 — stopping rounds
-│   │   ├── 3.2.3 — best_iteration
-│   │   ├── 3.2.4 — prediction semantics
-│   │   ├── 3.2.5 — preserve test set
-│   │   └── 3.2.6 — compare full run
+Lesson 3.2 — Learning Rate and Boosting Rounds
+│   │   ├── 3.2.1 — Per-tree contribution
+│   │   ├── 3.2.2 — eta
+│   │   ├── 3.2.3 — Number of rounds
+│   │   ├── 3.2.4 — Underfitting
+│   │   ├── 3.2.5 — Overfitting
+│   │   └── 3.2.6 — Compare curves
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -304,24 +304,24 @@ Subject XGBoost
 
 create lesson 3.3 section:
 ```
-03. Evaluation and optimization
+03. Model architecture and controls
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.3 — Cross-validation
-│   │   ├── 3.3.1 — xgboost.cv or wrapper CV
-│   │   ├── 3.3.2 — folds
-│   │   ├── 3.3.3 — stratification
-│   │   ├── 3.3.4 — metric variability
-│   │   ├── 3.3.5 — stopping
-│   │   └── 3.3.6 — select configuration
+Lesson 3.3 — Sampling and Regularization
+│   │   ├── 3.3.1 — Row sampling
+│   │   ├── 3.3.2 — Column sampling
+│   │   ├── 3.3.3 — L1 and L2 penalties
+│   │   ├── 3.3.4 — Split regularization
+│   │   ├── 3.3.5 — Variance and bias tradeoff
+│   │   └── 3.3.6 — Compare validation score
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -329,24 +329,24 @@ Subject XGBoost
 
 create lesson 3.4 section:
 ```
-03. Evaluation and optimization
+03. Model architecture and controls
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.4 — Parameter search
-│   │   ├── 3.4.1 — Parameter distributions
-│   │   ├── 3.4.2 — randomized search
-│   │   ├── 3.4.3 — CV pipeline
-│   │   ├── 3.4.4 — score objective
-│   │   ├── 3.4.5 — resource limits
-│   │   └── 3.4.6 — report best config
+Lesson 3.4 — Missing and Categorical Features
+│   │   ├── 3.4.1 — Missing marker
+│   │   ├── 3.4.2 — Learned default direction
+│   │   ├── 3.4.3 — Categorical dtype
+│   │   ├── 3.4.4 — Supported categorical options
+│   │   ├── 3.4.5 — Consistent category representation
+│   │   └── 3.4.6 — Test edge cases
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -354,24 +354,24 @@ Subject XGBoost
 
 create lesson 3.5 section:
 ```
-03. Evaluation and optimization
+03. Model architecture and controls
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.5 — Imbalanced data
-│   │   ├── 3.5.1 — Class ratio
-│   │   ├── 3.5.2 — scale_pos_weight
-│   │   ├── 3.5.3 — stratification
-│   │   ├── 3.5.4 — PR AUC
-│   │   ├── 3.5.5 — threshold choice
-│   │   └── 3.5.6 — cost-sensitive evaluation
+Lesson 3.5 — Feature Constraints
+│   │   ├── 3.5.1 — Monotonic relationship
+│   │   ├── 3.5.2 — Monotone constraints
+│   │   ├── 3.5.3 — Interaction restrictions
+│   │   ├── 3.5.4 — Feature indices
+│   │   ├── 3.5.5 — Verify prediction behavior
+│   │   └── 3.5.6 — Compare constrained model
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -379,24 +379,24 @@ Subject XGBoost
 
 create lesson 4.1 section:
 ```
-04. Practical modeling
+04. Validation and model improvement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.1 — Categorical features
-│   │   ├── 4.1.1 — Categorical dtype
-│   │   ├── 4.1.2 — enable_categorical
-│   │   ├── 4.1.3 — supported tree methods
-│   │   ├── 4.1.4 — category consistency
-│   │   ├── 4.1.5 — serialization
-│   │   └── 4.1.6 — unseen-category test
+Lesson 4.1 — Evaluation Curves
+│   │   ├── 4.1.1 — Training and validation sets
+│   │   ├── 4.1.2 — Metric history
+│   │   ├── 4.1.3 — Learning behavior
+│   │   ├── 4.1.4 — Detect overfitting
+│   │   ├── 4.1.5 — Visualize curves
+│   │   └── 4.1.6 — Preserve test data
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -404,24 +404,24 @@ Subject XGBoost
 
 create lesson 4.2 section:
 ```
-04. Practical modeling
+04. Validation and model improvement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.2 — Missing data
-│   │   ├── 4.2.1 — Missing marker
-│   │   ├── 4.2.2 — learned default split
-│   │   ├── 4.2.3 — NaN inputs
-│   │   ├── 4.2.4 — sparsity behavior
-│   │   ├── 4.2.5 — imputation comparison
-│   │   └── 4.2.6 — validation
+Lesson 4.2 — Early Stopping
+│   │   ├── 4.2.1 — Validation metric
+│   │   ├── 4.2.2 — Patience
+│   │   ├── 4.2.3 — Best iteration
+│   │   ├── 4.2.4 — Prediction semantics across APIs
+│   │   ├── 4.2.5 — Refit choice
+│   │   └── 4.2.6 — Check held-out test
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -429,24 +429,24 @@ Subject XGBoost
 
 create lesson 4.3 section:
 ```
-04. Practical modeling
+04. Validation and model improvement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.3 — Interpretation tools
-│   │   ├── 4.3.1 — Booster feature scores
-│   │   ├── 4.3.2 — importance types
-│   │   ├── 4.3.3 — permutation importance
-│   │   ├── 4.3.4 — correlated features
-│   │   ├── 4.3.5 — prediction contributions
-│   │   └── 4.3.6 — caution
+Lesson 4.3 — Cross-Validation
+│   │   ├── 4.3.1 — Fold splitting
+│   │   ├── 4.3.2 — Native cv and wrapper alternatives
+│   │   ├── 4.3.3 — Stratification
+│   │   ├── 4.3.4 — Variation across folds
+│   │   ├── 4.3.5 — Leakage prevention
+│   │   └── 4.3.6 — Choose configuration
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -454,24 +454,24 @@ Subject XGBoost
 
 create lesson 4.4 section:
 ```
-04. Practical modeling
+04. Validation and model improvement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.4 — Constraints
-│   │   ├── 4.4.1 — Monotonic constraints
-│   │   ├── 4.4.2 — interaction constraints
-│   │   ├── 4.4.3 — feature ordering
-│   │   ├── 4.4.4 — valid parameter syntax
-│   │   ├── 4.4.5 — verify monotonic curve
-│   │   └── 4.4.6 — compare performance
+Lesson 4.4 — Hyperparameter Search
+│   │   ├── 4.4.1 — Search ranges
+│   │   ├── 4.4.2 — Scikit-learn search interfaces
+│   │   ├── 4.4.3 — CV scorer
+│   │   ├── 4.4.4 — Compute budget
+│   │   ├── 4.4.5 — Compare candidate configurations
+│   │   └── 4.4.6 — Document best settings
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -479,24 +479,24 @@ Subject XGBoost
 
 create lesson 4.5 section:
 ```
-04. Practical modeling
+04. Validation and model improvement
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.5 — Performance
-│   │   ├── 4.5.1 — Hist tree method
-│   │   ├── 4.5.2 — device setting
-│   │   ├── 4.5.3 — thread count
-│   │   ├── 4.5.4 — sparse data
-│   │   ├── 4.5.5 — memory footprint
-│   │   └── 4.5.6 — benchmark
+Lesson 4.5 — Imbalanced Classification
+│   │   ├── 4.5.1 — Class prevalence
+│   │   ├── 4.5.2 — scale_pos_weight
+│   │   ├── 4.5.3 — Precision-recall metrics
+│   │   ├── 4.5.4 — Threshold selection
+│   │   ├── 4.5.5 — Cost of errors
+│   │   └── 4.5.6 — Validate rare-class performance
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -504,24 +504,24 @@ Subject XGBoost
 
 create lesson 5.1 section:
 ```
-05. Deployment and projects
+05. Interpretation and deployment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.1 — Model serialization
-│   │   ├── 5.1.1 — JSON or UBJSON artifact
-│   │   ├── 5.1.2 — save_model
-│   │   ├── 5.1.3 — load_model
-│   │   ├── 5.1.4 — feature metadata
-│   │   ├── 5.1.5 — version compatibility
-│   │   └── 5.1.6 — prediction parity
+Lesson 5.1 — Understanding Feature Effects
+│   │   ├── 5.1.1 — Feature importance types
+│   │   ├── 5.1.2 — Permutation importance
+│   │   ├── 5.1.3 — Prediction contributions
+│   │   ├── 5.1.4 — Correlated features
+│   │   ├── 5.1.5 — Local explanations
+│   │   └── 5.1.6 — Avoid causal interpretation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -529,24 +529,24 @@ Subject XGBoost
 
 create lesson 5.2 section:
 ```
-05. Deployment and projects
+05. Interpretation and deployment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.2 — Inference pipeline
-│   │   ├── 5.2.1 — Input validation
-│   │   ├── 5.2.2 — stable feature ordering
-│   │   ├── 5.2.3 — wrapper versus booster
-│   │   ├── 5.2.4 — batch inference
-│   │   ├── 5.2.5 — missing values
-│   │   └── 5.2.6 — latency test
+Lesson 5.2 — Training Performance
+│   │   ├── 5.2.1 — Histogram tree method
+│   │   ├── 5.2.2 — CPU and GPU settings
+│   │   ├── 5.2.3 — Threads
+│   │   ├── 5.2.4 — Sparse matrices
+│   │   ├── 5.2.5 — Memory
+│   │   └── 5.2.6 — Benchmark training
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -554,24 +554,24 @@ Subject XGBoost
 
 create lesson 5.3 section:
 ```
-05. Deployment and projects
+05. Interpretation and deployment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.3 — Monitoring
-│   │   ├── 5.3.1 — Feature distribution drift
-│   │   ├── 5.3.2 — class prevalence
-│   │   ├── 5.3.3 — score changes
-│   │   ├── 5.3.4 — model age
-│   │   ├── 5.3.5 — alert criteria
-│   │   └── 5.3.6 — retraining decision
+Lesson 5.3 — Saving and Loading Models
+│   │   ├── 5.3.1 — Booster versus wrapper
+│   │   ├── 5.3.2 — JSON or UBJSON
+│   │   ├── 5.3.3 — Feature metadata
+│   │   ├── 5.3.4 — Model version
+│   │   ├── 5.3.5 — Load artifact
+│   │   └── 5.3.6 — Prediction equivalence
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -579,24 +579,24 @@ Subject XGBoost
 
 create lesson 5.4 section:
 ```
-05. Deployment and projects
+05. Interpretation and deployment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.4 — Tabular classification project
-│   │   ├── 5.4.1 — Define task
-│   │   ├── 5.4.2 — prepare features
-│   │   ├── 5.4.3 — train baseline
-│   │   ├── 5.4.4 — tune booster
-│   │   ├── 5.4.5 — select threshold
-│   │   └── 5.4.6 — evaluate test set
+Lesson 5.4 — Classification Capstone
+│   │   ├── 5.4.1 — Prepare dataset
+│   │   ├── 5.4.2 — Baseline
+│   │   ├── 5.4.3 — Tune booster
+│   │   ├── 5.4.4 — Choose threshold
+│   │   ├── 5.4.5 — Evaluate held-out data
+│   │   └── 5.4.6 — Deploy inference pipeline
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -604,23 +604,23 @@ Subject XGBoost
 
 create lesson 5.5 section:
 ```
-05. Deployment and projects
+05. Interpretation and deployment
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.5 — Regression project
-│   │   ├── 5.5.1 — Define target
-│   │   ├── 5.5.2 — split data
-│   │   ├── 5.5.3 — train regression booster
-│   │   ├── 5.5.4 — early stopping
-│   │   ├── 5.5.5 — residual analysis
-│   │   └── 5.5.6 — export reproducible artifact
+Lesson 5.5 — Regression and Monitoring Capstone
+│   │   ├── 5.5.1 — Fit regression model
+│   │   ├── 5.5.2 — Monitor validation
+│   │   ├── 5.5.3 — Analyze residuals
+│   │   ├── 5.5.4 — Save prediction service
+│   │   ├── 5.5.5 — Detect data drift
+│   │   └── 5.5.6 — Plan retraining
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic XGBoost example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small synthetic tabular datasets, distinguish native and sklearn-compatible APIs, show evaluation curves and model outputs, prevent leakage and preserve the held-out test set. Verify the current release, supported APIs and imports against https://xgboost.readthedocs.io/en/stable/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with XGBoost. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Explain tree contributions, objectives and evaluation with tabular examples; distinguish native and sklearn interfaces and avoid leakage. Verify version-sensitive features, imports and APIs against https://xgboost.readthedocs.io/en/stable/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===

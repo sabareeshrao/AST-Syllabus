@@ -1,38 +1,42 @@
 # OpenCV — Mini Syllabus
 
-**AST-style hierarchical knowledge tree | Implementation-focused | Beginner → Applied**
+**AST-style hierarchical knowledge tree | Beginner-friendly → Applied implementation**
 
 - **Category:** Computer Vision
 - **Sections:** 9
 - **Lessons:** 45
 - **Sublessons:** 270
 - **Structure:** Framework / Library → Section → Lesson → Numbered sublesson
-- **Scope:** Compact, practical Python-first tool curriculum; not a replacement for the underlying theoretical subject.
 - **Official documentation:** https://docs.opencv.org/4.x/
+
+## Learning progression
+
+Understand what the tool is, why it exists, what problem it solves, where it fits in the ecosystem, how its mechanism works and how a developer would design a solution around it. No installation or API-first teaching in the opening section. Then progress into setup, a first working example, implementation patterns, constraints and applied projects. Introduce prerequisites where they are first needed; do not assume prior familiarity with the tool.
 
 ## Lesson generation rules
 
-- Generate one lesson group per `Lesson <section.lesson ID> —` node and teach all six numbered sublessons in order.
-- Do not skip, merge, split or renumber lessons or sublessons.
-- Level 1 Beginner friendly only. Build the idea, teach jargon on the go, avoid textbook filler and childish analogies.
-- Prioritize runnable examples, expected outputs, common errors, and practical implementation; explain the minimum prerequisite concepts in context.
-- Verify commands, imports, API signatures, features, version and backend compatibility against the official documentation before giving implementation details.
-- Use technically accurate, static SVG illustrations of actual mechanisms; avoid overlap, decorative diagrams, and unnecessary card splitting.
-- Use small synthetic or authorized images and videos; show image shapes, pixel coordinates, BGR/RGB differences and before/after results. Avoid storing identifiable information; verify GUI and contrib package availability.
+- Generate one lesson group per `Lesson <section.lesson ID> —` node; include all six numbered sublessons in order and preserve exact IDs.
+- Level 1 Beginner friendly only. Build the idea; teach jargon on the go. No textbook filler, childish analogies or unexplained API names.
+- Explain what each concept is, why it matters and where it fits before demonstrating how.
+- Opening section: conceptual explanation, architectural illustrations, meaningful comparisons and realistic input/output examples; no setup, boilerplate or code-first teaching.
+- Later sections: runnable examples when appropriate, clear inputs, expected outputs, common errors and verification; explain prerequisites before using them.
+- Verify version-sensitive packages, APIs, capabilities and deployment options against the official documentation.
+- Use synthetic or authorized pixel grids; explain coordinates, dimensions, channels and actual image transformations. Check build and backend compatibility.
+- Provide static, legible SVG diagrams of real mechanisms; use clear labels and generous spacing without overlaps.
 
 ## Section allocation
 
 | Section | Lessons |
 |---|---:|
-| 01. Images and environment | 5 |
-| 02. Geometry and pixel operations | 5 |
-| 03. Filtering and thresholds | 5 |
-| 04. Contours and object geometry | 5 |
-| 05. Features and matching | 5 |
-| 06. Camera and video | 5 |
-| 07. Calibration and 3D | 5 |
-| 08. DNN inference | 5 |
-| 09. Applied projects | 5 |
+| 01. Understanding OpenCV | 5 |
+| 02. First image operations | 5 |
+| 03. Image geometry and intensities | 5 |
+| 04. Filtering and binary masks | 5 |
+| 05. Shapes and object measurements | 5 |
+| 06. Image features and matching | 5 |
+| 07. Video and temporal motion | 5 |
+| 08. Cameras and neural inference | 5 |
+| 09. Applied vision systems | 5 |
 | **Total** | **45** |
 
 ## Complete syllabus tree
@@ -40,385 +44,385 @@
 ```text
 OpenCV
 │
-├── 01. Images and environment
+├── 01. Understanding OpenCV
 │   │
-│   ├── Lesson 1.1 — OpenCV setup
-│   │   ├── 1.1.1 — Python virtual environment
-│   │   ├── 1.1.2 — package variants
-│   │   ├── 1.1.3 — import cv2
-│   │   ├── 1.1.4 — version check
-│   │   ├── 1.1.5 — sample image
-│   │   └── 1.1.6 — headless test
+│   ├── Lesson 1.1 — What Is OpenCV?
+│   │   ├── 1.1.1 — Computer vision in plain English
+│   │   ├── 1.1.2 — OpenCV as a computer vision library
+│   │   ├── 1.1.3 — Images and videos as input data
+│   │   ├── 1.1.4 — Image processing versus vision tasks
+│   │   ├── 1.1.5 — Main capabilities
+│   │   └── 1.1.6 — Real applications
 │   │
-│   ├── Lesson 1.2 — Read and write images
-│   │   ├── 1.2.1 — imread
-│   │   ├── 1.2.2 — imwrite
-│   │   ├── 1.2.3 — path checks
-│   │   ├── 1.2.4 — read flags
-│   │   ├── 1.2.5 — output encoding
-│   │   └── 1.2.6 — verify saved image
+│   ├── Lesson 1.2 — Why Use OpenCV?
+│   │   ├── 1.2.1 — Manual pixel-processing code
+│   │   ├── 1.2.2 — Reusable optimized algorithms
+│   │   ├── 1.2.3 — Camera and video integration
+│   │   ├── 1.2.4 — Geometry and feature extraction
+│   │   ├── 1.2.5 — Real-time processing
+│   │   └── 1.2.6 — When deep learning frameworks are needed
 │   │
-│   ├── Lesson 1.3 — Image arrays
-│   │   ├── 1.3.1 — Height width channels
-│   │   ├── 1.3.2 — NumPy dtype
-│   │   ├── 1.3.3 — pixel indexing
-│   │   ├── 1.3.4 — region slicing
-│   │   ├── 1.3.5 — memory layout
-│   │   └── 1.3.6 — inspect pixels
+│   ├── Lesson 1.3 — OpenCV in the Vision Ecosystem
+│   │   ├── 1.3.1 — Python and C++ interfaces
+│   │   ├── 1.3.2 — NumPy image arrays
+│   │   ├── 1.3.3 — Pillow and scikit-image
+│   │   ├── 1.3.4 — Deep learning inference frameworks
+│   │   ├── 1.3.5 — Capture and display backends
+│   │   └── 1.3.6 — Selecting a suitable tool
 │   │
-│   ├── Lesson 1.4 — Color spaces
-│   │   ├── 1.4.1 — BGR order
-│   │   ├── 1.4.2 — RGB conversion
-│   │   ├── 1.4.3 — grayscale
-│   │   ├── 1.4.4 — HSV conversion
-│   │   ├── 1.4.5 — channel split
-│   │   └── 1.4.6 — compare color samples
+│   ├── Lesson 1.4 — How OpenCV Processes an Image
+│   │   ├── 1.4.1 — Pixel grid and channels
+│   │   ├── 1.4.2 — Array dimensions and dtype
+│   │   ├── 1.4.3 — Input decoding
+│   │   ├── 1.4.4 — Pixel operations and neighborhoods
+│   │   ├── 1.4.5 — Output encoding
+│   │   └── 1.4.6 — Trace image through a pipeline
 │   │
-│   └── Lesson 1.5 — Image display
-│       ├── 1.5.1 — imshow support
-│       ├── 1.5.2 — waitKey
-│       ├── 1.5.3 — destroy windows
-│       ├── 1.5.4 — notebook display alternative
-│       ├── 1.5.5 — resize preview
-│       └── 1.5.6 — headless fallback
+│   └── Lesson 1.5 — Designing a Vision Application
+│       ├── 1.5.1 — Camera or file source
+│       ├── 1.5.2 — Visual target
+│       ├── 1.5.3 — Processing stages
+│       ├── 1.5.4 — Output coordinates or classifications
+│       ├── 1.5.5 — Accuracy and timing criteria
+│       └── 1.5.6 — Data permission considerations
 │
-├── 02. Geometry and pixel operations
+├── 02. First image operations
 │   │
-│   ├── Lesson 2.1 — Resize and crop
-│   │   ├── 2.1.1 — resize
-│   │   ├── 2.1.2 — interpolation choices
-│   │   ├── 2.1.3 — aspect ratio
-│   │   ├── 2.1.4 — ROI slicing
-│   │   ├── 2.1.5 — output dimensions
-│   │   └── 2.1.6 — compare quality
+│   ├── Lesson 2.1 — Setting Up OpenCV
+│   │   ├── 2.1.1 — Python environment
+│   │   ├── 2.1.2 — Package variants
+│   │   ├── 2.1.3 — GUI versus headless build
+│   │   ├── 2.1.4 — Import cv2
+│   │   ├── 2.1.5 — Version check
+│   │   └── 2.1.6 — Read first image
 │   │
-│   ├── Lesson 2.2 — Image transformations
-│   │   ├── 2.2.1 — Translation matrix
-│   │   ├── 2.2.2 — rotation matrix
-│   │   ├── 2.2.3 — warpAffine
-│   │   ├── 2.2.4 — border modes
-│   │   ├── 2.2.5 — transformed bounds
-│   │   └── 2.2.6 — verify landmarks
+│   ├── Lesson 2.2 — Loading and Saving Images
+│   │   ├── 2.2.1 — Image format
+│   │   ├── 2.2.2 — File path
+│   │   ├── 2.2.3 — imread flags
+│   │   ├── 2.2.4 — Verify decoded array
+│   │   ├── 2.2.5 — imwrite encoding
+│   │   └── 2.2.6 — Inspect output file
 │   │
-│   ├── Lesson 2.3 — Perspective correction
-│   │   ├── 2.3.1 — getPerspectiveTransform
-│   │   ├── 2.3.2 — four correspondences
-│   │   ├── 2.3.3 — warpPerspective
-│   │   ├── 2.3.4 — ordering points
-│   │   ├── 2.3.5 — output canvas
-│   │   └── 2.3.6 — rectify document
+│   ├── Lesson 2.3 — Reading Pixels and Regions
+│   │   ├── 2.3.1 — Image rows and columns
+│   │   ├── 2.3.2 — Zero-based coordinates
+│   │   ├── 2.3.3 — Color channels
+│   │   ├── 2.3.4 — Pixel access
+│   │   ├── 2.3.5 — Region of interest
+│   │   └── 2.3.6 — Copy versus view
 │   │
-│   ├── Lesson 2.4 — Pixel arithmetic
-│   │   ├── 2.4.1 — add and subtract
-│   │   ├── 2.4.2 — saturation
-│   │   ├── 2.4.3 — multiply
-│   │   ├── 2.4.4 — blending
-│   │   ├── 2.4.5 — mask application
-│   │   └── 2.4.6 — inspect pixel values
+│   ├── Lesson 2.4 — Color Representation
+│   │   ├── 2.4.1 — BGR order
+│   │   ├── 2.4.2 — RGB conversion
+│   │   ├── 2.4.3 — Grayscale
+│   │   ├── 2.4.4 — HSV coordinates
+│   │   ├── 2.4.5 — Split and merge channels
+│   │   └── 2.4.6 — Inspect example color
 │   │
-│   └── Lesson 2.5 — Drawing and annotation
-│       ├── 2.5.1 — Line and rectangle
-│       ├── 2.5.2 — circles
-│       ├── 2.5.3 — polygons
-│       ├── 2.5.4 — putText
-│       ├── 2.5.5 — coordinate bounds
-│       └── 2.5.6 — label detections
+│   └── Lesson 2.5 — Displaying and Annotating
+│       ├── 2.5.1 — Window and waitKey lifecycle
+│       ├── 2.5.2 — Headless display alternatives
+│       ├── 2.5.3 — Draw line and rectangle
+│       ├── 2.5.4 — Circles and polygons
+│       ├── 2.5.5 — Text annotations
+│       └── 2.5.6 — Coordinate validation
 │   ────────────────────────────────────────
 │
-├── 03. Filtering and thresholds
+├── 03. Image geometry and intensities
 │   │
-│   ├── Lesson 3.1 — Smoothing
-│   │   ├── 3.1.1 — Blur
-│   │   ├── 3.1.2 — GaussianBlur
-│   │   ├── 3.1.3 — medianBlur
-│   │   ├── 3.1.4 — kernel size
-│   │   ├── 3.1.5 — noise type
-│   │   └── 3.1.6 — compare before after
+│   ├── Lesson 3.1 — Sizing and Cropping
+│   │   ├── 3.1.1 — Original width and height
+│   │   ├── 3.1.2 — Resize target
+│   │   ├── 3.1.3 — Interpolation
+│   │   ├── 3.1.4 — Aspect ratio
+│   │   ├── 3.1.5 — ROI crop
+│   │   └── 3.1.6 — Compare image quality
 │   │
-│   ├── Lesson 3.2 — Edge-preserving filtering
-│   │   ├── 3.2.1 — Bilateral filter
-│   │   ├── 3.2.2 — intensity difference
-│   │   ├── 3.2.3 — spatial distance
-│   │   ├── 3.2.4 — parameter tuning
-│   │   ├── 3.2.5 — edge check
-│   │   └── 3.2.6 — latency
+│   ├── Lesson 3.2 — Affine Transformations
+│   │   ├── 3.2.1 — Translation
+│   │   ├── 3.2.2 — Rotation
+│   │   ├── 3.2.3 — Transformation matrix
+│   │   ├── 3.2.4 — warpAffine
+│   │   ├── 3.2.5 — Border handling
+│   │   └── 3.2.6 — Check mapped points
 │   │
-│   ├── Lesson 3.3 — Thresholding
-│   │   ├── 3.3.1 — Binary threshold
-│   │   ├── 3.3.2 — inverse threshold
-│   │   ├── 3.3.3 — Otsu method
-│   │   ├── 3.3.4 — adaptive threshold
-│   │   ├── 3.3.5 — grayscale input
-│   │   └── 3.3.6 — compare masks
+│   ├── Lesson 3.3 — Perspective Transformations
+│   │   ├── 3.3.1 — Four point correspondence
+│   │   ├── 3.3.2 — Homography concept
+│   │   ├── 3.3.3 — Transform matrix
+│   │   ├── 3.3.4 — warpPerspective
+│   │   ├── 3.3.5 — Destination dimensions
+│   │   └── 3.3.6 — Rectify a page
 │   │
-│   ├── Lesson 3.4 — Morphology
-│   │   ├── 3.4.1 — Structuring element
-│   │   ├── 3.4.2 — erode
-│   │   ├── 3.4.3 — dilate
-│   │   ├── 3.4.4 — opening and closing
-│   │   ├── 3.4.5 — iterations
-│   │   └── 3.4.6 — clean binary mask
+│   ├── Lesson 3.4 — Pixel-Level Arithmetic
+│   │   ├── 3.4.1 — Addition with saturation
+│   │   ├── 3.4.2 — Subtraction
+│   │   ├── 3.4.3 — Multiplication
+│   │   ├── 3.4.4 — Alpha blending
+│   │   ├── 3.4.5 — Masked operations
+│   │   └── 3.4.6 — Inspect sample pixel values
 │   │
-│   └── Lesson 3.5 — Gradient and edge detection
-│       ├── 3.5.1 — Sobel
-│       ├── 3.5.2 — Laplacian
-│       ├── 3.5.3 — Canny
-│       ├── 3.5.4 — lower upper thresholds
-│       ├── 3.5.5 — noise smoothing
-│       └── 3.5.6 — edge map
+│   └── Lesson 3.5 — Contrast and Histograms
+│       ├── 3.5.1 — Intensity distribution
+│       ├── 3.5.2 — Histogram calculation
+│       ├── 3.5.3 — Normalization
+│       ├── 3.5.4 — Equalization
+│       ├── 3.5.5 — CLAHE concept
+│       └── 3.5.6 — Compare contrast
 │
-├── 04. Contours and object geometry
+├── 04. Filtering and binary masks
 │   │
-│   ├── Lesson 4.1 — Contour extraction
-│   │   ├── 4.1.1 — findContours
-│   │   ├── 4.1.2 — binary input
-│   │   ├── 4.1.3 — retrieval modes
-│   │   ├── 4.1.4 — approximation modes
-│   │   ├── 4.1.5 — contour hierarchy
-│   │   └── 4.1.6 — draw contours
+│   ├── Lesson 4.1 — Smoothing Images
+│   │   ├── 4.1.1 — Noise in pixel values
+│   │   ├── 4.1.2 — Local neighborhoods
+│   │   ├── 4.1.3 — Box blur
+│   │   ├── 4.1.4 — Gaussian blur
+│   │   ├── 4.1.5 — Median filter
+│   │   └── 4.1.6 — Compare edges and noise
 │   │
-│   ├── Lesson 4.2 — Contour measurements
-│   │   ├── 4.2.1 — Contour area
-│   │   ├── 4.2.2 — arc length
-│   │   ├── 4.2.3 — moments
-│   │   ├── 4.2.4 — centroid
-│   │   ├── 4.2.5 — boundingRect
-│   │   └── 4.2.6 — inspect shape statistics
+│   ├── Lesson 4.2 — Edge-Preserving Denoising
+│   │   ├── 4.2.1 — Spatial neighborhood
+│   │   ├── 4.2.2 — Intensity difference
+│   │   ├── 4.2.3 — Bilateral filter
+│   │   ├── 4.2.4 — Parameter effects
+│   │   ├── 4.2.5 — Edge detail
+│   │   └── 4.2.6 — Runtime measurement
 │   │
-│   ├── Lesson 4.3 — Shape approximation
-│   │   ├── 4.3.1 — approxPolyDP
-│   │   ├── 4.3.2 — epsilon
-│   │   ├── 4.3.3 — convex hull
-│   │   ├── 4.3.4 — rotated rectangle
-│   │   ├── 4.3.5 — enclosing circle
-│   │   └── 4.3.6 — shape comparison
+│   ├── Lesson 4.3 — Thresholding
+│   │   ├── 4.3.1 — Grayscale input
+│   │   ├── 4.3.2 — Fixed threshold
+│   │   ├── 4.3.3 — Inverse threshold
+│   │   ├── 4.3.4 — Otsu selection
+│   │   ├── 4.3.5 — Adaptive thresholding
+│   │   └── 4.3.6 — Compare binary masks
 │   │
-│   ├── Lesson 4.4 — Connected components
-│   │   ├── 4.4.1 — connectedComponentsWithStats
-│   │   ├── 4.4.2 — connectivity
-│   │   ├── 4.4.3 — label map
-│   │   ├── 4.4.4 — bounding stats
-│   │   ├── 4.4.5 — filter small components
-│   │   └── 4.4.6 — count objects
+│   ├── Lesson 4.4 — Morphological Transformations
+│   │   ├── 4.4.1 — Kernel or structuring element
+│   │   ├── 4.4.2 — Erosion
+│   │   ├── 4.4.3 — Dilation
+│   │   ├── 4.4.4 — Opening
+│   │   ├── 4.4.5 — Closing
+│   │   └── 4.4.6 — Clean segmented shapes
 │   │
-│   └── Lesson 4.5 — Color object detection
-│       ├── 4.5.1 — HSV range
-│       ├── 4.5.2 — inRange
-│       ├── 4.5.3 — mask cleanup
-│       ├── 4.5.4 — contour selection
-│       ├── 4.5.5 — centroid
-│       └── 4.5.6 — test lighting variations
+│   └── Lesson 4.5 — Detecting Edges
+│       ├── 4.5.1 — Intensity gradients
+│       ├── 4.5.2 — Sobel derivatives
+│       ├── 4.5.3 — Laplacian
+│       ├── 4.5.4 — Canny stages
+│       ├── 4.5.5 — Thresholds
+│       └── 4.5.6 — Inspect edge map
 │   ────────────────────────────────────────
 │
-├── 05. Features and matching
+├── 05. Shapes and object measurements
 │   │
-│   ├── Lesson 5.1 — Corner detection
-│   │   ├── 5.1.1 — Harris corners
-│   │   ├── 5.1.2 — goodFeaturesToTrack
-│   │   ├── 5.1.3 — corner parameters
-│   │   ├── 5.1.4 — response map
-│   │   ├── 5.1.5 — nonmaximum filtering
-│   │   └── 5.1.6 — draw points
+│   ├── Lesson 5.1 — Contours
+│   │   ├── 5.1.1 — Binary foreground
+│   │   ├── 5.1.2 — findContours
+│   │   ├── 5.1.3 — Retrieval modes
+│   │   ├── 5.1.4 — Approximation choice
+│   │   ├── 5.1.5 — Hierarchy
+│   │   └── 5.1.6 — Draw contour paths
 │   │
-│   ├── Lesson 5.2 — ORB features
-│   │   ├── 5.2.1 — ORB detector
-│   │   ├── 5.2.2 — keypoints
-│   │   ├── 5.2.3 — descriptors
-│   │   ├── 5.2.4 — parameter choices
-│   │   ├── 5.2.5 — descriptor shape
-│   │   └── 5.2.6 — render features
+│   ├── Lesson 5.2 — Measuring Contours
+│   │   ├── 5.2.1 — Contour area
+│   │   ├── 5.2.2 — Perimeter
+│   │   ├── 5.2.3 — Moments
+│   │   ├── 5.2.4 — Centroid
+│   │   ├── 5.2.5 — Bounding box
+│   │   └── 5.2.6 — Compare measurements
 │   │
-│   ├── Lesson 5.3 — Feature matching
-│   │   ├── 5.3.1 — BFMatcher
-│   │   ├── 5.3.2 — Hamming distance
-│   │   ├── 5.3.3 — knnMatch
-│   │   ├── 5.3.4 — ratio test
-│   │   ├── 5.3.5 — cross-check
-│   │   └── 5.3.6 — draw correspondences
+│   ├── Lesson 5.3 — Describing Shapes
+│   │   ├── 5.3.1 — Polygon approximation
+│   │   ├── 5.3.2 — Convex hull
+│   │   ├── 5.3.3 — Minimum-area rectangle
+│   │   ├── 5.3.4 — Enclosing circle
+│   │   ├── 5.3.5 — Shape features
+│   │   └── 5.3.6 — Compare test objects
 │   │
-│   ├── Lesson 5.4 — Homography
-│   │   ├── 5.4.1 — Matched points
-│   │   ├── 5.4.2 — findHomography
-│   │   ├── 5.4.3 — RANSAC
-│   │   ├── 5.4.4 — inlier mask
-│   │   ├── 5.4.5 — projected corners
-│   │   └── 5.4.6 — verify alignment
+│   ├── Lesson 5.4 — Connected Components
+│   │   ├── 5.4.1 — Connectivity
+│   │   ├── 5.4.2 — Label image
+│   │   ├── 5.4.3 — Component count
+│   │   ├── 5.4.4 — Area and bounding statistics
+│   │   ├── 5.4.5 — Filter by size
+│   │   └── 5.4.6 — Verify results
 │   │
-│   └── Lesson 5.5 — Template matching
-│       ├── 5.5.1 — matchTemplate
-│       ├── 5.5.2 — scoring modes
-│       ├── 5.5.3 — minMaxLoc
-│       ├── 5.5.4 — search ROI
-│       ├── 5.5.5 — scale limitation
-│       └── 5.5.6 — inspect false match
+│   └── Lesson 5.5 — Segmenting by Color
+│       ├── 5.5.1 — HSV threshold range
+│       ├── 5.5.2 — inRange mask
+│       ├── 5.5.3 — Morphological cleanup
+│       ├── 5.5.4 — Candidate contours
+│       ├── 5.5.5 — Object centroid
+│       └── 5.5.6 — Lighting sensitivity
 │
-├── 06. Camera and video
+├── 06. Image features and matching
 │   │
-│   ├── Lesson 6.1 — Video capture
-│   │   ├── 6.1.1 — VideoCapture
-│   │   ├── 6.1.2 — file versus camera
-│   │   ├── 6.1.3 — read frames
-│   │   ├── 6.1.4 — frame rate
-│   │   ├── 6.1.5 — resolution
-│   │   └── 6.1.6 — release resources
+│   ├── Lesson 6.1 — Corners and Keypoints
+│   │   ├── 6.1.1 — Why feature points matter
+│   │   ├── 6.1.2 — Harris response
+│   │   ├── 6.1.3 — goodFeaturesToTrack
+│   │   ├── 6.1.4 — Threshold choice
+│   │   ├── 6.1.5 — Draw detected points
+│   │   └── 6.1.6 — Repeatability check
 │   │
-│   ├── Lesson 6.2 — Video writing
-│   │   ├── 6.2.1 — VideoWriter
-│   │   ├── 6.2.2 — codec selection
-│   │   ├── 6.2.3 — frame dimensions
-│   │   ├── 6.2.4 — FPS
-│   │   ├── 6.2.5 — output frame order
-│   │   └── 6.2.6 — verify playback
+│   ├── Lesson 6.2 — Feature Descriptors
+│   │   ├── 6.2.1 — Local patch representation
+│   │   ├── 6.2.2 — ORB keypoints
+│   │   ├── 6.2.3 — Binary descriptors
+│   │   ├── 6.2.4 — Descriptor arrays
+│   │   ├── 6.2.5 — Parameter limits
+│   │   └── 6.2.6 — Visualize keypoints
 │   │
-│   ├── Lesson 6.3 — Motion detection
-│   │   ├── 6.3.1 — Frame differencing
-│   │   ├── 6.3.2 — background subtraction
-│   │   ├── 6.3.3 — threshold
-│   │   ├── 6.3.4 — morphology
-│   │   ├── 6.3.5 — contour boxes
-│   │   └── 6.3.6 — false alarms
+│   ├── Lesson 6.3 — Comparing Local Features
+│   │   ├── 6.3.1 — Descriptor distances
+│   │   ├── 6.3.2 — BFMatcher
+│   │   ├── 6.3.3 — K-nearest matches
+│   │   ├── 6.3.4 — Ratio filtering
+│   │   ├── 6.3.5 — Draw accepted matches
+│   │   └── 6.3.6 — Reject false matches
 │   │
-│   ├── Lesson 6.4 — Optical flow
-│   │   ├── 6.4.1 — Sparse Lucas-Kanade
-│   │   ├── 6.4.2 — feature tracking
-│   │   ├── 6.4.3 — status mask
-│   │   ├── 6.4.4 — dense Farneback flow
-│   │   ├── 6.4.5 — visualize vectors
-│   │   └── 6.4.6 — motion limitations
+│   ├── Lesson 6.4 — Matching with Homography
+│   │   ├── 6.4.1 — Matched coordinate pairs
+│   │   ├── 6.4.2 — RANSAC outliers
+│   │   ├── 6.4.3 — findHomography
+│   │   ├── 6.4.4 — Inlier mask
+│   │   ├── 6.4.5 — Project reference corners
+│   │   └── 6.4.6 — Validate alignment
 │   │
-│   └── Lesson 6.5 — Object tracking
-│       ├── 6.5.1 — Supported tracker APIs
-│       ├── 6.5.2 — initialization ROI
-│       ├── 6.5.3 — update box
-│       ├── 6.5.4 — lost track
-│       ├── 6.5.5 — compatibility check
-│       └── 6.5.6 — evaluate sequence
+│   └── Lesson 6.5 — Template Matching
+│       ├── 6.5.1 — Template and search image
+│       ├── 6.5.2 — Sliding similarity
+│       ├── 6.5.3 — matchTemplate scores
+│       ├── 6.5.4 — Best position
+│       ├── 6.5.5 — Scale and rotation limits
+│       └── 6.5.6 — Test detection
 │   ────────────────────────────────────────
 │
-├── 07. Calibration and 3D
+├── 07. Video and temporal motion
 │   │
-│   ├── Lesson 7.1 — Camera calibration
-│   │   ├── 7.1.1 — Chessboard corners
-│   │   ├── 7.1.2 — object coordinates
-│   │   ├── 7.1.3 — image coordinates
-│   │   ├── 7.1.4 — calibration matrix
-│   │   ├── 7.1.5 — distortion coefficients
-│   │   └── 7.1.6 — reprojection error
+│   ├── Lesson 7.1 — Reading Video Frames
+│   │   ├── 7.1.1 — VideoCapture
+│   │   ├── 7.1.2 — Camera versus file
+│   │   ├── 7.1.3 — Frame loop
+│   │   ├── 7.1.4 — FPS and dimensions
+│   │   ├── 7.1.5 — Missing frame handling
+│   │   └── 7.1.6 — Release resources
 │   │
-│   ├── Lesson 7.2 — Image undistortion
-│   │   ├── 7.2.1 — Calibration result
-│   │   ├── 7.2.2 — undistort
-│   │   ├── 7.2.3 — optimal camera matrix
-│   │   ├── 7.2.4 — ROI
-│   │   ├── 7.2.5 — compare straight edges
-│   │   └── 7.2.6 — preserve dimensions
+│   ├── Lesson 7.2 — Writing Video Output
+│   │   ├── 7.2.1 — Output codec
+│   │   ├── 7.2.2 — VideoWriter
+│   │   ├── 7.2.3 — Fixed frame shape
+│   │   ├── 7.2.4 — Playback FPS
+│   │   ├── 7.2.5 — Frame sequence
+│   │   └── 7.2.6 — Verify video file
 │   │
-│   ├── Lesson 7.3 — Pose estimation
-│   │   ├── 7.3.1 — 2D-3D correspondences
-│   │   ├── 7.3.2 — solvePnP
-│   │   ├── 7.3.3 — rotation vector
-│   │   ├── 7.3.4 — translation vector
-│   │   ├── 7.3.5 — projectPoints
-│   │   └── 7.3.6 — verify reprojection
+│   ├── Lesson 7.3 — Detecting Motion
+│   │   ├── 7.3.1 — Consecutive frame difference
+│   │   ├── 7.3.2 — Background subtraction
+│   │   ├── 7.3.3 — Foreground mask
+│   │   ├── 7.3.4 — Noise removal
+│   │   ├── 7.3.5 — Bounding boxes
+│   │   └── 7.3.6 — False positive examples
 │   │
-│   ├── Lesson 7.4 — Stereo vision
-│   │   ├── 7.4.1 — Rectified image pair
-│   │   ├── 7.4.2 — disparity
-│   │   ├── 7.4.3 — StereoBM or SGBM
-│   │   ├── 7.4.4 — depth scale
-│   │   ├── 7.4.5 — invalid disparity
-│   │   └── 7.4.6 — visualize disparity
+│   ├── Lesson 7.4 — Optical Flow
+│   │   ├── 7.4.1 — Motion between frames
+│   │   ├── 7.4.2 — Sparse feature tracking
+│   │   ├── 7.4.3 — Lucas-Kanade status
+│   │   ├── 7.4.4 — Dense flow
+│   │   ├── 7.4.5 — Vector visualization
+│   │   └── 7.4.6 — Failure on occlusion
 │   │
-│   └── Lesson 7.5 — Image stitching
-│       ├── 7.5.1 — Feature correspondences
-│       ├── 7.5.2 — homography
-│       ├── 7.5.3 — canvas warping
-│       ├── 7.5.4 — seam and overlap
-│       ├── 7.5.5 — Stitcher API
-│       └── 7.5.6 — inspect panorama
+│   └── Lesson 7.5 — Tracking Objects
+│       ├── 7.5.1 — Initial region
+│       ├── 7.5.2 — Tracker choice and compatibility
+│       ├── 7.5.3 — Update operation
+│       ├── 7.5.4 — Bounding box history
+│       ├── 7.5.5 — Lost tracking
+│       └── 7.5.6 — Evaluate sequence
 │
-├── 08. DNN inference
+├── 08. Cameras and neural inference
 │   │
-│   ├── Lesson 8.1 — DNN model loading
-│   │   ├── 8.1.1 — Supported model formats
-│   │   ├── 8.1.2 — readNet
-│   │   ├── 8.1.3 — backend target
-│   │   ├── 8.1.4 — model input description
-│   │   ├── 8.1.5 — load errors
-│   │   └── 8.1.6 — inspect layers
+│   ├── Lesson 8.1 — Camera Calibration
+│   │   ├── 8.1.1 — Camera projection
+│   │   ├── 8.1.2 — Intrinsic matrix
+│   │   ├── 8.1.3 — Lens distortion
+│   │   ├── 8.1.4 — Calibration target
+│   │   ├── 8.1.5 — calibrateCamera outputs
+│   │   └── 8.1.6 — Reprojection error
 │   │
-│   ├── Lesson 8.2 — Image preprocessing for DNN
-│   │   ├── 8.2.1 — blobFromImage
-│   │   ├── 8.2.2 — resize policy
-│   │   ├── 8.2.3 — mean subtraction
-│   │   ├── 8.2.4 — scale factor
-│   │   ├── 8.2.5 — channel swap
-│   │   └── 8.2.6 — verify tensor shape
+│   ├── Lesson 8.2 — Correcting Camera Distortion
+│   │   ├── 8.2.1 — Distortion parameters
+│   │   ├── 8.2.2 — undistort
+│   │   ├── 8.2.3 — New camera matrix
+│   │   ├── 8.2.4 — Output region
+│   │   ├── 8.2.5 — Compare straight lines
+│   │   └── 8.2.6 — Validate image bounds
 │   │
-│   ├── Lesson 8.3 — Image classification
-│   │   ├── 8.3.1 — Network forward
-│   │   ├── 8.3.2 — output scores
-│   │   ├── 8.3.3 — labels
-│   │   ├── 8.3.4 — top-k
-│   │   ├── 8.3.5 — normalization assumptions
-│   │   └── 8.3.6 — sample prediction
+│   ├── Lesson 8.3 — Estimating Pose and Depth
+│   │   ├── 8.3.1 — 2D and 3D correspondences
+│   │   ├── 8.3.2 — solvePnP
+│   │   ├── 8.3.3 — Rotation and translation
+│   │   ├── 8.3.4 — Stereo disparity
+│   │   ├── 8.3.5 — Invalid depth values
+│   │   └── 8.3.6 — Verify reprojection
 │   │
-│   ├── Lesson 8.4 — Object detection
-│   │   ├── 8.4.1 — Detection model output
-│   │   ├── 8.4.2 — bounding box decode
-│   │   ├── 8.4.3 — confidence
-│   │   ├── 8.4.4 — NMS
-│   │   ├── 8.4.5 — class IDs
-│   │   └── 8.4.6 — overlay results
+│   ├── Lesson 8.4 — Neural Network Inference
+│   │   ├── 8.4.1 — Pretrained model format
+│   │   ├── 8.4.2 — OpenCV DNN loading
+│   │   ├── 8.4.3 — Input blob
+│   │   ├── 8.4.4 — Channel and scaling requirements
+│   │   ├── 8.4.5 — Forward output
+│   │   └── 8.4.6 — Verify model compatibility
 │   │
-│   └── Lesson 8.5 — Segmentation inference
-│       ├── 8.5.1 — Output tensor shape
-│       ├── 8.5.2 — class mask
-│       ├── 8.5.3 — resize mask
-│       ├── 8.5.4 — color palette
-│       ├── 8.5.5 — blending
-│       └── 8.5.6 — inspect boundaries
+│   └── Lesson 8.5 — Interpreting DNN Predictions
+│       ├── 8.5.1 — Classification scores
+│       ├── 8.5.2 — Detection coordinates
+│       ├── 8.5.3 — Confidence and NMS
+│       ├── 8.5.4 — Segmentation class mask
+│       ├── 8.5.5 — Overlay on image
+│       └── 8.5.6 — Compare ground truth
 │   ────────────────────────────────────────
 │
-└── 09. Applied projects
+└── 09. Applied vision systems
     │
-    ├── Lesson 9.1 — Document scanner
-    │   ├── 9.1.1 — Detect edges
-    │   ├── 9.1.2 — largest quadrilateral
-    │   ├── 9.1.3 — order corners
-    │   ├── 9.1.4 — perspective transform
-    │   ├── 9.1.5 — threshold
-    │   └── 9.1.6 — compare output
+    ├── Lesson 9.1 — Document Rectification Project
+    │   ├── 9.1.1 — Image acquisition
+    │   ├── 9.1.2 — Locate document edges
+    │   ├── 9.1.3 — Identify corners
+    │   ├── 9.1.4 — Perspective correction
+    │   ├── 9.1.5 — Readability enhancement
+    │   └── 9.1.6 — Verify output
     │
-    ├── Lesson 9.2 — Quality inspection
-    │   ├── 9.2.1 — Lighting normalization
-    │   ├── 9.2.2 — reference geometry
-    │   ├── 9.2.3 — defect mask
-    │   ├── 9.2.4 — connected components
-    │   ├── 9.2.5 — measurement
-    │   └── 9.2.6 — false positive check
+    ├── Lesson 9.2 — Visual Inspection Project
+    │   ├── 9.2.1 — Reference object
+    │   ├── 9.2.2 — Controlled lighting
+    │   ├── 9.2.3 — Defect segmentation
+    │   ├── 9.2.4 — Component measurements
+    │   ├── 9.2.5 — Threshold evaluation
+    │   └── 9.2.6 — Report errors
     │
-    ├── Lesson 9.3 — Traffic video analysis
-    │   ├── 9.3.1 — Frame capture
-    │   ├── 9.3.2 — supported detector
-    │   ├── 9.3.3 — object tracking
-    │   ├── 9.3.4 — anonymous counts
-    │   ├── 9.3.5 — aggregate statistics
-    │   └── 9.3.6 — evaluate errors
+    ├── Lesson 9.3 — Video Analytics Project
+    │   ├── 9.3.1 — Authorized video
+    │   ├── 9.3.2 — Frame processing
+    │   ├── 9.3.3 — Object detection
+    │   ├── 9.3.4 — Anonymous tracking counts
+    │   ├── 9.3.5 — Aggregate measurements
+    │   └── 9.3.6 — Validate sample results
     │
-    ├── Lesson 9.4 — Real-time vision pipeline
-    │   ├── 9.4.1 — Capture thread
-    │   ├── 9.4.2 — processing queue
-    │   ├── 9.4.3 — frame resizing
-    │   ├── 9.4.4 — inference or filters
-    │   ├── 9.4.5 — FPS timing
-    │   └── 9.4.6 — cleanup
+    ├── Lesson 9.4 — Real-Time Vision Pipeline
+    │   ├── 9.4.1 — Capture loop
+    │   ├── 9.4.2 — Frame queue
+    │   ├── 9.4.3 — Resize and processing stage
+    │   ├── 9.4.4 — Inference or algorithm
+    │   ├── 9.4.5 — Measure FPS and latency
+    │   └── 9.4.6 — Graceful cleanup
     │
-    └── Lesson 9.5 — Deployment and testing
-        ├── 9.5.1 — Dependency pinning
-        ├── 9.5.2 — headless runtime
-        ├── 9.5.3 — synthetic test images
-        ├── 9.5.4 — reproducible metrics
-        ├── 9.5.5 — input validation
-        └── 9.5.6 — benchmark report
+    └── Lesson 9.5 — Deploying and Testing Vision Code
+        ├── 9.5.1 — Headless dependencies
+        ├── 9.5.2 — Synthetic fixtures
+        ├── 9.5.3 — Input validation
+        ├── 9.5.4 — Resource checks
+        ├── 9.5.5 — Reproducible benchmark
+        └── 9.5.6 — Package application
 ```

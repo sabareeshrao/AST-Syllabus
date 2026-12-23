@@ -4,24 +4,24 @@ Subject SciPy
 
 create lesson 1.1 section:
 ```
-01. Numerical workflow
+01. Understanding SciPy
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Environment and modules
-│   │   ├── 1.1.1 — Install SciPy
-│   │   ├── 1.1.2 — NumPy dependency
-│   │   ├── 1.1.3 — module imports
-│   │   ├── 1.1.4 — version compatibility
-│   │   ├── 1.1.5 — simple array
-│   │   └── 1.1.6 — smoke test
+Lesson 1.1 — What Is SciPy?
+│   │   ├── 1.1.1 — Meaning of scientific computing
+│   │   ├── 1.1.2 — SciPy as a numerical algorithms library
+│   │   ├── 1.1.3 — Arrays as numerical inputs
+│   │   ├── 1.1.4 — Calculations and scientific analyses
+│   │   ├── 1.1.5 — Main submodules
+│   │   └── 1.1.6 — Examples from engineering and research
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Begin with the meaning of the tool in ordinary English, what goes in and what comes out, and a concrete use case. No installation or API syntax. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -29,24 +29,24 @@ Subject SciPy
 
 create lesson 1.2 section:
 ```
-01. Numerical workflow
+01. Understanding SciPy
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Array compatibility
-│   │   ├── 1.2.1 — NumPy ndarray
-│   │   ├── 1.2.2 — dtype
-│   │   ├── 1.2.3 — shape
-│   │   ├── 1.2.4 — broadcasting
-│   │   ├── 1.2.5 — finite checks
-│   │   └── 1.2.6 — SciPy function input
+Lesson 1.2 — Why Do We Need SciPy?
+│   │   ├── 1.2.1 — Limitations of manual numerical routines
+│   │   ├── 1.2.2 — Reusing established numerical algorithms
+│   │   ├── 1.2.3 — Accuracy and convergence needs
+│   │   ├── 1.2.4 — Efficient array-based operations
+│   │   ├── 1.2.5 — Solving real mathematical models
+│   │   └── 1.2.6 — When NumPy alone is sufficient
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Begin with the problem before the tool. Explain why a manual or previous approach is difficult, how the tool changes the workflow, and when not to use it. No installation or code tutorial. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -54,24 +54,24 @@ Subject SciPy
 
 create lesson 1.3 section:
 ```
-01. Numerical workflow
+01. Understanding SciPy
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Numerical precision
-│   │   ├── 1.3.1 — Floating-point rounding
-│   │   ├── 1.3.2 — absolute tolerance
-│   │   ├── 1.3.3 — relative tolerance
-│   │   ├── 1.3.4 — NaN and infinity
-│   │   ├── 1.3.5 — allclose comparison
-│   │   └── 1.3.6 — failure test
+Lesson 1.3 — SciPy in the Python Ecosystem
+│   │   ├── 1.3.1 — NumPy arrays and operations
+│   │   ├── 1.3.2 — SciPy numerical routines
+│   │   ├── 1.3.3 — Pandas tables
+│   │   ├── 1.3.4 — Matplotlib visualization
+│   │   ├── 1.3.5 — Scikit-learn estimators
+│   │   └── 1.3.6 — Selecting the right library
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain how each neighboring technology relates to this tool; avoid implying they are interchangeable. Use a layered architecture or direct comparison. No installation or API tutorial. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -79,24 +79,24 @@ Subject SciPy
 
 create lesson 1.4 section:
 ```
-01. Numerical workflow
+01. Understanding SciPy
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Random experiments
-│   │   ├── 1.4.1 — NumPy Generator
-│   │   ├── 1.4.2 — seeded samples
-│   │   ├── 1.4.3 — SciPy distribution integration
-│   │   ├── 1.4.4 — shape
-│   │   ├── 1.4.5 — reproducibility
-│   │   └── 1.4.6 — compare runs
+Lesson 1.4 — How Numerical SciPy Algorithms Work
+│   │   ├── 1.4.1 — Mathematical problem statement
+│   │   ├── 1.4.2 — Data and domain constraints
+│   │   ├── 1.4.3 — Algorithm selection
+│   │   ├── 1.4.4 — Approximation and tolerances
+│   │   ├── 1.4.5 — Result and diagnostic fields
+│   │   └── 1.4.6 — Validate against a known case
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Trace one small realistic example through the architecture component by component. Explain its mechanism without inventing internals. No API syntax before concepts. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -104,24 +104,24 @@ Subject SciPy
 
 create lesson 1.5 section:
 ```
-01. Numerical workflow
+01. Understanding SciPy
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Scientific workflow
-│   │   ├── 1.5.1 — Express numerical problem
-│   │   ├── 1.5.2 — choose submodule
-│   │   ├── 1.5.3 — units
-│   │   ├── 1.5.4 — validate input
-│   │   ├── 1.5.5 — inspect result object
-│   │   └── 1.5.6 — check residual
+Lesson 1.5 — Designing a Scientific Calculation
+│   │   ├── 1.5.1 — Define variables and units
+│   │   ├── 1.5.2 — Choose a mathematical formulation
+│   │   ├── 1.5.3 — Prepare inputs
+│   │   ├── 1.5.4 — Select method
+│   │   ├── 1.5.5 — Check numerical error
+│   │   └── 1.5.6 — Report reproducible result
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Start with a concrete requirement and derive design decisions, inputs, outputs and success checks. Explain the workflow without premature coding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -129,24 +129,24 @@ Subject SciPy
 
 create lesson 2.1 section:
 ```
-02. Linear algebra and sparse matrices
+02. First numerical calculations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Solving equations
-│   │   ├── 2.1.1 — scipy.linalg.solve
-│   │   ├── 2.1.2 — coefficient matrix
-│   │   ├── 2.1.3 — right-hand side
-│   │   ├── 2.1.4 — solution shape
-│   │   ├── 2.1.5 — singular matrix
-│   │   └── 2.1.6 — verify residual
+Lesson 2.1 — Scientific Python Setup
+│   │   ├── 2.1.1 — Python environment
+│   │   ├── 2.1.2 — Install NumPy and SciPy
+│   │   ├── 2.1.3 — Import submodules
+│   │   ├── 2.1.4 — Version check
+│   │   ├── 2.1.5 — Array example
+│   │   └── 2.1.6 — Smoke test
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain the role of scientific python setup in the SciPy workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -154,24 +154,24 @@ Subject SciPy
 
 create lesson 2.2 section:
 ```
-02. Linear algebra and sparse matrices
+02. First numerical calculations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Matrix decomposition
-│   │   ├── 2.2.1 — LU
-│   │   ├── 2.2.2 — QR
-│   │   ├── 2.2.3 — Cholesky
-│   │   ├── 2.2.4 — applicability
-│   │   ├── 2.2.5 — reconstruction
-│   │   └── 2.2.6 — compare residual
+Lesson 2.2 — Understanding Numeric Arrays
+│   │   ├── 2.2.1 — Array shape
+│   │   ├── 2.2.2 — Float precision
+│   │   ├── 2.2.3 — Dtypes
+│   │   ├── 2.2.4 — Broadcasting
+│   │   ├── 2.2.5 — Finite values
+│   │   └── 2.2.6 — Verify inputs
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain the role of understanding numeric arrays in the SciPy workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -179,24 +179,24 @@ Subject SciPy
 
 create lesson 2.3 section:
 ```
-02. Linear algebra and sparse matrices
+02. First numerical calculations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Eigenvalues and SVD
-│   │   ├── 2.3.1 — eig versus eigh
-│   │   ├── 2.3.2 — singular values
-│   │   ├── 2.3.3 — left and right vectors
-│   │   ├── 2.3.4 — rank estimate
-│   │   ├── 2.3.5 — reconstruction
-│   │   └── 2.3.6 — stability
+Lesson 2.3 — Numerical Error and Tolerance
+│   │   ├── 2.3.1 — Roundoff
+│   │   ├── 2.3.2 — Approximation error
+│   │   ├── 2.3.3 — Absolute versus relative tolerance
+│   │   ├── 2.3.4 — Compare floating values
+│   │   ├── 2.3.5 — NaN and infinity
+│   │   └── 2.3.6 — Diagnose failed calculation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain the role of numerical error and tolerance in the SciPy workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -204,24 +204,24 @@ Subject SciPy
 
 create lesson 2.4 section:
 ```
-02. Linear algebra and sparse matrices
+02. First numerical calculations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Sparse arrays and matrices
-│   │   ├── 2.4.1 — CSR
-│   │   ├── 2.4.2 — CSC
-│   │   ├── 2.4.3 — COO
-│   │   ├── 2.4.4 — sparse construction
-│   │   ├── 2.4.5 — indexing restrictions
-│   │   └── 2.4.6 — memory comparison
+Lesson 2.4 — Solving a Linear System
+│   │   ├── 2.4.1 — Equation coefficients
+│   │   ├── 2.4.2 — Matrix versus vector
+│   │   ├── 2.4.3 — scipy.linalg.solve
+│   │   ├── 2.4.4 — Singular system
+│   │   ├── 2.4.5 — Result shape
+│   │   └── 2.4.6 — Compute residual
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain the role of solving a linear system in the SciPy workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -229,24 +229,24 @@ Subject SciPy
 
 create lesson 2.5 section:
 ```
-02. Linear algebra and sparse matrices
+02. First numerical calculations
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Sparse solvers
-│   │   ├── 2.5.1 — spsolve
-│   │   ├── 2.5.2 — iterative solver
-│   │   ├── 2.5.3 — preconditioner concept
-│   │   ├── 2.5.4 — tolerance
-│   │   ├── 2.5.5 — convergence code
-│   │   └── 2.5.6 — residual check
+Lesson 2.5 — Matrix Factorizations
+│   │   ├── 2.5.1 — LU factorization
+│   │   ├── 2.5.2 — QR
+│   │   ├── 2.5.3 — Cholesky requirements
+│   │   ├── 2.5.4 — Reconstruct original matrix
+│   │   ├── 2.5.5 — Compare numeric error
+│   │   └── 2.5.6 — Choose method
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain the role of matrix factorizations in the SciPy workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -254,24 +254,24 @@ Subject SciPy
 
 create lesson 3.1 section:
 ```
-03. Optimization and root finding
+03. Linear algebra and optimization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.1 — Scalar minimization
-│   │   ├── 3.1.1 — minimize_scalar
-│   │   ├── 3.1.2 — bounded interval
-│   │   ├── 3.1.3 — objective function
-│   │   ├── 3.1.4 — result status
-│   │   ├── 3.1.5 — optimum value
-│   │   └── 3.1.6 — boundary check
+Lesson 3.1 — Eigenvalues and Singular Values
+│   │   ├── 3.1.1 — Interpret matrix directions
+│   │   ├── 3.1.2 — eig versus eigh
+│   │   ├── 3.1.3 — SVD factors
+│   │   ├── 3.1.4 — Rank
+│   │   ├── 3.1.5 — Reconstruct matrix
+│   │   └── 3.1.6 — Inspect stability
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -279,24 +279,24 @@ Subject SciPy
 
 create lesson 3.2 section:
 ```
-03. Optimization and root finding
+03. Linear algebra and optimization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.2 — Multivariable optimization
-│   │   ├── 3.2.1 — minimize
-│   │   ├── 3.2.2 — initial vector
-│   │   ├── 3.2.3 — gradients
-│   │   ├── 3.2.4 — bounds
-│   │   ├── 3.2.5 — constraints
-│   │   └── 3.2.6 — convergence report
+Lesson 3.2 — Representing Sparse Matrices
+│   │   ├── 3.2.1 — Many zero elements
+│   │   ├── 3.2.2 — COO construction
+│   │   ├── 3.2.3 — CSR and CSC
+│   │   ├── 3.2.4 — Sparse operations
+│   │   ├── 3.2.5 — Storage cost
+│   │   └── 3.2.6 — Compare dense and sparse
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -304,24 +304,24 @@ Subject SciPy
 
 create lesson 3.3 section:
 ```
-03. Optimization and root finding
+03. Linear algebra and optimization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.3 — Root finding
-│   │   ├── 3.3.1 — root_scalar
-│   │   ├── 3.3.2 — bracketing
-│   │   ├── 3.3.3 — Newton-style methods
-│   │   ├── 3.3.4 — root function
-│   │   ├── 3.3.5 — convergence flag
-│   │   └── 3.3.6 — substitute result
+Lesson 3.3 — Solving Sparse Systems
+│   │   ├── 3.3.1 — Sparse direct solver
+│   │   ├── 3.3.2 — Iterative method
+│   │   ├── 3.3.3 — Initial guess
+│   │   ├── 3.3.4 — Tolerance and convergence
+│   │   ├── 3.3.5 — Residual
+│   │   └── 3.3.6 — Memory comparison
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -329,24 +329,24 @@ Subject SciPy
 
 create lesson 3.4 section:
 ```
-03. Optimization and root finding
+03. Linear algebra and optimization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.4 — Least squares
-│   │   ├── 3.4.1 — least_squares
-│   │   ├── 3.4.2 — residual vector
-│   │   ├── 3.4.3 — initial parameters
-│   │   ├── 3.4.4 — robust loss
-│   │   ├── 3.4.5 — bounds
-│   │   └── 3.4.6 — inspect residuals
+Lesson 3.4 — Minimizing a Scalar Function
+│   │   ├── 3.4.1 — Objective function
+│   │   ├── 3.4.2 — Search interval
+│   │   ├── 3.4.3 — minimize_scalar
+│   │   ├── 3.4.4 — Optimum
+│   │   ├── 3.4.5 — Convergence result
+│   │   └── 3.4.6 — Check endpoints
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -354,24 +354,24 @@ Subject SciPy
 
 create lesson 3.5 section:
 ```
-03. Optimization and root finding
+03. Linear algebra and optimization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.5 — Curve fitting
-│   │   ├── 3.5.1 — curve_fit
-│   │   ├── 3.5.2 — model equation
-│   │   ├── 3.5.3 — x and y data
-│   │   ├── 3.5.4 — starting values
-│   │   ├── 3.5.5 — parameter covariance
-│   │   └── 3.5.6 — residual plot
+Lesson 3.5 — Multivariable Optimization
+│   │   ├── 3.5.1 — Parameter vector
+│   │   ├── 3.5.2 — minimize
+│   │   ├── 3.5.3 — Gradients
+│   │   ├── 3.5.4 — Bounds and constraints
+│   │   ├── 3.5.5 — Result status
+│   │   └── 3.5.6 — Sensitivity to initial guess
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -379,24 +379,24 @@ Subject SciPy
 
 create lesson 4.1 section:
 ```
-04. Integration and interpolation
+04. Fitting, integration and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.1 — Quadrature
-│   │   ├── 4.1.1 — quad
-│   │   ├── 4.1.2 — integrand
-│   │   ├── 4.1.3 — integration limits
-│   │   ├── 4.1.4 — error estimate
-│   │   ├── 4.1.5 — singular behavior
-│   │   └── 4.1.6 — known-integral check
+Lesson 4.1 — Root Finding
+│   │   ├── 4.1.1 — Equation equal to zero
+│   │   ├── 4.1.2 — Bracketing
+│   │   ├── 4.1.3 — root_scalar
+│   │   ├── 4.1.4 — Method selection
+│   │   ├── 4.1.5 — Convergence
+│   │   └── 4.1.6 — Substitute root into equation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -404,24 +404,24 @@ Subject SciPy
 
 create lesson 4.2 section:
 ```
-04. Integration and interpolation
+04. Fitting, integration and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.2 — Sampled integration
-│   │   ├── 4.2.1 — trapezoid
-│   │   ├── 4.2.2 — simpson
-│   │   ├── 4.2.3 — sample spacing
-│   │   ├── 4.2.4 — cumulative integration
-│   │   ├── 4.2.5 — irregular sampling
-│   │   └── 4.2.6 — compare estimates
+Lesson 4.2 — Fitting Parameters
+│   │   ├── 4.2.1 — Model function
+│   │   ├── 4.2.2 — Residuals
+│   │   ├── 4.2.3 — least_squares
+│   │   ├── 4.2.4 — curve_fit
+│   │   ├── 4.2.5 — Initial guess and bounds
+│   │   └── 4.2.6 — Compare fitted model
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -429,24 +429,24 @@ Subject SciPy
 
 create lesson 4.3 section:
 ```
-04. Integration and interpolation
+04. Fitting, integration and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.3 — Differential equations
-│   │   ├── 4.3.1 — solve_ivp
-│   │   ├── 4.3.2 — derivative function
-│   │   ├── 4.3.3 — initial state
-│   │   ├── 4.3.4 — time span
-│   │   ├── 4.3.5 — tolerances
-│   │   └── 4.3.6 — plot solution
+Lesson 4.3 — Integrating Functions
+│   │   ├── 4.3.1 — Area under curve
+│   │   ├── 4.3.2 — Integrand and limits
+│   │   ├── 4.3.3 — quad
+│   │   ├── 4.3.4 — Error estimate
+│   │   ├── 4.3.5 — Infinite or difficult limits
+│   │   └── 4.3.6 — Verify known integral
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -454,24 +454,24 @@ Subject SciPy
 
 create lesson 4.4 section:
 ```
-04. Integration and interpolation
+04. Fitting, integration and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.4 — One-dimensional interpolation
-│   │   ├── 4.4.1 — CubicSpline
-│   │   ├── 4.4.2 — PchipInterpolator
-│   │   ├── 4.4.3 — sorted knots
-│   │   ├── 4.4.4 — boundary conditions
-│   │   ├── 4.4.5 — extrapolation policy
-│   │   └── 4.4.6 — error check
+Lesson 4.4 — Integrating Samples
+│   │   ├── 4.4.1 — Sample spacing
+│   │   ├── 4.4.2 — Trapezoid method
+│   │   ├── 4.4.3 — Simpson method
+│   │   ├── 4.4.4 — Cumulative integral
+│   │   ├── 4.4.5 — Irregular measurements
+│   │   └── 4.4.6 — Compare estimates
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -479,24 +479,24 @@ Subject SciPy
 
 create lesson 4.5 section:
 ```
-04. Integration and interpolation
+04. Fitting, integration and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.5 — Multidimensional interpolation
-│   │   ├── 4.5.1 — RegularGridInterpolator
-│   │   ├── 4.5.2 — griddata
-│   │   ├── 4.5.3 — coordinate arrays
-│   │   ├── 4.5.4 — method choice
-│   │   ├── 4.5.5 — out-of-bounds handling
-│   │   └── 4.5.6 — compare estimates
+Lesson 4.5 — Differential Equation Models
+│   │   ├── 4.5.1 — Derivative function
+│   │   ├── 4.5.2 — Initial condition
+│   │   ├── 4.5.3 — solve_ivp
+│   │   ├── 4.5.4 — Time points
+│   │   ├── 4.5.5 — Tolerance
+│   │   └── 4.5.6 — Plot and verify solution
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -504,24 +504,24 @@ Subject SciPy
 
 create lesson 5.1 section:
 ```
-05. Statistics
+05. Statistics and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.1 — Probability distributions
-│   │   ├── 5.1.1 — stats distribution objects
-│   │   ├── 5.1.2 — parameters
-│   │   ├── 5.1.3 — pdf and cdf
-│   │   ├── 5.1.4 — ppf
-│   │   ├── 5.1.5 — rvs
-│   │   └── 5.1.6 — numerical example
+Lesson 5.1 — Interpolation Between Measurements
+│   │   ├── 5.1.1 — Known sample knots
+│   │   ├── 5.1.2 — Interpolation versus extrapolation
+│   │   ├── 5.1.3 — CubicSpline
+│   │   ├── 5.1.4 — PchipInterpolator
+│   │   ├── 5.1.5 — Multi-dimensional grids
+│   │   └── 5.1.6 — Check prediction error
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -529,24 +529,24 @@ Subject SciPy
 
 create lesson 5.2 section:
 ```
-05. Statistics
+05. Statistics and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.2 — Descriptive and robust statistics
-│   │   ├── 5.2.1 — describe
-│   │   ├── 5.2.2 — variation
-│   │   ├── 5.2.3 — skewness
-│   │   ├── 5.2.4 — kurtosis
-│   │   ├── 5.2.5 — median absolute deviation
-│   │   └── 5.2.6 — outlier comparison
+Lesson 5.2 — Working with Distributions
+│   │   ├── 5.2.1 — Distribution parameters
+│   │   ├── 5.2.2 — Probability density
+│   │   ├── 5.2.3 — Cumulative probability
+│   │   ├── 5.2.4 — Quantile
+│   │   ├── 5.2.5 — Random samples
+│   │   └── 5.2.6 — Verify numeric probabilities
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -554,24 +554,24 @@ Subject SciPy
 
 create lesson 5.3 section:
 ```
-05. Statistics
+05. Statistics and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.3 — Hypothesis tests
-│   │   ├── 5.3.1 — ttest_ind
-│   │   ├── 5.3.2 — paired test
-│   │   ├── 5.3.3 — nonparametric alternative
-│   │   ├── 5.3.4 — assumptions
-│   │   ├── 5.3.5 — p-value and effect interpretation
-│   │   └── 5.3.6 — synthetic example
+Lesson 5.3 — Describing Sample Data
+│   │   ├── 5.3.1 — Mean and variance
+│   │   ├── 5.3.2 — Skewness
+│   │   ├── 5.3.3 — Kurtosis
+│   │   ├── 5.3.4 — Robust spread
+│   │   ├── 5.3.5 — Missing values
+│   │   └── 5.3.6 — Interpret statistics
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -579,24 +579,24 @@ Subject SciPy
 
 create lesson 5.4 section:
 ```
-05. Statistics
+05. Statistics and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.4 — Correlation and association
-│   │   ├── 5.4.1 — pearsonr
-│   │   ├── 5.4.2 — spearmanr
-│   │   ├── 5.4.3 — rank ties
-│   │   ├── 5.4.4 — significance
-│   │   ├── 5.4.5 — confidence interpretation
-│   │   └── 5.4.6 — nonlinear example
+Lesson 5.4 — Testing Hypotheses
+│   │   ├── 5.4.1 — Null and alternative
+│   │   ├── 5.4.2 — Test assumptions
+│   │   ├── 5.4.3 — t-tests
+│   │   ├── 5.4.4 — Nonparametric options
+│   │   ├── 5.4.5 — p-value
+│   │   └── 5.4.6 — Effect and uncertainty
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -604,24 +604,24 @@ Subject SciPy
 
 create lesson 5.5 section:
 ```
-05. Statistics
+05. Statistics and interpolation
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.5 — Distribution fitting and resampling
-│   │   ├── 5.5.1 — fit supported distributions
-│   │   ├── 5.5.2 — empirical comparison
-│   │   ├── 5.5.3 — bootstrap
-│   │   ├── 5.5.4 — confidence intervals
-│   │   ├── 5.5.5 — random seed
-│   │   └── 5.5.6 — goodness check
+Lesson 5.5 — Correlation and Resampling
+│   │   ├── 5.5.1 — Pearson and Spearman
+│   │   ├── 5.5.2 — Meaning of association
+│   │   ├── 5.5.3 — Bootstrap sample
+│   │   ├── 5.5.4 — Confidence interval
+│   │   ├── 5.5.5 — Random seed
+│   │   └── 5.5.6 — Correlation limitations
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -629,24 +629,24 @@ Subject SciPy
 
 create lesson 6.1 section:
 ```
-06. Signal and spatial processing
+06. Signals, spatial data and images
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.1 — Signal filtering
-│   │   ├── 6.1.1 — Butterworth design
-│   │   ├── 6.1.2 — sample rate
-│   │   ├── 6.1.3 — cutoff
-│   │   ├── 6.1.4 — SOS representation
-│   │   ├── 6.1.5 — sosfiltfilt
-│   │   └── 6.1.6 — compare filtered signal
+Lesson 6.1 — Digital Signal Filtering
+│   │   ├── 6.1.1 — Samples and sample rate
+│   │   ├── 6.1.2 — Noise frequency
+│   │   ├── 6.1.3 — Filter cutoff
+│   │   ├── 6.1.4 — SOS filter design
+│   │   ├── 6.1.5 — Apply filter
+│   │   └── 6.1.6 — Compare waveforms
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -654,24 +654,24 @@ Subject SciPy
 
 create lesson 6.2 section:
 ```
-06. Signal and spatial processing
+06. Signals, spatial data and images
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.2 — Frequency analysis
-│   │   ├── 6.2.1 — scipy.fft
-│   │   ├── 6.2.2 — frequency bins
-│   │   ├── 6.2.3 — magnitude spectrum
-│   │   ├── 6.2.4 — sampling frequency
-│   │   ├── 6.2.5 — windowing
-│   │   └── 6.2.6 — peak inspection
+Lesson 6.2 — Frequency Analysis
+│   │   ├── 6.2.1 — Fourier transform intuition
+│   │   ├── 6.2.2 — scipy.fft
+│   │   ├── 6.2.3 — Frequency bins
+│   │   ├── 6.2.4 — Magnitude spectrum
+│   │   ├── 6.2.5 — Window effects
+│   │   └── 6.2.6 — Detect frequency component
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -679,24 +679,24 @@ Subject SciPy
 
 create lesson 6.3 section:
 ```
-06. Signal and spatial processing
+06. Signals, spatial data and images
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.3 — Peak detection
-│   │   ├── 6.3.1 — find_peaks
-│   │   ├── 6.3.2 — height
-│   │   ├── 6.3.3 — prominence
-│   │   ├── 6.3.4 — distance
-│   │   ├── 6.3.5 — peak properties
-│   │   └── 6.3.6 — validate peaks
+Lesson 6.3 — Finding Signal Peaks
+│   │   ├── 6.3.1 — Local maxima
+│   │   ├── 6.3.2 — Height and prominence
+│   │   ├── 6.3.3 — Peak distance
+│   │   ├── 6.3.4 — find_peaks
+│   │   ├── 6.3.5 — Properties output
+│   │   └── 6.3.6 — Verify against sample signal
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -704,24 +704,24 @@ Subject SciPy
 
 create lesson 6.4 section:
 ```
-06. Signal and spatial processing
+06. Signals, spatial data and images
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.4 — Spatial distances
-│   │   ├── 6.4.1 — distance.cdist
-│   │   ├── 6.4.2 — distance.pdist
-│   │   ├── 6.4.3 — metric parameter
-│   │   ├── 6.4.4 — squareform
-│   │   ├── 6.4.5 — pairwise shapes
-│   │   └── 6.4.6 — inspect nearest pairs
+Lesson 6.4 — Spatial Distance and Neighbors
+│   │   ├── 6.4.1 — Coordinates
+│   │   ├── 6.4.2 — Distance metrics
+│   │   ├── 6.4.3 — Pairwise distances
+│   │   ├── 6.4.4 — KDTree
+│   │   ├── 6.4.5 — Query neighbors
+│   │   └── 6.4.6 — Compare brute force
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -729,24 +729,24 @@ Subject SciPy
 
 create lesson 6.5 section:
 ```
-06. Signal and spatial processing
+06. Signals, spatial data and images
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.5 — Nearest-neighbor search
-│   │   ├── 6.5.1 — KDTree
-│   │   ├── 6.5.2 — spatial coordinates
-│   │   ├── 6.5.3 — k query
-│   │   ├── 6.5.4 — distance bounds
-│   │   ├── 6.5.5 — ball query
-│   │   └── 6.5.6 — compare brute force
+Lesson 6.5 — Image Array Processing
+│   │   ├── 6.5.1 — ndimage submodule
+│   │   ├── 6.5.2 — Gaussian and median filters
+│   │   ├── 6.5.3 — Boundary modes
+│   │   ├── 6.5.4 — Rotation and shift
+│   │   ├── 6.5.5 — Interpolation order
+│   │   └── 6.5.6 — Inspect output
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -754,24 +754,24 @@ Subject SciPy
 
 create lesson 7.1 section:
 ```
-07. Image and applied projects
+07. Practical scientific projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.1 — Array image filters
-│   │   ├── 7.1.1 — ndimage.gaussian_filter
-│   │   ├── 7.1.2 — median_filter
-│   │   ├── 7.1.3 — boundary modes
-│   │   ├── 7.1.4 — channels
-│   │   ├── 7.1.5 — inspect difference
-│   │   └── 7.1.6 — benchmark
+Lesson 7.1 — Special Mathematical Functions
+│   │   ├── 7.1.1 — Numerical special functions
+│   │   ├── 7.1.2 — Gamma
+│   │   ├── 7.1.3 — Error function
+│   │   ├── 7.1.4 — Valid domains
+│   │   ├── 7.1.5 — Stable computation
+│   │   └── 7.1.6 — Verify reference values
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -779,24 +779,24 @@ Subject SciPy
 
 create lesson 7.2 section:
 ```
-07. Image and applied projects
+07. Practical scientific projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.2 — Multidimensional transformations
-│   │   ├── 7.2.1 — ndimage.rotate
-│   │   ├── 7.2.2 — shift
-│   │   ├── 7.2.3 — spline order
-│   │   ├── 7.2.4 — coordinate mapping
-│   │   ├── 7.2.5 — fill value
-│   │   └── 7.2.6 — output comparison
+Lesson 7.2 — Reproducible Experiments
+│   │   ├── 7.2.1 — Random Generator
+│   │   ├── 7.2.2 — Seed
+│   │   ├── 7.2.3 — Input and parameter record
+│   │   ├── 7.2.4 — Version pinning
+│   │   ├── 7.2.5 — Reference checks
+│   │   └── 7.2.6 — Record outputs
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -804,24 +804,24 @@ Subject SciPy
 
 create lesson 7.3 section:
 ```
-07. Image and applied projects
+07. Practical scientific projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.3 — Special functions
-│   │   ├── 7.3.1 — scipy.special
-│   │   ├── 7.3.2 — gamma function
-│   │   ├── 7.3.3 — erf
-│   │   ├── 7.3.4 — stable evaluation
-│   │   ├── 7.3.5 — domain restrictions
-│   │   └── 7.3.6 — compare known values
+Lesson 7.3 — Curve-Fitting Project
+│   │   ├── 7.3.1 — Synthetic measurement data
+│   │   ├── 7.3.2 — Fit model parameters
+│   │   ├── 7.3.3 — Assess residuals
+│   │   ├── 7.3.4 — Quantify parameter uncertainty
+│   │   ├── 7.3.5 — Test prediction
+│   │   └── 7.3.6 — Report findings
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -829,24 +829,24 @@ Subject SciPy
 
 create lesson 7.4 section:
 ```
-07. Image and applied projects
+07. Practical scientific projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.4 — Scientific computation project
-│   │   ├── 7.4.1 — Synthetic measurements
-│   │   ├── 7.4.2 — fit model
-│   │   ├── 7.4.3 — quantify error
-│   │   ├── 7.4.4 — integrate prediction
-│   │   ├── 7.4.5 — sensitivity test
-│   │   └── 7.4.6 — reproducible report
+Lesson 7.4 — Signal Processing Project
+│   │   ├── 7.4.1 — Sample waveform
+│   │   ├── 7.4.2 — Filter noise
+│   │   ├── 7.4.3 — Analyze spectrum
+│   │   ├── 7.4.4 — Detect feature peaks
+│   │   ├── 7.4.5 — Compare with known signal
+│   │   └── 7.4.6 — Document error
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -854,23 +854,23 @@ Subject SciPy
 
 create lesson 7.5 section:
 ```
-07. Image and applied projects
+07. Practical scientific projects
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.5 — Signal analysis project
-│   │   ├── 7.5.1 — Load samples
-│   │   ├── 7.5.2 — remove noise
-│   │   ├── 7.5.3 — frequency spectrum
-│   │   ├── 7.5.4 — peak detection
-│   │   ├── 7.5.5 — validate target
-│   │   └── 7.5.6 — report uncertainty
+Lesson 7.5 — Scientific Modeling Capstone
+│   │   ├── 7.5.1 — Define engineering model
+│   │   ├── 7.5.2 — Choose numerical solver
+│   │   ├── 7.5.3 — Validate units and assumptions
+│   │   ├── 7.5.4 — Sensitivity analysis
+│   │   ├── 7.5.5 — Reproduce results
+│   │   └── 7.5.6 — Deliver report and code
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic SciPy example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small numerical arrays with stated units, dtype, domain assumptions and tolerance; show inputs, numerical output and an independent residual or reference check. Distinguish library behavior from mathematical theory. Verify the current release, supported APIs and imports against https://docs.scipy.org/doc/scipy/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with SciPy. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use small numerical problems with explicit units, domains, array shapes and tolerances. Validate through residuals or reference results. Verify version-sensitive features, imports and APIs against https://docs.scipy.org/doc/scipy/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===

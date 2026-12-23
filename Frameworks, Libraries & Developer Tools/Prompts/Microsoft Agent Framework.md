@@ -4,24 +4,24 @@ Subject Microsoft Agent Framework
 
 create lesson 1.1 section:
 ```
-01. Getting started
+01. Understanding Microsoft Agent Framework
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Environment setup
-│   │   ├── 1.1.1 — Python project
-│   │   ├── 1.1.2 — supported package release
-│   │   ├── 1.1.3 — dependency installation
-│   │   ├── 1.1.4 — provider credentials
-│   │   ├── 1.1.5 — import test
-│   │   └── 1.1.6 — version check
+Lesson 1.1 — What Is Microsoft Agent Framework?
+│   │   ├── 1.1.1 — AI agent definition
+│   │   ├── 1.1.2 — Agent framework versus language model
+│   │   ├── 1.1.3 — Framework purpose
+│   │   ├── 1.1.4 — Agents and workflows
+│   │   ├── 1.1.5 — Supported implementation ecosystems
+│   │   └── 1.1.6 — Example enterprise assistant
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Begin with the meaning of the tool in ordinary English, what goes in and what comes out, and a concrete use case. No installation or API syntax. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -29,24 +29,24 @@ Subject Microsoft Agent Framework
 
 create lesson 1.2 section:
 ```
-01. Getting started
+01. Understanding Microsoft Agent Framework
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Framework building blocks
-│   │   ├── 1.2.1 — Agent abstraction
-│   │   ├── 1.2.2 — model client
-│   │   ├── 1.2.3 — instructions
-│   │   ├── 1.2.4 — tools
-│   │   ├── 1.2.5 — session state
-│   │   └── 1.2.6 — workflow distinction
+Lesson 1.2 — Why Use an Agent Framework?
+│   │   ├── 1.2.1 — Manual model and tool coordination
+│   │   ├── 1.2.2 — State across turns
+│   │   ├── 1.2.3 — Multi-step tasks
+│   │   ├── 1.2.4 — Reliable control flow
+│   │   ├── 1.2.5 — Integration and operational needs
+│   │   └── 1.2.6 — When ordinary automation is sufficient
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Begin with the problem before the tool. Explain why a manual or previous approach is difficult, how the tool changes the workflow, and when not to use it. No installation or code tutorial. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -54,24 +54,24 @@ Subject Microsoft Agent Framework
 
 create lesson 1.3 section:
 ```
-01. Getting started
+01. Understanding Microsoft Agent Framework
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Model clients
-│   │   ├── 1.3.1 — Provider selection
-│   │   ├── 1.3.2 — endpoint configuration
-│   │   ├── 1.3.3 — model identifier
-│   │   ├── 1.3.4 — authentication
-│   │   ├── 1.3.5 — request options
-│   │   └── 1.3.6 — sample completion
+Lesson 1.3 — Microsoft Agent Framework in the Ecosystem
+│   │   ├── 1.3.1 — Relationship to Semantic Kernel and AutoGen lineage
+│   │   ├── 1.3.2 — Model provider independence
+│   │   ├── 1.3.3 — Microsoft Foundry and other providers
+│   │   ├── 1.3.4 — Python and C# SDK paths
+│   │   ├── 1.3.5 — MCP integration role
+│   │   └── 1.3.6 — Comparing general agent runtimes
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain how each neighboring technology relates to this tool; avoid implying they are interchangeable. Use a layered architecture or direct comparison. No installation or API tutorial. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -79,24 +79,24 @@ Subject Microsoft Agent Framework
 
 create lesson 1.4 section:
 ```
-01. Getting started
+01. Understanding Microsoft Agent Framework
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — First agent
-│   │   ├── 1.4.1 — Construct agent
-│   │   ├── 1.4.2 — assign instructions
-│   │   ├── 1.4.3 — attach model client
-│   │   ├── 1.4.4 — run request
-│   │   ├── 1.4.5 — inspect output
-│   │   └── 1.4.6 — handle empty response
+Lesson 1.4 — How an Agent Works Internally
+│   │   ├── 1.4.1 — Model client
+│   │   ├── 1.4.2 — Agent instructions
+│   │   ├── 1.4.3 — Tool registry
+│   │   ├── 1.4.4 — Session and context providers
+│   │   ├── 1.4.5 — Middleware and execution loop
+│   │   └── 1.4.6 — Trace a user request
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Trace one small realistic example through the architecture component by component. Explain its mechanism without inventing internals. No API syntax before concepts. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -104,24 +104,24 @@ Subject Microsoft Agent Framework
 
 create lesson 1.5 section:
 ```
-01. Getting started
+01. Understanding Microsoft Agent Framework
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Streaming responses
-│   │   ├── 1.5.1 — Streaming run interface
-│   │   ├── 1.5.2 — update events
-│   │   ├── 1.5.3 — text deltas
-│   │   ├── 1.5.4 — final aggregation
-│   │   ├── 1.5.5 — error boundaries
-│   │   └── 1.5.6 — latency test
+Lesson 1.5 — Agents Versus Workflows
+│   │   ├── 1.5.1 — Model-selected action
+│   │   ├── 1.5.2 — Deterministic execution path
+│   │   ├── 1.5.3 — Agent as a workflow component
+│   │   ├── 1.5.4 — Executors and messages
+│   │   ├── 1.5.5 — Human decision boundaries
+│   │   └── 1.5.6 — Choose a suitable design
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Start with a concrete requirement and derive design decisions, inputs, outputs and success checks. Explain the workflow without premature coding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -129,24 +129,24 @@ Subject Microsoft Agent Framework
 
 create lesson 2.1 section:
 ```
-02. Tools and structured outputs
+02. Creating the first agent
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Function tools
-│   │   ├── 2.1.1 — Typed arguments
-│   │   ├── 2.1.2 — tool metadata
-│   │   ├── 2.1.3 — tool registration
-│   │   ├── 2.1.4 — invocation results
-│   │   ├── 2.1.5 — mock function
-│   │   └── 2.1.6 — inspect tool trace
+Lesson 2.1 — Development Setup
+│   │   ├── 2.1.1 — Python environment
+│   │   ├── 2.1.2 — Current supported SDK
+│   │   ├── 2.1.3 — Install package
+│   │   ├── 2.1.4 — Provider configuration
+│   │   ├── 2.1.5 — Test model connection
+│   │   └── 2.1.6 — Verify release and capabilities
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain the role of development setup in the Microsoft Agent Framework workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -154,24 +154,24 @@ Subject Microsoft Agent Framework
 
 create lesson 2.2 section:
 ```
-02. Tools and structured outputs
+02. Creating the first agent
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Tool validation
-│   │   ├── 2.2.1 — Input schema
-│   │   ├── 2.2.2 — value constraints
-│   │   ├── 2.2.3 — authorization checks
-│   │   ├── 2.2.4 — tool exceptions
-│   │   ├── 2.2.5 — error response
-│   │   └── 2.2.6 — negative test
+Lesson 2.2 — Model Client Fundamentals
+│   │   ├── 2.2.1 — Provider endpoint
+│   │   ├── 2.2.2 — Model identifier
+│   │   ├── 2.2.3 — Messages and roles
+│   │   ├── 2.2.4 — Inference settings
+│   │   ├── 2.2.5 — Returned response
+│   │   └── 2.2.6 — Model-client mock
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain the role of model client fundamentals in the Microsoft Agent Framework workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -179,24 +179,24 @@ Subject Microsoft Agent Framework
 
 create lesson 2.3 section:
 ```
-02. Tools and structured outputs
+02. Creating the first agent
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Structured output
-│   │   ├── 2.3.1 — Output schema
-│   │   ├── 2.3.2 — provider support
-│   │   ├── 2.3.3 — validation
-│   │   ├── 2.3.4 — parse failures
-│   │   ├── 2.3.5 — retries
-│   │   └── 2.3.6 — fixture output
+Lesson 2.3 — Agent Definition
+│   │   ├── 2.3.1 — Agent name and purpose
+│   │   ├── 2.3.2 — Instructions
+│   │   ├── 2.3.3 — Model attachment
+│   │   ├── 2.3.4 — Create agent
+│   │   ├── 2.3.5 — Run a question
+│   │   └── 2.3.6 — Inspect return value
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain the role of agent definition in the Microsoft Agent Framework workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -204,24 +204,24 @@ Subject Microsoft Agent Framework
 
 create lesson 2.4 section:
 ```
-02. Tools and structured outputs
+02. Creating the first agent
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — Tool approval
-│   │   ├── 2.4.1 — Approval requirements
-│   │   ├── 2.4.2 — pending requests
-│   │   ├── 2.4.3 — approve or reject
-│   │   ├── 2.4.4 — session continuity
-│   │   ├── 2.4.5 — avoid duplicate execution
-│   │   └── 2.4.6 — test denial
+Lesson 2.4 — Understanding Agent Runs
+│   │   ├── 2.4.1 — Input message
+│   │   ├── 2.4.2 — Context assembly
+│   │   ├── 2.4.3 — Model invocation
+│   │   ├── 2.4.4 — Returned text
+│   │   ├── 2.4.5 — Streaming updates
+│   │   └── 2.4.6 — Inspect error events
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain the role of understanding agent runs in the Microsoft Agent Framework workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -229,24 +229,24 @@ Subject Microsoft Agent Framework
 
 create lesson 2.5 section:
 ```
-02. Tools and structured outputs
+02. Creating the first agent
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — MCP integration
-│   │   ├── 2.5.1 — MCP client support
-│   │   ├── 2.5.2 — server configuration
-│   │   ├── 2.5.3 — discover tools
-│   │   ├── 2.5.4 — authorization scope
-│   │   ├── 2.5.5 — read-only example
-│   │   └── 2.5.6 — inspect failure
+Lesson 2.5 — Structured Agent Output
+│   │   ├── 2.5.1 — Required fields
+│   │   ├── 2.5.2 — Schema options
+│   │   ├── 2.5.3 — Provider compatibility
+│   │   ├── 2.5.4 — Parsing response
+│   │   ├── 2.5.5 — Validate fields
+│   │   └── 2.5.6 — Test invalid response
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain the role of structured agent output in the Microsoft Agent Framework workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -254,24 +254,24 @@ Subject Microsoft Agent Framework
 
 create lesson 3.1 section:
 ```
-03. Sessions and context
+03. Tools and interaction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.1 — Agent sessions
-│   │   ├── 3.1.1 — Create session
-│   │   ├── 3.1.2 — associate user identity
-│   │   ├── 3.1.3 — maintain turns
-│   │   ├── 3.1.4 — session reuse
-│   │   ├── 3.1.5 — reset conversation
-│   │   └── 3.1.6 — isolation test
+Lesson 3.1 — Function Tools
+│   │   ├── 3.1.1 — Why agents need external functions
+│   │   ├── 3.1.2 — Typed parameters
+│   │   ├── 3.1.3 — Descriptions
+│   │   ├── 3.1.4 — Registration
+│   │   ├── 3.1.5 — Invocation
+│   │   └── 3.1.6 — Trace synthetic result
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -279,24 +279,24 @@ Subject Microsoft Agent Framework
 
 create lesson 3.2 section:
 ```
-03. Sessions and context
+03. Tools and interaction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.2 — Context providers
-│   │   ├── 3.2.1 — Provider lifecycle
-│   │   ├── 3.2.2 — retrieve contextual facts
-│   │   ├── 3.2.3 — inject context
-│   │   ├── 3.2.4 — source attribution
-│   │   ├── 3.2.5 — token limits
-│   │   └── 3.2.6 — verify context
+Lesson 3.2 — Tool Calling Lifecycle
+│   │   ├── 3.2.1 — Model proposes call
+│   │   ├── 3.2.2 — Framework validates arguments
+│   │   ├── 3.2.3 — Function dispatch
+│   │   ├── 3.2.4 — Tool result
+│   │   ├── 3.2.5 — Follow-up model request
+│   │   └── 3.2.6 — Bound loop
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -304,24 +304,24 @@ Subject Microsoft Agent Framework
 
 create lesson 3.3 section:
 ```
-03. Sessions and context
+03. Tools and interaction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.3 — Persistent memory
-│   │   ├── 3.3.1 — Storage adapter
-│   │   ├── 3.3.2 — user namespace
-│   │   ├── 3.3.3 — history serialization
-│   │   ├── 3.3.4 — retention policy
-│   │   ├── 3.3.5 — reload session
-│   │   └── 3.3.6 — privacy test
+Lesson 3.3 — Tool Approval and Permissions
+│   │   ├── 3.3.1 — Authorized action scope
+│   │   ├── 3.3.2 — Approval request
+│   │   ├── 3.3.3 — User response
+│   │   ├── 3.3.4 — Resume run
+│   │   ├── 3.3.5 — Rejected action
+│   │   └── 3.3.6 — Prevent duplicate execution
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -329,24 +329,24 @@ Subject Microsoft Agent Framework
 
 create lesson 3.4 section:
 ```
-03. Sessions and context
+03. Tools and interaction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.4 — Context compaction
-│   │   ├── 3.4.1 — Conversation size
-│   │   ├── 3.4.2 — supported compaction mechanism
-│   │   ├── 3.4.3 — preserve key facts
-│   │   ├── 3.4.4 — tool response boundaries
-│   │   ├── 3.4.5 — measure context
-│   │   └── 3.4.6 — compare answers
+Lesson 3.4 — MCP Connections
+│   │   ├── 3.4.1 — MCP protocol role
+│   │   ├── 3.4.2 — Server and client
+│   │   ├── 3.4.3 — Tool discovery
+│   │   ├── 3.4.4 — Scoped configuration
+│   │   ├── 3.4.5 — Read-only invocation
+│   │   └── 3.4.6 — Handle disconnected server
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -354,24 +354,24 @@ Subject Microsoft Agent Framework
 
 create lesson 3.5 section:
 ```
-03. Sessions and context
+03. Tools and interaction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.5 — Runtime model routing
-│   │   ├── 3.5.1 — Model capability
-│   │   ├── 3.5.2 — selection policy
-│   │   ├── 3.5.3 — provider configuration
-│   │   ├── 3.5.4 — state compatibility
-│   │   ├── 3.5.5 — fallback behavior
-│   │   └── 3.5.6 — route test
+Lesson 3.5 — Tool Error Handling
+│   │   ├── 3.5.1 — Invalid argument
+│   │   ├── 3.5.2 — Permission denial
+│   │   ├── 3.5.3 — Timeout
+│   │   ├── 3.5.4 — Safe error payload
+│   │   ├── 3.5.5 — Retry limits
+│   │   └── 3.5.6 — Mock negative tests
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -379,24 +379,24 @@ Subject Microsoft Agent Framework
 
 create lesson 4.1 section:
 ```
-04. Workflow fundamentals
+04. Sessions and context providers
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.1 — Graph workflow
-│   │   ├── 4.1.1 — Workflow builder
-│   │   ├── 4.1.2 — executor
-│   │   ├── 4.1.3 — edge
-│   │   ├── 4.1.4 — start executor
-│   │   ├── 4.1.5 — run workflow
-│   │   └── 4.1.6 — inspect events
+Lesson 4.1 — Managing Agent Sessions
+│   │   ├── 4.1.1 — Session identity
+│   │   ├── 4.1.2 — User identity
+│   │   ├── 4.1.3 — Multi-turn history
+│   │   ├── 4.1.4 — Session reuse
+│   │   ├── 4.1.5 — Reset
+│   │   └── 4.1.6 — Test two isolated users
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -404,24 +404,24 @@ Subject Microsoft Agent Framework
 
 create lesson 4.2 section:
 ```
-04. Workflow fundamentals
+04. Sessions and context providers
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.2 — Executors
-│   │   ├── 4.2.1 — Input message type
-│   │   ├── 4.2.2 — executor handler
-│   │   ├── 4.2.3 — output messages
-│   │   ├── 4.2.4 — executor state
-│   │   ├── 4.2.5 — deterministic helper
-│   │   └── 4.2.6 — unit test
+Lesson 4.2 — Building Context Providers
+│   │   ├── 4.2.1 — Relevant external context
+│   │   ├── 4.2.2 — Provider lifecycle
+│   │   ├── 4.2.3 — Retrieval hook
+│   │   ├── 4.2.4 — Instruction placement
+│   │   ├── 4.2.5 — Evidence provenance
+│   │   └── 4.2.6 — Inspect assembled context
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -429,24 +429,24 @@ Subject Microsoft Agent Framework
 
 create lesson 4.3 section:
 ```
-04. Workflow fundamentals
+04. Sessions and context providers
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.3 — Sequential orchestration
-│   │   ├── 4.3.1 — Processing stages
-│   │   ├── 4.3.2 — connect executors
-│   │   ├── 4.3.3 — intermediate payload
-│   │   ├── 4.3.4 — state transfer
-│   │   ├── 4.3.5 — failure handling
-│   │   └── 4.3.6 — end-to-end trace
+Lesson 4.3 — Persistent State and Memory
+│   │   ├── 4.3.1 — Session state versus memory
+│   │   ├── 4.3.2 — Serialization
+│   │   ├── 4.3.3 — Storage choice
+│   │   ├── 4.3.4 — Namespaces
+│   │   ├── 4.3.5 — Retention
+│   │   └── 4.3.6 — Restore a session
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -454,24 +454,24 @@ Subject Microsoft Agent Framework
 
 create lesson 4.4 section:
 ```
-04. Workflow fundamentals
+04. Sessions and context providers
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.4 — Concurrent orchestration
-│   │   ├── 4.4.1 — Parallel agents
-│   │   ├── 4.4.2 — independent work
-│   │   ├── 4.4.3 — aggregation executor
-│   │   ├── 4.4.4 — conflict resolution
-│   │   ├── 4.4.5 — timeout
-│   │   └── 4.4.6 — compare execution
+Lesson 4.4 — Controlling Context Growth
+│   │   ├── 4.4.1 — Token limits
+│   │   ├── 4.4.2 — Preserve important facts
+│   │   ├── 4.4.3 — Supported compaction mechanisms
+│   │   ├── 4.4.4 — Tool-history consistency
+│   │   ├── 4.4.5 — Compare request lengths
+│   │   └── 4.4.6 — Evaluate answer quality
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -479,24 +479,24 @@ Subject Microsoft Agent Framework
 
 create lesson 4.5 section:
 ```
-04. Workflow fundamentals
+04. Sessions and context providers
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.5 — Conditional routing
-│   │   ├── 4.5.1 — Branch condition
-│   │   ├── 4.5.2 — route selection
-│   │   ├── 4.5.3 — typed messages
-│   │   ├── 4.5.4 — fallback
-│   │   ├── 4.5.5 — terminal node
-│   │   └── 4.5.6 — branch fixtures
+Lesson 4.5 — Model Selection and Routing
+│   │   ├── 4.5.1 — Task requirements
+│   │   ├── 4.5.2 — Model capabilities
+│   │   ├── 4.5.3 — Runtime model routing
+│   │   ├── 4.5.4 — State compatibility
+│   │   ├── 4.5.5 — Fallback limitations
+│   │   └── 4.5.6 — Test decision policy
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -504,24 +504,24 @@ Subject Microsoft Agent Framework
 
 create lesson 5.1 section:
 ```
-05. Multi-agent orchestration
+05. Workflow construction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.1 — Handoff workflow
-│   │   ├── 5.1.1 — Specialist agent
-│   │   ├── 5.1.2 — handoff policy
-│   │   ├── 5.1.3 — context transfer
-│   │   ├── 5.1.4 — escalation
-│   │   ├── 5.1.5 — stop criteria
-│   │   └── 5.1.6 — capture trace
+Lesson 5.1 — Workflow Graph Fundamentals
+│   │   ├── 5.1.1 — Executors
+│   │   ├── 5.1.2 — Messages
+│   │   ├── 5.1.3 — Edges
+│   │   ├── 5.1.4 — Start and terminal nodes
+│   │   ├── 5.1.5 — Builder interface
+│   │   └── 5.1.6 — Run a fixed route
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -529,24 +529,24 @@ Subject Microsoft Agent Framework
 
 create lesson 5.2 section:
 ```
-05. Multi-agent orchestration
+05. Workflow construction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.2 — Group coordination
-│   │   ├── 5.2.1 — Coordinator role
-│   │   ├── 5.2.2 — participant agents
-│   │   ├── 5.2.3 — turn selection
-│   │   ├── 5.2.4 — iteration cap
-│   │   ├── 5.2.5 — result synthesis
-│   │   └── 5.2.6 — run evaluation
+Lesson 5.2 — Writing Custom Executors
+│   │   ├── 5.2.1 — Input type
+│   │   ├── 5.2.2 — Executor handler
+│   │   ├── 5.2.3 — Output contract
+│   │   ├── 5.2.4 — State update
+│   │   ├── 5.2.5 — Error case
+│   │   └── 5.2.6 — Unit test
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -554,24 +554,24 @@ Subject Microsoft Agent Framework
 
 create lesson 5.3 section:
 ```
-05. Multi-agent orchestration
+05. Workflow construction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.3 — Human review workflows
-│   │   ├── 5.3.1 — External input request
-│   │   ├── 5.3.2 — review payload
-│   │   ├── 5.3.3 — resume with response
-│   │   ├── 5.3.4 — authorization
-│   │   ├── 5.3.5 — denial route
-│   │   └── 5.3.6 — audit report
+Lesson 5.3 — Sequential and Conditional Workflows
+│   │   ├── 5.3.1 — Stage ordering
+│   │   ├── 5.3.2 — Typed result transfer
+│   │   ├── 5.3.3 — Route predicate
+│   │   ├── 5.3.4 — Alternate path
+│   │   ├── 5.3.5 — Termination
+│   │   └── 5.3.6 — Trace both outcomes
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -579,24 +579,24 @@ Subject Microsoft Agent Framework
 
 create lesson 5.4 section:
 ```
-05. Multi-agent orchestration
+05. Workflow construction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.4 — Workflow checkpoints
-│   │   ├── 5.4.1 — Checkpoint storage
-│   │   ├── 5.4.2 — workflow state
-│   │   ├── 5.4.3 — recovery boundary
-│   │   ├── 5.4.4 — restore checkpoint
-│   │   ├── 5.4.5 — duplicate tool protection
-│   │   └── 5.4.6 — failure test
+Lesson 5.4 — Parallel Workflow Execution
+│   │   ├── 5.4.1 — Independent tasks
+│   │   ├── 5.4.2 — Fan-out
+│   │   ├── 5.4.3 — Aggregating results
+│   │   ├── 5.4.4 — State conflicts
+│   │   ├── 5.4.5 — Timeout
+│   │   └── 5.4.6 — Compare durations
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -604,24 +604,24 @@ Subject Microsoft Agent Framework
 
 create lesson 5.5 section:
 ```
-05. Multi-agent orchestration
+05. Workflow construction
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.5 — Reusable workflows
-│   │   ├── 5.5.1 — Workflow composition
-│   │   ├── 5.5.2 — standardized messages
-│   │   ├── 5.5.3 — configurable executors
-│   │   ├── 5.5.4 — integration boundaries
-│   │   ├── 5.5.5 — test doubles
-│   │   └── 5.5.6 — reuse example
+Lesson 5.5 — Workflow Checkpoint and Resume
+│   │   ├── 5.5.1 — Execution boundaries
+│   │   ├── 5.5.2 — Checkpoint contents
+│   │   ├── 5.5.3 — Storage backend
+│   │   ├── 5.5.4 — Restore
+│   │   ├── 5.5.5 — Idempotent actions
+│   │   └── 5.5.6 — Simulate interruption
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -629,24 +629,24 @@ Subject Microsoft Agent Framework
 
 create lesson 6.1 section:
 ```
-06. Middleware and testing
+06. Multi-agent orchestration and assurance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.1 — Agent middleware
-│   │   ├── 6.1.1 — Middleware chain
-│   │   ├── 6.1.2 — run context
-│   │   ├── 6.1.3 — before and after execution
-│   │   ├── 6.1.4 — next callback
-│   │   ├── 6.1.5 — safe mutation
-│   │   └── 6.1.6 — trace test
+Lesson 6.1 — Specialist Agent Handoff
+│   │   ├── 6.1.1 — Agent responsibilities
+│   │   ├── 6.1.2 — Delegation request
+│   │   ├── 6.1.3 — Context transfer
+│   │   ├── 6.1.4 — Handoff rules
+│   │   ├── 6.1.5 — Escalation
+│   │   └── 6.1.6 — Test routing
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -654,24 +654,24 @@ Subject Microsoft Agent Framework
 
 create lesson 6.2 section:
 ```
-06. Middleware and testing
+06. Multi-agent orchestration and assurance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.2 — Chat middleware
-│   │   ├── 6.2.1 — Messages inspection
-│   │   ├── 6.2.2 — model options
-│   │   ├── 6.2.3 — request timing
-│   │   ├── 6.2.4 — response inspection
-│   │   ├── 6.2.5 — redaction
-│   │   └── 6.2.6 — mocked client
+Lesson 6.2 — Coordinated Agent Teams
+│   │   ├── 6.2.1 — Coordinator
+│   │   ├── 6.2.2 — Independent workers
+│   │   ├── 6.2.3 — Shared output contract
+│   │   ├── 6.2.4 — Bounded iterations
+│   │   ├── 6.2.5 — Result synthesis
+│   │   └── 6.2.6 — Compare agent contributions
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -679,24 +679,24 @@ Subject Microsoft Agent Framework
 
 create lesson 6.3 section:
 ```
-06. Middleware and testing
+06. Multi-agent orchestration and assurance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.3 — Function middleware
-│   │   ├── 6.3.1 — Tool call interception
-│   │   ├── 6.3.2 — arguments
-│   │   ├── 6.3.3 — permission check
-│   │   ├── 6.3.4 — result filter
-│   │   ├── 6.3.5 — tool timing
-│   │   └── 6.3.6 — block test
+Lesson 6.3 — External Review in Workflows
+│   │   ├── 6.3.1 — Review payload
+│   │   ├── 6.3.2 — Pause execution
+│   │   ├── 6.3.3 — User authorization
+│   │   ├── 6.3.4 — Resume with response
+│   │   ├── 6.3.5 — Denial route
+│   │   └── 6.3.6 — Audit records
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -704,24 +704,24 @@ Subject Microsoft Agent Framework
 
 create lesson 6.4 section:
 ```
-06. Middleware and testing
+06. Multi-agent orchestration and assurance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.4 — Agent evaluation
-│   │   ├── 6.4.1 — Test requests
-│   │   ├── 6.4.2 — expected behavior
-│   │   ├── 6.4.3 — tool assertions
-│   │   ├── 6.4.4 — groundedness check
-│   │   ├── 6.4.5 — evaluator limitations
-│   │   └── 6.4.6 — regression report
+Lesson 6.4 — Middleware Layers
+│   │   ├── 6.4.1 — Agent-level interception
+│   │   ├── 6.4.2 — Chat-model interception
+│   │   ├── 6.4.3 — Function interception
+│   │   ├── 6.4.4 — Pre and post hooks
+│   │   ├── 6.4.5 — Redaction and permissions
+│   │   └── 6.4.6 — Test chain
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -729,24 +729,24 @@ Subject Microsoft Agent Framework
 
 create lesson 6.5 section:
 ```
-06. Middleware and testing
+06. Multi-agent orchestration and assurance
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.5 — Observability
-│   │   ├── 6.5.1 — Tracing setup
-│   │   ├── 6.5.2 — span correlation
-│   │   ├── 6.5.3 — workflow events
-│   │   ├── 6.5.4 — latency measures
-│   │   ├── 6.5.5 — token accounting
-│   │   └── 6.5.6 — redact sensitive data
+Lesson 6.5 — Testing and Evaluating Agents
+│   │   ├── 6.5.1 — Model mocks
+│   │   ├── 6.5.2 — Tool fixtures
+│   │   ├── 6.5.3 — Workflow route tests
+│   │   ├── 6.5.4 — Expected behavior
+│   │   ├── 6.5.5 — Trace review
+│   │   └── 6.5.6 — Regression cases
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -754,24 +754,24 @@ Subject Microsoft Agent Framework
 
 create lesson 7.1 section:
 ```
-07. Production projects
+07. Delivery and applied work
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.1 — Configuration and secrets
-│   │   ├── 7.1.1 — Environment config
-│   │   ├── 7.1.2 — managed identity where supported
-│   │   ├── 7.1.3 — secret rotation
-│   │   ├── 7.1.4 — model settings
-│   │   ├── 7.1.5 — deployment config
-│   │   └── 7.1.6 — validation test
+Lesson 7.1 — Observability
+│   │   ├── 7.1.1 — Correlation ID
+│   │   ├── 7.1.2 — Agent and workflow spans
+│   │   ├── 7.1.3 — Tool timing
+│   │   ├── 7.1.4 — Token use
+│   │   ├── 7.1.5 — Sensitive data filters
+│   │   └── 7.1.6 — Analyze failure
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -779,24 +779,24 @@ Subject Microsoft Agent Framework
 
 create lesson 7.2 section:
 ```
-07. Production projects
+07. Delivery and applied work
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.2 — Hosted agent service
-│   │   ├── 7.2.1 — Request contract
-│   │   ├── 7.2.2 — session lookup
-│   │   ├── 7.2.3 — model timeout
-│   │   ├── 7.2.4 — concurrency handling
-│   │   ├── 7.2.5 — streaming endpoint
-│   │   └── 7.2.6 — health test
+Lesson 7.2 — Production Service Configuration
+│   │   ├── 7.2.1 — Environment settings
+│   │   ├── 7.2.2 — Credentials
+│   │   ├── 7.2.3 — Session persistence
+│   │   ├── 7.2.4 — Concurrency
+│   │   ├── 7.2.5 — Health checks
+│   │   └── 7.2.6 — Secure deployment
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -804,24 +804,24 @@ Subject Microsoft Agent Framework
 
 create lesson 7.3 section:
 ```
-07. Production projects
+07. Delivery and applied work
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.3 — Resilient agent runtime
-│   │   ├── 7.3.1 — Rate-limit retry
-│   │   ├── 7.3.2 — bounded attempts
-│   │   ├── 7.3.3 — circuit breaker
-│   │   ├── 7.3.4 — idempotency
-│   │   ├── 7.3.5 — logging
-│   │   └── 7.3.6 — outage simulation
+Lesson 7.3 — Resilience and Recovery
+│   │   ├── 7.3.1 — Rate-limit errors
+│   │   ├── 7.3.2 — Bounded retries
+│   │   ├── 7.3.3 — Timeouts
+│   │   ├── 7.3.4 — Circuit breaking
+│   │   ├── 7.3.5 — State recovery
+│   │   └── 7.3.6 — Idempotency tests
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -829,24 +829,24 @@ Subject Microsoft Agent Framework
 
 create lesson 7.4 section:
 ```
-07. Production projects
+07. Delivery and applied work
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.4 — Enterprise assistant project
-│   │   ├── 7.4.1 — Agent instructions
-│   │   ├── 7.4.2 — authorized lookup tools
-│   │   ├── 7.4.3 — session state
-│   │   ├── 7.4.4 — approval workflow
-│   │   ├── 7.4.5 — evaluation cases
-│   │   └── 7.4.6 — deployment plan
+Lesson 7.4 — Enterprise Knowledge Assistant
+│   │   ├── 7.4.1 — Authorized evidence lookup
+│   │   ├── 7.4.2 — Agent setup
+│   │   ├── 7.4.3 — Session context
+│   │   ├── 7.4.4 — Tool approval
+│   │   ├── 7.4.5 — Evaluation cases
+│   │   └── 7.4.6 — Service deployment
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -854,23 +854,23 @@ Subject Microsoft Agent Framework
 
 create lesson 7.5 section:
 ```
-07. Production projects
+07. Delivery and applied work
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.5 — Multi-agent processing project
-│   │   ├── 7.5.1 — Classifier executor
-│   │   ├── 7.5.2 — specialist agents
-│   │   ├── 7.5.3 — parallel evidence
-│   │   ├── 7.5.4 — review executor
-│   │   ├── 7.5.5 — checkpoint recovery
-│   │   └── 7.5.6 — trace report
+Lesson 7.5 — Multi-Agent Document Workflow
+│   │   ├── 7.5.1 — Input document
+│   │   ├── 7.5.2 — Classification executor
+│   │   ├── 7.5.3 — Parallel specialist analysis
+│   │   ├── 7.5.4 — Review gate
+│   │   ├── 7.5.5 — Checkpoint restart
+│   │   └── 7.5.6 — Deliver trace
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Microsoft Agent Framework example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use the Python SDK as the main implementation path and identify version-specific or preview features. Show actual message, tool, session or workflow event payloads; mock remote tools and require authorization for consequential actions. Verify the current release, supported APIs and imports against https://learn.microsoft.com/en-us/agent-framework/; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Microsoft Agent Framework. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use the supported Python SDK for implementation. Explain the agent, model client, session, context provider, tool, middleware and workflow boundaries. Mock external tools; check permissions before actions. Verify version-sensitive features, imports and APIs against https://learn.microsoft.com/en-us/agent-framework/; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===

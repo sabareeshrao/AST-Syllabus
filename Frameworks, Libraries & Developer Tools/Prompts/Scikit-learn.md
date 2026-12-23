@@ -4,24 +4,24 @@ Subject Scikit-learn
 
 create lesson 1.1 section:
 ```
-01. Setup and estimator workflow
+01. Understanding Scikit-learn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.1 — Environment setup
-│   │   ├── 1.1.1 — Virtual environment
-│   │   ├── 1.1.2 — package install
-│   │   ├── 1.1.3 — version check
-│   │   ├── 1.1.4 — import convention
-│   │   ├── 1.1.5 — sample dataset
-│   │   └── 1.1.6 — smoke test
+Lesson 1.1 — What Is Scikit-learn?
+│   │   ├── 1.1.1 — Meaning of a machine learning library
+│   │   ├── 1.1.2 — Learning from examples rather than rules
+│   │   ├── 1.1.3 — Scikit-learn's purpose
+│   │   ├── 1.1.4 — Input data and prediction output
+│   │   ├── 1.1.5 — Common problems it addresses
+│   │   └── 1.1.6 — Examples from actual applications
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Begin with the meaning of the tool in ordinary English, what goes in and what comes out, and a concrete use case. No installation or API syntax. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -29,24 +29,24 @@ Subject Scikit-learn
 
 create lesson 1.2 section:
 ```
-01. Setup and estimator workflow
+01. Understanding Scikit-learn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.2 — Dataset interface
-│   │   ├── 1.2.1 — Load bundled data
-│   │   ├── 1.2.2 — inspect data and target
-│   │   ├── 1.2.3 — feature names
-│   │   ├── 1.2.4 — shapes and dtypes
-│   │   ├── 1.2.5 — sample rows
-│   │   └── 1.2.6 — convert to DataFrame
+Lesson 1.2 — Why Use Scikit-learn?
+│   │   ├── 1.2.1 — Writing algorithms from scratch
+│   │   ├── 1.2.2 — Reusable implementations
+│   │   ├── 1.2.3 — Consistent estimator interface
+│   │   ├── 1.2.4 — Reproducible experiments
+│   │   ├── 1.2.5 — Comparing algorithms in one workflow
+│   │   └── 1.2.6 — Situations where another tool is needed
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Begin with the problem before the tool. Explain why a manual or previous approach is difficult, how the tool changes the workflow, and when not to use it. No installation or code tutorial. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -54,24 +54,24 @@ Subject Scikit-learn
 
 create lesson 1.3 section:
 ```
-01. Setup and estimator workflow
+01. Understanding Scikit-learn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.3 — Estimator lifecycle
-│   │   ├── 1.3.1 — Instantiate estimator
-│   │   ├── 1.3.2 — hyperparameters
-│   │   ├── 1.3.3 — fit method
-│   │   ├── 1.3.4 — learned attributes
-│   │   ├── 1.3.5 — predict method
-│   │   └── 1.3.6 — inspect predictions
+Lesson 1.3 — Where Scikit-learn Fits
+│   │   ├── 1.3.1 — Python and NumPy
+│   │   ├── 1.3.2 — Pandas data preparation
+│   │   ├── 1.3.3 — SciPy numerical routines
+│   │   ├── 1.3.4 — Matplotlib reporting
+│   │   ├── 1.3.5 — Difference from deep learning frameworks
+│   │   └── 1.3.6 — End-to-end machine learning stack
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain how each neighboring technology relates to this tool; avoid implying they are interchangeable. Use a layered architecture or direct comparison. No installation or API tutorial. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -79,24 +79,24 @@ Subject Scikit-learn
 
 create lesson 1.4 section:
 ```
-01. Setup and estimator workflow
+01. Understanding Scikit-learn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.4 — Train and test split
-│   │   ├── 1.4.1 — Independent test set
-│   │   ├── 1.4.2 — test_size
-│   │   ├── 1.4.3 — random_state
-│   │   ├── 1.4.4 — stratify option
-│   │   ├── 1.4.5 — separate arrays
-│   │   └── 1.4.6 — verify split
+Lesson 1.4 — How Scikit-learn Works
+│   │   ├── 1.4.1 — Feature matrix and target
+│   │   ├── 1.4.2 — Estimator objects
+│   │   ├── 1.4.3 — Training versus inference
+│   │   ├── 1.4.4 — Learned parameters and hyperparameters
+│   │   ├── 1.4.5 — Transformers and predictors
+│   │   └── 1.4.6 — A diagram of the estimator lifecycle
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Trace one small realistic example through the architecture component by component. Explain its mechanism without inventing internals. No API syntax before concepts. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -104,24 +104,24 @@ Subject Scikit-learn
 
 create lesson 1.5 section:
 ```
-01. Setup and estimator workflow
+01. Understanding Scikit-learn
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 1.5 — Baseline models
-│   │   ├── 1.5.1 — DummyClassifier
-│   │   ├── 1.5.2 — DummyRegressor
-│   │   ├── 1.5.3 — baseline strategy
-│   │   ├── 1.5.4 — fit baseline
-│   │   ├── 1.5.5 — score baseline
-│   │   └── 1.5.6 — compare candidate
+Lesson 1.5 — From Business Question to Model
+│   │   ├── 1.5.1 — Identifying the prediction task
+│   │   ├── 1.5.2 — Defining the target
+│   │   ├── 1.5.3 — Selecting meaningful features
+│   │   ├── 1.5.4 — Setting a success metric
+│   │   ├── 1.5.5 — Establishing a simple baseline
+│   │   └── 1.5.6 — Deciding whether ML adds value
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Start with a concrete requirement and derive design decisions, inputs, outputs and success checks. Explain the workflow without premature coding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -129,24 +129,24 @@ Subject Scikit-learn
 
 create lesson 2.1 section:
 ```
-02. Preprocessing
+02. First machine learning workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.1 — Missing values
-│   │   ├── 2.1.1 — Inspect nulls
-│   │   ├── 2.1.2 — SimpleImputer strategies
-│   │   ├── 2.1.3 — fit on training
-│   │   ├── 2.1.4 — transform test
-│   │   ├── 2.1.5 — indicator feature
-│   │   └── 2.1.6 — verify shape
+Lesson 2.1 — Setup and First Dataset
+│   │   ├── 2.1.1 — Python environment
+│   │   ├── 2.1.2 — Installation and imports
+│   │   ├── 2.1.3 — Bundled datasets
+│   │   ├── 2.1.4 — Features and target inspection
+│   │   ├── 2.1.5 — Dataset shape
+│   │   └── 2.1.6 — First reproducible script
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain the role of setup and first dataset in the Scikit-learn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -154,24 +154,24 @@ Subject Scikit-learn
 
 create lesson 2.2 section:
 ```
-02. Preprocessing
+02. First machine learning workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.2 — Feature scaling
-│   │   ├── 2.2.1 — StandardScaler
-│   │   ├── 2.2.2 — MinMaxScaler
-│   │   ├── 2.2.3 — RobustScaler
-│   │   ├── 2.2.4 — fit statistics
-│   │   ├── 2.2.5 — transform features
-│   │   └── 2.2.6 — compare scales
+Lesson 2.2 — Training and Testing Data
+│   │   ├── 2.2.1 — Why evaluation data must be unseen
+│   │   ├── 2.2.2 — Random and stratified splits
+│   │   ├── 2.2.3 — Training subset
+│   │   ├── 2.2.4 — Test subset
+│   │   ├── 2.2.5 — Reproducible random state
+│   │   └── 2.2.6 — Check for overlap
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain the role of training and testing data in the Scikit-learn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -179,24 +179,24 @@ Subject Scikit-learn
 
 create lesson 2.3 section:
 ```
-02. Preprocessing
+02. First machine learning workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.3 — Categorical encoding
-│   │   ├── 2.3.1 — OneHotEncoder
-│   │   ├── 2.3.2 — unknown categories
-│   │   ├── 2.3.3 — OrdinalEncoder
-│   │   ├── 2.3.4 — sparse output
-│   │   ├── 2.3.5 — feature names
-│   │   └── 2.3.6 — inspect transformed row
+Lesson 2.3 — Your First Estimator
+│   │   ├── 2.3.1 — Choosing a simple classifier
+│   │   ├── 2.3.2 — Constructing the estimator
+│   │   ├── 2.3.3 — Calling fit
+│   │   ├── 2.3.4 — Reading learned state
+│   │   ├── 2.3.5 — Calling predict
+│   │   └── 2.3.6 — Comparing predicted and actual labels
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain the role of your first estimator in the Scikit-learn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -204,24 +204,24 @@ Subject Scikit-learn
 
 create lesson 2.4 section:
 ```
-02. Preprocessing
+02. First machine learning workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.4 — ColumnTransformer
-│   │   ├── 2.4.1 — Numeric columns
-│   │   ├── 2.4.2 — categorical columns
-│   │   ├── 2.4.3 — named transformers
-│   │   ├── 2.4.4 — remainder behavior
-│   │   ├── 2.4.5 — output names
-│   │   └── 2.4.6 — combined transform
+Lesson 2.4 — Understanding Model Scores
+│   │   ├── 2.4.1 — Accuracy on a small example
+│   │   ├── 2.4.2 — Regression error on numeric targets
+│   │   ├── 2.4.3 — Baseline comparison
+│   │   ├── 2.4.4 — Train versus test score
+│   │   ├── 2.4.5 — Overfitting symptom
+│   │   └── 2.4.6 — Select an appropriate score
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain the role of understanding model scores in the Scikit-learn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -229,24 +229,24 @@ Subject Scikit-learn
 
 create lesson 2.5 section:
 ```
-02. Preprocessing
+02. First machine learning workflow
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 2.5 — Pipelines
-│   │   ├── 2.5.1 — Step naming
-│   │   ├── 2.5.2 — chained transformers
-│   │   ├── 2.5.3 — final estimator
-│   │   ├── 2.5.4 — fit predict
-│   │   ├── 2.5.5 — nested parameters
-│   │   └── 2.5.6 — leakage check
+Lesson 2.5 — Transforming Input Data
+│   │   ├── 2.5.1 — Raw feature values
+│   │   ├── 2.5.2 — Missing data detection
+│   │   ├── 2.5.3 — Fit a transformer
+│   │   ├── 2.5.4 — Apply transform
+│   │   ├── 2.5.5 — Preserve column correspondence
+│   │   └── 2.5.6 — Compare before and after
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain the role of transforming input data in the Scikit-learn workflow. Introduce its prerequisites and terminology before demonstrating a small working example, with inspectable input, output and a common mistake. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -254,24 +254,24 @@ Subject Scikit-learn
 
 create lesson 3.1 section:
 ```
-03. Regression estimators
+03. Preparing reliable data
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.1 — Linear regression
-│   │   ├── 3.1.1 — LinearRegression
-│   │   ├── 3.1.2 — feature matrix
-│   │   ├── 3.1.3 — target vector
-│   │   ├── 3.1.4 — coefficient attributes
-│   │   ├── 3.1.5 — intercept
-│   │   └── 3.1.6 — residual check
+Lesson 3.1 — Imputing Missing Values
+│   │   ├── 3.1.1 — Missing-value representations
+│   │   ├── 3.1.2 — Numeric and category strategies
+│   │   ├── 3.1.3 — SimpleImputer
+│   │   ├── 3.1.4 — Fit statistics
+│   │   ├── 3.1.5 — Transformation of held-out rows
+│   │   └── 3.1.6 — Verify imputed values
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -279,24 +279,24 @@ Subject Scikit-learn
 
 create lesson 3.2 section:
 ```
-03. Regression estimators
+03. Preparing reliable data
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.2 — Regularized linear models
-│   │   ├── 3.2.1 — Ridge
-│   │   ├── 3.2.2 — Lasso
-│   │   ├── 3.2.3 — ElasticNet
-│   │   ├── 3.2.4 — alpha parameter
-│   │   ├── 3.2.5 — compare coefficients
-│   │   └── 3.2.6 — validation score
+Lesson 3.2 — Scaling Numerical Features
+│   │   ├── 3.2.1 — Why distances depend on units
+│   │   ├── 3.2.2 — StandardScaler
+│   │   ├── 3.2.3 — MinMaxScaler
+│   │   ├── 3.2.4 — RobustScaler
+│   │   ├── 3.2.5 — Training-only statistics
+│   │   └── 3.2.6 — Effect on estimator output
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -304,24 +304,24 @@ Subject Scikit-learn
 
 create lesson 3.3 section:
 ```
-03. Regression estimators
+03. Preparing reliable data
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.3 — Tree regression
-│   │   ├── 3.3.1 — DecisionTreeRegressor
-│   │   ├── 3.3.2 — depth limit
-│   │   ├── 3.3.3 — leaf size
-│   │   ├── 3.3.4 — predictions
-│   │   ├── 3.3.5 — tree visualization
-│   │   └── 3.3.6 — overfit check
+Lesson 3.3 — Representing Categories
+│   │   ├── 3.3.1 — Category labels versus numbers
+│   │   ├── 3.3.2 — OneHotEncoder
+│   │   ├── 3.3.3 — OrdinalEncoder
+│   │   ├── 3.3.4 — Unknown values
+│   │   ├── 3.3.5 — Sparse features
+│   │   └── 3.3.6 — Examine encoded columns
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -329,24 +329,24 @@ Subject Scikit-learn
 
 create lesson 3.4 section:
 ```
-03. Regression estimators
+03. Preparing reliable data
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.4 — Ensemble regression
-│   │   ├── 3.4.1 — RandomForestRegressor
-│   │   ├── 3.4.2 — tree count
-│   │   ├── 3.4.3 — random seed
-│   │   ├── 3.4.4 — feature importance
-│   │   ├── 3.4.5 — validation
-│   │   └── 3.4.6 — compare baseline
+Lesson 3.4 — Preparing Mixed Tables
+│   │   ├── 3.4.1 — Numeric and categorical groups
+│   │   ├── 3.4.2 — ColumnTransformer
+│   │   ├── 3.4.3 — Per-group transformations
+│   │   ├── 3.4.4 — Pass-through features
+│   │   ├── 3.4.5 — Feature output names
+│   │   └── 3.4.6 — Inspect resulting matrix
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -354,24 +354,24 @@ Subject Scikit-learn
 
 create lesson 3.5 section:
 ```
-03. Regression estimators
+03. Preparing reliable data
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 3.5 — Gradient boosting regression
-│   │   ├── 3.5.1 — GradientBoostingRegressor
-│   │   ├── 3.5.2 — stages
-│   │   ├── 3.5.3 — learning rate
-│   │   ├── 3.5.4 — depth
-│   │   ├── 3.5.5 — residual error
-│   │   └── 3.5.6 — score comparison
+Lesson 3.5 — Building a Pipeline
+│   │   ├── 3.5.1 — Raw input to prediction
+│   │   ├── 3.5.2 — Named transformation stages
+│   │   ├── 3.5.3 — Final estimator
+│   │   ├── 3.5.4 — Pipeline fit and predict
+│   │   ├── 3.5.5 — Preventing leakage
+│   │   └── 3.5.6 — Single reusable pipeline
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -379,24 +379,24 @@ Subject Scikit-learn
 
 create lesson 4.1 section:
 ```
-04. Classification estimators
+04. Supervised regression
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.1 — Logistic regression
-│   │   ├── 4.1.1 — LogisticRegression
-│   │   ├── 4.1.2 — regularization C
-│   │   ├── 4.1.3 — class labels
-│   │   ├── 4.1.4 — predict_proba
-│   │   ├── 4.1.5 — decision threshold
-│   │   └── 4.1.6 — probability inspection
+Lesson 4.1 — Predicting Continuous Values
+│   │   ├── 4.1.1 — Regression inputs and labels
+│   │   ├── 4.1.2 — LinearRegression
+│   │   ├── 4.1.3 — Linear coefficients
+│   │   ├── 4.1.4 — Intercept
+│   │   ├── 4.1.5 — Predicted value
+│   │   └── 4.1.6 — Residual interpretation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -404,24 +404,24 @@ Subject Scikit-learn
 
 create lesson 4.2 section:
 ```
-04. Classification estimators
+04. Supervised regression
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.2 — Nearest neighbors
-│   │   ├── 4.2.1 — KNeighborsClassifier
-│   │   ├── 4.2.2 — neighbors parameter
-│   │   ├── 4.2.3 — distance metric
-│   │   ├── 4.2.4 — scaling pipeline
-│   │   ├── 4.2.5 — class vote
-│   │   └── 4.2.6 — validation
+Lesson 4.2 — Regularized Regression
+│   │   ├── 4.2.1 — Too many unstable coefficients
+│   │   ├── 4.2.2 — Ridge
+│   │   ├── 4.2.3 — Lasso
+│   │   ├── 4.2.4 — ElasticNet
+│   │   ├── 4.2.5 — Alpha selection
+│   │   └── 4.2.6 — Compare validation results
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -429,24 +429,24 @@ Subject Scikit-learn
 
 create lesson 4.3 section:
 ```
-04. Classification estimators
+04. Supervised regression
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.3 — Support vector classifier
-│   │   ├── 4.3.1 — SVC
-│   │   ├── 4.3.2 — kernel choice
-│   │   ├── 4.3.3 — C and gamma
-│   │   ├── 4.3.4 — decision_function
-│   │   ├── 4.3.5 — scaling
-│   │   └── 4.3.6 — evaluate boundaries
+Lesson 4.3 — Regression Trees
+│   │   ├── 4.3.1 — Split on a feature
+│   │   ├── 4.3.2 — Leaf prediction
+│   │   ├── 4.3.3 — DecisionTreeRegressor
+│   │   ├── 4.3.4 — Depth and minimum samples
+│   │   ├── 4.3.5 — Inspect tree
+│   │   └── 4.3.6 — Evaluate generalization
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -454,24 +454,24 @@ Subject Scikit-learn
 
 create lesson 4.4 section:
 ```
-04. Classification estimators
+04. Supervised regression
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.4 — Decision trees
-│   │   ├── 4.4.1 — DecisionTreeClassifier
-│   │   ├── 4.4.2 — split criterion
-│   │   ├── 4.4.3 — max_depth
-│   │   ├── 4.4.4 — class probability
-│   │   ├── 4.4.5 — plot_tree
-│   │   └── 4.4.6 — prune comparison
+Lesson 4.4 — Combining Regression Trees
+│   │   ├── 4.4.1 — Random forest intuition
+│   │   ├── 4.4.2 — Bootstrap and feature sampling
+│   │   ├── 4.4.3 — RandomForestRegressor
+│   │   ├── 4.4.4 — Averaging predictions
+│   │   ├── 4.4.5 — Feature importance limitation
+│   │   └── 4.4.6 — Compare test errors
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -479,24 +479,24 @@ Subject Scikit-learn
 
 create lesson 4.5 section:
 ```
-04. Classification estimators
+04. Supervised regression
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 4.5 — Forest and boosting classifiers
-│   │   ├── 4.5.1 — RandomForestClassifier
-│   │   ├── 4.5.2 — HistGradientBoostingClassifier
-│   │   ├── 4.5.3 — class weights
-│   │   ├── 4.5.4 — parameter contrasts
-│   │   ├── 4.5.5 — prediction outputs
-│   │   └── 4.5.6 — baseline comparison
+Lesson 4.5 — Boosted Regression
+│   │   ├── 4.5.1 — Sequential correction of errors
+│   │   ├── 4.5.2 — GradientBoostingRegressor
+│   │   ├── 4.5.3 — Learning rate
+│   │   ├── 4.5.4 — Number of stages
+│   │   ├── 4.5.5 — Validation curve
+│   │   └── 4.5.6 — Compare with forest
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -504,24 +504,24 @@ Subject Scikit-learn
 
 create lesson 5.1 section:
 ```
-05. Model evaluation
+05. Supervised classification
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.1 — Regression metrics
-│   │   ├── 5.1.1 — MAE
-│   │   ├── 5.1.2 — MSE
-│   │   ├── 5.1.3 — RMSE
-│   │   ├── 5.1.4 — R-squared
-│   │   ├── 5.1.5 — residual plot
-│   │   └── 5.1.6 — metric selection
+Lesson 5.1 — Classification with LogisticRegression
+│   │   ├── 5.1.1 — Label prediction
+│   │   ├── 5.1.2 — Logistic probability
+│   │   ├── 5.1.3 — LogisticRegression
+│   │   ├── 5.1.4 — Regularization
+│   │   ├── 5.1.5 — Threshold
+│   │   └── 5.1.6 — Confusion table
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -529,24 +529,24 @@ Subject Scikit-learn
 
 create lesson 5.2 section:
 ```
-05. Model evaluation
+05. Supervised classification
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.2 — Classification metrics
-│   │   ├── 5.2.1 — Confusion matrix
-│   │   ├── 5.2.2 — accuracy
-│   │   ├── 5.2.3 — precision
-│   │   ├── 5.2.4 — recall
-│   │   ├── 5.2.5 — F1
-│   │   └── 5.2.6 — classification report
+Lesson 5.2 — Nearest Neighbor Classification
+│   │   ├── 5.2.1 — Distance in feature space
+│   │   ├── 5.2.2 — Choosing neighbors
+│   │   ├── 5.2.3 — Scaling before fit
+│   │   ├── 5.2.4 — KNeighborsClassifier
+│   │   ├── 5.2.5 — Neighbor votes
+│   │   └── 5.2.6 — Boundary example
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -554,24 +554,24 @@ Subject Scikit-learn
 
 create lesson 5.3 section:
 ```
-05. Model evaluation
+05. Supervised classification
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.3 — Probability and ranking metrics
-│   │   ├── 5.3.1 — ROC curve
-│   │   ├── 5.3.2 — ROC AUC
-│   │   ├── 5.3.3 — precision-recall curve
-│   │   ├── 5.3.4 — average precision
-│   │   ├── 5.3.5 — probability score
-│   │   └── 5.3.6 — threshold tradeoff
+Lesson 5.3 — Support Vector Classification
+│   │   ├── 5.3.1 — Separating boundary
+│   │   ├── 5.3.2 — Margin intuition
+│   │   ├── 5.3.3 — Kernel effect
+│   │   ├── 5.3.4 — SVC
+│   │   ├── 5.3.5 — C and gamma
+│   │   └── 5.3.6 — Visualize decisions
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -579,24 +579,24 @@ Subject Scikit-learn
 
 create lesson 5.4 section:
 ```
-05. Model evaluation
+05. Supervised classification
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.4 — Cross-validation
-│   │   ├── 5.4.1 — KFold
-│   │   ├── 5.4.2 — StratifiedKFold
-│   │   ├── 5.4.3 — cross_val_score
-│   │   ├── 5.4.4 — cross_validate
-│   │   ├── 5.4.5 — fold variability
-│   │   └── 5.4.6 — holdout preservation
+Lesson 5.4 — Tree Classifiers
+│   │   ├── 5.4.1 — Class proportions in leaves
+│   │   ├── 5.4.2 — DecisionTreeClassifier
+│   │   ├── 5.4.3 — Split criterion
+│   │   ├── 5.4.4 — Depth
+│   │   ├── 5.4.5 — Predicting probabilities
+│   │   └── 5.4.6 — Compare pruned trees
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -604,24 +604,24 @@ Subject Scikit-learn
 
 create lesson 5.5 section:
 ```
-05. Model evaluation
+05. Supervised classification
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 5.5 — Specialized data splits
-│   │   ├── 5.5.1 — GroupKFold
-│   │   ├── 5.5.2 — TimeSeriesSplit
-│   │   ├── 5.5.3 — group leakage
-│   │   ├── 5.5.4 — chronological order
-│   │   ├── 5.5.5 — fold indices
-│   │   └── 5.5.6 — compare random splits
+Lesson 5.5 — Ensemble Classifiers
+│   │   ├── 5.5.1 — RandomForestClassifier
+│   │   ├── 5.5.2 — HistGradientBoostingClassifier
+│   │   ├── 5.5.3 — Bagging versus boosting
+│   │   ├── 5.5.4 — Class weighting
+│   │   ├── 5.5.5 — Validation
+│   │   └── 5.5.6 — Choose a candidate
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -629,24 +629,24 @@ Subject Scikit-learn
 
 create lesson 6.1 section:
 ```
-06. Tuning and selection
+06. Measuring generalization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.1 — Grid search
-│   │   ├── 6.1.1 — Parameter grid
-│   │   ├── 6.1.2 — GridSearchCV
-│   │   ├── 6.1.3 — scoring
-│   │   ├── 6.1.4 — CV splitter
-│   │   ├── 6.1.5 — best_params_
-│   │   └── 6.1.6 — refit result
+Lesson 6.1 — Regression Evaluation
+│   │   ├── 6.1.1 — MAE and squared errors
+│   │   ├── 6.1.2 — RMSE units
+│   │   ├── 6.1.3 — R-squared
+│   │   ├── 6.1.4 — Residual plot
+│   │   ├── 6.1.5 — Comparing baselines
+│   │   └── 6.1.6 — Metric tradeoffs
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -654,24 +654,24 @@ Subject Scikit-learn
 
 create lesson 6.2 section:
 ```
-06. Tuning and selection
+06. Measuring generalization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.2 — Random search
-│   │   ├── 6.2.1 — Parameter distributions
-│   │   ├── 6.2.2 — RandomizedSearchCV
-│   │   ├── 6.2.3 — n_iter
-│   │   ├── 6.2.4 — scoring
-│   │   ├── 6.2.5 — random seed
-│   │   └── 6.2.6 — compare search cost
+Lesson 6.2 — Classification Evaluation
+│   │   ├── 6.2.1 — True and false positives
+│   │   ├── 6.2.2 — Confusion matrix
+│   │   ├── 6.2.3 — Precision and recall
+│   │   ├── 6.2.4 — F1
+│   │   ├── 6.2.5 — Imbalanced classes
+│   │   └── 6.2.6 — Classification report
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -679,24 +679,24 @@ Subject Scikit-learn
 
 create lesson 6.3 section:
 ```
-06. Tuning and selection
+06. Measuring generalization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.3 — Learning and validation curves
-│   │   ├── 6.3.1 — Training sizes
-│   │   ├── 6.3.2 — learning_curve
-│   │   ├── 6.3.3 — validation_curve
-│   │   ├── 6.3.4 — parameter axis
-│   │   ├── 6.3.5 — train and validation scores
-│   │   └── 6.3.6 — diagnose gap
+Lesson 6.3 — Thresholds and Ranking
+│   │   ├── 6.3.1 — Probability and decision scores
+│   │   ├── 6.3.2 — Threshold changes
+│   │   ├── 6.3.3 — ROC curve
+│   │   ├── 6.3.4 — Precision-recall curve
+│   │   ├── 6.3.5 — AUC interpretation
+│   │   └── 6.3.6 — Choose thresholds on validation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -704,24 +704,24 @@ Subject Scikit-learn
 
 create lesson 6.4 section:
 ```
-06. Tuning and selection
+06. Measuring generalization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.4 — Feature selection
-│   │   ├── 6.4.1 — SelectKBest
-│   │   ├── 6.4.2 — scoring function
-│   │   ├── 6.4.3 — model-based selection
-│   │   ├── 6.4.4 — pipeline placement
-│   │   ├── 6.4.5 — selected mask
-│   │   └── 6.4.6 — validate score
+Lesson 6.4 — Cross-validation
+│   │   ├── 6.4.1 — Why one split is variable
+│   │   ├── 6.4.2 — KFold and StratifiedKFold
+│   │   ├── 6.4.3 — cross_validate
+│   │   ├── 6.4.4 — Fold-wise pipeline fit
+│   │   ├── 6.4.5 — Score variation
+│   │   └── 6.4.6 — Preserve final test set
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -729,24 +729,24 @@ Subject Scikit-learn
 
 create lesson 6.5 section:
 ```
-06. Tuning and selection
+06. Measuring generalization
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 6.5 — Calibration
-│   │   ├── 6.5.1 — Calibration curve
-│   │   ├── 6.5.2 — CalibratedClassifierCV
-│   │   ├── 6.5.3 — sigmoid method
-│   │   ├── 6.5.4 — isotonic method
-│   │   ├── 6.5.5 — held-out check
-│   │   └── 6.5.6 — compare reliability
+Lesson 6.5 — Time and Group Splits
+│   │   ├── 6.5.1 — Related samples
+│   │   ├── 6.5.2 — GroupKFold
+│   │   ├── 6.5.3 — Temporal leakage
+│   │   ├── 6.5.4 — TimeSeriesSplit
+│   │   ├── 6.5.5 — Inspect fold boundaries
+│   │   └── 6.5.6 — Correct invalid evaluation
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -754,24 +754,24 @@ Subject Scikit-learn
 
 create lesson 7.1 section:
 ```
-07. Unsupervised workflows
+07. Model selection and feature engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.1 — K-means
-│   │   ├── 7.1.1 — KMeans
-│   │   ├── 7.1.2 — cluster count
-│   │   ├── 7.1.3 — initialization
-│   │   ├── 7.1.4 — labels and centers
-│   │   ├── 7.1.5 — inertia
-│   │   └── 7.1.6 — visualize clusters
+Lesson 7.1 — Searching Hyperparameters
+│   │   ├── 7.1.1 — Parameters versus hyperparameters
+│   │   ├── 7.1.2 — GridSearchCV
+│   │   ├── 7.1.3 — Parameter grid
+│   │   ├── 7.1.4 — Scoring rule
+│   │   ├── 7.1.5 — Best parameters
+│   │   └── 7.1.6 — Refit selected pipeline
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -779,24 +779,24 @@ Subject Scikit-learn
 
 create lesson 7.2 section:
 ```
-07. Unsupervised workflows
+07. Model selection and feature engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.2 — Density and hierarchical clustering
-│   │   ├── 7.2.1 — DBSCAN
-│   │   ├── 7.2.2 — eps and min_samples
-│   │   ├── 7.2.3 — noise label
-│   │   ├── 7.2.4 — AgglomerativeClustering
-│   │   ├── 7.2.5 — linkage choice
-│   │   └── 7.2.6 — compare assignments
+Lesson 7.2 — Randomized and Budgeted Search
+│   │   ├── 7.2.1 — Search space
+│   │   ├── 7.2.2 — RandomizedSearchCV
+│   │   ├── 7.2.3 — Trial budget
+│   │   ├── 7.2.4 — Sampling distributions
+│   │   ├── 7.2.5 — Reproducibility
+│   │   └── 7.2.6 — Compare search efficiency
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -804,24 +804,24 @@ Subject Scikit-learn
 
 create lesson 7.3 section:
 ```
-07. Unsupervised workflows
+07. Model selection and feature engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.3 — PCA
-│   │   ├── 7.3.1 — PCA components
-│   │   ├── 7.3.2 — scaling
-│   │   ├── 7.3.3 — fit_transform
-│   │   ├── 7.3.4 — explained variance ratio
-│   │   ├── 7.3.5 — projected features
-│   │   └── 7.3.6 — reconstruction
+Lesson 7.3 — Diagnosing Learning Behavior
+│   │   ├── 7.3.1 — Learning curves
+│   │   ├── 7.3.2 — Validation curves
+│   │   ├── 7.3.3 — Training sizes
+│   │   ├── 7.3.4 — Score gaps
+│   │   ├── 7.3.5 — More data versus model complexity
+│   │   └── 7.3.6 — Plan next experiment
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -829,24 +829,24 @@ Subject Scikit-learn
 
 create lesson 7.4 section:
 ```
-07. Unsupervised workflows
+07. Model selection and feature engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.4 — Anomaly detection
-│   │   ├── 7.4.1 — IsolationForest
-│   │   ├── 7.4.2 — contamination
-│   │   ├── 7.4.3 — score_samples
-│   │   ├── 7.4.4 — novelty distinction
-│   │   ├── 7.4.5 — thresholds
-│   │   └── 7.4.6 — review flagged rows
+Lesson 7.4 — Selecting Features
+│   │   ├── 7.4.1 — Noise and redundant columns
+│   │   ├── 7.4.2 — SelectKBest
+│   │   ├── 7.4.3 — Model-based selection
+│   │   ├── 7.4.4 — Pipeline integration
+│   │   ├── 7.4.5 — Selected feature mask
+│   │   └── 7.4.6 — Verify benefit
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -854,24 +854,24 @@ Subject Scikit-learn
 
 create lesson 7.5 section:
 ```
-07. Unsupervised workflows
+07. Model selection and feature engineering
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 7.5 — Cluster evaluation
-│   │   ├── 7.5.1 — Silhouette score
-│   │   ├── 7.5.2 — adjusted rand score
-│   │   ├── 7.5.3 — cluster sizes
-│   │   ├── 7.5.4 — noise treatment
-│   │   ├── 7.5.5 — projection plot
-│   │   └── 7.5.6 — sensitivity check
+Lesson 7.5 — Reliable Probability Estimates
+│   │   ├── 7.5.1 — Predicted probabilities versus observed frequencies
+│   │   ├── 7.5.2 — Calibration curve
+│   │   ├── 7.5.3 — CalibratedClassifierCV
+│   │   ├── 7.5.4 — Independent calibration data
+│   │   ├── 7.5.5 — Sigmoid versus isotonic
+│   │   └── 7.5.6 — Compare calibration
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -879,24 +879,24 @@ Subject Scikit-learn
 
 create lesson 8.1 section:
 ```
-08. Practical data workflows
+08. Unsupervised and specialized workflows
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.1 — Text features
-│   │   ├── 8.1.1 — CountVectorizer
-│   │   ├── 8.1.2 — TfidfVectorizer
-│   │   ├── 8.1.3 — vocabulary
-│   │   ├── 8.1.4 — n-grams
-│   │   ├── 8.1.5 — sparse matrix
-│   │   └── 8.1.6 — text pipeline
+Lesson 8.1 — Discovering Clusters
+│   │   ├── 8.1.1 — Unlabeled examples
+│   │   ├── 8.1.2 — KMeans
+│   │   ├── 8.1.3 — Cluster centers
+│   │   ├── 8.1.4 — Assignment and inertia
+│   │   ├── 8.1.5 — Choosing k
+│   │   └── 8.1.6 — Plot clusters
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -904,24 +904,24 @@ Subject Scikit-learn
 
 create lesson 8.2 section:
 ```
-08. Practical data workflows
+08. Unsupervised and specialized workflows
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.2 — Imbalanced classification
-│   │   ├── 8.2.1 — Class distribution
-│   │   ├── 8.2.2 — class_weight
-│   │   ├── 8.2.3 — stratified split
-│   │   ├── 8.2.4 — balanced metrics
-│   │   ├── 8.2.5 — threshold selection
-│   │   └── 8.2.6 — compare baseline
+Lesson 8.2 — Non-Spherical Clusters
+│   │   ├── 8.2.1 — DBSCAN density
+│   │   ├── 8.2.2 — Noise labels
+│   │   ├── 8.2.3 — Hierarchical clustering
+│   │   ├── 8.2.4 — Linkage choice
+│   │   ├── 8.2.5 — Compare cluster shapes
+│   │   └── 8.2.6 — Evaluate without labels
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -929,24 +929,24 @@ Subject Scikit-learn
 
 create lesson 8.3 section:
 ```
-08. Practical data workflows
+08. Unsupervised and specialized workflows
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.3 — Custom transformers
-│   │   ├── 8.3.1 — BaseEstimator
-│   │   ├── 8.3.2 — TransformerMixin
-│   │   ├── 8.3.3 — fit contract
-│   │   ├── 8.3.4 — transform contract
-│   │   ├── 8.3.5 — parameter introspection
-│   │   └── 8.3.6 — test pipeline
+Lesson 8.3 — Reducing Dimensions
+│   │   ├── 8.3.1 — Correlated features
+│   │   ├── 8.3.2 — PCA
+│   │   ├── 8.3.3 — Centering and scaling
+│   │   ├── 8.3.4 — Components
+│   │   ├── 8.3.5 — Explained variance
+│   │   └── 8.3.6 — Project and reconstruct
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -954,24 +954,24 @@ Subject Scikit-learn
 
 create lesson 8.4 section:
 ```
-08. Practical data workflows
+08. Unsupervised and specialized workflows
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.4 — Model interpretation
-│   │   ├── 8.4.1 — Permutation importance
-│   │   ├── 8.4.2 — repeated permutations
-│   │   ├── 8.4.3 — held-out score
-│   │   ├── 8.4.4 — correlated features
-│   │   ├── 8.4.5 — partial dependence
-│   │   └── 8.4.6 — limitations
+Lesson 8.4 — Detecting Unusual Records
+│   │   ├── 8.4.1 — Anomalies versus normal variation
+│   │   ├── 8.4.2 — IsolationForest
+│   │   ├── 8.4.3 — Scores
+│   │   ├── 8.4.4 — Contamination setting
+│   │   ├── 8.4.5 — Review flagged examples
+│   │   └── 8.4.6 — Measure false alarms
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -979,24 +979,24 @@ Subject Scikit-learn
 
 create lesson 8.5 section:
 ```
-08. Practical data workflows
+08. Unsupervised and specialized workflows
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 8.5 — Incremental estimation
-│   │   ├── 8.5.1 — partial_fit support
-│   │   ├── 8.5.2 — batch generator
-│   │   ├── 8.5.3 — initial classes
-│   │   ├── 8.5.4 — incremental scaling
-│   │   ├── 8.5.5 — monitoring score
-│   │   └── 8.5.6 — compare batch fit
+Lesson 8.5 — Learning from Text and Streams
+│   │   ├── 8.5.1 — Text vectorization
+│   │   ├── 8.5.2 — CountVectorizer and TF-IDF
+│   │   ├── 8.5.3 — Sparse input
+│   │   ├── 8.5.4 — Supported partial_fit estimators
+│   │   ├── 8.5.5 — Batch updates
+│   │   └── 8.5.6 — Monitor changing performance
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Explain what the technique is, why it matters, and where it fits before introducing syntax. Build from a small example, show the mechanism, actual inputs, outputs and a correctness check. Only use code when it contributes to understanding. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -1004,24 +1004,24 @@ Subject Scikit-learn
 
 create lesson 9.1 section:
 ```
-09. Deployment and projects
+09. From experiment to application
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 9.1 — Persistence
-│   │   ├── 9.1.1 — joblib serialization
-│   │   ├── 9.1.2 — trusted artifact loading
-│   │   ├── 9.1.3 — version metadata
-│   │   ├── 9.1.4 — pipeline saving
-│   │   ├── 9.1.5 — reload prediction
-│   │   └── 9.1.6 — equivalence test
+Lesson 9.1 — Interpreting Predictions
+│   │   ├── 9.1.1 — Feature importance versus causality
+│   │   ├── 9.1.2 — Permutation importance
+│   │   ├── 9.1.3 — Held-out performance
+│   │   ├── 9.1.4 — Partial dependence
+│   │   ├── 9.1.5 — Correlated input caveats
+│   │   └── 9.1.6 — Inspect individual errors
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -1029,24 +1029,24 @@ Subject Scikit-learn
 
 create lesson 9.2 section:
 ```
-09. Deployment and projects
+09. From experiment to application
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 9.2 — Prediction service
-│   │   ├── 9.2.1 — Input schema
-│   │   ├── 9.2.2 — preprocessing reuse
-│   │   ├── 9.2.3 — inference function
-│   │   ├── 9.2.4 — output labels
-│   │   ├── 9.2.5 — bad input handling
-│   │   └── 9.2.6 — smoke test
+Lesson 9.2 — Custom Components
+│   │   ├── 9.2.1 — Why reusable components matter
+│   │   ├── 9.2.2 — Estimator protocol
+│   │   ├── 9.2.3 — Custom TransformerMixin
+│   │   ├── 9.2.4 — fit and transform contract
+│   │   ├── 9.2.5 — Pipeline tests
+│   │   └── 9.2.6 — Parameter cloning
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -1054,24 +1054,24 @@ Subject Scikit-learn
 
 create lesson 9.3 section:
 ```
-09. Deployment and projects
+09. From experiment to application
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 9.3 — Reproducible experiment
-│   │   ├── 9.3.1 — Pinned environment
-│   │   ├── 9.3.2 — dataset fingerprint
-│   │   ├── 9.3.3 — random seeds
-│   │   ├── 9.3.4 — config file
-│   │   ├── 9.3.5 — metrics logging
-│   │   └── 9.3.6 — rerun check
+Lesson 9.3 — Saving and Reusing Models
+│   │   ├── 9.3.1 — Serialization format options
+│   │   ├── 9.3.2 — Save entire pipeline
+│   │   ├── 9.3.3 — Trusted artifact safety
+│   │   ├── 9.3.4 — Version compatibility
+│   │   ├── 9.3.5 — Reload test
+│   │   └── 9.3.6 — Predict on new input
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -1079,24 +1079,24 @@ Subject Scikit-learn
 
 create lesson 9.4 section:
 ```
-09. Deployment and projects
+09. From experiment to application
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 9.4 — Monitoring models
-│   │   ├── 9.4.1 — Feature drift
-│   │   ├── 9.4.2 — missing rate
-│   │   ├── 9.4.3 — label availability
-│   │   ├── 9.4.4 — score degradation
-│   │   ├── 9.4.5 — alert thresholds
-│   │   └── 9.4.6 — retraining decision
+Lesson 9.4 — Operating a Prediction System
+│   │   ├── 9.4.1 — Input schema
+│   │   ├── 9.4.2 — Training-serving consistency
+│   │   ├── 9.4.3 — Model endpoint
+│   │   ├── 9.4.4 — Data drift
+│   │   ├── 9.4.5 — Monitoring metrics
+│   │   └── 9.4.6 — Retraining triggers
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
 
@@ -1104,23 +1104,23 @@ Subject Scikit-learn
 
 create lesson 9.5 section:
 ```
-09. Deployment and projects
+09. From experiment to application
 ```
 
 Level 1 Beginner friendly only
 
 ```
-Lesson 9.5 — Capstone tabular prediction
-│   │   ├── 9.5.1 — Define task
-│   │   ├── 9.5.2 — construct split
-│   │   ├── 9.5.3 — create pipeline
-│   │   ├── 9.5.4 — tune candidate
-│   │   ├── 9.5.5 — evaluate once
-│   │   └── 9.5.6 — package model
+Lesson 9.5 — Capstone Prediction Project
+│   │   ├── 9.5.1 — Specify real problem
+│   │   ├── 9.5.2 — Build baseline
+│   │   ├── 9.5.3 — Prepare data pipeline
+│   │   ├── 9.5.4 — Tune with validation
+│   │   ├── 9.5.5 — Evaluate untouched test data
+│   │   └── 9.5.6 — Deliver a reproducible inference artifact
 ```
 
-Teach exactly these six numbered sublessons in order. Build the idea from a small, realistic Scikit-learn example; define new jargon before using it. Show the relevant setup, inputs, implementation, expected output, a common failure and how to verify the result where appropriate. Use small tabular or text datasets, show fit/transform/predict inputs and outputs, keep preprocessing inside training folds, and never select parameters on the held-out test set. Verify the current release, supported APIs and imports against https://scikit-learn.org/stable/user_guide.html; identify any version or backend dependency rather than inventing an API. Keep theory limited to what is needed for the implementation.
+Teach exactly these six numbered sublessons in order without skipping, merging or renumbering. Build the idea, explain jargon at first use, and assume no prior familiarity with Scikit-learn. Start from a practical requirement and explain the workflow before implementation. Demonstrate small verifiable steps, relevant limitations and a result check. Use concrete tabular values to explain estimators and transformations; prevent data leakage and preserve the final test set. Verify version-sensitive features, imports and APIs against https://scikit-learn.org/stable/user_guide.html; distinguish conceptual methods from implementation details rather than inventing unavailable APIs.
 
-Maintain high-quality static SVG diagrams that explain the actual mechanism, data flow, coordinates, state changes, numerical results or transformations in this lesson. Keep cards non-interactive, readable and reasonably short, with accurate labels, no overlaps and generous spacing. Avoid repetition, filler, unnecessary card splitting, and childish analogies.
+Maintain high-quality static SVG diagrams that visually explain actual mechanisms, comparisons, calculations, transformations or data flows rather than substituting text inside boxes. Keep all cards non-interactive, readable and reasonably short, with accurate labels, generous spacing and no overlaps. Avoid textbook filler, childish analogies, repetition and unnecessary card splitting.
 
 ===
